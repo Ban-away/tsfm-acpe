@@ -151,11 +151,19 @@ def extract_quantiles(out, B, n_tgt, ql, tgt_names=None):
 
 
 def batch_predict(pipe, unit_data, win_t, tgt_names, cov_names):
-    df = make_context_df(unit_data, win_t, tgt_names, cov_names)
-    out = pipe.predict_quantiles(df, prediction_length=H, quantile_levels=QUANTILES)
-    if isinstance(out, pd.DataFrame) and not os.path.exists(os.path.join(OUT_DIR, "raw_out_sample.txt")):
-        out.head(40).to_csv(os.path.join(OUT_DIR, "raw_out_sample.txt"), sep="\t")
-    return extract_quantiles(out, len(win_t), 14, QUANTILES, tgt_names)
+    """Chronos-2 list-of-dicts 契约：target (C,T)；past_covariates 为 name→(T,) 字典。返回 (B,14,H,n_q) ndarray。"""
+    import torch as _torch
+    X, Wm = unit_data["X"], unit_data["W"]
+    inputs = []
+    for t in win_t:
+        sl = slice(t - W + 1, t + 1)
+        inputs.append({
+            "target": X[sl].T.astype(np.float32),
+            "past_covariates": {c: Wm[sl, j].astype(np.float32) for j, c in enumerate(cov_names)},
+        })
+    quantiles, mean = pipe.predict_quantiles(inputs, prediction_length=H, quantile_levels=QUANTILES, batch_size=64)
+    q = np.stack([x.detach().cpu().numpy() if isinstance(x, _torch.Tensor) else np.asarray(x) for x in quantiles])
+    return q
 
 
 def score_rows(q, x_next, ch_std):
