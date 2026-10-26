@@ -19,7 +19,7 @@ EARLY_W = 2000         # 前2000窗≈6周期，t_s≥15故必在健康期
 K_BINS = 6             # 工况分箱数（对应飞行条件数）
 MIN_PER_BIN = 10       # 每箱最少早期样本数，不足则跳过该箱
 ROLL_WIN = 100         # 滚动均值窗口数（诊断用）
-ALPHA = 0.01
+ALPHA = 0.05
 REPORT = []
 
 def log(s):
@@ -125,10 +125,15 @@ def main():
             if mask_e.sum() >= MIN_PER_BIN:
                 zq_det[bins == b] -= zq[early_idx][mask_e].mean()
         scores[u]["zq_det"] = zq_det
+        # 差分：检测退化速率变化（t_s 处速率从 r1 跳到 r2）
+        R_DIFF = 100  # ≈0.3周期
+        dq = np.zeros_like(zq_det)
+        dq[R_DIFF:] = zq_det[R_DIFF:] - zq_det[:-R_DIFF]
+        scores[u]["dq"] = dq
         n = len(wt)
         late_start = n // 2
-        log(f"  unit {u}: Q_det early={zq_det[:EARLY_W].mean():.4f} late={zq_det[late_start:].mean():.4f} | "
-            f"L early={scores[u]['zl'][:EARLY_W].mean():.4f} late={scores[u]['zl'][late_start:].mean():.4f}")
+        log(f"  unit {u}: dQ early={dq[:EARLY_W].mean():.5f} late={dq[late_start:].mean():.5f} | "
+            f"Q_det early={zq_det[:EARLY_W].mean():.4f} late={zq_det[late_start:].mean():.4f}")
 
     # ---- 机内校准与门判定 ----
     log("== 机内校准 + G1/G2/G3 ==")
@@ -144,27 +149,27 @@ def main():
 
         def _auc(yy, ss):
             return float(roc_auc_score(yy, ss)) if len(np.unique(yy)) > 1 else float("nan")
-        auc_q[u] = (_auc(y, s["zq_det"]), _auc(y_late, s["zq_det"]))
+        auc_q[u] = (_auc(y, s["dq"]), _auc(y_late, s["dq"]))
         auc_l[u] = (_auc(y, s["zl"]), _auc(y_late, s["zl"]))
-        zq_roll = pd.Series(s["zq_det"]).rolling(ROLL_WIN, min_periods=1).mean().values
-        auc_q_roll = (_auc(y, zq_roll), _auc(y_late, zq_roll))
-        log(f"  unit {u}: Q 全/后={auc_q[u][0]:.3f}/{auc_q[u][1]:.3f} | Q滚动{ROLL_WIN}均值AUC 全/后={auc_q_roll[0]:.3f}/{auc_q_roll[1]:.3f} | L 全/后={auc_l[u][0]:.3f}/{auc_l[u][1]:.3f}")
+        dq_roll = pd.Series(s["dq"]).rolling(ROLL_WIN, min_periods=1).mean().values
+        auc_q_roll = (_auc(y, dq_roll), _auc(y_late, dq_roll))
+        log(f"  unit {u}: dQ 全/后={auc_q[u][0]:.3f}/{auc_q[u][1]:.3f} | dQ滚动{ROLL_WIN}均值AUC 全/后={auc_q_roll[0]:.3f}/{auc_q_roll[1]:.3f} | L 全/后={auc_l[u][0]:.3f}/{auc_l[u][1]:.3f}")
 
         # 机内校准：early 段分位数当阈值
-        early_q = s["zq_det"][:min(EARLY_W, len(s["zq_det"]))]
+        early_q = s["dq"][:min(EARLY_W, len(s["dq"]))]
         Q_u = np.quantile(early_q, 1 - ALPHA)
         # G2: holdout 的 post-warmup准健康 FAR
         if u in P.HOLD:
-            zq = s["zq_det"]
+            dq = s["dq"]
             n = len(zq)
             cyc_w = ud_map[u]["cyc"][s["rows"]]
             post_warmup_qh = (np.arange(n) >= min(EARLY_W, n)) & (cyc_w < r.t_s_cycle)
-            far_hold = float((zq[post_warmup_qh] > Q_u).mean()) if post_warmup_qh.sum() > 0 else float("nan")
-            log(f"  G2 holdout unit {u}: 机内 FAR(Q)={far_hold:.4f} (目标≤{ALPHA}, post-warmup qh窗={post_warmup_qh.sum()})")
+            far_hold = float((dq[post_warmup_qh] > Q_u).mean()) if post_warmup_qh.sum() > 0 else float("nan")
+            log(f"  G2 holdout unit {u}: 机内 FAR(dQ)={far_hold:.4f} (目标≤{ALPHA}, post-warmup qh窗={post_warmup_qh.sum()})")
 
         # G3: test 段事件级
         if u in P.TEST:
-            al = s["zq_det"] > Q_u
+            al = s["dq"] > Q_u
             eps, st = [], None
             for i, a in enumerate(al):
                 if a and st is None:
@@ -188,18 +193,18 @@ def main():
     # CUSUM 参考（unit 11, 机内）
     u = 11
     s = scores[u]
-    early_q = s["zq_det"][:min(EARLY_W, len(s["zq_det"]))]
+    early_q = s["dq"][:min(EARLY_W, len(s["dq"]))]
     mu0, sd0 = early_q.mean(), early_q.std() + 1e-8
     k_, h_ = 0.5 * sd0, 4 * sd0
     g, cp = 0.0, None
-    for i, z in enumerate(s["zq_det"]):
+    for i, z in enumerate(s["dq"]):
         g = max(0.0, g + z - mu0 - k_)
         if g > h_:
             cp = i
             break
     cp_cyc = int(ud_map[u]["cyc"][s["rows"][cp]]) if cp is not None else None
     r11 = lab[u]
-    log(f"  P7 CUSUM(Q) unit11 变点 cycle={cp_cyc} vs t_s(0-based)={r11.t_s_cycle}")
+    log(f"  P7 CUSUM(dQ) unit11 变点 cycle={cp_cyc} vs t_s(0-based)={r11.t_s_cycle}")
 
     # 门汇总
     mq = [v for v in auc_q.values()]
