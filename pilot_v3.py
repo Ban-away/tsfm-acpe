@@ -161,7 +161,7 @@ def main():
         # G2: holdout 的 post-warmup准健康 FAR
         if u in P.HOLD:
             dq = s["dq"]
-            n = len(zq)
+            n = len(dq)
             cyc_w = ud_map[u]["cyc"][s["rows"]]
             post_warmup_qh = (np.arange(n) >= min(EARLY_W, n)) & (cyc_w < r.t_s_cycle)
             far_hold = float((dq[post_warmup_qh] > Q_u).mean()) if post_warmup_qh.sum() > 0 else float("nan")
