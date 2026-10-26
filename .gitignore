@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+pilot_out/
+out/
+out_smoke/
+*.log
+.ipynb_checkpoints/
