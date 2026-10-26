@@ -197,7 +197,7 @@ def main():
 
     from chronos import Chronos2Pipeline
     log("== 加载 Chronos-2 ==")
-    pipe = Chronos2Pipeline.from_pretrained("amazon/chronos-2", device_map="cuda")
+    pipe = Chronos2Pipeline.from_pretrained(args.model, device_map="cuda")
 
     units_data, wins, scores = {}, {}, {}
     for u in ALL_UNITS:
