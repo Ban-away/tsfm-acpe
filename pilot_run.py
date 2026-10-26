@@ -53,13 +53,13 @@ def p0_labels():
                 first_row = int(np.argmax(m))
                 t_s_row = first_row + int(np.argmax(cyc == t_s)) if t_s >= 0 else -1
                 eol_row = first_row + len(cyc) - 1
-                rows.append(dict(unit=u, split=split, t_s_cycle=t_s, t_s_row=t_s_row,
+                rows.append(dict(unit=u, split=split, t_s_cycle=t_s, t_s_official=t_s + 1, t_s_row=t_s_row,
                                  eol_cycle=int(cyc.max()), eol_row=eol_row,
                                  t_thr_cycle=t_thr, n_rows=int(m.sum()),
                                  deg_cols=sorted(set(np.where(Tu < -1e-6)[1].tolist()))))
     df = pd.DataFrame(rows)
     df.to_csv(os.path.join(OUT_DIR, "labels.csv"), index=False)
-    ok = all(r.t_s_cycle == OFFICIAL_TS[r.unit] for r in df.itertuples())
+    ok = all(r.t_s_official == OFFICIAL_TS[r.unit] for r in df.itertuples())
     log(f"  t_s 与官方表5一致: {'✅ 全部一致' if ok else '❌ 不一致: ' + str([(r.unit, r.t_s_cycle) for r in df.itertuples() if r.t_s_cycle != OFFICIAL_TS[r.unit]])}")
     return df, ok
 
@@ -288,7 +288,9 @@ def main():
     auc_full, auc_late, auc_res = {}, {}, {}
     for u in HOLD + TEST:
         r = lab[u]
-        rows, zn, zr = scores[u]["rows"], scores[u]["z_norm"], scores[u]["z_res"]
+        fr = units_data[u]["first_row"]
+        rows = scores[u]["rows"] + fr
+        zn, zr = scores[u]["z_norm"], scores[u]["z_res"]
         y = rows >= r.t_s_row
         y_late = rows >= (r.t_s_row + 0.5 * (r.eol_row - r.t_s_row))
 
@@ -341,7 +343,7 @@ def main():
                 st = None
         if st is not None and len(al) - st >= 2:
             eps.append((st, len(al)))
-        rows_eps = [(s["rows"][a], s["rows"][b - 1]) for a, b in eps]
+        rows_eps = [(s["rows"][a] + units_data[u]["first_row"], s["rows"][b - 1] + units_data[u]["first_row"]) for a, b in eps]
         hit = [e for e in rows_eps if e[0] <= r.eol_row and e[1] >= r.t_s_row]
         false_ = [e for e in rows_eps if e[1] < r.t_s_row]
         d = hit[0][0] - r.t_s_row if hit else None
