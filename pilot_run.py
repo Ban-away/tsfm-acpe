@@ -173,6 +173,7 @@ def window_agg(s):
 
 # ---------------- 主流程 ----------------
 def main():
+    global DATA_H5, OUT_DIR
     ap = argparse.ArgumentParser()
     ap.add_argument("--smoke", action="store_true")
     ap.add_argument("--stride", type=int, default=30)
