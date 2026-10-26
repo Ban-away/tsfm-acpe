@@ -24,6 +24,7 @@ ALPHA = 0.01
 TOPK = 3
 CALIB, HOLD, TEST = [16, 18], [20], [11, 14, 15]
 ALL_UNITS = CALIB + HOLD + TEST
+BLOCKSTRIDE = 10
 OFFICIAL_TS = {2: 17, 5: 17, 10: 17, 16: 16, 18: 17, 20: 17, 11: 19, 14: 36, 15: 24}
 REPORT = []
 
@@ -47,7 +48,7 @@ def p0_labels():
                 cyc, hs = Au[:, 1].astype(int), Au[:, 3]
                 hs_c = pd.Series(hs).groupby(cyc).mean()
                 tmin_c = pd.Series(Tu.min(axis=1)).groupby(cyc).mean()
-                t_s = int(np.argmax(hs_c.values < 0.5)) if (hs_c.values < 0.5).any() else -1
+                t_s = int(np.argmax(hs_c.values < 0.999)) if (hs_c.values < 0.999).any() else -1
                 t_thr = int(np.argmax(tmin_c.values < -0.005)) if (tmin_c.values < -0.005).any() else -1
                 first_row = int(np.argmax(m))
                 t_s_row = first_row + int(np.argmax(cyc == t_s)) if t_s >= 0 else -1
@@ -189,8 +190,11 @@ def main():
     ap.add_argument("--h5", type=str, default=DATA_H5)
     ap.add_argument("--out", type=str, default=OUT_DIR)
     ap.add_argument("--model", type=str, default="amazon/chronos-2")
+    ap.add_argument("--blockstride", type=int, default=10, help="块抽样步长(窗): 默认每10窗取1 (约300s间隔, 缓解自相关)")
     args = ap.parse_args()
     stride = args.stride
+    global BLOCKSTRIDE
+    BLOCKSTRIDE = args.blockstride
     DATA_H5 = args.h5
     OUT_DIR = args.out
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -287,9 +291,12 @@ def main():
         rows, zn, zr = scores[u]["rows"], scores[u]["z_norm"], scores[u]["z_res"]
         y = rows >= r.t_s_row
         y_late = rows >= (r.t_s_row + 0.5 * (r.eol_row - r.t_s_row))
-        auc_full[u] = roc_auc_score(y, zn)
-        auc_late[u] = roc_auc_score(y_late, zn)
-        auc_res[u] = roc_auc_score(y, zr)
+
+        def _auc(yy, ss):
+            return float(roc_auc_score(yy, ss)) if len(np.unique(yy)) > 1 else float("nan")
+        auc_full[u] = _auc(y, zn)
+        auc_late[u] = _auc(y_late, zn)
+        auc_res[u] = _auc(y, zr)
         log(f"  unit {u}: AUC全段={auc_full[u]:.3f} AUC后期={auc_late[u]:.3f} AUC残差分={auc_res[u]:.3f}")
     g1 = (np.mean(list(auc_full.values())) >= 0.7) or (np.mean(list(auc_late.values())) >= 0.8)
     g1b = np.mean(list(auc_full.values())) >= np.mean(list(auc_res.values()))
@@ -304,9 +311,7 @@ def main():
         qh = ud["qh_mask"][s["rows"]]
         zf = s["z_norm"][qh]
         cal_scores_full.append(zf)
-        seen = set()
-        blk = [z for z, c in zip(zf, cyc_at[qh]) if not (c in seen or seen.add(c))]
-        cal_scores_block.append(np.array(blk))
+        cal_scores_block.append(zf[::BLOCKSTRIDE])
     cal_full = np.concatenate(cal_scores_full)
     cal_blk = np.concatenate(cal_scores_block)
     Q_full, Q_blk = np.quantile(cal_full, 1 - ALPHA), np.quantile(cal_blk, 1 - ALPHA)
