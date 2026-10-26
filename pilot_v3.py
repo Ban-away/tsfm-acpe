@@ -15,8 +15,10 @@ from sklearn.metrics import roc_auc_score
 from sklearn.cluster import KMeans
 import pilot_run as P
 
-EARLY_W = 500          # 前500窗≈1.5周期，t_s≥15故必在健康期
+EARLY_W = 2000         # 前2000窗≈6周期，t_s≥15故必在健康期
 K_BINS = 6             # 工况分箱数（对应飞行条件数）
+MIN_PER_BIN = 10       # 每箱最少早期样本数，不足则跳过该箱
+ROLL_WIN = 100         # 滚动均值窗口数（诊断用）
 ALPHA = 0.01
 REPORT = []
 
@@ -38,7 +40,7 @@ def score_q(unit_data, win_t, early_mask):
     ql, qh = {}, {}
     for b in range(km.n_clusters):
         m = bins_early == b
-        if m.sum() < 3:
+        if m.sum() < MIN_PER_BIN:
             continue
         Xb = X[win_t[early_idx[m]]]  # (n_b, 14)
         ql[b] = np.percentile(Xb, 5, axis=0)
@@ -136,7 +138,9 @@ def main():
             return float(roc_auc_score(yy, ss)) if len(np.unique(yy)) > 1 else float("nan")
         auc_q[u] = (_auc(y, s["zq"]), _auc(y_late, s["zq"]))
         auc_l[u] = (_auc(y, s["zl"]), _auc(y_late, s["zl"]))
-        log(f"  unit {u}: Q 全/后={auc_q[u][0]:.3f}/{auc_q[u][1]:.3f} | L 全/后={auc_l[u][0]:.3f}/{auc_l[u][1]:.3f}")
+        zq_roll = pd.Series(s["zq"]).rolling(ROLL_WIN, min_periods=1).mean().values
+        auc_q_roll = (_auc(y, zq_roll), _auc(y_late, zq_roll))
+        log(f"  unit {u}: Q 全/后={auc_q[u][0]:.3f}/{auc_q[u][1]:.3f} | Q滚动{ROLL_WIN}均值AUC 全/后={auc_q_roll[0]:.3f}/{auc_q_roll[1]:.3f} | L 全/后={auc_l[u][0]:.3f}/{auc_l[u][1]:.3f}")
 
         # 机内校准：early 段分位数当阈值
         early_q = s["zq"][:min(EARLY_W, len(s["zq"]))]
