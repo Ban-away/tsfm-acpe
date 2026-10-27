@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tsfm-acpe"
+version = "0.1.0"
+description = "TSFM-ACPE: 冻结 Chronos-2 局部预测 + 同机纵向基线 + 共形/CUSUM 双判据的燃机异常检测"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "scipy>=1.10",
+    "h5py>=3.8",
+    "PyYAML>=6.0",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+l = ["chronos-forecasting>=2.0", "torch>=2.1"]
+dev = ["pytest>=7.4", "matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "realdata: 需要本地真实数据集（缺失自动 skip）",
+    "gpu: 需要 CUDA + chronos-forecasting（缺失自动 skip）",
+]

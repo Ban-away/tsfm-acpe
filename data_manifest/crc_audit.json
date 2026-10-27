@@ -1,0 +1,82 @@
+[
+ {
+  "file": "N-CMAPSS_DS01-005.h5",
+  "local_size": 2873351432,
+  "official_size": 2873351432,
+  "official_crc": "ddff9029",
+  "local_crc": "ddff9029",
+  "verdict": "✅ 与官方逐字节一致"
+ },
+ {
+  "file": "N-CMAPSS_DS02-006.h5",
+  "local_size": 2450472504,
+  "official_size": 2450472504,
+  "official_crc": "e85c00fc",
+  "local_crc": "e85c00fc",
+  "verdict": "✅ 与官方逐字节一致"
+ },
+ {
+  "file": "N-CMAPSS_DS03-012.h5",
+  "local_size": 3693395776,
+  "official_size": 3693395776,
+  "official_crc": "09436ac4",
+  "local_crc": "09436ac4",
+  "verdict": "✅ 与官方逐字节一致"
+ },
+ {
+  "file": "N-CMAPSS_DS04.h5",
+  "local_size": 3752493952,
+  "official_size": 3752493952,
+  "official_crc": "ab3ca572",
+  "local_crc": "ab3ca572",
+  "verdict": "✅ 与官方逐字节一致"
+ },
+ {
+  "file": "N-CMAPSS_DS05.h5",
+  "local_size": 2599166216,
+  "official_size": 2599166216,
+  "official_crc": "1f65f636",
+  "local_crc": "1f65f636",
+  "verdict": "✅ 与官方逐字节一致"
+ },
+ {
+  "file": "N-CMAPSS_DS06.h5",
+  "local_size": 2549159720,
+  "official_size": 2549159720,
+  "official_crc": "09f6f33b",
+  "local_crc": "09f6f33b",
+  "verdict": "✅ 与官方逐字节一致"
+ },
+ {
+  "file": "N-CMAPSS_DS07.h5",
+  "local_size": 2714714776,
+  "official_size": 2714714776,
+  "official_crc": "9b8b410c",
+  "local_crc": "9b8b410c",
+  "verdict": "✅ 与官方逐字节一致"
+ },
+ {
+  "file": "N-CMAPSS_DS08a-009.h5",
+  "local_size": 3236762200,
+  "official_size": 3236762200,
+  "official_crc": "b823a8fe",
+  "local_crc": "b823a8fe",
+  "verdict": "✅ 与官方逐字节一致"
+ },
+ {
+  "file": "N-CMAPSS_DS08c-008.h5",
+  "local_size": 2413078176,
+  "official_size": 2413078176,
+  "official_crc": "f4a5f8c5",
+  "local_crc": "f4a5f8c5",
+  "verdict": "✅ 与官方逐字节一致"
+ },
+ {
+  "file": "N-CMAPSS_DS08d-010.h5",
+  "local_size": 2885034848,
+  "official_size": 2885034848,
+  "official_crc": "c3acd78a",
+  "local_crc": "c3acd78a",
+  "verdict": "✅ 与官方逐字节一致"
+ }
+]

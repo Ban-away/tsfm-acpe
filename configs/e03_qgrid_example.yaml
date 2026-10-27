@@ -1,0 +1,18 @@
+# E03 示例：Q 支路 detrend=linear（docx §三(一)④ 文字表述版）与 bin_mean 的对比网格成员之一。
+# 网格全表（E03，阶段 2）：detrend{none,bin_mean,linear} × k_bins{4,6,8} × topk{1,3,5} × α{0.01,0.05,0.10}
+# 调参在缓存分数上进行时仅需重跑 decision/eval 段（--stage decision，GPU 零占用）。
+run:
+  exp: E03-detrend-linear
+  stage_no: 2
+data:
+  dataset: DS02
+window: {stride: 60}
+q:
+  detrend: linear
+calib:
+  s_segment: first_n_cycles
+  source: cross
+cusum:
+  k_percentile: 90.0
+eval:
+  far_protocol: cross_unit_first_n
