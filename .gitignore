@@ -1,7 +1,21 @@
 __pycache__/
 *.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# 运行产物与大文件（永不入库；小产物手动拷入 results/<run_id>/）
+runs/
 pilot_out/
 out/
 out_smoke/
 *.log
 .ipynb_checkpoints/
+data/
+weights/
+*.h5
+*.npz
+*.npy
+*.pth
+*.ckpt

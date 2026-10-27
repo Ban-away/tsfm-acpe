@@ -1,0 +1,27 @@
+# E00a 回归重跑：在新 harness 上复现 pilot v4c 全部关键数字（差 ≤0.01 才算 harness 可信）。
+# 口径 = pilot 旧口径（这是回归测试，不是正式结论轮）：
+#   stride 60、α=0.05、s 校准段=early_w、FAR=post_warmup_qh、CUSUM k=75分位(sigma 关)、h=5σ
+# 预期对照（Pilot验证报告.md v4c）：
+#   Qdet 逐窗 AUC 全段: u20=0.591 u11=0.624 u14=0.495 u15=0.588
+#   滚动100 后期:      u20=0.598 u11=0.720 u14=0.756 u15=0.602
+#   FAR(post_warmup_qh, u20) = 0.1159；CUSUM(k=75th) u11 变点 cycle≈2；G3 检出 3/3
+run:
+  exp: E00a
+  stage_no: 1
+data:
+  dataset: DS02
+window: {stride: 60}
+calib:
+  alpha: 0.05
+  s_segment: early_w
+  source: self
+cusum:
+  k_mode: percentile
+  k_percentile: 75.0        # 故意复现失效参数（ADR-0002 的反面教材，回归必须一致）
+  h_sigma: 5.0
+eval:
+  far_protocol: post_warmup_qh
+gates:                      # 回归轮按 pilot 宽松门（v4c 判定口径）
+  auc_roll_late_min: 0.7
+  far_max: 0.05
+  onset_min_detected: 2
