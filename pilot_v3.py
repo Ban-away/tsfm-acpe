@@ -15,7 +15,7 @@ from sklearn.metrics import roc_auc_score
 from sklearn.cluster import KMeans
 import pilot_run as P
 
-EARLY_W = 2000         # 前2000窗≈6周期，t_s≥15故必在健康期
+EARLY_W = 2000         # 前2000窗≈6周期；准健康期（t_s 前仅含极缓早期漂移，detrend 吸收，非严格健康）
 K_BINS = 6             # 工况分箱数（对应飞行条件数）
 MIN_PER_BIN = 10       # 每箱最少早期样本数，不足则跳过该箱
 ROLL_WIN = 100         # 滚动均值窗口数（诊断用）
