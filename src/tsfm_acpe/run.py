@@ -80,6 +80,19 @@ def run_pipeline(cfg, run_id=None, stage="all", skip_l=False, ledger_issue=""):
     adapter = get_adapter(cfg)
     tgt_names, cov_names = adapter.var_names()
 
+    # ---------- M1 装载（可选；enabled 时 z'/ν/h_err 接管 L/Q_det 槽） ----------
+    m1 = None
+    if cfg.get("m1", {}).get("enabled") and not skip_l:
+        from .branches.m1_model import M1Wrapper
+        try:
+            m1 = M1Wrapper(cfg)
+            m1.load(cfg["l"].get("model", "amazon/chronos-2"),
+                    device_map=cfg["l"].get("device_map", "cuda"), n_channels=len(tgt_names))
+            log(f"== M1 装载：metaref={m1.metaref_on} lora={m1.lora_on} type={m1.type_on} aux={m1.aux_on} ==")
+        except Exception as e:
+            log(f"== M1 装载失败（{e}）→ 退回 Q+L ==")
+            m1 = None
+
     # ---------- 标签（G5） ----------
     labels_df, chk = L.build_or_load(adapter, cache_dir, cfg["data"].get("dataset"))
     labels_ok = chk.get("all_match", True) if chk.get("applicable") else True
@@ -159,6 +172,24 @@ def run_pipeline(cfg, run_id=None, stage="all", skip_l=False, ledger_issue=""):
             except Exception as e:
                 log(f"  unit {u}: L 支路失败（{e}）→ 仅 Q 支路")
         per_unit[u] = rec
+        if m1 is not None:
+            try:
+                n_cyc = cfg["eval"]["far_baseline_cycles"]
+                ref_rows = cyc < n_cyc
+                mu_ref = X[ref_rows].mean(axis=0) if ref_rows.sum() else X[:W].mean(axis=0)
+                sd_ref = X[ref_rows].std(axis=0) if ref_rows.sum() else X[:W].std(axis=0)
+                type_ids = (np.arange(len(tgt_names)) % 5).astype(np.float32) if m1.type_on else None
+                mo = m1.score_unit(X, Wm if Wm.shape[1] else np.zeros((Tn, 1), np.float32),
+                                   wt, cov_names or ["w0"], mu_ref, sd_ref, type_ids=type_ids, log=log)
+                rec["zl"] = mo["z_prime"]             # z' → L 槽（决策/指标原机器复用）
+                rec["scores_det"] = mo["nu_scalar"]   # ν → Q_det 槽（CUSUM/共形原机器复用）
+                rec["nu_vec"] = mo["nu_vec"]
+                if "h_err" in mo:
+                    rec["h_err"] = mo["h_err"]
+                ms_l = mo["ms_per_window"]
+                log(f"  unit {u}: M1 打分 {mo['ms_per_window']:.1f} ms/窗（z'+ν{'+h_err' if 'h_err' in mo else ''}）")
+            except Exception as e:
+                log(f"  unit {u}: M1 打分失败（{e}）→ 退回 Q+L")
         log(f"  unit {u} ({rec['role']}): {len(wt)} 窗, 装载+Q {time.time()-t0:.1f}s")
 
     # ---------- 跨机校准（cross 模式）：s 线阈值来自 calib 机组 ----------

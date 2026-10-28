@@ -60,6 +60,16 @@ DEFAULTS = {
         "h2_sigma": 8.0,          # 故障级第二宣告阈 h₂（docx §三(三)，待标定）
     },
     "fusion": {"M": 10, "N": 3, "min_episode": 2},   # M 窗 N 次踩线确认；episode 最短窗数（pilot=2）
+    "m1": {
+        "enabled": False,        # True → M1 接管 z'(→zl 槽)/ν(→scores_det 槽)/h_err
+        "metaref": True,         # ν 协变量模式（ADR-0012 默认非侵入）
+        "lora": False,           # LoRA delta（M1b/M1 启用）
+        "lora_rank": 8,
+        "type_cov": False,       # V/T/P/S/C 类型协变量（G3 迁移用）
+        "aux": False,            # 健康延续辅助头（条件启用，ADR-0011）
+        "aux_ckpt": None,
+        "quantiles": [0.01, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99],
+    },
     "eval": {
         "roll_win": 100,          # 滚动均值 AUC 主口径（ADR-0001）
         "late_frac": 0.5,         # “后期”= t_s 与 eol 中点之后（pilot）

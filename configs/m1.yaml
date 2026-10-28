@@ -1,0 +1,13 @@
+# m1.yaml —— M1 总改进（协变量模式 MetaRef + LoRA + 类型协变量；aux 按开关规则）
+# LoRA 需 ckpt（先跑 t1.yaml 训练）；未训时 lora=false 即 M1a（仅协变量，零参）
+run: {exp: E6, stage_no: 2}
+data: {kind: ncmapss, dataset: DS02, path: null}
+window: {stride: 30}
+l: {enabled: false}
+m1:
+  enabled: true
+  metaref: true        # ν 协变量（ADR-0012 默认非侵入）
+  lora: true           # M1b/M1：加载 T1 ckpt 的 LoRA delta
+  lora_rank: 8
+  type_cov: true       # V/T/P/S/C 类型协变量（G3 迁移用；G1 单域 delta≈0 预期）
+  aux: false           # 按 DP2 开关规则（M1a delta<0.02 且预检 loss 不可降时启用）
