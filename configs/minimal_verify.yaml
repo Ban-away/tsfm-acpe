@@ -1,0 +1,20 @@
+# minimal_verify.yaml —— 步骤① ν-only 验证（CPU，无 GPU/权重需求）
+# DP1 回归门：ν 滚动 AUC 与 pilot v4c 参考（u11=0.720/u14=0.756/u15=0.602/u20=0.598）差 ≤0.03
+run:
+  exp: MIN-V1
+  stage_no: 2
+  out_root: runs/minimal
+  ledger: results/EXPERIMENTS.md
+data:
+  kind: ncmapss
+  path: null              # 运行时覆盖：-o data.path=<DS02.h5>
+  dataset: DS02
+  splits: {train: [2, 5, 10], calib: [16, 18], hold: [20], test: [11, 14, 15]}
+window: {W: 90, H: 1, stride: 60, batch: 32}   # stride 60 与 pilot v4c 对齐（回归可比）
+q: {early_w: 2000, k_bins: 6, min_per_bin: 10, detrend: bin_mean}
+l: {enabled: false}       # ν-only：不需要 Chronos
+m1: {enabled: false}      # ν-only：无模型改进
+calib: {alpha: 0.05, s_segment: early_w, source: self}
+cusum: {k_mode: percentile, k_percentile: 75.0, h_sigma: 5.0, h2_sigma: 8.0}  # 复现 v4c 参数（ADR-0002 反面教材）
+eval: {roll_win: 100, late_frac: 0.5, far_protocol: post_warmup_qh}
+gates: {auc_roll_late_min: 0.6, far_max: 0.05, onset_min_detected: 2}
