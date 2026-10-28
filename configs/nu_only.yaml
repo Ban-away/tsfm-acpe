@@ -1,0 +1,8 @@
+# nu_only.yaml —— ν-only 特征注入对照（ν 聚合 + 单流决策机器，无模型；区分模型改进 vs 特征注入）
+run: {exp: E1, stage_no: 2}
+data: {kind: ncmapss, dataset: DS02, path: null}
+window: {stride: 30}
+l: {enabled: false}
+m1: {enabled: false}
+# ν 流经 run.py 的 scores_det 槽（由 Q 支路 detrend 后的 scores_det 承载）；
+# 此 config 下关闭 L/M1，仅 Q+ν 进决策。与 M1 共享决策机器，差异=模型本体。

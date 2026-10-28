@@ -1,0 +1,16 @@
+# t1.yaml —— T1-lite 训练（MetaRef 协变量 + LoRA；健康窗 + ×{10,100,1000} 斜坡课程）
+# 训练对象：LoRA delta（协变量模式 MetaRef 无新参）；aux 按开关规则后可加 λ·Huber
+run: {exp: E2, stage_no: 2}
+data: {kind: ncmapss, dataset: DS02, path: null}
+window: {stride: 30}
+m1:
+  enabled: true
+  metaref: true
+  lora: true
+  lora_rank: 8
+  type_cov: false
+  aux: false           # 默认关；DP2 启用时改 true + aux_ckpt 路径
+# 训练超参（t1_lite.train 读取）：
+epochs: 3
+lr: 0.001
+lam: 0.5
