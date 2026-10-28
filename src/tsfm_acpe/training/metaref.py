@@ -16,8 +16,9 @@ import torch.nn as nn
 
 EPS = 1e-8
 RATE_MULTIPLIERS = (10.0, 100.0, 1000.0)   # 夸张斜坡课程倍率（ADR-0011 修复1）
-REG_INDEX = -2   # embed() 返回 (n_variates, num_patches+2, d_model)：+2 = [REG], [masked-output]；
-                 # TODO(server-probe)：集成时以实际顺序核验 REG 位置（preflight 探针）
+REG_INDEX = -2   # embed() 返回 (n_variates, num_patches+2, d_model)：序列=[context_patches..., REG, masked-output]；
+                 # 源码确认（model.py:604 REG 拼在 context 后、622 future 拼在 REG 后）→ REG=倒数第二=-2；
+                 # scripts/probe_reg.py::source_probe 已本地验证，embed_probe 服务器交叉确认形状。
 
 
 # ---------------- 参考条件化统计（ν / meta 通道） ----------------

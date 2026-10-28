@@ -23,5 +23,6 @@ def test_source_probe_available():
     r = mod.source_probe()
     assert r["available"] is True
     assert r["model_py"].endswith("model.py")
-    text = " ".join(r.get("matches", []) + r.get("plus2_sites", [])).lower()
-    assert "reg" in text or "mask" in text or "patches" in text
+    text = " ".join(r.get("reg_append_evidence", []) + r.get("future_append_evidence", [])).lower()
+    assert "reg" in text or "future" in text or "patches" in text
+    assert r["reg_index"] == -2 and r["confirmed"] is True
