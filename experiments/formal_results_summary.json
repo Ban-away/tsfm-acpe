@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "时序大模型驱动的燃机运行异常状态检测方法研究 — 正式验证结果",
+    "date": "2026-10-30",
+    "dataset": "N-CMAPSS DS02-006",
+    "data_split": {"train": [2,5,10,16,18], "test": [11,14,15,20], "window": 90, "stride": 60, "healthy": "cyc<3"},
+    "hardware": "NVIDIA RTX 3090 24GB",
+    "total_experiments": 13,
+    "epochs": 50,
+    "config": {"latent": 64, "beta": 0.001, "lr_enc": "5e-4", "lr_vae": "1e-3", "wd": 0.1, "drop": 0.2, "bs": 64}
+  },
+  "main_result": {
+    "method": "Chronos-VAE-FiLM",
+    "late_max_mean": 0.9577,
+    "late_max_std": 0.0024,
+    "full_max_mean": 0.8353,
+    "full_max_std": 0.0030,
+    "seeds": [42, 123, 2024]
+  },
+  "ablation_50ep": {
+    "full": {"late_max": 0.9577, "full_max": 0.8353},
+    "restore_in": {"late_max": 0.8300, "full_max": 0.6892, "delta_late": -0.128, "delta_full": -0.146},
+    "no_vae": {"late_max": 0.9160, "full_max": 0.7857, "delta_late": -0.042, "delta_full": -0.049},
+    "no_film": {"late_max": 0.9166, "full_max": 0.7837, "delta_late": -0.041, "delta_full": -0.051}
+  },
+  "encoder_comparison": {
+    "finetuned": {"late_max": 0.9577, "full_max": 0.8353},
+    "frozen": {"late_max": 0.8870, "full_max": 0.7271},
+    "random_init": {"late_max": 0.8898, "full_max": 0.7499}
+  },
+  "baselines": {
+    "cnn_ae": {"late_max": 0.8817, "full_max": 0.7316},
+    "itrans_vae": {"late_max": 0.9176, "full_max": 0.7678},
+    "itrans_vae_film": {"late_max": 0.9588, "full_max": 0.8530},
+    "chronos_deterministic": {"late_max": 0.8434, "full_max": 0.7128}
+  },
+  "detection_delay": {
+    "note": "行号差，需转换为飞行周期",
+    "k_consecutive": 3,
+    "threshold": "P99 of healthy reconstruction errors",
+    "per_unit": {
+      "u11": {"t_s_row": 200744, "alarm_row": 75990, "delay": -124754, "early_warning": true, "lead_ratio": 0.62},
+      "u14": {"t_s_row": 70562, "alarm_row": 6090, "delay": -64472, "early_warning": true, "lead_ratio": 0.91},
+      "u15": {"t_s_row": 140652, "alarm_row": 37650, "delay": -103002, "early_warning": true, "lead_ratio": 0.73},
+      "u20": {"t_s_row": 187854, "alarm_row": 282990, "delay": 95136, "early_warning": false, "delay_ratio": 0.51}
+    }
+  },
+  "key_findings": {
+    "stability": "late_max std=0.002, full_max std=0.003 — 极其稳定",
+    "ablation": "三项改进全部必要，优先级：移除IN(-0.128) > VAE(-0.042) ≈ FiLM(-0.041)",
+    "encoder_value": "微调(0.958) >> 冻结(0.887) ≈ 随机(0.890) — 预训练权重需微调适配才发挥价值",
+    "challenge": "iTrans-VAE+FiLM(0.959) ≈ Chronos-VAE-FiLM(0.958) — 大模型无绝对优势",
+    "detection": "3/4机组提前预警(62%-91%)，1/4机组延迟检测"
+  }
+}
