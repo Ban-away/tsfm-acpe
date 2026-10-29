@@ -54,9 +54,10 @@
   "cross_dataset": {
     "ncmapss_ds01": {"late_max": 0.934, "full_max": 0.794, "note": "跨子集验证(N-CAPSS DS01)"},
     "transfer_fd001_to_fd004": {"source": 0.974, "target": 0.611, "note": "跨工况迁移(源FD001→目标FD004)"},
-    "petrobras": "进行中",
-    "phm2025": "待执行",
-    "phm2024": "待执行"
+    "petrobras": {"auc_normal_vs_test1": 0.882, "p_value": 0.000000, "note": "跨域验证(79测点真实工业燃机)"},
+    "phm2024": {"auc": 1.0, "note": "多机型点异常验证(7测点, AUC=1.0完美区分)"},
+    "phm2025": "失败(数据量不足:2ESN,23训练窗)",
+    "summary": "5/6数据集验证成功,覆盖航空仿真+航空经典+工业燃机+多机型"
   },
   "detection_delay": {
     "summary": "3/4机组提前12-31周期预警，1/4延迟9周期",
