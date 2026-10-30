@@ -126,7 +126,7 @@ iqr=q3-q1+1e-8;med=np.median(train_means,0)
 scores={}
 for u in TEST:
     wm=test_data[u]["windows"].mean(axis=1)
-    scores[u]=np.abs(wm-med)/iqr.max(axis=1)
+    scores[u]=(np.abs(wm-med)/iqr).max(axis=1)
 all_results["iqr"]=evaluate("iqr",scores)
 
 # === 3. SVM ===
@@ -228,14 +228,16 @@ def train_dl(model, name, lr=1e-3, wd=0.01, use_film=False, beta=0.001):
                         if t+1<len(cyc) and cyc[t+1]<3:all_W.append(Wm[t-W+1:t+1].mean(0))
                 aw=np.array(all_W);mw=aw.mean(0);sw=aw.std(0)+1e-6
                 bw=torch.stack([torch.tensor((aw[i]-mw)/sw,dtype=torch.float32) for i in idx]).cuda()
-                xh,_,_=model(b,bw)
+                out=model(b,bw)
             else:
-                xh,_,_=model(b)
-            if hasattr(xh,'__len__') and len(xh)==3:
-                xh,mu,lv=xh;r=nn.functional.mse_loss(xh,b,reduction='none').sum((1,2)).mean()
+                out=model(b)
+            if isinstance(out,tuple) and len(out)==3:
+                xh,mu,lv=out;r=nn.functional.mse_loss(xh,b,reduction='none').sum((1,2)).mean()
                 kl=-0.5*(1+lv-mu**2-lv.exp()).sum(1).mean();loss=r+beta*kl
+            elif isinstance(out,tuple):
+                xh=out[0];loss=nn.functional.mse_loss(xh,b)
             else:
-                loss=nn.functional.mse_loss(xh,b)
+                loss=nn.functional.mse_loss(out,b)
             o.zero_grad();loss.backward();o.step()
         sch.step()
     model.eval()
@@ -243,7 +245,7 @@ def train_dl(model, name, lr=1e-3, wd=0.01, use_film=False, beta=0.001):
     for u in TEST:
         w=test_data[u]["windows"];wt=torch.tensor(w,dtype=torch.float32).cuda()
         with torch.no_grad():
-            xh,_,_=model(wt);sq=(wt-xh)**2
+            out=model(wt);xh=out[0] if isinstance(out,tuple) else out;sq=(wt-xh)**2
             scores[u]=sq.mean(2).max(1).values.cpu().numpy()
     del model;torch.cuda.empty_cache()
     return scores
