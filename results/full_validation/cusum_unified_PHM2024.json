@@ -1,0 +1,28 @@
+{
+  "results": {
+    "abnormal": {
+      "raw_full": NaN,
+      "raw_late": 0.5007868122928568,
+      "abs_cusum_full": NaN,
+      "abs_cusum_late": 0.4345928921621824,
+      "bidir_full": NaN,
+      "bidir_late": 0.4954714885044859
+    },
+    "normal": {
+      "raw_full": NaN,
+      "raw_late": NaN,
+      "abs_cusum_full": NaN,
+      "abs_cusum_late": NaN,
+      "bidir_full": NaN,
+      "bidir_late": NaN
+    }
+  },
+  "summary": {
+    "raw_full": 0,
+    "raw_late": 0.5007868122928568,
+    "abs_cusum_full": 0,
+    "abs_cusum_late": 0.4345928921621824,
+    "bidir_full": 0,
+    "bidir_late": 0.4954714885044859
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "source": "DS02",
+  "target": "DS01",
+  "source_result": {
+    "late_max": 0.9523739218499682,
+    "full_max": 0.8638925784691228
+  },
+  "target_result": {
+    "late_max": 0.8652407229731104,
+    "full_max": 0.7214927677655554
+  },
+  "independent_baseline": 0.934
+}

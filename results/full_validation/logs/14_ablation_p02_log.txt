@@ -1,0 +1,31 @@
+P0-2 消融实验（30 epoch 快速验证）
+配置                        late_max     full_max    
+-------------------------------------------------
+
+=== 消融: 完整方案(移除IN+VAE+FiLM) (remove_in=True, vae=True, film=True) ===
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1950.03it/s]
+  Ep 10: loss=9.4793 (190s)
+  Ep 20: loss=1.7380 (382s)
+  Ep 30: loss=1.1212 (574s)
+  结果: late_max=0.9510 full_max=0.8311
+  完整方案                    0.9510       0.8311      
+
+=== 消融: 恢复InstanceNorm (remove_in=False, vae=True, film=True) ===
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1834.33it/s]
+  Ep 10: loss=58.6243 (191s)
+  Ep 20: loss=8.3560 (383s)
+  Ep 30: loss=8.5541 (575s)
+  结果: late_max=0.8387 full_max=0.6971
+  恢复IN                    0.8387       0.6971      
+
+=== 消融: 去VAE(确定性) (remove_in=True, vae=False, film=True) ===
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  35%|███▍      | 59/170 [00:00<00:00, 587.96it/s]Loading weights:  79%|███████▉  | 134/170 [00:00<00:00, 679.63it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 741.37it/s]
+  Ep 10: loss=26.6467 (191s)
+  Ep 20: loss=10.3432 (383s)
+  Ep 30: loss=2.6034 (574s)
+  结果: late_max=0.9177 full_max=0.7851
+  去VAE                    0.9177       0.7851      
+  去FiLM(v2对照)             0.919        0.786
+
+完整方案: late=0.961 full=0.853
+DONE
