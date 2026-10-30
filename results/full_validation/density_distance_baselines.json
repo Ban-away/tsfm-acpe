@@ -1,0 +1,175 @@
+{
+  "DBSCAN": {
+    "auc_late": 0.7139912324438097,
+    "auc_full": 0.5941695021405514,
+    "f1": 0.825919537225794,
+    "prec": 0.7034607621987415,
+    "rec": 1.0,
+    "fpr": 1.0,
+    "fnr": 0.0,
+    "acc": 0.7034607621987415,
+    "n_early": 4,
+    "n_units": 4,
+    "unit_details": [
+      {
+        "unit": 11,
+        "delay": -17,
+        "early": true
+      },
+      {
+        "unit": 14,
+        "delay": -34,
+        "early": true
+      },
+      {
+        "unit": 15,
+        "delay": -22,
+        "early": true
+      },
+      {
+        "unit": 20,
+        "delay": -15,
+        "early": true
+      }
+    ]
+  },
+  "DBSCAN_config": "eps=2.0,min_samples=5",
+  "LOF": {
+    "auc_late": 0.7170279308356216,
+    "auc_full": 0.6093060037735072,
+    "f1": 0.6170305119366782,
+    "prec": 0.7813631660631143,
+    "rec": 0.5098097126703515,
+    "fpr": 0.3384045641076969,
+    "fnr": 0.49019028732964853,
+    "acc": 0.5548201353437018,
+    "n_early": 4,
+    "n_units": 4,
+    "unit_details": [
+      {
+        "unit": 11,
+        "delay": -17,
+        "early": true
+      },
+      {
+        "unit": 14,
+        "delay": -34,
+        "early": true
+      },
+      {
+        "unit": 15,
+        "delay": -22,
+        "early": true
+      },
+      {
+        "unit": 20,
+        "delay": -15,
+        "early": true
+      }
+    ]
+  },
+  "LOF_config": "k=5",
+  "KNN": {
+    "auc_late": 0.7152213160485966,
+    "auc_full": 0.594731097826025,
+    "f1": 0.825919537225794,
+    "prec": 0.7034607621987415,
+    "rec": 1.0,
+    "fpr": 1.0,
+    "fnr": 0.0,
+    "acc": 0.7034607621987415,
+    "n_early": 4,
+    "n_units": 4,
+    "unit_details": [
+      {
+        "unit": 11,
+        "delay": -17,
+        "early": true
+      },
+      {
+        "unit": 14,
+        "delay": -34,
+        "early": true
+      },
+      {
+        "unit": 15,
+        "delay": -22,
+        "early": true
+      },
+      {
+        "unit": 20,
+        "delay": -15,
+        "early": true
+      }
+    ]
+  },
+  "KNN_config": "k=1",
+  "SVM": {
+    "auc_late": 0.8892635462429621,
+    "auc_full": 0.7865988676336697,
+    "f1": 0.7269897270934939,
+    "prec": 0.9437596820906581,
+    "rec": 0.5911986835998481,
+    "fpr": 0.08357521769592634,
+    "fnr": 0.4088013164001519,
+    "acc": 0.687640983022676,
+    "n_early": 4,
+    "n_units": 4,
+    "unit_details": [
+      {
+        "unit": 11,
+        "delay": -9,
+        "early": true
+      },
+      {
+        "unit": 14,
+        "delay": -7,
+        "early": true
+      },
+      {
+        "unit": 15,
+        "delay": -21,
+        "early": true
+      },
+      {
+        "unit": 20,
+        "delay": -15,
+        "early": true
+      }
+    ]
+  },
+  "IF": {
+    "auc_late": 0.953541866512787,
+    "auc_full": 0.8438563569285689,
+    "f1": 0.7053536229598676,
+    "prec": 0.9352522999721216,
+    "rec": 0.5661786422513818,
+    "fpr": 0.09298368531678511,
+    "fnr": 0.4338213577486182,
+    "acc": 0.6672503858482726,
+    "n_early": 4,
+    "n_units": 4,
+    "unit_details": [
+      {
+        "unit": 11,
+        "delay": -17,
+        "early": true
+      },
+      {
+        "unit": 14,
+        "delay": -33,
+        "early": true
+      },
+      {
+        "unit": 15,
+        "delay": -22,
+        "early": true
+      },
+      {
+        "unit": 20,
+        "delay": -14,
+        "early": true
+      }
+    ]
+  }
+}
