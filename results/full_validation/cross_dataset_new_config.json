@@ -1,0 +1,36 @@
+{
+  "FD001": {
+    "auc_late": 0.9181818181818181,
+    "auc_full": 0.7875,
+    "f1": 0.7692307692307693,
+    "prec": 0.625,
+    "rec": 1.0,
+    "fpr": 1.0,
+    "fnr": 0.0,
+    "acc": 0.625
+  },
+  "FD004": {
+    "auc_late": 0.5612244897959183,
+    "auc_full": 0.5461672473867596,
+    "f1": 0.7592592592592593,
+    "prec": 0.6119402985074627,
+    "rec": 1.0,
+    "fpr": 0.9285714285714286,
+    "fnr": 0.0,
+    "acc": 0.6231884057971014
+  },
+  "DS01": {
+    "error": "Unable to synchronously open file (truncated file: eof = 36241408, sblock->base_addr = 0, stored_eof = 2873351432)"
+  },
+  "Petrobras": {
+    "auc_late": 0,
+    "auc_full": 0,
+    "f1": 0.7412587412587412,
+    "prec": 1.0,
+    "rec": 0.5888888888888889,
+    "fpr": 0,
+    "fnr": 0.4111111111111111,
+    "acc": 0.5888888888888889,
+    "note": "Petrobras\u65e0\u5065\u5eb7\u6d4b\u8bd5\u6bb5\uff0c\u4ec5\u62a5\u68c0\u51fa\u7387"
+  }
+}
