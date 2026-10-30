@@ -1,0 +1,12 @@
+{
+  "source": "FD001",
+  "target": "FD004",
+  "source_result": {
+    "late_max": 0.9736842105263158,
+    "full_max": 0.7962962962962963
+  },
+  "target_result": {
+    "late_max": 0.6111111111111112,
+    "full_max": 0.5416666666666666
+  }
+}

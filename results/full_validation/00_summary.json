@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "title": "时序大模型驱动的燃机运行异常状态检测方法研究 — 实验记录汇总",
+    "date": "2026-10-29",
+    "dataset": "N-CMAPSS DS02-006",
+    "data_split": {
+      "train_units": [2, 5, 10, 16, 18],
+      "test_units": [11, 14, 15, 20],
+      "window": 90,
+      "stride": 60,
+      "healthy_cycles": "cyc < 3"
+    },
+    "hardware": "NVIDIA RTX 3090 24GB",
+    "total_experiments": 20
+  },
+  "experiments": [
+    {
+      "id": "01",
+      "name": "Chronos-2 冻结重构编码器",
+      "category": "盲区发现（冻结）",
+      "script": "chronos_ae.py（冻结模式）",
+      "config": {"encoder": "frozen", "head": "recon", "latent": 32},
+      "late_max": 0.50,
+      "conclusion": "盲（InstanceNorm 删除水平信息）"
+    },
+    {
+      "id": "02",
+      "name": "RCN 参考归一化冻结",
+      "category": "盲区发现（冻结）",
+      "late_max": 0.50,
+      "conclusion": "盲"
+    },
+    {
+      "id": "03",
+      "name": "z' 预测残差冻结",
+      "category": "盲区发现（冻结）",
+      "late_max": 0.47,
+      "conclusion": "盲"
+    },
+    {
+      "id": "04",
+      "name": "e 嵌入马氏距离冻结",
+      "category": "盲区发现（冻结）",
+      "late_max": 0.51,
+      "conclusion": "盲"
+    },
+    {
+      "id": "05",
+      "name": "z'+ν协变量ICL冻结",
+      "category": "盲区发现（冻结）",
+      "late_max": 0.48,
+      "conclusion": "盲"
+    },
+    {
+      "id": "06",
+      "name": "z'+ν协变量+LoRA冻结",
+      "category": "盲区发现（冻结）",
+      "late_max": 0.47,
+      "conclusion": "盲"
+    },
+    {
+      "id": "07",
+      "name": "v3 移除InstanceNorm+微调+重构",
+      "category": "微调尝试",
+      "config": {"epochs": 20, "bottleneck": 32, "lr": "1e-4", "bs": 1},
+      "late_max": 0.584,
+      "conclusion": "首次信号（弱，仅u11单机组）"
+    },
+    {
+      "id": "08",
+      "name": "v4 同上优化（瓶颈64+条件+分层LR）",
+      "category": "微调尝试",
+      "config": {"epochs": 50, "bottleneck": 64, "lr_enc": "1e-5", "lr_dec": "1e-3"},
+      "late_max": 0.476,
+      "conclusion": "过拟合倒退"
+    },
+    {
+      "id": "09",
+      "name": "v5 v3+正则+早停（合成斜坡验证）",
+      "category": "微调尝试",
+      "config": {"latent": 32, "dropout": 0.2, "noise": 0.01, "wd": 0.1},
+      "late_max": 0.489,
+      "conclusion": "早停失败（合成≠真实退化）"
+    },
+    {
+      "id": "10",
+      "name": "CNN-AE 基线（从头训练）",
+      "category": "基线验证",
+      "config": {"arch": "Conv1d AE", "latent": 32, "lr": "1e-3", "epochs": 50, "bs": 64, "normalized": true},
+      "results": {"late_all": 0.851, "late_max": 0.865, "full_all": 0.706, "full_max": 0.712},
+      "conclusion": "重构式可行，归一化关键"
+    },
+    {
+      "id": "11",
+      "name": "iTransformer 基线（从头训练）",
+      "category": "架构探索",
+      "config": {"arch": "iTransformer", "d_model": 128, "nhead": 4, "layers": 3, "latent": 32, "lr": "1e-3", "epochs": 50},
+      "results": {"late_all": 0.822, "late_max": 0.859, "full_all": 0.686, "full_max": 0.719},
+      "conclusion": "持平CNN，full_max略超（通道耦合）"
+    },
+    {
+      "id": "12",
+      "name": "iTransformer+工况token",
+      "category": "架构探索",
+      "config": {"cond_dim": 4, "cond_mode": "token"},
+      "results": {"late_all": 0.819, "late_max": 0.852, "full_max": 0.712},
+      "conclusion": "工况无效（确定性+token增加容量→过拟合）"
+    },
+    {
+      "id": "13",
+      "name": "双attention iTransformer（patch+variable）",
+      "category": "架构探索",
+      "config": {"patch_size": 10, "n_patch_layers": 2, "n_var_layers": 2},
+      "results": {"late_all": 0.780, "late_max": 0.827, "full_max": 0.699},
+      "conclusion": "下降（pool patches丢失信息）"
+    },
+    {
+      "id": "14",
+      "name": "时序基础模型（iTransformer+掩码重构预训练）",
+      "category": "架构探索",
+      "config": {"pretrain_epochs": 50, "finetune_epochs": 50, "mask_ratio": 0.3},
+      "results": {"late_all": 0.828, "late_max": 0.861, "full_max": 0.715},
+      "conclusion": "预训练微弱（+0.002）"
+    },
+    {
+      "id": "15",
+      "name": "iTransformer-VAE（VAE突破）",
+      "category": "VAE突破",
+      "config": {"d_model": 128, "latent": 32, "beta": 0.01, "lr": "1e-3", "epochs": 50},
+      "results": {"late_recon": 0.900, "late_max": 0.923, "late_kl": 0.510},
+      "conclusion": "VAE突破天花板（+0.064，+7.4%）"
+    },
+    {
+      "id": "16",
+      "name": "Chronos-2 确定性重构（归一化后）",
+      "category": "大模型+VAE",
+      "config": {"encoder": "Chronos-2 finetuned", "lr_enc": "1e-4", "latent": 32, "epochs": 50, "normalized": true},
+      "results": {"late_all": 0.699, "late_max": 0.780, "full_all": 0.614, "full_max": 0.667},
+      "conclusion": "归一化关键（v4不归一化=0.476）"
+    },
+    {
+      "id": "17",
+      "name": "Chronos-2+VAE v1（β=0.01, latent=32, lr=1e-4）",
+      "category": "大模型+VAE",
+      "config": {"encoder": "Chronos-2 finetuned", "lr_enc": "1e-4", "latent": 32, "beta": 0.01, "epochs": 50},
+      "results": {"late_recon": 0.883, "late_max": 0.921, "full_recon": 0.716, "full_max": 0.760},
+      "conclusion": "大模型+VAE有效（0.78→0.921，+18%）"
+    },
+    {
+      "id": "18",
+      "name": "Chronos-VAE v2（β=0.001, latent=64, lr=5e-4）",
+      "category": "调优",
+      "config": {"encoder": "Chronos-2 finetuned", "lr_enc": "5e-4", "latent": 64, "beta": 0.001, "epochs": 50},
+      "results": {"late_recon": 0.890, "late_max": 0.919, "full_recon": 0.747, "full_max": 0.786},
+      "conclusion": "full +0.026（早期检测提升）"
+    },
+    {
+      "id": "19",
+      "name": "Chronos-VAE-FiLM 最终方案（+工况FiLM）",
+      "category": "最终方案",
+      "config": {
+        "encoder": "Chronos-2 finetuned",
+        "lr_enc": "5e-4", "lr_vae": "1e-3",
+        "latent": 64, "beta": 0.001,
+        "cond_dim": 4, "film": "latent FiLM",
+        "wd": 0.1, "dropout": 0.2,
+        "epochs": 50, "bs": 64
+      },
+      "results": {
+        "per_unit": {
+          "u11": {"full_recon": 0.823, "full_max": 0.873, "late_recon": 0.950, "late_max": 0.973},
+          "u14": {"full_recon": 0.777, "full_max": 0.824, "late_recon": 0.876, "late_max": 0.922},
+          "u15": {"full_recon": 0.851, "full_max": 0.903, "late_recon": 0.948, "late_max": 0.973},
+          "u20": {"full_recon": 0.758, "full_max": 0.812, "late_recon": 0.943, "late_max": 0.976}
+        },
+        "summary": {"late_recon": 0.929, "late_max": 0.961, "full_recon": 0.802, "full_max": 0.853}
+      },
+      "conclusion": "全面突破（late 0.961, full 0.853）"
+    },
+    {
+      "id": "20a",
+      "name": "β 扫描（iTrans-VAE, 30 epoch）",
+      "category": "调优扫描",
+      "results": {
+        "0.001": {"late_max": 0.898},
+        "0.01": {"late_max": 0.895},
+        "0.05": {"late_max": 0.889},
+        "0.1": {"late_max": 0.877}
+      },
+      "conclusion": "β=0.001 最优（越小越好）"
+    },
+    {
+      "id": "20b",
+      "name": "latent 扫描（iTrans-VAE, β=0.001, 40 epoch）",
+      "category": "调优扫描",
+      "results": {
+        "32": {"late_max": 0.917, "full_max": 0.771},
+        "64": {"late_max": 0.926, "full_max": 0.785},
+        "128": {"late_max": 0.930, "full_max": 0.781},
+        "256": {"late_max": 0.932, "full_max": 0.781}
+      },
+      "conclusion": "latent=64 是 full_max 最优"
+    },
+    {
+      "id": "20c",
+      "name": "P0-2 消融实验（30 epoch）",
+      "category": "消融验证",
+      "results": {
+        "full": {"late_max": 0.951, "full_max": 0.831},
+        "with_in": {"late_max": 0.839, "full_max": 0.697},
+        "no_vae": {"late_max": 0.918, "full_max": 0.785}
+      },
+      "conclusion": "三项改进全部必要（移除IN最关键 -0.112）"
+    }
+  ],
+  "final_result": {
+    "method": "Chronos-VAE-FiLM",
+    "late_max": 0.961,
+    "full_max": 0.853,
+    "vs_baseline": {
+      "nu": 0.65,
+      "cnn_ae": 0.865,
+      "chronos2_deterministic": 0.780
+    }
+  }
+}

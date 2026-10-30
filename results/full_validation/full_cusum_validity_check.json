@@ -1,0 +1,11 @@
+{
+  "v1_healthy_ratio": 0.6546769142150879,
+  "v1_pass": true,
+  "v2_time_auc": 1.0,
+  "v2_cusum_auc": 0.9165955061389219,
+  "v2_pass": false,
+  "v3_raw_auc": 0.8534271382048154,
+  "v3_cusum_auc": 0.9165955061389219,
+  "v3_pass": true,
+  "all_pass": false
+}

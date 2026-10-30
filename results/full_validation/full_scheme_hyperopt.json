@@ -1,0 +1,15 @@
+{
+  "best_config": {
+    "beta": 0.001,
+    "latent": 64,
+    "lr": 0.002,
+    "dropout": 0.2,
+    "wd": 0.001,
+    "W": 60,
+    "epochs": 150,
+    "STR": 30,
+    "d_model": 128
+  },
+  "best_late_max": 0.9848337052949144,
+  "previous": 0.918
+}

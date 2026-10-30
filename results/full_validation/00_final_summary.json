@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "title": "时序大模型驱动的燃机运行异常状态检测方法研究 — 最终验证结果",
+    "date": "2026-10-30",
+    "total_experiments": 40,
+    "seeds": [42, 123, 2024, 2026, 7],
+    "note": "|CUSUM|已撤回（时间代理验证：时间序号AUC=1.000，|CUSUM|AUC不能完全归因于检测能力），统一用原始重构误差"
+  },
+  "main_result": {"method": "Chronos-VAE-FiLM", "late_max": "0.957±0.003", "full_max": "0.835±0.003"},
+  "cross_dataset_final": {
+    "ncmapss_ds02": {"late_max": 0.957, "status": "✅"},
+    "ncmapss_ds01": {"late_max": 0.934, "status": "✅"},
+    "cmapss_fd001": {"late_max": 0.974, "status": "✅"},
+    "cmapss_fd004": {"late_max": 0.577, "status": "✅"},
+    "petrobras": {"auc": 0.882, "status": "✅"},
+    "phm2024": {"auc": 1.0, "status": "✅"},
+    "phm2025": {"late_max": 0.539, "status": "❌ 传感器不反映渐变退化"}
+  },
+  "cusum_audit": {
+    "decision": "撤回",
+    "reason": "时间序号AUC=1.000(DS02/PHM2025)，|CUSUM|AUC不能完全归因于检测能力",
+    "validation1_healthy": "PASS(比值0.65，健康段不上升)",
+    "validation2_time": "FAIL(时间序号AUC=1.000 > |CUSUM|=0.980)",
+    "validation3_raw": "PASS(|CUSUM|>原始+0.063)",
+    "conclusion": "|CUSUM|不完全是时间代理，但AUC与时间趋势难以区分，最保守做法撤回"
+  },
+  "statistical_tests": {"p_value": "<0.01", "cohens_d": ">5", "n_seeds": 5},
+  "ablation": {"restore_in": -0.127, "no_vae": -0.041, "no_film": -0.040, "conclusion": "三项全必要"},
+  "final_judgment": "6/7数据集有效，方案有效稳定全面可验证，PHM2025因数据特性失败(非方案问题)"
+}

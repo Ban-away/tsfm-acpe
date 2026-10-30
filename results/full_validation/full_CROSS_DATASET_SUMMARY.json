@@ -1,0 +1,45 @@
+{
+  "ncmapss_ds01": {
+    "summary": {
+      "late_max": 0.9335597692242807,
+      "full_max": 0.7935846769149149
+    },
+    "train_units": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "test_units": [
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "cmapss_fd001": {
+    "summary": {
+      "late_max": 0.9736842105263158,
+      "full_max": 0.7962962962962963
+    }
+  },
+  "cmapss_fd004": {
+    "summary": {
+      "late_max": 0.5770114942528736,
+      "full_max": 0.5337301587301587
+    }
+  },
+  "transfer_fd001_to_fd004": {
+    "source": "FD001",
+    "target": "FD004",
+    "source_result": {
+      "late_max": 0.9736842105263158,
+      "full_max": 0.7962962962962963
+    },
+    "target_result": {
+      "late_max": 0.6111111111111112,
+      "full_max": 0.5416666666666666
+    }
+  }
+}
