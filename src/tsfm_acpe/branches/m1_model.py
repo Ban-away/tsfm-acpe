@@ -43,7 +43,15 @@ class M1Wrapper:
         self.pipe = Chronos2Pipeline.from_pretrained(model_path, device_map=device_map)
         if self.lora_on:
             from ..training.metaref import inject_lora
+            import torch as _t
             self._lora = inject_lora(self.pipe.model, rank=self.lora_rank)
+            ckpt = self.cfg.get("m1", {}).get("lora_ckpt")
+            if ckpt and __import__("os").path.exists(ckpt):
+                sd = _t.load(ckpt, map_location="cpu")
+                for w, a, b in zip(self._lora, sd["lora_A"], sd["lora_B"]):
+                    w.lora_A.data.copy_(a.to(self.pipe.model.device))
+                    w.lora_B.data.copy_(b.to(self.pipe.model.device))
+                print(f"  LoRA checkpoint loaded: {ckpt}")
         if self.aux_on:
             from ..training.metaref import HealthContinuationHead
             import torch
@@ -74,12 +82,12 @@ class M1Wrapper:
             target = X[sl].T.astype(np.float32)              # (C, T)
             covs = {c: Wm[sl, j].astype(np.float32) for j, c in enumerate(cov_names)}
             if self.metaref_on:
-                # ν 协变量：逐通道参考条件化标准水平序列（长度 T，常数=该窗水平偏离）
-                # 用窗末统计近似（避免逐时刻重算）；信息位=参考条件化水平
-                nu_series = ((X[sl] - mu_ref[None, :]) / sd_ref[None, :]).T.astype(np.float32)  # (C, T)
+                # ν 协变量：逐时刻跨通道均值的参考条件化标准水平（1D, 长度=T=W）
+                nu_series = ((X[sl] - mu_ref[None, :]) / sd_ref[None, :]).mean(axis=1).astype(np.float32)
                 covs["_nu_ref"] = nu_series
             if self.type_on and type_ids is not None:
-                covs["_type"] = np.tile(type_ids.astype(np.float32)[:, None], (1, X.shape[1] if False else W))  # (C, T) 常数
+                # 类型作为 1D 协变量：用通道均值近似（parked: 真正类型嵌入需结构手术模式）
+                covs["_type"] = np.full(X.shape[1] if False else W, float(type_ids.mean()), dtype=np.float32)
             inputs.append({"target": target, "past_covariates": covs})
         return inputs
 

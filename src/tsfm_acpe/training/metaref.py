@@ -118,9 +118,10 @@ class LoRALinear(nn.Module):
             p.requires_grad_(False)
         self.rank, self.scaling = rank, scaling
         in_f, out_f = base.in_features, base.out_features
-        self.lora_A = nn.Parameter(torch.empty(rank, in_f))
+        device = next(base.parameters()).device  # 与 base 同设备
+        self.lora_A = nn.Parameter(torch.empty(rank, in_f, device=device))
         nn.init.kaiming_uniform_(self.lora_A, a=5 ** 0.5)
-        self.lora_B = nn.Parameter(torch.zeros(out_f, rank))   # 零初始化 → 恒等起点
+        self.lora_B = nn.Parameter(torch.zeros(out_f, rank, device=device))   # 零初始化 → 恒等起点
 
     def forward(self, x):
         return self.base(x) + (x @ self.lora_A.T @ self.lora_B.T) * self.scaling
