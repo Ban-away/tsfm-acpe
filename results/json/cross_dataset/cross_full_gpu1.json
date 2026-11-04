@@ -1,0 +1,104 @@
+{
+  "cross_full_FD001": {
+    "dataset": "FD001",
+    "regime_analysis": {
+      "cross_ratio": 0.0,
+      "n_modes": 5,
+      "total_windows": 0,
+      "cross_windows": 0,
+      "mode_counts": [
+        1645,
+        2520,
+        2870,
+        1723,
+        3184
+      ]
+    },
+    "full": {
+      "tag": "full",
+      "composite": 0.5923405612244899,
+      "metrics": {
+        "f1": 0.0,
+        "prec": 0.0,
+        "rec": 0.0,
+        "fpr": 0.0,
+        "fnr": 1.0,
+        "acc": 0.5,
+        "auc_late": 0.7984375,
+        "auc_full": 0.6632653061224489
+      },
+      "combo": "max_P85",
+      "final_loss": 187.3413543701172,
+      "elapsed": 25.457302570343018
+    },
+    "noFiLM": {
+      "tag": "noFiLM",
+      "composite": 0.6008152636054421,
+      "metrics": {
+        "f1": 0.0,
+        "prec": 0.0,
+        "rec": 0.0,
+        "fpr": 0.0,
+        "fnr": 1.0,
+        "acc": 0.5,
+        "auc_late": 0.82890625,
+        "auc_full": 0.6751700680272109
+      },
+      "combo": "max_P90",
+      "final_loss": 90.39672088623047,
+      "elapsed": 25.37821102142334
+    },
+    "film_contribution": -0.00847470238095227
+  },
+  "cross_full_FD004": {
+    "dataset": "FD004",
+    "regime_analysis": {
+      "cross_ratio": 0.0,
+      "n_modes": 5,
+      "total_windows": 0,
+      "cross_windows": 0,
+      "mode_counts": [
+        14605,
+        5528,
+        5497,
+        5425,
+        5451
+      ]
+    },
+    "full": {
+      "tag": "full",
+      "composite": 0.539049537549132,
+      "metrics": {
+        "f1": 0.32786885245901637,
+        "prec": 0.5,
+        "rec": 0.24390243902439024,
+        "fpr": 0.24390243902439024,
+        "fnr": 0.7560975609756098,
+        "acc": 0.5,
+        "auc_late": 0.5595470519328387,
+        "auc_full": 0.551734222378195
+      },
+      "combo": "max_P85",
+      "final_loss": 329.88671875,
+      "elapsed": 238.72982478141785
+    },
+    "noFiLM": {
+      "tag": "noFiLM",
+      "composite": 0.5684571439908975,
+      "metrics": {
+        "f1": 0.36065573770491804,
+        "prec": 0.55,
+        "rec": 0.2682926829268293,
+        "fpr": 0.23076923076923078,
+        "fnr": 0.7317073170731707,
+        "acc": 0.5125,
+        "auc_late": 0.6201483795392424,
+        "auc_full": 0.5797508334795578
+      },
+      "combo": "max_P85",
+      "final_loss": 868.7129516601562,
+      "elapsed": 239.53618264198303
+    },
+    "film_contribution": -0.029407606441765544
+  }
+}
