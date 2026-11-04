@@ -134,7 +134,7 @@ def load_data_split(W, STR, val_ratio=0.2):
 def compute_all_metrics(all_s, all_y, all_yl, thr):
     pred=all_s>thr
     TP=int(np.sum(pred&all_y));FP=int(np.sum(pred&~all_y))
-    FN=int(np.sum(~pred&all_y));TN=int(np.sum(~pred&all_y))
+    FN=int(np.sum(~pred&all_y));TN=int(np.sum(~pred&~all_y))
     tot=TP+FP+FN+TN
     prec=TP/(TP+FP) if TP+FP>0 else 0;rec=TP/(TP+FN) if TP+FN>0 else 0
     f1=2*prec*rec/(prec+rec) if prec+rec>0 else 0
