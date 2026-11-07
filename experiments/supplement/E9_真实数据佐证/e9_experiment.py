@@ -10,7 +10,7 @@
 3. UCI 294 CCPP（联合循环电厂，环境→功率）
 4. UCI 316 CODLAG（舰船燃机推进，16参数多工况）
 
-输出：/root/autodl-tmp/code/experiments/supplement/E9_真实数据佐证/e9_normalization_results.json
+输出：/root/autodl-tmp/logs_results/E9_真实数据佐证/e9_normalization_results.json
 """
 import json
 import os
@@ -26,7 +26,7 @@ P_REF_KPA = 101.325  # kPa
 P_REF_MB = 1013.25  # millibar
 
 REAL_DIR = "/root/autodl-tmp/data/real"
-OUT = "/root/autodl-tmp/code/experiments/supplement/E9_真实数据佐证/e9_normalization_results.json"
+OUT = "/root/autodl-tmp/logs_results/E9_真实数据佐证/e9_normalization_results.json"
 
 
 def corrected_params(T_ambient_C, P_ambient):

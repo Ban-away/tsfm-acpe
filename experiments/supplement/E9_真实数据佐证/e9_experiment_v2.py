@@ -8,7 +8,7 @@ sys.stdout = open(sys.stdout.fileno(), mode="w", encoding="utf-8", errors="repla
 T_REF_K = 288.15
 P_REF_MB = 1013.25
 REAL = "/root/autodl-tmp/data/real"
-OUT = "/root/autodl-tmp/code/experiments/supplement/E9_真实数据佐证/e9_normalization_results.json"
+OUT = "/root/autodl-tmp/logs_results/E9_真实数据佐证/e9_normalization_results.json"
 
 def disp(x):
     x = np.asarray(x, float)
