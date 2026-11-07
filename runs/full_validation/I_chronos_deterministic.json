@@ -1,0 +1,53 @@
+{
+  "config": {
+    "exp_id": "I_chronos_deterministic",
+    "seed": 42,
+    "remove_in": true,
+    "use_vae": false,
+    "use_film": false,
+    "freeze": false,
+    "random_init": false,
+    "epochs": 50,
+    "bs": 64,
+    "latent": 64,
+    "beta": 0.001,
+    "lr_enc": "5e-4",
+    "lr_vae": "1e-3",
+    "wd": 0.1,
+    "drop": 0.2
+  },
+  "results": {
+    "per_unit": {
+      "11": {
+        "full_recon": 0.6895499762759802,
+        "late_recon": 0.8315349851997275,
+        "full_max": 0.7131321753530693,
+        "late_max": 0.8511159411354232
+      },
+      "14": {
+        "full_recon": 0.6448144035298123,
+        "late_recon": 0.771199360501724,
+        "full_max": 0.684776795629192,
+        "late_max": 0.8112080448648009
+      },
+      "15": {
+        "full_recon": 0.7306570670920705,
+        "late_recon": 0.8305677896100602,
+        "full_max": 0.7708316715993927,
+        "late_max": 0.8698357913786189
+      },
+      "20": {
+        "full_recon": 0.6440836431767072,
+        "late_recon": 0.8057071986255897,
+        "full_max": 0.6822872320746689,
+        "late_max": 0.8413055812887152
+      }
+    },
+    "summary": {
+      "late_max": 0.8433663396668896,
+      "late_recon": 0.8097523334842753,
+      "full_max": 0.7127569686640808,
+      "full_recon": 0.6772762725186425
+    }
+  }
+}

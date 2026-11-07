@@ -1,0 +1,306 @@
+{
+  "config": {
+    "exp_id": "delay_multi_threshold",
+    "seed": 42,
+    "latent": 64,
+    "beta": 0.001,
+    "epochs": 50,
+    "lr_enc": "5e-4",
+    "lr_vae": "1e-3",
+    "wd": 0.1
+  },
+  "results": {
+    "per_unit": {
+      "11": {
+        "full_recon": 0.8034408357057354,
+        "late_recon": 0.9399653675924449,
+        "full_max": 0.8532598819071011,
+        "late_max": 0.9671015177122126
+      },
+      "14": {
+        "full_recon": 0.7492311109136943,
+        "late_recon": 0.8662828501462455,
+        "full_max": 0.7973804764654495,
+        "late_max": 0.9151063099759233
+      },
+      "15": {
+        "full_recon": 0.8260026377839815,
+        "late_recon": 0.9370043494205913,
+        "full_max": 0.8826087298755274,
+        "late_max": 0.9684782683205204
+      },
+      "20": {
+        "full_recon": 0.7429558859670681,
+        "late_recon": 0.9304254880180385,
+        "full_max": 0.7982907909792636,
+        "late_max": 0.9700034856577177
+      }
+    },
+    "summary": {
+      "late_max": 0.9551723954165936,
+      "late_recon": 0.91841951379433,
+      "full_max": 0.8328849698068354,
+      "full_recon": 0.7804076175926198
+    }
+  },
+  "detection_delay": {
+    "11": {
+      "t_s_cyc": 18,
+      "total_cyc": 59,
+      "delays": {
+        "P95_k1": {
+          "alarm_cyc": 1,
+          "t_s_cyc": 18,
+          "delay": -17,
+          "lead": 17,
+          "early": true
+        },
+        "P95_k3": {
+          "alarm_cyc": 1,
+          "t_s_cyc": 18,
+          "delay": -17,
+          "lead": 17,
+          "early": true
+        },
+        "P95_k5": {
+          "alarm_cyc": 37,
+          "t_s_cyc": 18,
+          "delay": 19,
+          "lead": 0,
+          "early": false
+        },
+        "P99_k1": {
+          "alarm_cyc": 1,
+          "t_s_cyc": 18,
+          "delay": -17,
+          "lead": 17,
+          "early": true
+        },
+        "P99_k3": {
+          "alarm_cyc": 56,
+          "t_s_cyc": 18,
+          "delay": 38,
+          "lead": 0,
+          "early": false
+        },
+        "P99_k5": {
+          "alarm_cyc": 58,
+          "t_s_cyc": 18,
+          "delay": 40,
+          "lead": 0,
+          "early": false
+        },
+        "mean3s_k1": {
+          "alarm_cyc": 2,
+          "t_s_cyc": 18,
+          "delay": -16,
+          "lead": 16,
+          "early": true
+        },
+        "mean3s_k3": {
+          "alarm_cyc": -1,
+          "delay": null
+        },
+        "mean3s_k5": {
+          "alarm_cyc": -1,
+          "delay": null
+        }
+      }
+    },
+    "14": {
+      "t_s_cyc": 35,
+      "total_cyc": 76,
+      "delays": {
+        "P95_k1": {
+          "alarm_cyc": 2,
+          "t_s_cyc": 35,
+          "delay": -33,
+          "lead": 33,
+          "early": true
+        },
+        "P95_k3": {
+          "alarm_cyc": 4,
+          "t_s_cyc": 35,
+          "delay": -31,
+          "lead": 31,
+          "early": true
+        },
+        "P95_k5": {
+          "alarm_cyc": 73,
+          "t_s_cyc": 35,
+          "delay": 38,
+          "lead": 0,
+          "early": false
+        },
+        "P99_k1": {
+          "alarm_cyc": 2,
+          "t_s_cyc": 35,
+          "delay": -33,
+          "lead": 33,
+          "early": true
+        },
+        "P99_k3": {
+          "alarm_cyc": -1,
+          "delay": null
+        },
+        "P99_k5": {
+          "alarm_cyc": -1,
+          "delay": null
+        },
+        "mean3s_k1": {
+          "alarm_cyc": 2,
+          "t_s_cyc": 35,
+          "delay": -33,
+          "lead": 33,
+          "early": true
+        },
+        "mean3s_k3": {
+          "alarm_cyc": -1,
+          "delay": null
+        },
+        "mean3s_k5": {
+          "alarm_cyc": -1,
+          "delay": null
+        }
+      }
+    },
+    "15": {
+      "t_s_cyc": 23,
+      "total_cyc": 67,
+      "delays": {
+        "P95_k1": {
+          "alarm_cyc": 1,
+          "t_s_cyc": 23,
+          "delay": -22,
+          "lead": 22,
+          "early": true
+        },
+        "P95_k3": {
+          "alarm_cyc": 6,
+          "t_s_cyc": 23,
+          "delay": -17,
+          "lead": 17,
+          "early": true
+        },
+        "P95_k5": {
+          "alarm_cyc": 6,
+          "t_s_cyc": 23,
+          "delay": -17,
+          "lead": 17,
+          "early": true
+        },
+        "P99_k1": {
+          "alarm_cyc": 2,
+          "t_s_cyc": 23,
+          "delay": -21,
+          "lead": 21,
+          "early": true
+        },
+        "P99_k3": {
+          "alarm_cyc": 66,
+          "t_s_cyc": 23,
+          "delay": 43,
+          "lead": 0,
+          "early": false
+        },
+        "P99_k5": {
+          "alarm_cyc": 67,
+          "t_s_cyc": 23,
+          "delay": 44,
+          "lead": 0,
+          "early": false
+        },
+        "mean3s_k1": {
+          "alarm_cyc": 2,
+          "t_s_cyc": 23,
+          "delay": -21,
+          "lead": 21,
+          "early": true
+        },
+        "mean3s_k3": {
+          "alarm_cyc": 66,
+          "t_s_cyc": 23,
+          "delay": 43,
+          "lead": 0,
+          "early": false
+        },
+        "mean3s_k5": {
+          "alarm_cyc": 66,
+          "t_s_cyc": 23,
+          "delay": 43,
+          "lead": 0,
+          "early": false
+        }
+      }
+    },
+    "20": {
+      "t_s_cyc": 16,
+      "total_cyc": 66,
+      "delays": {
+        "P95_k1": {
+          "alarm_cyc": 1,
+          "t_s_cyc": 16,
+          "delay": -15,
+          "lead": 15,
+          "early": true
+        },
+        "P95_k3": {
+          "alarm_cyc": 3,
+          "t_s_cyc": 16,
+          "delay": -13,
+          "lead": 13,
+          "early": true
+        },
+        "P95_k5": {
+          "alarm_cyc": 9,
+          "t_s_cyc": 16,
+          "delay": -7,
+          "lead": 7,
+          "early": true
+        },
+        "P99_k1": {
+          "alarm_cyc": 2,
+          "t_s_cyc": 16,
+          "delay": -14,
+          "lead": 14,
+          "early": true
+        },
+        "P99_k3": {
+          "alarm_cyc": 36,
+          "t_s_cyc": 16,
+          "delay": 20,
+          "lead": 0,
+          "early": false
+        },
+        "P99_k5": {
+          "alarm_cyc": 57,
+          "t_s_cyc": 16,
+          "delay": 41,
+          "lead": 0,
+          "early": false
+        },
+        "mean3s_k1": {
+          "alarm_cyc": 2,
+          "t_s_cyc": 16,
+          "delay": -14,
+          "lead": 14,
+          "early": true
+        },
+        "mean3s_k3": {
+          "alarm_cyc": 64,
+          "t_s_cyc": 16,
+          "delay": 48,
+          "lead": 0,
+          "early": false
+        },
+        "mean3s_k5": {
+          "alarm_cyc": 64,
+          "t_s_cyc": 16,
+          "delay": 48,
+          "lead": 0,
+          "early": false
+        }
+      }
+    }
+  }
+}

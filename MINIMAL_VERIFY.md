@@ -14,11 +14,11 @@
 
 ```bash
 # 步骤①（CPU，不需要权重）
-python scripts/minimal_verify.py --h5 /root/autodl-tmp/pilot/data/N-CMAPSS_DS02-006.h5 --step 1
+python scripts/minimal_verify.py --h5 /root/autodl-tmp/data/N-CMAPSS_DS02-006.h5 --step 1
 
 # 三步全跑（需 Chronos-2 权重 + GPU）
 python scripts/minimal_verify.py \
-  --h5 /root/autodl-tmp/pilot/data/N-CMAPSS_DS02-006.h5 \
+  --h5 /root/autodl-tmp/data/N-CMAPSS_DS02-006.h5 \
   --model /root/autodl-tmp/pilot/weights/chronos-2 \
   --step all
 ```

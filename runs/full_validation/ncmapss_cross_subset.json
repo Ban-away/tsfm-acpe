@@ -1,0 +1,204 @@
+{
+  "DS03": {
+    "auc_late": 0.9909129539797905,
+    "auc_full": 0.9424395324912914,
+    "f1": 0.8929526816646932,
+    "prec": 0.9647036528166011,
+    "rec": 0.8311359647332545,
+    "fpr": 0.07443301029073833,
+    "fnr": 0.1688640352667456,
+    "acc": 0.8585255592905993,
+    "n_early": 3,
+    "n_units": 3,
+    "train_windows": 4044,
+    "n_train_units": 12,
+    "n_test_units": 3,
+    "unit_details": [
+      {
+        "unit": 13,
+        "delay": -17,
+        "early": true
+      },
+      {
+        "unit": 14,
+        "delay": -28,
+        "early": true
+      },
+      {
+        "unit": 15,
+        "delay": -21,
+        "early": true
+      }
+    ]
+  },
+  "DS04": {
+    "auc_late": 0.8785903313909468,
+    "auc_full": 0.7019038803492235,
+    "f1": 0.4911722141823444,
+    "prec": 0.966731229349436,
+    "rec": 0.32922050207581577,
+    "fpr": 0.04645243398027362,
+    "fnr": 0.6707794979241842,
+    "acc": 0.45163604604011354,
+    "n_early": 2,
+    "n_units": 2,
+    "train_windows": 3167,
+    "n_train_units": 8,
+    "n_test_units": 2,
+    "unit_details": [
+      {
+        "unit": 9,
+        "delay": -20,
+        "early": true
+      },
+      {
+        "unit": 10,
+        "delay": -14,
+        "early": true
+      }
+    ]
+  },
+  "DS05": {
+    "auc_late": 0.9862925889708661,
+    "auc_full": 0.8512608110169719,
+    "f1": 0.7917744981464644,
+    "prec": 0.9475975221831575,
+    "rec": 0.679961556943777,
+    "fpr": 0.0875891982650063,
+    "fnr": 0.320038443056223,
+    "acc": 0.7497793654129019,
+    "n_early": 2,
+    "n_units": 2,
+    "train_windows": 2442,
+    "n_train_units": 8,
+    "n_test_units": 2,
+    "unit_details": [
+      {
+        "unit": 9,
+        "delay": -17,
+        "early": true
+      },
+      {
+        "unit": 10,
+        "delay": -22,
+        "early": true
+      }
+    ]
+  },
+  "DS06": {
+    "auc_late": 0.9870878503589093,
+    "auc_full": 0.8488571993479921,
+    "f1": 0.7842210138809147,
+    "prec": 0.9561851424806457,
+    "rec": 0.664681971718097,
+    "fpr": 0.084070796460177,
+    "fnr": 0.335318028281903,
+    "acc": 0.7314982139104854,
+    "n_early": 2,
+    "n_units": 2,
+    "train_windows": 2442,
+    "n_train_units": 8,
+    "n_test_units": 2,
+    "unit_details": [
+      {
+        "unit": 9,
+        "delay": -15,
+        "early": true
+      },
+      {
+        "unit": 10,
+        "delay": -18,
+        "early": true
+      }
+    ]
+  },
+  "DS07": {
+    "auc_late": 0.986436875849301,
+    "auc_full": 0.8951239313470041,
+    "f1": 0.8247280940806757,
+    "prec": 0.9688509460083065,
+    "rec": 0.7179311818764693,
+    "fpr": 0.07555617741709808,
+    "fnr": 0.2820688181235307,
+    "acc": 0.7662563027961495,
+    "n_early": 2,
+    "n_units": 2,
+    "train_windows": 2442,
+    "n_train_units": 8,
+    "n_test_units": 2,
+    "unit_details": [
+      {
+        "unit": 9,
+        "delay": -17,
+        "early": true
+      },
+      {
+        "unit": 10,
+        "delay": -30,
+        "early": true
+      }
+    ]
+  },
+  "DS08a": {
+    "auc_late": 0.9669886590973564,
+    "auc_full": 0.8523745050886555,
+    "f1": 0.7554551547799321,
+    "prec": 0.9643807833692484,
+    "rec": 0.6209345031626199,
+    "fpr": 0.06494857274933549,
+    "fnr": 0.3790654968373801,
+    "acc": 0.702907292357802,
+    "n_early": 3,
+    "n_units": 3,
+    "train_windows": 3554,
+    "n_train_units": 12,
+    "n_test_units": 3,
+    "unit_details": [
+      {
+        "unit": 13,
+        "delay": -11,
+        "early": true
+      },
+      {
+        "unit": 14,
+        "delay": -14,
+        "early": true
+      },
+      {
+        "unit": 15,
+        "delay": -25,
+        "early": true
+      }
+    ]
+  },
+  "DS08c": {
+    "auc_late": 0.9779849443780608,
+    "auc_full": 0.8909951862813394,
+    "f1": 0.7924206940600383,
+    "prec": 0.9502170028082716,
+    "rec": 0.679569107175461,
+    "fpr": 0.06468734450157572,
+    "fnr": 0.32043089282453896,
+    "acc": 0.7703585938880056,
+    "n_early": 2,
+    "n_units": 2,
+    "train_windows": 3151,
+    "n_train_units": 8,
+    "n_test_units": 2,
+    "unit_details": [
+      {
+        "unit": 9,
+        "delay": -20,
+        "early": true
+      },
+      {
+        "unit": 10,
+        "delay": -19,
+        "early": true
+      }
+    ]
+  },
+  "DS08d": {
+    "error": "Unable to synchronously open file (truncated file: eof = 2885034848, sblock->base_addr = 0, stored_eof = 2885034880)"
+  }
+}

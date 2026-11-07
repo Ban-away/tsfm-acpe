@@ -18,9 +18,9 @@ from sklearn.metrics import roc_auc_score
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
 os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
-sys.path.insert(0, "/root/autodl-tmp/pilot/repo/src")
+sys.path.insert(0, "/root/autodl-tmp/code/src")
 def log(m): print(m, flush=True)
-RES = "/root/autodl-tmp/pilot/repo/runs/full_validation"
+RES = "/root/autodl-tmp/code/runs/full_validation"
 from tsfm_acpe.data.windowing import window_ends
 
 class iTransVAEFiLM(nn.Module):
@@ -196,7 +196,7 @@ def make_ncmapss_tensors(unit_data, train_units, W, STR, mx, sx, mw, sw):
     return norm
 
 def load_cmapss(fd, max_train=None, max_test=None):
-    data_dir = "/root/autodl-tmp/pilot/data/C-MAPSS"
+    data_dir = "/root/autodl-tmp/data/C-MAPSS"
     names = ["unit", "cycle", "op1", "op2", "op3"] + [f"s{i}" for i in range(1, 22)]
     df = pd.read_csv(os.path.join(data_dir, f"train_{fd}.txt"), sep=r"\s+", header=None, names=names)
     EXCLUDE = {"s1","s5","s6","s10","s16","s18","s19"}

@@ -9,7 +9,7 @@ run:
 
 data:
   kind: ncmapss
-  path: null                # 服务器上：/root/autodl-tmp/pilot/data/N-CMAPSS_DS02-006.h5
+  path: null                # 服务器上：/root/autodl-tmp/data/N-CMAPSS_DS02-006.h5
   dataset: DS02
   splits:
     train: [2, 5, 10]

@@ -1,0 +1,208 @@
+{
+  "config": {
+    "exp_id": "K_detection_delay",
+    "seed": 42,
+    "model": "Chronos-VAE-FiLM",
+    "epochs": 50,
+    "k": 3,
+    "thresholds": [
+      "P95",
+      "P99",
+      "mean+3sigma"
+    ]
+  },
+  "results": {
+    "thresholds": {
+      "P95": 0.008490250026807162,
+      "P99": 0.046142908595503435,
+      "mean+3sigma": 0.06381217829700063
+    },
+    "k_consecutive": 3,
+    "per_unit": {
+      "11": {
+        "n_windows": 11057,
+        "t_s_cycle": 200744,
+        "auc_full": 0.8538756985405851,
+        "auc_late": 0.9670350360513552,
+        "delays": {
+          "P95": {
+            "alarm_cycle": 6270,
+            "t_s_cycle": 200744,
+            "delay_cycles": -194474,
+            "early_warning": "True",
+            "lead_cycles": 194474
+          },
+          "P99": {
+            "alarm_cycle": 75990,
+            "t_s_cycle": 200744,
+            "delay_cycles": -124754,
+            "early_warning": "True",
+            "lead_cycles": 124754
+          },
+          "mean+3sigma": {
+            "alarm_cycle": 75990,
+            "t_s_cycle": 200744,
+            "delay_cycles": -124754,
+            "early_warning": "True",
+            "lead_cycles": 124754
+          }
+        },
+        "errors_stats": {
+          "min": 5.85015477554407e-05,
+          "max": 1.9047404527664185,
+          "mean": 0.031293392181396484
+        }
+      },
+      "14": {
+        "n_windows": 2612,
+        "t_s_cycle": 70562,
+        "auc_full": 0.7994770428937356,
+        "auc_late": 0.9149072014823663,
+        "delays": {
+          "P95": {
+            "alarm_cycle": 5490,
+            "t_s_cycle": 70562,
+            "delay_cycles": -65072,
+            "early_warning": "True",
+            "lead_cycles": 65072
+          },
+          "P99": {
+            "alarm_cycle": 6090,
+            "t_s_cycle": 70562,
+            "delay_cycles": -64472,
+            "early_warning": "True",
+            "lead_cycles": 64472
+          },
+          "mean+3sigma": {
+            "alarm_cycle": 6090,
+            "t_s_cycle": 70562,
+            "delay_cycles": -64472,
+            "early_warning": "True",
+            "lead_cycles": 64472
+          }
+        },
+        "errors_stats": {
+          "min": 0.00023067134316079319,
+          "max": 1.8324673175811768,
+          "mean": 0.05207771062850952
+        }
+      },
+      "15": {
+        "n_windows": 7223,
+        "t_s_cycle": 140652,
+        "auc_full": 0.8827111451620803,
+        "auc_late": 0.9685436467269668,
+        "delays": {
+          "P95": {
+            "alarm_cycle": 34590,
+            "t_s_cycle": 140652,
+            "delay_cycles": -106062,
+            "early_warning": "True",
+            "lead_cycles": 106062
+          },
+          "P99": {
+            "alarm_cycle": 37650,
+            "t_s_cycle": 140652,
+            "delay_cycles": -103002,
+            "early_warning": "True",
+            "lead_cycles": 103002
+          },
+          "mean+3sigma": {
+            "alarm_cycle": 37650,
+            "t_s_cycle": 140652,
+            "delay_cycles": -103002,
+            "early_warning": "True",
+            "lead_cycles": 103002
+          }
+        },
+        "errors_stats": {
+          "min": 9.552380652166903e-05,
+          "max": 1.897408366203308,
+          "mean": 0.038917556405067444
+        }
+      },
+      "20": {
+        "n_windows": 12802,
+        "t_s_cycle": 187854,
+        "auc_full": 0.7981553914068342,
+        "auc_late": 0.9701492405585609,
+        "delays": {
+          "P95": {
+            "alarm_cycle": 28890,
+            "t_s_cycle": 187854,
+            "delay_cycles": -158964,
+            "early_warning": "True",
+            "lead_cycles": 158964
+          },
+          "P99": {
+            "alarm_cycle": 282990,
+            "t_s_cycle": 187854,
+            "delay_cycles": 95136,
+            "early_warning": "False",
+            "lead_cycles": 0
+          },
+          "mean+3sigma": {
+            "alarm_cycle": 282990,
+            "t_s_cycle": 187854,
+            "delay_cycles": 95136,
+            "early_warning": "False",
+            "lead_cycles": 0
+          }
+        },
+        "errors_stats": {
+          "min": 6.60504010738805e-05,
+          "max": 1.9346176385879517,
+          "mean": 0.03986654430627823
+        }
+      }
+    },
+    "per_unit_fixed": {
+      "11": {
+        "t_s_row_local": 200744,
+        "alarm_row_local": 75990,
+        "t_s_cycle": 18,
+        "alarm_cycle": 6,
+        "delay_cycles": -12,
+        "early_warning": true,
+        "lead_cycles": 12,
+        "total_cycles": 59,
+        "lead_ratio": 0.6666666666666666
+      },
+      "14": {
+        "t_s_row_local": 70562,
+        "alarm_row_local": 6090,
+        "t_s_cycle": 35,
+        "alarm_cycle": 4,
+        "delay_cycles": -31,
+        "early_warning": true,
+        "lead_cycles": 31,
+        "total_cycles": 76,
+        "lead_ratio": 0.8857142857142857
+      },
+      "15": {
+        "t_s_row_local": 140652,
+        "alarm_row_local": 37650,
+        "t_s_cycle": 23,
+        "alarm_cycle": 7,
+        "delay_cycles": -16,
+        "early_warning": true,
+        "lead_cycles": 16,
+        "total_cycles": 67,
+        "lead_ratio": 0.6956521739130435
+      },
+      "20": {
+        "t_s_row_local": 187854,
+        "alarm_row_local": 282990,
+        "t_s_cycle": 16,
+        "alarm_cycle": 25,
+        "delay_cycles": 9,
+        "early_warning": false,
+        "lead_cycles": 0,
+        "total_cycles": 66,
+        "lead_ratio": null
+      }
+    },
+    "note": "per_unit \u4f7f\u7528\u884c\u53f7\uff08\u9519\u8bef\uff09\uff0cper_unit_fixed \u4f7f\u7528\u98de\u884c\u5468\u671f\uff08\u6b63\u786e\uff09",
+    "fix_note": "per_unit_fixed: \u673a\u7ec4\u5185\u884c\u53f7\u76f4\u63a5\u67e5 cyc \u6570\u7ec4\u8f6c\u6362\u4e3a\u98de\u884c\u5468\u671f"
+  }
+}

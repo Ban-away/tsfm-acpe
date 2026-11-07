@@ -1,0 +1,33 @@
+{
+  "config": {
+    "exp_id": "B_ablation_restoreIN_s123",
+    "seed": 123,
+    "remove_in": false,
+    "use_vae": true,
+    "use_film": true
+  },
+  "results": {
+    "per_unit": {
+      "11": {
+        "late_max": 0.881601023889605,
+        "full_max": 0.714840653666524
+      },
+      "14": {
+        "late_max": 0.7951401363782973,
+        "full_max": 0.6654863116125498
+      },
+      "15": {
+        "late_max": 0.8691293104334684,
+        "full_max": 0.7424790796442841
+      },
+      "20": {
+        "late_max": 0.8802551196181787,
+        "full_max": 0.7043504586210451
+      }
+    },
+    "summary": {
+      "late_max": 0.8565313975798874,
+      "full_max": 0.7067891258861007
+    }
+  }
+}

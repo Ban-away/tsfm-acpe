@@ -24,10 +24,10 @@ def set_seed(seed):
     torch.backends.cudnn.deterministic = True
 
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
-sys.path.insert(0, "/root/autodl-tmp/pilot/repo/src")
+sys.path.insert(0, "/root/autodl-tmp/code/src")
 
 W = 90; STRIDE = 60; EPOCHS = 50; BS = 64; LATENT = 64; BETA = 0.001; WD = 0.1
-RESULTS_DIR = "/root/autodl-tmp/pilot/repo/runs/full_validation"
+RESULTS_DIR = "/root/autodl-tmp/code/runs/full_validation"
 os.makedirs(RESULTS_DIR, exist_ok=True)
 
 from tsfm_acpe.data.windowing import window_ends
@@ -140,7 +140,7 @@ def eval_ncmapss(model, unit_data, test_units, mu_x, sigma_x, mu_w, sigma_w, use
 # === C-MAPSS 数据加载 ===
 def load_cmapss(fd, max_train=80, max_test=20):
     import pandas as pd
-    data_dir = "/root/autodl-tmp/pilot/data/C-MAPSS"
+    data_dir = "/root/autodl-tmp/data/C-MAPSS"
     names = ["unit", "cycle", "op1", "op2", "op3"] + [f"s{i}" for i in range(1, 22)]
     train_df = pd.read_csv(os.path.join(data_dir, f"train_{fd}.txt"), sep=r"\s+", header=None, names=names)
     
@@ -320,7 +320,7 @@ except Exception as e:
 # 4. 迁移性测试：DS02 训练 → DS01 测试
 log("\n--- 4. 迁移测试: DS02→DS01 ---")
 try:
-    ds02_path = "/root/autodl-tmp/pilot/data/N-CMAPSS_DS02-006.h5"
+    ds02_path = "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS02-006.h5"
     ds01_path = "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS01-005.h5"
     
     # DS02 训练

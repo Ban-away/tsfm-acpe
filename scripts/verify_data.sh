@@ -3,7 +3,7 @@
 # 用法: bash scripts/verify_data.sh [数据目录] [manifest路径]
 set -e
 cd "$(dirname "$0")/.."
-DIR="${1:-/root/autodl-tmp/pilot/data}"
+DIR="${1:-/root/autodl-tmp/data}"
 MAN="${2:-data_manifest/crc_audit.json}"
 PY="${PY:-/root/miniconda3/bin/python}"
 command -v "$PY" >/dev/null 2>&1 || PY=python3

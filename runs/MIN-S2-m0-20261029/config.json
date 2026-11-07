@@ -1,0 +1,135 @@
+{
+ "run": {
+  "id": null,
+  "exp": "E0",
+  "stage_no": 2,
+  "seed": 0,
+  "out_root": "runs",
+  "ledger": "results/EXPERIMENTS.md",
+  "append_ledger": true
+ },
+ "data": {
+  "kind": "ncmapss",
+  "path": "/root/autodl-tmp/data/N-CMAPSS_DS02-006.h5",
+  "dataset": "DS02",
+  "units": null,
+  "splits": {
+   "train": [
+    2,
+    5,
+    10
+   ],
+   "calib": [
+    16,
+    18
+   ],
+   "hold": [
+    20
+   ],
+   "test": [
+    11,
+    14,
+    15
+   ]
+  },
+  "crc_manifest": null
+ },
+ "window": {
+  "W": 90,
+  "H": 1,
+  "stride": 60,
+  "batch": 32
+ },
+ "q": {
+  "early_w": 2000,
+  "k_bins": 6,
+  "min_per_bin": 10,
+  "lo": 5.0,
+  "hi": 95.0,
+  "topk": 3,
+  "detrend": "bin_mean",
+  "seed": 0
+ },
+ "l": {
+  "enabled": true,
+  "model": "/root/autodl-tmp/models/amazon/chronos-2",
+  "device_map": "cuda",
+  "quantiles": [
+   0.01,
+   0.05,
+   0.1,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9,
+   0.95,
+   0.99
+  ],
+  "topk": 3,
+  "cache": true
+ },
+ "calib": {
+  "alpha": 0.05,
+  "s_segment": "early_w",
+  "s_segment_cycles": 3,
+  "z_segment": "quasi_healthy",
+  "source": "self"
+ },
+ "cusum": {
+  "k_mode": "percentile",
+  "k_percentile": 90.0,
+  "h_sigma": 5.0,
+  "h2_sigma": 8.0
+ },
+ "fusion": {
+  "M": 10,
+  "N": 3,
+  "min_episode": 2
+ },
+ "m1": {
+  "enabled": false,
+  "metaref": true,
+  "lora": false,
+  "lora_rank": 8,
+  "type_cov": false,
+  "aux": false,
+  "aux_ckpt": null,
+  "quantiles": [
+   0.01,
+   0.05,
+   0.1,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9,
+   0.95,
+   0.99
+  ]
+ },
+ "eval": {
+  "roll_win": 100,
+  "late_frac": 0.5,
+  "far_protocol": "post_warmup_qh",
+  "far_baseline_cycles": 3,
+  "onset_cycle": 1
+ },
+ "gates": {
+  "auc_roll_late_min": 0.7,
+  "auc_cycle_min": 0.75,
+  "far_max": 0.05,
+  "latency_ms_max": 200.0,
+  "onset_min_detected": 3
+ },
+ "_meta": {
+  "config_path": "/root/autodl-tmp/code/configs/m0.yaml",
+  "commit": "nogit"
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "config": {
+    "exp_id": "D_ablation_noFiLM_s123",
+    "seed": 123,
+    "remove_in": true,
+    "use_vae": true,
+    "use_film": false
+  },
+  "results": {
+    "per_unit": {
+      "11": {
+        "late_max": 0.9248352075927674,
+        "full_max": 0.7989531970055015
+      },
+      "14": {
+        "late_max": 0.8595961844641007,
+        "full_max": 0.719073720368972
+      },
+      "15": {
+        "late_max": 0.9265622268759233,
+        "full_max": 0.8270185694394884
+      },
+      "20": {
+        "late_max": 0.9175609761669061,
+        "full_max": 0.7167140680783368
+      }
+    },
+    "summary": {
+      "late_max": 0.9071386487749244,
+      "full_max": 0.7654398887230747
+    }
+  }
+}

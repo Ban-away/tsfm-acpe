@@ -20,7 +20,7 @@ import torch, torch.nn as nn, numpy as np, sys, io, os, time, json, random, argp
 from sklearn.metrics import roc_auc_score
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
-sys.path.insert(0, "/root/autodl-tmp/pilot/repo/src")
+sys.path.insert(0, "/root/autodl-tmp/code/src")
 
 def log(m): print(m, flush=True)
 parser = argparse.ArgumentParser()
@@ -29,10 +29,10 @@ parser.add_argument("--seed", type=int, default=42)
 parser.add_argument("--ablations", type=str, default="full,noVAE,noFiLM,restoreIN,noRecon")
 args = parser.parse_args()
 
-RES = "/root/autodl-tmp/pilot/repo/runs/full_validation"
+RES = "/root/autodl-tmp/code/runs/full_validation"
 RESULTS_FILE = f"{RES}/ablation_unified_v3_gpu{args.gpu}.json"
 MODEL = "/root/autodl-tmp/models/amazon/chronos-2"
-DS02 = "/root/autodl-tmp/pilot/data/N-CMAPSS_DS02-006.h5"
+DS02 = "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS02-006.h5"
 
 # C0配置（与主线完全一致）
 W=60; STR=60; EP=300; BS=64; LATENT=64; BETA=0.001
@@ -48,7 +48,7 @@ from chronos.chronos_bolt import InstanceNorm
 cfg_data = load_config(None, {"data.kind":"ncmapss","data.path":DS02,"data.dataset":"DS02"})
 adapter = get_adapter(cfg_data)
 N_CH = len(adapter.var_names()[0]); N_W = 4
-labels_df, _ = build_or_load(adapter, "/root/autodl-tmp/pilot/repo/runs/cache")
+labels_df, _ = build_or_load(adapter, "/root/autodl-tmp/code/runs/cache")
 tu = [2,5,10,16,18]; TEST = [11,14,15,20]
 
 # ============================================================

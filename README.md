@@ -1,205 +1,112 @@
-# TSFM-ACPE · Chronos-VAE-FiLM
+# tsfm-acpe · RC-TSFM
 
-## 时序大模型驱动的燃机运行异常状态检测方法研究
+**时序大模型驱动的燃机运行异常状态检测**——冻结 Chronos-2 骨干上的三层最小适应（MetaRef 参考条件化 + LoRA 域适应 + RefGroup 健康参考组）+ V3 已验证决策机器（共形红线 + CUSUM + 四级分级），检测多源异构多工况燃机监控数据的运行异常。
 
-> **方案名称**：Chronos-VAE-FiLM（Chronos-2 时序大模型 + VAE latent 正则 + 工况 FiLM 条件化 + 重构目标）
-> **核心配置**：C0 = combo_mae_lr5e-3（EP=300, MAE, lr_head=5e-3, gc=1.0, 全解冻, IdentityNorm, VAE+FiLM）
-> **验证数据**：N-CMAPSS DS02-006（NASA 涡扇发动机仿真，14传感器+4工况，渐变退化）
-> **最终结果**：综合得分 **0.901**，F1=**0.890**，AUC(late)=**0.986**，FPR=12.9%，9种子F1=0.872±0.017
-
----
-
-## 1 方案概述
-
-基于 Chronos-2 时序大模型预训练编码器（全解冻微调），通过**四项结构性改进**实现燃机渐变退化异常检测：
-
-| # | 改进 | 问题发现 | 解决方案 | 消融验证 |
-|---|---|---|---|---|
-| 1 | 移除 InstanceNorm | Chronos-2 的 IN 在编码器前删除水平信息（AUC 0.47-0.51） | 替换为 IdentityNorm | **-0.177**（最关键） |
-| 2 | VAE latent 正则 | 确定性重构存在过拟合天花板 | μ,σ 分布 + KL 正则 + reparameterize | -0.010（F1降0.037） |
-| 3 | 工况 FiLM 条件化 | 不同工况下传感器基线不同 | 工况(4维)→γ,β→z'=z×(1+γ)+β | **-0.070** |
-| 4 | 重构目标 | 预测式输出不适合直接用于异常检测 | MAE 重构原始输入 | -0.002 |
-
-### 大模型驱动验证（P0缺口实验，C0协议）
-
-| 配置 | 综合 | AUC(late) | 说明 |
-|---|---|---|---|
-| **C0（微调预训练）** | **0.892** | **0.986** | 最优 |
-| freeze（冻结,eval） | 0.858 | 0.965 | 标准迁移学习 |
-| random_init（随机初始化） | 0.476 | 0.451 | AUC≈0.45接近随机 |
-
-**结论**：random_init(AUC=0.45) << freeze(0.965) < fine-tune(0.986)。预训练权重至关重要，微调进一步提升。
+> 方案：论文目录 `1-中期考核/方案设计/V4/RC-TSFM+完整方案汇报.md`（V5.2 终版）
+> 实验：`V4/实验存档/RC-TSFM正式实验设计与执行手册.md`
+> 证据：`V3/Pilot验证报告.md`（GO-with-conditions）｜ 代码正确性基准：`legacy/pilot/`（v4c 七轮验证）
 
 ---
 
-## 2 最终结果
-
-### C0 最终指标（seed=42, 验证集协议, max_P99）
-
-| 指标 | 值 |
-|---|---|
-| 综合得分(5指标) | **0.901** |
-| F1 | 0.890 |
-| AUC(late) | 0.986 |
-| AUC(full) | 0.904 |
-| 精确率 | 94.0% |
-| 召回率 | 84.5% |
-| 误报率(FPR) | 12.9% |
-| 准确率 | 85.3% |
-
-### 消融实验（V3修复版，TN验证正确）
-
-| 配置 | 综合5 | F1 | vs full | 结论 |
-|---|---|---|---|---|
-| **full** | **0.901** | **0.890** | — | 最优（=C0） |
-| noRecon | 0.899 | 0.860 | -0.002 | 重构略优于预测 |
-| noVAE | 0.891 | 0.853 | -0.010 | VAE有小贡献 |
-| noFiLM | 0.831 | 0.807 | -0.070 | FiLM重要 |
-| restoreIN | 0.724 | 0.712 | -0.177 | InstanceNorm最关键 |
-
-### 基线对比
-
-| 方法 | 综合 | F1 | AUC(late) | vs Chronos-2 |
-|---|---|---|---|---|
-| **Chronos-2(本文)** | **0.901** | **0.890** | **0.986** | — |
-| Moirai(基座模型) | 0.829 | 0.847 | 0.968 | -0.072 |
-| MOMENT(基座模型) | 0.710 | 0.698 | 0.856 | -0.191 |
-| CNN-AE(DL基线) | 0.696 | 0.555 | 0.790 | -0.205 |
-| KNN(传统基线) | 0.656 | 0.502 | 0.726 | -0.245 |
-
-所有基线对比 p<0.001(***), 高度显著。
-
----
-
-## 3 目录结构
+## 方法概要
 
 ```
-tsfm-acpe/
-├── experiments/               实验脚本（按类别）
-│   ├── README.md              脚本目录说明
-│   ├── main/                  主线训练+基座模型(5个)
-│   ├── ablation/              消融实验V3修复版+旧V1(3个)
-│   ├── baseline/              传统+DL基线(7个)
-│   ├── cross_dataset/         跨数据集验证(4个)
-│   ├── p0_gap/                P0缺口实验+自动衔接(3个)
-│   └── utils/                 工具脚本(10个)
-│
-├── results/                   实验结果（按类别）
-│   ├── json/                  45个JSON结果文件
-│   │   ├── ablation_v3/       V3消融结果(TN修复)
-│   │   ├── baseline/          基线结果
-│   │   ├── cross_dataset/     跨数据集结果
-│   │   ├── main/              主线+种子结果
-│   │   ├── other/             延迟/WARMUP/留出集
-│   │   ├── p0_gap/            P0缺口实验结果
-│   │   └── tsfm/              基座模型结果
-│   └── logs/                  13个训练日志
-│       ├── ablation/
-│       ├── p0/
-│       └── tsfm/
-│
-├── docs/V5/                   方案文档+图表+实验数据
-│   ├── 最终方案详细设计.md      V5.3 方案设计
-│   ├── 实验过程完整总结.md      17章 130+次训练完整记录
-│   ├── 实验结论与有效性证明.md   有效性/可行性/优越性证明
-│   ├── 待验证任务清单.md        22项任务完成状态
-│   ├── 实验过程详细记录.md      第一~十二阶段详细记录
-│   ├── 图表索引.md             44张图表分类索引
-│   ├── 图表/                  44张图表(13个分类目录)
-│   └── 实验数据/               all_experiment_data.json等
-│
-├── src/tsfm_acpe/             tsfm_acpe 核心包
-│   ├── config.py              配置加载
-│   ├── data/                  数据适配器(N-CMAPSS/C-MAPSS/Petrobras)
-│   └── ...
-│
-├── configs/                   实验配置YAML
-├── scripts/                   部署/运维脚本
-└── tests/                     单元测试
+M1 = Chronos-2 基座（冻结）+ 三层最小适应：
+  结构层 MetaRef    ν 参考条件化统计 → past-only 协变量（归一化免疫，ADR-0012 协变量模式默认）
+  权重层 LoRA       Attn/FFN 低秩 r=8 delta（零初始化、可拔除）
+  条件层 RefGroup   同机健康窗入组 + V/T/P/S/C 类型协变量（零手术）
+  + 条件辅助头      REG 嵌入→下一窗 ν 预测（h_err 流，ADR-0011 条件启用）
+分数流 z'(突发) + ν(渐变) + h_err(条件) → 逐流机内共形红线 → CUSUM(ν) → M窗N次 → 四级状态
 ```
 
----
-
-## 4 评测协议
-
-| 项目 | 规格 |
-|---|---|
-| 数据划分 | 训练[2,5,10,16,18]健康段80%训练+20%验证；测试[11,14,15,20]全段 |
-| 阈值来源 | 验证集 P85/P90/P93/P95/P97/P99（6种百分位） |
-| 分数类型 | 固定 max 分数（96%一致） |
-| 综合得分 | (AUC_late + AUC_full + F1 + acc + (1-FPR)) / 5 |
-| 测试集评估 | 仅 C0 最终配置评估一次 |
-| 种子 | 配置选择 seed=42；稳定性验证 9种子 |
-
----
-
-## 5 关键发现
-
-1. **水平盲区发现**：Chronos-2 的 InstanceNorm 在编码器前删除水平信息，导致检测盲区（AUC 0.47-0.51）
-2. **范式匹配证伪**：预测式预训练(Chronos-2, 0.901) > 掩码重构预训练(Moirai, 0.829 / MOMENT, 0.710)
-3. **EP 饱和效应**：EP=300(0.901) > EP=400(0.898) > EP=500(0.833)，EP=400与所有变量负交互
-4. **多变量组合负交互**：9个三变量组合全部低于单变量最优
-5. **预训练至关重要**：random_init AUC=0.451接近随机，预训练权重是方案基础
-
----
-
-## 6 复现指南
-
-### 环境
+## 目录结构
 
 ```
-Python 3.12, PyTorch 2.8, CUDA 12.8
-chronos-forecasting 2.3.3.dev0
-GPU: NVIDIA RTX 3090 (24GB)
+src/tsfm_acpe/
+  data/           N-CMAPSS/C-MAPSS/Petrobras 适配器 + 标签单来源 + 窗口化 + 通道映射
+  branches/       q_baseline.py（Q 支路）· l_forecast.py（L 支路 M0）· m1_model.py（M1 封装）
+  calib/          conformal.py（机内共形双红线）
+  decision/       cusum.py（k/h/h₂）· fusion.py（M窗N次+变点合流）· states.py（四级+归因）
+  eval/           metrics.py（滚动/cycle AUC、FAR 前3周期、onset 分报）· evaluate.py（单入口）
+  injection/      faults.py（spike/stuck/drift/gain 四类注入）
+  training/       metaref.py（MetaRef 通道+LoRA+辅助头+斜坡课程）· t1_lite.py（训练循环）
+  config.py       YAML→DotDict 深合并（m1 段）· run.py（全流程编排器）
+configs/          base + m0 + nu_only + t1 + m1 + e00a/e00b/e03（实验矩阵 yaml）
+scripts/          preflight · launch_remote · provision_server · verify_data · crc_audit ·
+                  build_channel_map · weekly_digest · probe_reg · remote(rrun,up)
+tests/            39 tests（合成全链路 + pilot 等价性 + 决策层 + M1 mock + 真实数据回归 + probe_reg）
+legacy/pilot/     pilot v4c 冻结（E0 回归对照，勿改）
+docs/decisions/   ADR 0001–0012（口径修正/CUSUM-k/差分否决/DS08d/detrend/MetaRef修复/实现路径）
+results/          EXPERIMENTS.md 账本（论文数字唯一来源）
+data_manifest/    crc_audit.json（10 个 h5 CRC-32 审计）
 ```
 
-### 关键脚本
+## 安装
 
 ```bash
-# 主线训练+评测（验证集协议）
-python experiments/main/chronos_universal_val.py --gpu 0 --configs combo_mae_lr5e-3
-
-# 消融实验（V3修复版，与主线代码级一致）
-python experiments/ablation/ablation_unified_v2.py --gpu 0 --ablations full,noVAE,noFiLM,restoreIN,noRecon
-
-# P0缺口实验（大模型驱动验证）
-python experiments/p0_gap/p0_gap_experiment.py --gpu 0 --exp freeze
-python experiments/p0_gap/p0_gap_experiment.py --gpu 1 --exp random_init
-
-# 统计显著性检验
-python experiments/utils/statistical_tests.py
+pip install -e ".[dev]"          # 本地 CPU：全测试可跑
+pip install -e ".[dev,l]"        # + chronos-forecasting + torch（L/M1 推理与训练需 GPU）
 ```
 
-### 数据
+## 快速开始
 
-- N-CMAPSS DS02-006: `/root/autodl-tmp/pilot/data/N-CMAPSS_DS02-006.h5`
-- Chronos-2 模型: `/root/autodl-tmp/models/amazon/chronos-2`
+```bash
+# 本地测试（<15s，39/39 绿；无 GPU/权重可跑除 realdata+probe_reg 外全部）
+pytest tests/test_smoke.py tests/test_m1.py tests/test_labels.py tests/test_qbaseline.py \
+       tests/test_decision.py tests/test_injection.py tests/test_metaref.py \
+       tests/test_probe_reg.py tests/test_realdata.py -q
 
----
+# P0 REG 探针（本地源码确认，无需权重）
+python scripts/probe_reg.py --source-only    # → confirmed: REG_INDEX=-2
 
-## 7 实验统计
+# 服务器正式 run：
+bash scripts/provision_server.sh                          # 一键环境（conda+依赖+权重+仓库）
+bash scripts/verify_data.sh /root/autodl-tmp/data   # CRC 核验
+bash scripts/preflight.sh HEAD configs/m0.yaml            # 强制核验（commit/参数/冒烟）
+bash scripts/launch_remote.sh configs/m0.yaml S2-E0-$(date +%Y%m%d)
+# 当日取回 runs/<run_id>/{report.md,metrics.json} → results/，账本加行
+```
 
-| 统计项 | 数量 |
+## 实验矩阵（V4 实验手册摘要）
+
+| run | config | 训练 | 门/决策点 |
+|---|---|---|---|
+| E0 M0 基线 | `m0.yaml` | 否 | DP1 回归（ν vs pilot v4c ≤0.03） |
+| E1 ν-only 对照 | `nu_only.yaml` | 否 | 特征注入基线 |
+| E3 M1a | `m1.yaml -o m1.lora=false` | 否（零参） | DP2 辅助头开关 |
+| E2b/E2 T1b/T1 训练 | `t1.yaml [-o m1.metaref=false]` | 是 | ckpt-b / ckpt-full |
+| E6 M1 | `m1.yaml`（加载 ckpt-full） | 否 | DP3 G1+分支裁决 |
+| E9 注入轴 | u20 4类×3强度×10位置×3种子 | 否 | G1 突发门≥70% |
+| E10 G3 迁移 | FD001→FD004, Petrobras, 平台基线 | 否 | DP4 |
+| E11 藏 W | KMeans 慢统计 vs 真 W | 否 | G2 |
+
+**门**：G1 滚动 AUC≥0.7 且 ≥M0+0.05｜突发≥70%｜FAR≤α｜onset 3/3｜覆盖∈1−α±0.01
+**分支裁决**：A(z'/h_err 增显著→三层主叙事) / B(ν 扛门→信息总线叙事) / C(delta≈0→砍层)｜全分支保底=ν+V3 决策机器
+
+## 模型改进定位（消融八行）
+
+M0 → ν-only（特征注入对照）→ M1a（MetaRef 结构）→ M1b（LoRA 权重）→ M1c（条件层）→ M1（总）→ M1−Ref → M1−aux。每行报 G1 全指标，delta≈0 的层砍除（裁剪纪律）。M1 相对 ν-only 的增益=分支裁决判据（区分"模型改进"与"特征注入"）。
+
+## 算力与存储
+
+- **GPU**：单卡 RTX 4090（24GB）足够（推理 ~1.5GB，训练 ~4–8GB；<40 GPU-h，~¥100）
+- **存储**：50GB 数据盘（DS02 2.45GB + 权重 0.5GB + 缓存 2GB + 杂项）；100GB 若加载全部 9 个 N-CMAPSS
+- **内存**：≥32GB
+
+## 工作流（SOP 六步）
+
+issue（假设/配置/预期门）→ 配置+代码走分支，本地 pytest 过 → 合并 main → 服务器 `checkout <hash>` → `preflight.sh` → `launch_remote.sh`（setsid 全脱离）→ 产物**当日取回**入 `results/` + 账本行（`--ledger`）→ 门不过写 ADR。
+
+分支：`main`（稳定+tag）/`feature/*`；tag：`v0.0-pilot` … `v1.0-thesis`（过门才打）。
+
+## 安全
+
+仓库内不落任何凭据：Gitee 用 SSH key/凭据管理器（**token 不嵌 URL**）；AutoDL 走环境变量 `AUTODL_HOST/PORT/USER/PASS`（见 `scripts/remote/`）。
+
+## 版本
+
+| tag | 内容 |
 |---|---|
-| 总训练次数 | 130+ |
-| 数据集 | 10个（8 N-CMAPSS + C-MAPSS FD001/FD004） |
-| 对比方法 | 14种（7传统 + 4DL + 3基座模型） |
-| 消融配置 | 5个（V3修复版） |
-| P0缺口实验 | 3个（freeze/freeze_train/random_init） |
-| 种子验证 | 9种子 |
-| 统计检验 | 70个t检验（14基线×5指标），全部p<0.001 |
-| 图表 | 44张（13个分类） |
-| 结果JSON | 45个 |
-| 实验脚本 | 32个 |
-
----
-
-## 8 Gitee
-
-- 仓库：`wei-xiaowei_1/tsfm-acpe`
-- 分支：`experiment-minimal-verify`（实验验证分支）/ `main`（主分支）
-- 最新commit：c86d3f9
-
----
-
-*Copyright © 2026 · 西北工业大学 · 毕业论文研究*
+| v0.0-pilot | Pilot v4c 七轮验证（GO-with-conditions） |
+| main | S0 重构 + S2 M1 实现（covariate 模式 + LoRA + 辅助头 + probe_reg，39 tests green） |
+| v1.0-thesis | （待冻结）全实验矩阵过门 + 论文表再生 |

@@ -4,7 +4,7 @@
 set -e
 REPO="${1:-git@gitee.com:wei-xiaowei_1/tsfm-acpe.git}"
 PY=/root/miniconda3/bin/python
-DATA=/root/autodl-tmp/pilot/data
+DATA=/root/autodl-tmp/data
 WEIGHTS=/root/autodl-tmp/pilot/weights
 
 echo "== 1/5 依赖 =="
@@ -12,12 +12,12 @@ $PY -m pip install -q "chronos-forecasting>=2.0" h5py pandas numpy scikit-learn 
   $PY -m pip install -q torch --index-url https://download.pytorch.org/whl/cu121
 
 echo "== 2/5 仓库 =="
-if [ ! -d /root/autodl-tmp/pilot/repo/.git ]; then
-  git clone "$REPO" /root/autodl-tmp/pilot/repo
+if [ ! -d /root/autodl-tmp/code/.git ]; then
+  git clone "$REPO" /root/autodl-tmp/code
 else
-  cd /root/autodl-tmp/pilot/repo && git fetch --all --tags
+  cd /root/autodl-tmp/code && git fetch --all --tags
 fi
-cd /root/autodl-tmp/pilot/repo && git checkout main && git pull --ff-only && $PY -m pip install -q -e . || true
+cd /root/autodl-tmp/code && git checkout main && git pull --ff-only && $PY -m pip install -q -e . || true
 
 echo "== 3/5 权重（Chronos-2，HF 镜像）=="
 mkdir -p "$WEIGHTS"
@@ -30,10 +30,10 @@ EOF
 fi
 
 echo "== 4/5 数据目录 =="
-mkdir -p "$DATA" /root/autodl-tmp/pilot/logs /root/autodl-tmp/pilot/repo/runs
+mkdir -p "$DATA" /root/autodl-tmp/pilot/logs /root/autodl-tmp/code/runs
 ls -la "$DATA" || true
 echo "（h5 需从本地上传：python tools/up.py 或 rclone；上传后跑 scripts/verify_data.sh）"
 
 echo "== 5/5 自检 =="
-cd /root/autodl-tmp/pilot/repo && PYTHONPATH=src $PY -m pytest tests/test_smoke.py -q
+cd /root/autodl-tmp/code && PYTHONPATH=src $PY -m pytest tests/test_smoke.py -q
 echo "PROVISION DONE"

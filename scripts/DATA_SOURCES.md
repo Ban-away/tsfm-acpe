@@ -12,7 +12,7 @@ Gitee 限制：单文件 100MB、仓库建议 <500MB → **h5/权重/窗缓存�
   DS08 家族以 08a/08c 为准。
 - 完整性：本地全 10 文件 CRC-32 与官方 zip 逐字节一致，审计记录
   `D:\Development\paper\data\N-CMAPSS\crc_audit.json` + `ds08d_restore_log.md`（论文目录，不入 git）。
-- 服务器核验：上传后 `bash scripts/verify_data.sh /root/autodl-tmp/pilot/data`。
+- 服务器核验：上传后 `bash scripts/verify_data.sh /root/autodl-tmp/data`。
 
 ## C-MAPSS FD001–004（文献对标 + 跨工况）
 

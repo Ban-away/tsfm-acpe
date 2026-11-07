@@ -1,0 +1,31 @@
+{
+  "config": {
+    "model": "iTrans-VAE",
+    "dataset": "Petrobras",
+    "n_sensors": 79,
+    "epochs": 30,
+    "latent": 64,
+    "beta": 0.001,
+    "roles": [
+      "normal",
+      "test-0",
+      "test-1"
+    ]
+  },
+  "results": {
+    "test-0": {
+      "auc": 0.5,
+      "mannwhitney_u": 6728.0,
+      "p_value": 0.5003902316093445,
+      "normal_mean": 0.408448725938797,
+      "test_mean": 0.4084475338459015
+    },
+    "test-1": {
+      "auc": 0.8822402524228082,
+      "mannwhitney_u": 2090.0,
+      "p_value": 3.499195538123936e-27,
+      "normal_mean": 0.408448725938797,
+      "test_mean": 3.186875343322754
+    }
+  }
+}

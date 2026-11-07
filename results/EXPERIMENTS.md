@@ -7,3 +7,11 @@
 | run_id | 日期 | commit | config | 数据CRC | 门结果 | 判定 | 产物 | issue |
 |---|---|---|---|---|---|---|---|---|
 | S0.9-PILOT-v4c-20261026-171d787 | 2026-10-26 | 171d787 | legacy/pilot/pilot_v3.py（v4c 参数内联） | DS02:e85c00fc | G5✓ G4✓ G3✓ G1✗ G2✗ | GO-with-conditions | 论文目录《Pilot验证报告.md》（数字存档；服务器日志随实例关机遗失） | - |
+| MIN-S1-nuonly | 2026-10-28 | nogit | `configs/minimal_verify.yaml` | - | G1✓,G1b✗,G2✗,G3✓,G4✓,G5✓ | PARTIAL | `runs/minimal/MIN-S1-nuonly/metrics.json` | - |
+| MIN-S2-m0-20261029 | 2026-10-29 | nogit | `configs/m0.yaml` | - | G1✗,G1b✗,G2✗,G3✓,G4✓,G5✓ | PARTIAL | `runs/MIN-S2-m0-20261029/metrics.json` | - |
+| MIN-S2-m0-20261029 | 2026-10-29 | nogit | `configs/m0.yaml` | - | G1✗,G1b✗,G2✗,G3✓,G4✓,G5✓ | PARTIAL | `runs/MIN-S2-m0-20261029/metrics.json` | - |
+| MIN-S3-m1a-20261029 | 2026-10-29 | nogit | `configs/m1.yaml` | - | G1✗,G1b✗,G2✗,G3✓,G4✓,G5✓ | PARTIAL | `runs/MIN-S3-m1a-20261029/metrics.json` | - |
+| MIN-S3-m1a-fix-20261029 | 2026-10-29 | nogit | `configs/m1.yaml` | - | G1✗,G1b✗,G2✓,G3✗,G4✓,G5✓ | PARTIAL | `runs/MIN-S3-m1a-fix-20261029/metrics.json` | - |
+| MIN-S2-m0-20261029 | 2026-10-29 | nogit | `configs/m0.yaml` | - | G1✗,G1b✗,G2✗,G3✓,G4✓,G5✓ | PARTIAL | `runs/MIN-S2-m0-20261029/metrics.json` | - |
+| MIN-S4-M1-20261029 | 2026-10-29 | nogit | `configs/m1.yaml` | - | G1✗,G1b✗,G2✗,G3✓,G4✓,G5✓ | PARTIAL | `runs/MIN-S4-M1-20261029/metrics.json` | - |
+| MIN-S4-M1-20261029 | 2026-10-29 | nogit | `configs/m1.yaml` | - | G1✗,G1b✗,G2✓,G3✗,G4✓,G5✓ | PARTIAL | `runs/MIN-S4-M1-20261029/metrics.json` | - |

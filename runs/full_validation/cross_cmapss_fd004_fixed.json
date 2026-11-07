@@ -1,0 +1,130 @@
+{
+  "results": {
+    "per_unit": {
+      "151": {
+        "late_max": 0.75,
+        "full_max": 0.5
+      },
+      "152": {
+        "late_max": 1.0,
+        "full_max": 0.5
+      },
+      "153": {
+        "late_max": 1.0,
+        "full_max": NaN
+      },
+      "154": {
+        "late_max": 0.0,
+        "full_max": NaN
+      },
+      "155": {
+        "late_max": 0.6666666666666667,
+        "full_max": 0.5
+      },
+      "156": {
+        "late_max": NaN,
+        "full_max": NaN
+      },
+      "157": {
+        "late_max": 0.6666666666666667,
+        "full_max": 0.5
+      },
+      "158": {
+        "late_max": 0.6,
+        "full_max": 0.5
+      },
+      "159": {
+        "late_max": 0.33333333333333337,
+        "full_max": 0.75
+      },
+      "160": {
+        "late_max": 1.0,
+        "full_max": NaN
+      },
+      "161": {
+        "late_max": 0.0,
+        "full_max": 0.25
+      },
+      "162": {
+        "late_max": 1.0,
+        "full_max": 1.0
+      },
+      "163": {
+        "late_max": 1.0,
+        "full_max": 0.75
+      },
+      "164": {
+        "late_max": 0.75,
+        "full_max": 0.5
+      },
+      "165": {
+        "late_max": 0.0,
+        "full_max": 0.5
+      },
+      "166": {
+        "late_max": 0.0,
+        "full_max": 0.5
+      },
+      "167": {
+        "late_max": 0.5,
+        "full_max": 0.0
+      },
+      "168": {
+        "late_max": 0.0,
+        "full_max": NaN
+      },
+      "169": {
+        "late_max": 0.0,
+        "full_max": 0.0
+      },
+      "170": {
+        "late_max": 0.0,
+        "full_max": NaN
+      },
+      "171": {
+        "late_max": 1.0,
+        "full_max": 0.875
+      },
+      "172": {
+        "late_max": 1.0,
+        "full_max": 0.3333333333333333
+      },
+      "173": {
+        "late_max": 0.6666666666666667,
+        "full_max": 0.5
+      },
+      "174": {
+        "late_max": 0.5,
+        "full_max": 0.16666666666666669
+      },
+      "175": {
+        "late_max": 1.0,
+        "full_max": NaN
+      },
+      "176": {
+        "late_max": 1.0,
+        "full_max": NaN
+      },
+      "177": {
+        "late_max": 0.5,
+        "full_max": 1.0
+      },
+      "178": {
+        "late_max": 0.0,
+        "full_max": NaN
+      },
+      "179": {
+        "late_max": 0.8,
+        "full_max": 0.75
+      },
+      "180": {
+        "late_max": 1.0,
+        "full_max": 0.8333333333333334
+      }
+    },
+    "summary": {
+      "late_max": 0.5770114942528736,
+      "full_max": 0.5337301587301587
+    }
+  }
+}
