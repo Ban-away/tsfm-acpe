@@ -1,0 +1,16 @@
+=== Petrobras 跨域验证 ===
+  传感器: 79 个, 段: ['normal', 'test-0', 'test-1'], 总行数: 23311
+  normal: 7047 行
+  test-0: 7047 行
+  test-1: 9217 行
+  训练窗: 116
+  Ep 10: loss=4005.3696 (0s)
+  Ep 20: loss=3538.1240 (1s)
+  Ep 30: loss=2137.0161 (1s)
+  normal: 116 窗, 误差 mean=0.408449 std=0.979003
+  test-0: 116 窗, 误差 mean=0.408448 std=0.978996
+  test-1: 153 窗, 误差 mean=3.186875 std=14.769932
+  AUC(normal vs test-0): 0.5000, Mann-Whitney p=0.500390 ns
+  AUC(normal vs test-1): 0.8822, Mann-Whitney p=0.000000 ***
+保存: cross_petrobras.json
+DONE

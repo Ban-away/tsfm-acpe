@@ -1,0 +1,22 @@
+== run MIN-S4-M1-20261029 | commit nogit | stage=all ==
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  84%|████████▎ | 142/170 [00:00<00:00, 1416.00it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1359.53it/s]
+  LoRA checkpoint loaded: runs/t1/t1_lora.pt
+== M1 装载：metaref=True lora=True type=False aux=False ==
+== 标签: {'applicable': True, 'n_checked': 9, 'all_match': True, 'mismatch': []} ==
+  unit 16: M1 打分 13.6 ms/窗（z'+ν）
+  unit 16 (calib): 12754 窗, 装载+Q 174.6s
+  unit 18: M1 打分 13.6 ms/窗（z'+ν）
+  unit 18 (calib): 14844 窗, 装载+Q 202.6s
+  unit 20: M1 打分 13.5 ms/窗（z'+ν）
+  unit 20 (hold): 12802 窗, 装载+Q 173.4s
+  unit 11: M1 打分 13.6 ms/窗（z'+ν）
+  unit 11 (test): 11057 窗, 装载+Q 150.4s
+  unit 14: M1 打分 13.5 ms/窗（z'+ν）
+  unit 14 (test): 2612 窗, 装载+Q 35.6s
+  unit 15: M1 打分 13.5 ms/窗（z'+ν）
+  unit 15 (test): 7223 窗, 装载+Q 97.8s
+== 汇总 ==
+{"auc_win_full_mean": 0.50978988008463, "auc_roll_full_mean": 0.4958356086085034, "auc_roll_late_mean": 0.5281330469007514, "auc_cycle_mean": 0.5373791291408339, "auc_l_roll_late_mean": 0.46567098355548203, "n_detected": 1, "n_test_units": 3, "labels_ok": true, "ms_per_window": 13.484581411668804, "far_primary_protocol": "post_warmup_qh", "far_primary": 0.049393414211438474, "early_deg_rate_mean": 0.05540677714058531}
+== 门: {'G1_rolling_auc': False, 'G1b_cycle_auc': False, 'G2_far': True, 'G3_events': False, 'G4_latency': True, 'G5_labels': True} → PARTIAL ==
+报告: runs/MIN-S4-M1-20261029/report.md
+账本已追加: results/EXPERIMENTS.md

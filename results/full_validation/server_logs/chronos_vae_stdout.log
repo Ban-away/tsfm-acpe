@@ -1,0 +1,33 @@
+START Chronos-2 + VAE
+加载依赖
+加载 Chronos-2
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  74%|███████▎  | 125/170 [00:00<00:00, 1248.37it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1236.08it/s]
+改进1: 移除 1 个 InstanceNorm
+收集训练数据
+hidden: (14, 8, 768)
+训练: 2138 窗
+改进2: ChronosVAEHead, 1112218 params, latent=32, β=0.01
+训练: 50 epochs, BS=64, lr_enc=1e-4, lr_vae=1e-3, wd=0.1, β=0.01
+Ep 10: recon=7.8252 kl=120.5714 lr_enc=9.05e-05 (190s)
+Ep 20: recon=3.9311 kl=118.8897 lr_enc=6.55e-05 (382s)
+Ep 30: recon=2.6819 kl=117.0096 lr_enc=3.45e-05 (574s)
+Ep 40: recon=1.6392 kl=116.7652 lr_enc=9.55e-06 (765s)
+Ep 50: recon=1.4902 kl=116.2047 lr_enc=0.00e+00 (957s)
+开始评测
+  u11: full=0.7410/0.7822 late=0.9163/0.9390 kl=0.5777
+  u14: full=0.7320/0.7521 late=0.8688/0.8824 kl=0.5763
+  u15: full=0.7440/0.8068 late=0.8851/0.9387 kl=0.5030
+  u20: full=0.6461/0.7001 late=0.8624/0.9259 kl=0.5026
+
+=== 汇总 ===
+  late recon:    0.8832  (Chronos确定性: 0.699, iTrans-VAE: 0.900)
+  late max:      0.9215  (Chronos确定性: 0.780, iTrans-VAE: 0.923)
+  late KL:       0.5399
+  full recon:    0.7158  (Chronos确定性: 0.614, iTrans-VAE: 0.899)
+  full max:      0.7603  (Chronos确定性: 0.667, iTrans-VAE: 0.923)
+
+参考: ν=0.65 | CNN-AE=0.865 | iTrans=0.859 | iTrans-VAE=0.923
+
+最佳 late: 0.9215
+✅ 大模型+VAE 有效 → 满足论文要求
+DONE

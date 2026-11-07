@@ -1,0 +1,22 @@
+START iTransformer-VAE
+加载依赖
+通道: 14 传感器
+收集训练数据
+训练: 2138 窗
+模型: iTransVAE, 596378 params, latent=32, β=0.01
+训练: 50 epochs, BS=64, β=0.01
+Ep 10: recon=16.9106 kl=140.5282 (8s)
+Ep 20: recon=13.0910 kl=144.1520 (16s)
+Ep 30: recon=4.8256 kl=138.3745 (23s)
+Ep 40: recon=3.0383 kl=132.2552 (31s)
+Ep 50: recon=2.5687 kl=129.7325 (39s)
+开始评测（多种异常分数）
+  u11: recon=0.9287 max=0.9408 kl=0.5389 combined=0.5710
+  u14: recon=0.8654 max=0.8874 kl=0.5538 combined=0.5773
+  u15: recon=0.9207 max=0.9446 kl=0.4803 combined=0.5076
+  u20: recon=0.9010 max=0.9334 kl=0.4656 combined=0.4947
+Traceback (most recent call last):
+  File "/root/autodl-tmp/vae_iTrans.py", line 213, in <module>
+    late_rk = [r["late_recon+kl"] for r in results.values() if not np.isnan(r["late_recon+kl"])]
+                                                                            ~^^^^^^^^^^^^^^^^^
+KeyError: 'late_recon+kl'

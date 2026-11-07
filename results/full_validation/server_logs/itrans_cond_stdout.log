@@ -1,0 +1,32 @@
+START iTransformer-Cond
+加载依赖
+通道: 14 传感器 + 4 工况 (['alt', 'Mach', 'TRA', 'T2'])
+收集训练数据
+传感器归一化: mu [2.25,8194.37]
+工况归一化: mu [0.63,22041.24], sigma [0.0792,6305.9731]
+训练: 2138 窗
+模型: iTransformer-Cond, 539770 params, 工况 token
+训练: 50 epochs, BS=64
+Ep 10: loss=0.041883 (7s)
+Ep 20: loss=0.036085 (15s)
+Ep 30: loss=0.029931 (23s)
+Ep 40: loss=0.024132 (31s)
+Ep 50: loss=0.023321 (39s)
+开始评测
+  u11: full=0.6764 late=0.8316 max=0.8590
+  u14: full=0.6668 late=0.7954 max=0.8259
+  u15: full=0.7389 late=0.8394 max=0.8720
+  u20: full=0.6527 late=0.8103 max=0.8523
+
+=== 汇总（vs iTransformer基线 vs CNN-AE）===
+  late 全窗:      0.8192  (iTrans: 0.822, CNN: 0.851)
+  late 逐通道max: 0.8523  (iTrans: 0.859, CNN: 0.865)
+  late 后半窗:    0.8264  (iTrans: 0.824, CNN: 0.852)
+  full 全窗:      0.6837  (iTrans: 0.686, CNN: 0.706)
+  full 逐通道max: 0.7123  (iTrans: 0.719, CNN: 0.712)
+
+参考: ν=0.65 | CNN-AE=0.865 | iTrans=0.859
+
+最佳 late: 0.8523 | 最佳 full_max: 0.7123
+❌ 工况条件无效/过拟合
+DONE

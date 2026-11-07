@@ -1,0 +1,331 @@
+{
+ "N-CMAPSS": [
+  {
+   "name": "N-CMAPSS_DS01-005.h5",
+   "ok": true,
+   "detail": "17 keys, {'X_s_test': (2735232, 14), 'Y_test': (2735232, 1)}"
+  },
+  {
+   "name": "N-CMAPSS_DS02-006.h5",
+   "ok": true,
+   "detail": "17 keys, {'X_s_test': (1253743, 14), 'Y_test': (1253743, 1)}"
+  },
+  {
+   "name": "N-CMAPSS_DS03-012.h5",
+   "ok": true,
+   "detail": "17 keys, {'X_s_test': (4251560, 14), 'Y_test': (4251560, 1)}"
+  },
+  {
+   "name": "N-CMAPSS_DS04.h5",
+   "ok": true,
+   "detail": "17 keys, {'X_s_test': (3602561, 14), 'Y_test': (3602561, 1)}"
+  },
+  {
+   "name": "N-CMAPSS_DS05.h5",
+   "ok": true,
+   "detail": "17 keys, {'X_s_test': (2562046, 14), 'Y_test': (2562046, 1)}"
+  },
+  {
+   "name": "N-CMAPSS_DS06.h5",
+   "ok": true,
+   "detail": "17 keys, {'X_s_test': (2522447, 14), 'Y_test': (2522447, 1)}"
+  },
+  {
+   "name": "N-CMAPSS_DS07.h5",
+   "ok": true,
+   "detail": "17 keys, {'X_s_test': (2869786, 14), 'Y_test': (2869786, 1)}"
+  },
+  {
+   "name": "N-CMAPSS_DS08a-009.h5",
+   "ok": true,
+   "detail": "17 keys, {'X_s_test': (3722997, 14), 'Y_test': (3722997, 1)}"
+  },
+  {
+   "name": "N-CMAPSS_DS08c-008.h5",
+   "ok": true,
+   "detail": "17 keys, {'X_s_test': (2117819, 14), 'Y_test': (2117819, 1)}"
+  },
+  {
+   "name": "N-CMAPSS_DS08d-010.h5",
+   "ok": false,
+   "detail": "OSError: Unable to synchronously open file (truncated file: eof = 2885034848, sblock->base_addr = 0"
+  }
+ ],
+ "N-CMAPSS/PHM2021": [
+  {
+   "name": "Data_Challenge_2021_N-CMAPSS_DS_Validation_f.h5",
+   "ok": true,
+   "detail": "3 keys: ['A_val', 'W_val', 'X_s_val']"
+  }
+ ],
+ "C-MAPSS": [
+  {
+   "name": "RUL_FD001.txt",
+   "ok": true,
+   "detail": "100 行 × 1 列"
+  },
+  {
+   "name": "RUL_FD002.txt",
+   "ok": true,
+   "detail": "259 行 × 1 列"
+  },
+  {
+   "name": "RUL_FD003.txt",
+   "ok": true,
+   "detail": "100 行 × 1 列"
+  },
+  {
+   "name": "RUL_FD004.txt",
+   "ok": true,
+   "detail": "248 行 × 1 列"
+  },
+  {
+   "name": "readme.txt",
+   "ok": true,
+   "detail": "34 行 × 3 列"
+  },
+  {
+   "name": "test_FD001.txt",
+   "ok": true,
+   "detail": "13096 行 × 26 列"
+  },
+  {
+   "name": "test_FD002.txt",
+   "ok": true,
+   "detail": "33991 行 × 26 列"
+  },
+  {
+   "name": "test_FD003.txt",
+   "ok": true,
+   "detail": "16596 行 × 26 列"
+  },
+  {
+   "name": "test_FD004.txt",
+   "ok": true,
+   "detail": "41214 行 × 26 列"
+  },
+  {
+   "name": "train_FD001.txt",
+   "ok": true,
+   "detail": "20631 行 × 26 列"
+  },
+  {
+   "name": "train_FD002.txt",
+   "ok": true,
+   "detail": "53759 行 × 26 列"
+  },
+  {
+   "name": "train_FD003.txt",
+   "ok": true,
+   "detail": "24720 行 × 26 列"
+  },
+  {
+   "name": "train_FD004.txt",
+   "ok": true,
+   "detail": "61249 行 × 26 列"
+  }
+ ],
+ "GT-SysID": [
+  {
+   "name": "33 个 .mat 批量校验",
+   "ok": true,
+   "detail": "33/33 可读"
+  }
+ ],
+ "GT-SysID/长瞬态": [
+  {
+   "name": "687200104111158_out.mat",
+   "ok": true,
+   "detail": "342667 点, keys=['time', 'Fnet', 'Wf', 'N1', 'N2', 'T45', 'PLA', 'Mach', 'Alt', 'Pamb', 'Tamb', 'VBV', 'VAFN']"
+  },
+  {
+   "name": "687200104111637_out.mat",
+   "ok": true,
+   "detail": "365001 点, keys=['time', 'Fnet', 'Wf', 'N1', 'N2', 'T45', 'PLA', 'Mach', 'Alt', 'Pamb', 'Tamb', 'VBV', 'VAFN']"
+  },
+  {
+   "name": "687200104120604_out.mat",
+   "ok": true,
+   "detail": "351667 点, keys=['time', 'Fnet', 'Wf', 'N1', 'N2', 'T45', 'PLA', 'Mach', 'Alt', 'Pamb', 'Tamb', 'VBV', 'VAFN']"
+  }
+ ],
+ "FDI-Bench": [
+  {
+   "name": "DS01",
+   "ok": true,
+   "detail": "200 台/200 cycles; 抽样csv 201行×46列; obs=14 truth=14"
+  },
+  {
+   "name": "DS02",
+   "ok": true,
+   "detail": "200 台/200 cycles; 抽样csv 201行×46列; obs=14 truth=14"
+  },
+  {
+   "name": "DS03",
+   "ok": true,
+   "detail": "560 台/200 cycles; 抽样csv 201行×47列; obs=14 truth=14"
+  },
+  {
+   "name": "DS04",
+   "ok": true,
+   "detail": "704 台/200 cycles; 抽样csv 201行×49列; obs=14 truth=14"
+  }
+ ],
+ "02_真实燃机": [
+  {
+   "name": "UCI525/gt_2011.csv",
+   "ok": true,
+   "detail": "7412 行 × 11 列"
+  },
+  {
+   "name": "UCI525/gt_2012.csv",
+   "ok": true,
+   "detail": "7629 行 × 11 列"
+  },
+  {
+   "name": "UCI525/gt_2013.csv",
+   "ok": true,
+   "detail": "7153 行 × 11 列"
+  },
+  {
+   "name": "UCI525/gt_2014.csv",
+   "ok": true,
+   "detail": "7159 行 × 11 列"
+  },
+  {
+   "name": "UCI525/gt_2015.csv",
+   "ok": true,
+   "detail": "7385 行 × 11 列"
+  },
+  {
+   "name": "Petrobras/Petrobras_DataSet.csv",
+   "ok": true,
+   "detail": "23312 行 × 81 列"
+  },
+  {
+   "name": "UCI294/ccpp.csv",
+   "ok": true,
+   "detail": "9569 行 × 5 列"
+  },
+  {
+   "name": "UCI316_CODLAG/data.txt",
+   "ok": true,
+   "detail": "11934 行 × 18 列"
+  },
+  {
+   "name": "Zenodo三机组/Data_repository.xlsx",
+   "ok": true,
+   "detail": "3 sheet 行数={'Gas Turbine#01': 1570, 'Gas Turbine#02': 1708, 'Gas Turbine#03': 1442}"
+  }
+ ],
+ "03_PHM": [
+  {
+   "name": "PHM2024_test_data",
+   "ok": true,
+   "detail": "1 文件, 扩展名 {'.csv': 1}; 抽样 X_test.csv 21437行×8列"
+  },
+  {
+   "name": "PHM2024_training_data",
+   "ok": true,
+   "detail": "2 文件, 扩展名 {'.csv': 2}; 抽样 X_train.csv 742626行×8列"
+  },
+  {
+   "name": "PHM2024_validation_data",
+   "ok": true,
+   "detail": "1 文件, 扩展名 {'.csv': 1}; 抽样 X_validation.csv 21437行×8列"
+  },
+  {
+   "name": "PHM2025_test_data",
+   "ok": true,
+   "detail": "52 文件, 扩展名 {'.csv': 52}; 抽样 test_0.csv 1135行×17列"
+  },
+  {
+   "name": "PHM2025_training_data",
+   "ok": true,
+   "detail": "1 文件, 扩展名 {'.csv': 1}; 抽样 training_data.csv 59703行×25列"
+  }
+ ],
+ "04_基准": [
+  {
+   "name": "TSB-AD-M",
+   "ok": true,
+   "detail": "200 个 csv, 抽样 6 个解析全部成功"
+  },
+  {
+   "name": "TSB-AD-U",
+   "ok": true,
+   "detail": "870 个 csv, 抽样 6 个解析全部成功"
+  },
+  {
+   "name": "TSB-UAD-Public",
+   "ok": true,
+   "detail": "0 个 csv, 抽样 0 个解析全部成功"
+  },
+  {
+   "name": "TSB-UAD-Public 类别",
+   "ok": true,
+   "detail": "18 类: ['Daphnet', 'Dodgers', 'ECG', 'GHL', 'Genesis', 'IOPS', 'KDD21', 'MGAB', 'MITDB', 'NAB', 'NASA-MSL', 'NASA-SMAP', 'OPPORTUNITY', 'Occupancy', 'SMD', 'SVDB', 'SensorScope', 'YAHOO']"
+  }
+ ],
+ "05_轴承": [
+  {
+   "name": "CWRU_轴承故障",
+   "ok": true,
+   "detail": "161/161 个 .mat, loadmat 失败 0"
+  },
+  {
+   "name": "Ottawa_变转速轴承",
+   "ok": true,
+   "detail": "60/60 个 .mat, loadmat 失败 0"
+  },
+  {
+   "name": "XJTU-SY 结构",
+   "ok": true,
+   "detail": "3 工况, 9216 csv, 首文件行数异常 0"
+  },
+  {
+   "name": "Paderborn 20 个 rar",
+   "ok": true,
+   "detail": "7z t 全部通过"
+  }
+ ],
+ "06_多源": [
+  {
+   "name": "HAI .csv.gz",
+   "ok": true,
+   "detail": "12 个 gz 读到末尾全部完整, 失败 0"
+  },
+  {
+   "name": "HAI LFS 状态",
+   "ok": false,
+   "detail": "不可用(已知): hai-22.04:10文件/10指针, hai-23.05:0文件/0指针, haiend-23.05:0文件/0指针"
+  },
+  {
+   "name": "LogHub/BGL_2k.log",
+   "ok": true,
+   "detail": "2000 行"
+  },
+  {
+   "name": "LogHub/HDFS_2k.log",
+   "ok": true,
+   "detail": "2000 行"
+  },
+  {
+   "name": "LogHub/Linux_2k.log",
+   "ok": true,
+   "detail": "2000 行"
+  }
+ ],
+ "07_工具": [
+  {
+   "name": "NASA_T-MATS_Simulink热力学模型",
+   "ok": true,
+   "detail": "653 文件, git仓库=True"
+  },
+  {
+   "name": "NASA_pyCycle_Python热力循环",
+   "ok": true,
+   "detail": "213 文件, git仓库=True"
+  }
+ ]
+}

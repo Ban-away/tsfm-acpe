@@ -1,0 +1,16 @@
+加载DS01: /root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS01-005.h5
+训练机组:[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 测试机组:[]
+训练窗:2874, 通道:14, 工况:4
+训练...
+  Ep 100: loss=0.4833
+  Ep 200: loss=0.2477
+  Ep 300: loss=0.1911
+阈值(P95训练): 0.000932
+Traceback (most recent call last):
+  File "/root/autodl-tmp/ds01_fixed.py", line 146, in <module>
+    r = compute_full_metrics(np.array(all_s), np.array(all_y), np.array(all_yl), thr)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/ds01_fixed.py", line 44, in compute_full_metrics
+    acc = (TP+TN)/(TP+FP+FN+TN)
+          ~~~~~~~^^~~~~~~~~~~~~
+ZeroDivisionError: division by zero

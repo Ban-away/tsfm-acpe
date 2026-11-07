@@ -1,0 +1,31 @@
+START AE probe
+加载依赖
+通道: 14 传感器 (['T24', 'T30', 'T48', 'T50', 'P15', 'P2', 'P21', 'P24', 'Ps30', 'P40', 'P50', 'Nf', 'Nc', 'Wf']) + 4 工况
+收集训练数据（健康段 cyc<3）
+训练窗: 2138
+归一化: mu range [2.25, 8194.37], sigma range [0.5659, 183.6629]
+训练 tensor: 2138, shape torch.Size([14, 90])
+模型: CNN-AE, 52686 params, latent=32
+训练: 50 epochs, BS=64
+Ep 10: loss=0.008094 (1s)
+Ep 20: loss=0.003228 (2s)
+Ep 30: loss=0.002475 (3s)
+Ep 40: loss=0.002305 (4s)
+Ep 50: loss=0.002213 (5s)
+开始评测（多种误差聚合）
+  u11: all=0.8548 max=0.8757 mean=0.8548 latehalf=0.8548
+  u14: all=0.8203 max=0.8106 mean=0.8203 latehalf=0.8266
+  u15: all=0.8797 max=0.9032 mean=0.8797 latehalf=0.8803
+  u20: all=0.8477 max=0.8690 mean=0.8477 latehalf=0.8478
+
+=== 汇总（late AUC，4 种误差聚合）===
+  全窗 MSE:    0.8506
+  逐通道 max:  0.8646
+  逐通道 mean: 0.8506
+  后半窗 MSE:  0.8524
+
+参考: ν=0.65 | v3=0.584 | v4=0.476 | v5=0.489
+
+最佳: 0.8646
+✅ 重构式可行 → SA-CVAE 方向成立
+DONE

@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  90%|█████████ | 153/170 [00:00<00:00, 1526.66it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1477.07it/s]
+LoRA: 120 wrappers, 1916928 trainable params
+Corpus: 8000 windows (2000 per mult)
+Epoch 1: loss=0.007187 (n=1000)
+Epoch 2: loss=0.000104 (n=1000)
+Epoch 3: loss=0.000021 (n=1000)
+LoRA checkpoint saved: runs/t1/t1_lora.pt

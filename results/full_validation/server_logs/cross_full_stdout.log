@@ -1,0 +1,49 @@
+=== 完整跨数据集 + 迁移性验证 ===
+
+--- 1. N-CAPSS DS01 跨子集验证 ---
+  DS01: dev=[1, 2, 3, 4, 5, 6]... test=[7, 8, 9, 10]
+    Ep 25: loss=3.4896
+    Ep 50: loss=2.0509
+  DS01: late_max=0.9336 full_max=0.7936
+
+--- 2. C-MAPSS FD001 跨数据集验证 ---
+    Ep 25: loss=300.8885
+    Ep 50: loss=280.9713
+  FD001: late_max=0.9737 full_max=0.7963
+  ❌ FD001 失败: keys must be str, int, float, bool or None, not int64
+
+--- 3. C-MAPSS FD004 跨数据集验证 ---
+    Ep 25: loss=708.2878
+    Ep 50: loss=625.3013
+  FD004: late_max=0.5770 full_max=0.5337
+  ❌ FD004 失败: keys must be str, int, float, bool or None, not int64
+
+--- 4. 迁移测试: DS02→DS01 ---
+    Ep 25: loss=2.0144
+    Ep 50: loss=1.3730
+  DS02(源): late_max=0.9524
+  ❌ 迁移DS02→DS01 失败: need at least one array to concatenate
+Traceback (most recent call last):
+  File "/root/autodl-tmp/cross_full.py", line 337, in <module>
+    _, ud_ds01, _, _, _, _, nch1, nw1, _ = load_ncmapss(ds01_path, [], test_units_ds01)
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/cross_full.py", line 91, in load_ncmapss
+    all_X = np.concatenate(all_train_X, axis=0)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: need at least one array to concatenate
+
+--- 5. 迁移测试: FD001→FD004 ---
+    Ep 25: loss=300.8885
+    Ep 50: loss=280.9713
+  FD001(源): late_max=0.9737
+  FD004(迁移): late_max=0.6111 full_max=0.5417
+
+=== 跨数据集+迁移性验证汇总 ===
+实验                             late_max     full_max    
+------------------------------------------------------
+  N-CAPSS DS02(参考)             0.958        0.835
+  ncmapss_ds01                 0.9336       0.7936      
+  cmapss_fd001                 0.9737       0.7963      
+  cmapss_fd004                 0.5770       0.5337      
+  transfer_fd001_to_fd004      0.6111       0.5417      
+DONE

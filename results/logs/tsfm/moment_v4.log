@@ -1,0 +1,13 @@
+[Tue Nov  3 21:47:40 CST 2026] MOMENT v4
+训练窗:1715 验证窗:427 MOMENT d_model=768 seq_len=512
+加载MOMENT...
+Loading weights from local directory
+Ep 50: loss=46.8926 (1063s)
+Ep 100: loss=29.3164 (2111s)
+Ep 150: loss=32.0684 (3154s)
+Ep 200: loss=22.9364 (4196s)
+Ep 250: loss=23.0200 (5238s)
+Ep 300: loss=20.8358 (6280s)
+=> MOMENT max_P85(val) 综合=0.7099 F1=0.6984 FPR=0.2623 FNR=0.3892 P=0.8153 R=0.6108 acc=0.6546 AUC_l=0.8561 AUC_f=0.6954 (6682s)
+DONE
+DONE

@@ -1,0 +1,30 @@
+START v4 优化版
+加载依赖
+加载 Chronos-2
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  97%|█████████▋| 165/170 [00:00<00:00, 1629.65it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1652.42it/s]
+替换 1 个 InstanceNorm
+hidden: (14, 8, 768)
+收集训练数据
+训练数据: 2138 窗, 工况维度 4
+CondReconHead: latent=64, cond_dim=4
+开始训练: 50 epochs, BS=8, 2138 窗, 268 batch/epoch
+Ep 1/50: recon=296379.2216 lr_enc=4.00e-06 lr_dec=4.00e-04 (21s)
+Ep 5/50: recon=37626.8094 lr_enc=1.00e-05 lr_dec=1.00e-03 (106s)
+Ep 10/50: recon=107796.3151 lr_enc=9.70e-06 lr_dec=9.70e-04 (213s)
+Ep 15/50: recon=1248.4732 lr_enc=8.83e-06 lr_dec=8.83e-04 (322s)
+Ep 20/50: recon=693.6906 lr_enc=7.50e-06 lr_dec=7.50e-04 (431s)
+Ep 25/50: recon=724.3543 lr_enc=5.87e-06 lr_dec=5.87e-04 (540s)
+Ep 30/50: recon=477.2715 lr_enc=4.13e-06 lr_dec=4.13e-04 (648s)
+Ep 35/50: recon=317.3011 lr_enc=2.50e-06 lr_dec=2.50e-04 (756s)
+Ep 40/50: recon=287.1272 lr_enc=1.17e-06 lr_dec=1.17e-04 (865s)
+Ep 45/50: recon=224.8795 lr_enc=3.02e-07 lr_dec=3.02e-05 (973s)
+Ep 50/50: recon=181.1417 lr_enc=0.00e+00 lr_dec=0.00e+00 (1081s)
+开始评测
+  u11: full=0.4926 late=0.4859 (n=11057)
+  u14: full=0.4423 late=0.4720 (n=2612)
+  u15: full=0.4808 late=0.4882 (n=7223)
+  u20: full=0.4618 late=0.4569 (n=12802)
+均值 late AUC: 0.4758
+v3 参考: 0.584 | ν: 0.65 | z': 0.47
+❌ 无信号
+DONE

@@ -1,0 +1,19 @@
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=freeze_train
+训练窗:1715 验证窗:427
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  98%|█████████▊| 167/170 [00:00<00:00, 1669.12it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1685.65it/s]
+InstanceNorm已移除
+编码器已冻结 + train模式（dropout激活，控制变量）
+encode成功: N_S=14, D_M=768
+  Ep 50: loss=33.6407 (224s)
+  Ep 100: loss=21.2503 (450s)
+  Ep 150: loss=19.9914 (675s)
+  Ep 200: loss=11.9389 (901s)
+  Ep 250: loss=10.2995 (1127s)
+  Ep 300: loss=9.2892 (1352s)
+开始评测...
+
+=> freeze_train_c0:
+   8指标: max_P85(val) 综合=0.8437 F1=0.8580 FPR=0.2913 AUC_l=0.9688 AUC_f=0.8504 acc=0.8036
+   5指标: max_P90(val) 综合=0.8474 F1=0.8319 FPR=0.1949 AUC_l=0.9688
+   TP=19993 FP=2910 FN=3708 TN=7081 n_pos=23701 n_neg=9991 (1424s)
+DONE

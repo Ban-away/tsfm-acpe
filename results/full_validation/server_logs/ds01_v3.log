@@ -1,0 +1,17 @@
+加载DS01: /root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS01-005.h5
+训练机组:[1, 2, 3, 4, 5, 6, 7, 8], 测试机组:[9, 10]
+训练窗:2256, 通道:14, 工况:4
+训练...
+  Ep 100: loss=1.5697
+  Ep 200: loss=0.2349
+  Ep 300: loss=0.1789
+阈值(P95训练): 0.000967
+
+=== DS01结果(新配置 W=60, EP=300) ===
+  AUC(late)=0.9882 AUC(full)=0.9077 F1=0.8165
+  精确率=0.9644 召回率=0.7080
+  误报率=0.0768 漏报率=0.2920 准确率=0.7626
+  旧结果: AUC=0.934 (W=90/EP=50)
+  新结果: AUC=0.9882 (W=60/EP=300)
+保存: /root/autodl-tmp/pilot/repo/runs/full_validation/ds01_new_config.json
+DONE

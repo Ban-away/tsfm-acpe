@@ -1,0 +1,19 @@
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=freeze
+训练窗:1715 验证窗:427
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  92%|█████████▏| 156/170 [00:00<00:00, 1517.50it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1526.53it/s]
+InstanceNorm已移除
+编码器已冻结 + eval模式（dropout关闭）
+encode成功: N_S=14, D_M=768
+  Ep 50: loss=159.7460 (209s)
+  Ep 100: loss=27.4451 (420s)
+  Ep 150: loss=18.7743 (631s)
+  Ep 200: loss=11.7911 (842s)
+  Ep 250: loss=8.0062 (1053s)
+  Ep 300: loss=5.9934 (1264s)
+开始评测...
+
+=> freeze_c0:
+   8指标: max_P97(val) 综合=0.8618 F1=0.8742 FPR=0.2448 AUC_l=0.9652 AUC_f=0.8674 acc=0.8266
+   5指标: max_P97(val) 综合=0.8577 F1=0.8742 FPR=0.2448 AUC_l=0.9652
+   TP=20304 FP=2446 FN=3397 TN=7545 n_pos=23701 n_neg=9991 (1336s)
+DONE

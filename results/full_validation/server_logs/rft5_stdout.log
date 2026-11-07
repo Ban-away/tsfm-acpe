@@ -1,0 +1,35 @@
+START v5
+加载依赖
+加载 Chronos-2
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  69%|██████▉   | 118/170 [00:00<00:00, 1179.74it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1210.97it/s]
+InstanceNorm 已移除
+hidden: (14, 8, 768)
+准备数据
+训练: 900 健康窗
+验证: 300 健康 + 300 合成退化
+模型: latent=32, dropout=0.2
+训练: 30 epochs, BS=8, noise=0.01
+Ep 3: loss=75971.86 val_AUC=0.5898 (38s)
+  → 新最佳 val_AUC=0.5898（已保存）
+Ep 6: loss=33057.01 val_AUC=0.6247 (76s)
+  → 新最佳 val_AUC=0.6247（已保存）
+Ep 9: loss=20314.49 val_AUC=0.6255 (115s)
+  → 新最佳 val_AUC=0.6255（已保存）
+Ep 12: loss=19973.51 val_AUC=0.5946 (154s)
+Ep 15: loss=14904.07 val_AUC=0.5707 (192s)
+Ep 18: loss=13226.96 val_AUC=0.4990 (231s)
+Ep 21: loss=13424.56 val_AUC=0.6017 (270s)
+Ep 24: loss=13086.35 val_AUC=0.6259 (309s)
+  → 新最佳 val_AUC=0.6259（已保存）
+Ep 27: loss=12573.57 val_AUC=0.5945 (347s)
+Ep 30: loss=11789.03 val_AUC=0.5951 (385s)
+恢复最佳模型 (val_AUC=0.6259)
+开始评测
+  u11: full=0.4944 late=0.5157
+  u14: full=0.4528 late=0.4817
+  u15: full=0.4473 late=0.4525
+  u20: full=0.5230 late=0.5070
+均值 late AUC: 0.4892
+v3: 0.584 | v4: 0.476 | ν: 0.65 | z': 0.47
+❌ 低于 v3 → 需重新评估
+DONE

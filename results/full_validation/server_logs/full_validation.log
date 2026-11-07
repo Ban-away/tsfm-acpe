@@ -1,0 +1,104 @@
+1793279558: === 完整验证实验启动 ===
+1793279558: 配置: 50 epochs, BS=64, latent=64, β=0.001, W=90
+1793279561: 加载数据...
+1793279568: 训练: 2138 窗, 14 通道 + 4 工况
+1793279568: 
+开始执行 9 组 Chronos-2 实验 + 2 组小模型实验
+1793279568: 
+--- A_final_s42: 最终方案 seed42 (seed=42) ---
+1793279760:   Ep 10: loss=13.2772 (190s)
+1793279951:   Ep 20: loss=1.7155 (381s)
+1793280142:   Ep 30: loss=1.1883 (572s)
+1793280333:   Ep 40: loss=0.9402 (763s)
+1793280524:   Ep 50: loss=0.8508 (954s)
+1793280621:   [最终方案 seed42] late_max=0.9552 full_max=0.8329
+1793280621:   保存: /root/autodl-tmp/pilot/repo/runs/full_validation/A_final_s42.json
+1793280621: 
+--- A_final_s123: 最终方案 seed123 (seed=123) ---
+1793280814:   Ep 10: loss=12.1748 (191s)
+1793281005:   Ep 20: loss=7.5487 (382s)
+1793281196:   Ep 30: loss=1.5404 (573s)
+1793281386:   Ep 40: loss=0.8662 (764s)
+1793281577:   Ep 50: loss=1.3444 (955s)
+1793281673:   [最终方案 seed123] late_max=0.9580 full_max=0.8344
+1793281673:   保存: /root/autodl-tmp/pilot/repo/runs/full_validation/A_final_s123.json
+1793281673: 
+--- A_final_s2024: 最终方案 seed2024 (seed=2024) ---
+1793281866:   Ep 10: loss=11.7511 (191s)
+1793282056:   Ep 20: loss=3.4670 (382s)
+1793282247:   Ep 30: loss=0.7664 (573s)
+1793282438:   Ep 40: loss=1.0159 (764s)
+1793282629:   Ep 50: loss=5.6143 (955s)
+1793282726:   [最终方案 seed2024] late_max=0.9599 full_max=0.8387
+1793282726:   保存: /root/autodl-tmp/pilot/repo/runs/full_validation/A_final_s2024.json
+1793282726: 
+--- B_ablation_restoreIN: 消融-恢复IN (seed=42) ---
+1793282919:   Ep 10: loss=19.7218 (191s)
+1793283110:   Ep 20: loss=10.6642 (383s)
+1793283301:   Ep 30: loss=14.4056 (574s)
+1793283493:   Ep 40: loss=6.8705 (765s)
+1793283684:   Ep 50: loss=5.9280 (957s)
+1793283780:   [消融-恢复IN] late_max=0.8300 full_max=0.6892
+1793283780:   保存: /root/autodl-tmp/pilot/repo/runs/full_validation/B_ablation_restoreIN.json
+1793283780: 
+--- C_ablation_noVAE: 消融-去VAE (seed=42) ---
+1793283973:   Ep 10: loss=16.9726 (191s)
+1793284164:   Ep 20: loss=3.7510 (382s)
+1793284355:   Ep 30: loss=5.3731 (573s)
+1793284546:   Ep 40: loss=1.8942 (765s)
+1793284737:   Ep 50: loss=1.6096 (955s)
+1793284833:   [消融-去VAE] late_max=0.9160 full_max=0.7857
+1793284833:   保存: /root/autodl-tmp/pilot/repo/runs/full_validation/C_ablation_noVAE.json
+1793284834: 
+--- D_ablation_noFiLM: 消融-去FiLM (seed=42) ---
+1793285026:   Ep 10: loss=15.6399 (191s)
+1793285217:   Ep 20: loss=2.5206 (382s)
+1793285408:   Ep 30: loss=1.3820 (573s)
+1793285599:   Ep 40: loss=1.3582 (764s)
+1793285790:   Ep 50: loss=1.0921 (955s)
+1793285886:   [消融-去FiLM] late_max=0.9166 full_max=0.7837
+1793285886:   保存: /root/autodl-tmp/pilot/repo/runs/full_validation/D_ablation_noFiLM.json
+1793285886: 
+--- E_frozen_encoder: 冻结编码器 (seed=42) ---
+1793285887:   编码器冻结
+1793285963:   Ep 10: loss=9.2979 (75s)
+1793286038:   Ep 20: loss=2.6120 (150s)
+1793286113:   Ep 30: loss=1.9243 (226s)
+1793286189:   Ep 40: loss=1.4541 (301s)
+1793286264:   Ep 50: loss=1.2213 (376s)
+1793286361:   [冻结编码器] late_max=0.8870 full_max=0.7271
+1793286361:   保存: /root/autodl-tmp/pilot/repo/runs/full_validation/E_frozen_encoder.json
+1793286361: 
+--- F_random_init: 随机初始化 (seed=42) ---
+1793286361:   编码器随机初始化
+1793286554:   Ep 10: loss=22.7001 (192s)
+1793286747:   Ep 20: loss=5.9345 (384s)
+1793286938:   Ep 30: loss=6.3125 (576s)
+1793287130:   Ep 40: loss=3.9998 (768s)
+1793287322:   Ep 50: loss=3.1553 (960s)
+1793287418:   [随机初始化] late_max=0.8898 full_max=0.7499
+1793287418:   保存: /root/autodl-tmp/pilot/repo/runs/full_validation/F_random_init.json
+1793287419: 
+--- I_chronos_deterministic: 确定性基线 (seed=42) ---
+1793287612:   Ep 10: loss=90.0381 (192s)
+1793287803:   Ep 20: loss=63.9298 (383s)
+1793287995:   Ep 30: loss=40.5597 (575s)
+1793288186:   Ep 40: loss=23.6322 (766s)
+1793288378:   Ep 50: loss=36.3279 (958s)
+1793288473:   [确定性基线] late_max=0.8434 full_max=0.7128
+1793288473:   保存: /root/autodl-tmp/pilot/repo/runs/full_validation/I_chronos_deterministic.json
+1793288473: 
+--- G: CNN-AE 基线 (seed=42) ---
+1793288485:   [CNN-AE] late_max=0.8817 full_max=0.7316
+1793288485: 
+--- H: iTrans-VAE 基线 (seed=42) ---
+1793288524:   [iTrans-VAE] late_max=0.9176 full_max=0.7678
+1793288524: 
+=== 全部完成 (149.3 分钟) ===
+1793288524: 生成汇总...
+1793288524: 
+=== A 组多种子统计 ===
+1793288524:   late_max: 0.9577 ± 0.0024
+1793288524:   full_max: 0.8353 ± 0.0030
+1793288524: 汇总保存: /root/autodl-tmp/pilot/repo/runs/full_validation/ALL_RESULTS.json
+1793288524: DONE

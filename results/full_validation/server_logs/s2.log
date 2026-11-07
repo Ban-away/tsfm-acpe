@@ -1,0 +1,13 @@
+== run MIN-S2-m0-20261029 | commit nogit | stage=all ==
+== 标签: {'applicable': True, 'n_checked': 9, 'all_match': True, 'mismatch': []} ==
+  unit 16 (calib): 12754 窗, 装载+Q 1.2s
+  unit 18 (calib): 14844 窗, 装载+Q 1.1s
+  unit 20 (hold): 12802 窗, 装载+Q 1.1s
+  unit 11 (test): 11057 窗, 装载+Q 0.5s
+  unit 14 (test): 2612 窗, 装载+Q 0.3s
+  unit 15 (test): 7223 窗, 装载+Q 0.4s
+== 汇总 ==
+{"auc_win_full_mean": 0.5771164819972917, "auc_roll_full_mean": 0.6391732344228033, "auc_roll_late_mean": 0.6469057574775999, "auc_cycle_mean": 0.6300535149124585, "auc_l_roll_late_mean": 0.47133050413893374, "n_detected": 3, "n_test_units": 3, "labels_ok": true, "ms_per_window": 6.404239880845568, "far_primary_protocol": "post_warmup_qh", "far_primary": 0.10051993067590988, "early_deg_rate_mean": 0.07062015391522795}
+== 门: {'G1_rolling_auc': False, 'G1b_cycle_auc': False, 'G2_far': False, 'G3_events': True, 'G4_latency': True, 'G5_labels': True} → PARTIAL ==
+报告: runs/MIN-S2-m0-20261029/report.md
+账本已追加: results/EXPERIMENTS.md

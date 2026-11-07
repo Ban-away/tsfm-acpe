@@ -1,0 +1,113 @@
+=== 完整验证实验启动 ===
+配置: 50 epochs, BS=64, latent=64, β=0.001, W=90
+加载数据...
+训练: 2138 窗, 14 通道 + 4 工况
+
+开始执行 9 组 Chronos-2 实验 + 2 组小模型实验
+
+--- A_final_s42: 最终方案 seed42 (seed=42) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  86%|████████▌ | 146/170 [00:00<00:00, 1450.22it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1439.76it/s]
+  Ep 10: loss=13.2772 (190s)
+  Ep 20: loss=1.7155 (381s)
+  Ep 30: loss=1.1883 (572s)
+  Ep 40: loss=0.9402 (763s)
+  Ep 50: loss=0.8508 (954s)
+  [最终方案 seed42] late_max=0.9552 full_max=0.8329
+  保存: /root/autodl-tmp/pilot/repo/runs/full_validation/A_final_s42.json
+
+--- A_final_s123: 最终方案 seed123 (seed=123) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  34%|███▍      | 58/170 [00:00<00:00, 576.57it/s]Loading weights:  76%|███████▋  | 130/170 [00:00<00:00, 651.99it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 716.05it/s]
+  Ep 10: loss=12.1748 (191s)
+  Ep 20: loss=7.5487 (382s)
+  Ep 30: loss=1.5404 (573s)
+  Ep 40: loss=0.8662 (764s)
+  Ep 50: loss=1.3444 (955s)
+  [最终方案 seed123] late_max=0.9580 full_max=0.8344
+  保存: /root/autodl-tmp/pilot/repo/runs/full_validation/A_final_s123.json
+
+--- A_final_s2024: 最终方案 seed2024 (seed=2024) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  33%|███▎      | 56/170 [00:00<00:00, 558.48it/s]Loading weights:  79%|███████▉  | 135/170 [00:00<00:00, 691.88it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 750.56it/s]
+  Ep 10: loss=11.7511 (191s)
+  Ep 20: loss=3.4670 (382s)
+  Ep 30: loss=0.7664 (573s)
+  Ep 40: loss=1.0159 (764s)
+  Ep 50: loss=5.6143 (955s)
+  [最终方案 seed2024] late_max=0.9599 full_max=0.8387
+  保存: /root/autodl-tmp/pilot/repo/runs/full_validation/A_final_s2024.json
+
+--- B_ablation_restoreIN: 消融-恢复IN (seed=42) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  34%|███▍      | 58/170 [00:00<00:00, 574.22it/s]Loading weights:  78%|███████▊  | 133/170 [00:00<00:00, 676.31it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 727.15it/s]
+  Ep 10: loss=19.7218 (191s)
+  Ep 20: loss=10.6642 (383s)
+  Ep 30: loss=14.4056 (574s)
+  Ep 40: loss=6.8705 (765s)
+  Ep 50: loss=5.9280 (957s)
+  [消融-恢复IN] late_max=0.8300 full_max=0.6892
+  保存: /root/autodl-tmp/pilot/repo/runs/full_validation/B_ablation_restoreIN.json
+
+--- C_ablation_noVAE: 消融-去VAE (seed=42) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  35%|███▍      | 59/170 [00:00<00:00, 580.25it/s]Loading weights:  81%|████████  | 138/170 [00:00<00:00, 701.42it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 734.89it/s]
+  Ep 10: loss=16.9726 (191s)
+  Ep 20: loss=3.7510 (382s)
+  Ep 30: loss=5.3731 (573s)
+  Ep 40: loss=1.8942 (765s)
+  Ep 50: loss=1.6096 (955s)
+  [消融-去VAE] late_max=0.9160 full_max=0.7857
+  保存: /root/autodl-tmp/pilot/repo/runs/full_validation/C_ablation_noVAE.json
+
+--- D_ablation_noFiLM: 消融-去FiLM (seed=42) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  33%|███▎      | 56/170 [00:00<00:00, 549.13it/s]Loading weights:  81%|████████  | 137/170 [00:00<00:00, 700.85it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 745.97it/s]
+  Ep 10: loss=15.6399 (191s)
+  Ep 20: loss=2.5206 (382s)
+  Ep 30: loss=1.3820 (573s)
+  Ep 40: loss=1.3582 (764s)
+  Ep 50: loss=1.0921 (955s)
+  [消融-去FiLM] late_max=0.9166 full_max=0.7837
+  保存: /root/autodl-tmp/pilot/repo/runs/full_validation/D_ablation_noFiLM.json
+
+--- E_frozen_encoder: 冻结编码器 (seed=42) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  35%|███▍      | 59/170 [00:00<00:00, 583.72it/s]Loading weights:  78%|███████▊  | 132/170 [00:00<00:00, 668.60it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 726.51it/s]
+  编码器冻结
+  Ep 10: loss=9.2979 (75s)
+  Ep 20: loss=2.6120 (150s)
+  Ep 30: loss=1.9243 (226s)
+  Ep 40: loss=1.4541 (301s)
+  Ep 50: loss=1.2213 (376s)
+  [冻结编码器] late_max=0.8870 full_max=0.7271
+  保存: /root/autodl-tmp/pilot/repo/runs/full_validation/E_frozen_encoder.json
+
+--- F_random_init: 随机初始化 (seed=42) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  92%|█████████▏| 156/170 [00:00<00:00, 1521.08it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1535.71it/s]
+  编码器随机初始化
+  Ep 10: loss=22.7001 (192s)
+  Ep 20: loss=5.9345 (384s)
+  Ep 30: loss=6.3125 (576s)
+  Ep 40: loss=3.9998 (768s)
+  Ep 50: loss=3.1553 (960s)
+  [随机初始化] late_max=0.8898 full_max=0.7499
+  保存: /root/autodl-tmp/pilot/repo/runs/full_validation/F_random_init.json
+
+--- I_chronos_deterministic: 确定性基线 (seed=42) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  35%|███▍      | 59/170 [00:00<00:00, 588.46it/s]Loading weights:  76%|███████▋  | 130/170 [00:00<00:00, 648.75it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 717.65it/s]
+  Ep 10: loss=90.0381 (192s)
+  Ep 20: loss=63.9298 (383s)
+  Ep 30: loss=40.5597 (575s)
+  Ep 40: loss=23.6322 (766s)
+  Ep 50: loss=36.3279 (958s)
+  [确定性基线] late_max=0.8434 full_max=0.7128
+  保存: /root/autodl-tmp/pilot/repo/runs/full_validation/I_chronos_deterministic.json
+
+--- G: CNN-AE 基线 (seed=42) ---
+  [CNN-AE] late_max=0.8817 full_max=0.7316
+
+--- H: iTrans-VAE 基线 (seed=42) ---
+  [iTrans-VAE] late_max=0.9176 full_max=0.7678
+
+=== 全部完成 (149.3 分钟) ===
+生成汇总...
+
+=== A 组多种子统计 ===
+  late_max: 0.9577 ± 0.0024
+  full_max: 0.8353 ± 0.0030
+汇总保存: /root/autodl-tmp/pilot/repo/runs/full_validation/ALL_RESULTS.json
+DONE

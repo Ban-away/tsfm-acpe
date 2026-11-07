@@ -1,0 +1,42 @@
+START 时序基础模型
+加载依赖
+通道: 14 传感器
+收集训练数据
+归一化: mu [2.25,8194.37]
+训练: 2138 窗
+模型: TimeSeriesFoundation, 550702 params
+
+=== 阶段1：掩码重构预训练 ===
+预训练: 50 epochs, BS=64, mask_ratio=0.3
+  Ep 10: mask_loss=0.024809 (6s)
+  Ep 20: mask_loss=0.017636 (12s)
+  Ep 30: mask_loss=0.013640 (20s)
+  Ep 40: mask_loss=0.012189 (27s)
+  Ep 50: mask_loss=0.011272 (33s)
+
+=== 阶段2：异常检测微调 ===
+微调: 50 epochs, BS=64
+  Ep 10: recon_loss=0.039105 (4s)
+  Ep 20: recon_loss=0.025561 (9s)
+  Ep 30: recon_loss=0.023108 (15s)
+  Ep 40: recon_loss=0.018538 (19s)
+  Ep 50: recon_loss=0.017432 (23s)
+
+开始评测
+  u11: full=0.6915 late=0.8447 max=0.8675
+  u14: full=0.6547 late=0.7912 max=0.8333
+  u15: full=0.7507 late=0.8518 max=0.8859
+  u20: full=0.6657 late=0.8244 max=0.8583
+
+=== 汇总（vs iTransformer无预训练 vs CNN-AE vs Chronos-2）===
+  late 全窗:      0.8280  (iTrans: 0.822, CNN: 0.851, Chronos2: 0.699)
+  late 逐通道max: 0.8612  (iTrans: 0.859, CNN: 0.865, Chronos2: 0.780)
+  late 后半窗:    0.8349  (iTrans: 0.824, CNN: 0.852, Chronos2: 0.704)
+  full 全窗:      0.6906  (iTrans: 0.686, CNN: 0.706, Chronos2: 0.614)
+  full 逐通道max: 0.7146  (iTrans: 0.719, CNN: 0.712, Chronos2: 0.667)
+
+参考: ν=0.65
+
+最佳 late: 0.8612
+✅ 超越从头训练 → 预训练有效
+DONE

@@ -1,0 +1,45 @@
+START
+加载 tsfm_acpe
+加载 chronos
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  69%|██████▉   | 117/170 [00:00<00:00, 1159.65it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1150.21it/s]
+chronos 加载完成
+查找 InstanceNorm
+  替换 instance_norm
+替换 1 个 InstanceNorm
+model.train() 完成
+数据加载完成, 14 通道
+探测形状
+context shape: torch.Size([14, 90])
+hidden: (14, 8, 768)
+ReconHead 创建完成
+训练数据: 1000 窗
+开始训练 20 epochs
+Ep 1: loss=397563.073572 (73s)
+Ep 2: loss=3747.768981 (144s)
+Ep 3: loss=2579.515510 (213s)
+Ep 4: loss=2300.921820 (285s)
+Ep 5: loss=2147.022103 (358s)
+Ep 6: loss=2722.703423 (429s)
+Ep 7: loss=3360.208904 (499s)
+Ep 8: loss=1921.335015 (566s)
+Ep 9: loss=1522.216358 (643s)
+Ep 10: loss=1357.371442 (722s)
+Ep 11: loss=1191.075703 (801s)
+Ep 12: loss=1178.304501 (879s)
+Ep 13: loss=1141.652098 (958s)
+Ep 14: loss=1161.278506 (1037s)
+Ep 15: loss=831.598515 (1115s)
+Ep 16: loss=721.239696 (1194s)
+Ep 17: loss=633.233710 (1273s)
+Ep 18: loss=595.338853 (1351s)
+Ep 19: loss=562.109265 (1430s)
+Ep 20: loss=543.293472 (1509s)
+开始评测
+  u11: full=0.5837 late=0.5735
+  u14: full=0.5310 late=0.4857
+  u15: full=0.5868 late=0.5955
+  u20: full=0.4942 late=0.5386
+均值 late AUC: 0.5483
+ν参考: 0.65 | z'参考: 0.47
+❌ 仍盲
+DONE

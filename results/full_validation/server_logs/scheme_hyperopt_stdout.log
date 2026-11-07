@@ -1,0 +1,61 @@
+=== 方案超参多轮调优 ===
+初始配置: {'beta': 0.001, 'latent': 64, 'lr': 0.001, 'dropout': 0.1, 'wd': 0.01, 'W': 90, 'epochs': 50, 'STR': 60}
+初始: late=0.9587 full=0.8531
+
+--- 轮次1: dropout ---
+  dropout=0.1: late=0.9587
+  dropout=0.2: late=0.9594
+  dropout=0.3: late=0.9561
+  dropout=0.4: late=0.9542
+  最优 dropout=0.2 (late=0.9594)
+
+--- 轮次2: weight_decay ---
+  wd=0.001: late=0.9596
+  wd=0.01: late=0.9594
+  wd=0.1: late=0.9594
+  wd=0.5: late=0.9530
+  最优 wd=0.001 (late=0.9596)
+
+--- 轮次3: lr ---
+  lr=0.001: late=0.9596
+  lr=0.0005: late=0.9477
+  lr=0.0001: late=0.8620
+  lr=0.002: late=0.9645
+  最优 lr=0.002 (late=0.9645)
+
+--- 轮次4: W ---
+  W=60: late=0.9781
+  W=90: late=0.9659
+  W=120: late=0.9375
+  W=150: late=0.9185
+  最优 W=60 STR=30 (late=0.9781)
+
+--- 轮次5: epochs ---
+  epochs=50: late=0.9781
+  epochs=100: late=0.9841
+  epochs=150: late=0.9848
+  最优 epochs=150 (late=0.9848)
+
+--- 轮次6: d_model ---
+  d_model=64: late=0.9847
+  d_model=128: late=0.9848
+  d_model=256: late=0.9646
+  最优 d_model=128 (late=0.9848)
+
+============================================================
+=== 最终最优配置 ===
+============================================================
+  beta: 0.001
+  latent: 64
+  lr: 0.002
+  dropout: 0.2
+  wd: 0.001
+  W: 60
+  epochs: 150
+  STR: 30
+  d_model: 128
+
+最优 late_max: 0.9848
+之前配置 late_max: 0.918 (iTrans-VAE+FiLM)
+提升: +0.0668
+DONE

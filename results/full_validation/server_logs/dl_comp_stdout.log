@@ -1,0 +1,25 @@
+训练窗:2138
+
+--- LSTM-AE ---
+  lstm_ae              AUC=0.6329 F1=0.0813 漏报=0.9568 误报=0.0501 准确率=0.3121
+--- LSTM-VAE ---
+  lstm_vae             AUC=0.5284 F1=0.0920 漏报=0.9508 误报=0.0501 准确率=0.3163
+--- CNN-AE ---
+  cnn_ae               AUC=0.7661 F1=0.0913 漏报=0.9512 误报=0.0501 准确率=0.3160
+--- MLP-AE ---
+/root/autodl-tmp/dl_comparison.py:98: UserWarning: Using a target size (torch.Size([64, 90, 14])) that is different to the input size (torch.Size([64, 14, 90])). This will likely lead to incorrect results due to broadcasting. Please ensure they have the same size.
+  loss=nn.functional.mse_loss(xh,b)
+Traceback (most recent call last):
+  File "/root/autodl-tmp/dl_comparison.py", line 137, in <module>
+    m=MLPAE(N_CH,W).cuda();m=train_model(m,lr=1e-3,wd=0.01)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/dl_comparison.py", line 98, in train_model
+    loss=nn.functional.mse_loss(xh,b)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/functional.py", line 3868, in mse_loss
+    expanded_input, expanded_target = torch.broadcast_tensors(input, target)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/functional.py", line 77, in broadcast_tensors
+    return _VF.broadcast_tensors(tensors)  # type: ignore[attr-defined]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: The size of tensor a (90) must match the size of tensor b (14) at non-singleton dimension 2

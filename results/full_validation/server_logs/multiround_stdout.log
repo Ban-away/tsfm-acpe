@@ -1,0 +1,77 @@
+训练窗:2138
+
+============================================================
+=== z-score 多轮调优 ===
+============================================================
+  z-score ['mean']: late=0.5265
+  z-score ['std']: late=0.4783
+  z-score ['slope']: late=0.4798
+  z-score ['mean', 'std']: late=0.5162
+  z-score ['mean', 'std', 'slope']: late=0.5143
+  z-score ['mean', 'max', 'min', 'range']: late=0.5166
+  z-score 最优: late=0.5265 (['mean'])
+
+============================================================
+=== IQR 多轮调优 ===
+============================================================
+  IQR ['mean']: late=0.5161
+  IQR ['std']: late=0.4764
+  IQR ['slope']: late=0.4752
+  IQR ['mean', 'std']: late=0.4993
+  IQR ['mean', 'std', 'slope']: late=0.4843
+  IQR ['mean', 'max', 'min', 'range']: late=0.5001
+  IQR 最优: late=0.5161 (['mean'])
+
+============================================================
+=== One-Class SVM 多轮调优 ===
+============================================================
+  SVM 最优: late=0.8680 (stats_ext/nu=0.05/gamma=scale/kernel=linear)
+
+============================================================
+=== Isolation Forest 多轮调优 ===
+============================================================
+  IF 最优: late=0.5296 (flatten/cont=0.01/ne=500/mf=1.0)
+
+============================================================
+=== LSTM-AE 多轮调优 ===
+============================================================
+  LSTM-AE hd=128 lr=0.001 nl=1: late=0.8379
+  LSTM-AE hd=128 lr=0.001 nl=2: late=0.8115
+  LSTM-AE hd=128 lr=0.0005 nl=1: late=0.8081
+  LSTM-AE hd=128 lr=0.0005 nl=2: late=0.8134
+  LSTM-AE hd=128 lr=0.0001 nl=1: late=0.7531
+  LSTM-AE hd=128 lr=0.0001 nl=2: late=0.7309
+  LSTM-AE hd=256 lr=0.001 nl=1: late=0.8403
+  LSTM-AE hd=256 lr=0.001 nl=2: late=0.8355
+  LSTM-AE hd=256 lr=0.0005 nl=1: late=0.8327
+  LSTM-AE hd=256 lr=0.0005 nl=2: late=0.8291
+  LSTM-AE hd=256 lr=0.0001 nl=1: late=0.7899
+  LSTM-AE hd=256 lr=0.0001 nl=2: late=0.7823
+  LSTM-AE 最优: late=0.8403 (hd=256/lr=0.001/nl=1)
+
+============================================================
+=== LSTM-VAE 多轮调优 ===
+============================================================
+Traceback (most recent call last):
+  File "/root/autodl-tmp/baselines_multiround.py", line 257, in <module>
+    xh,_,_=m(wt);sq=(wt-xh)**2
+           ^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/baselines_multiround.py", line 233, in forward
+    h2=s.fl(z).repeat(1,x.shape[1],1);out,_=s.dec(h2)
+                                            ^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/rnn.py", line 1124, in forward
+    result = _VF.lstm(
+             ^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 12.14 GiB. GPU 0 has a total capacity of 23.57 GiB of which 9.70 GiB is free. Process 49858 has 388.00 MiB memory in use. Including non-PyTorch memory, this process has 13.47 GiB memory in use. Of the allocated memory 2.40 GiB is allocated by PyTorch, and 10.76 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

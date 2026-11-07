@@ -1,0 +1,84 @@
+=== 全量正式实验补充 ===
+训练: 2138 窗
+开始执行 7 组实验...
+
+--- A_final_s2026: 最终方案 seed2026 (seed=2026, latent=64, β=0.001) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  81%|████████  | 138/170 [00:00<00:00, 1377.98it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1312.74it/s]
+  Ep 10: loss=5.4504 (190s)
+  Ep 20: loss=1.6360 (381s)
+  Ep 30: loss=2.9213 (571s)
+  Ep 40: loss=0.9746 (762s)
+  Ep 50: loss=1.4451 (952s)
+  [最终方案 seed2026] late_max=0.9567 full_max=0.8138
+  保存: A_final_s2026.json
+
+--- A_final_s7: 最终方案 seed7 (seed=7, latent=64, β=0.001) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  35%|███▌      | 60/170 [00:00<00:00, 596.35it/s]Loading weights:  83%|████████▎ | 141/170 [00:00<00:00, 721.50it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 742.64it/s]
+  Ep 10: loss=18.5040 (191s)
+  Ep 20: loss=3.0399 (382s)
+  Ep 30: loss=15.1161 (573s)
+  Ep 40: loss=0.8742 (764s)
+  Ep 50: loss=0.6902 (955s)
+  [最终方案 seed7] late_max=0.9526 full_max=0.8329
+  保存: A_final_s7.json
+
+--- scan_beta_0.01: Chronos β=0.01 (seed=42, latent=64, β=0.01) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  34%|███▍      | 58/170 [00:00<00:00, 565.52it/s]Loading weights:  83%|████████▎ | 141/170 [00:00<00:00, 718.22it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 736.11it/s]
+  Ep 10: loss=10.6895 (191s)
+  Ep 20: loss=3.7544 (382s)
+  Ep 30: loss=3.9206 (573s)
+  Ep 40: loss=2.5838 (764s)
+  Ep 50: loss=2.4021 (955s)
+  [Chronos β=0.01] late_max=0.9576 full_max=0.8331
+  保存: scan_beta_0.01.json
+
+--- scan_beta_0.05: Chronos β=0.05 (seed=42, latent=64, β=0.05) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  35%|███▍      | 59/170 [00:00<00:00, 583.24it/s]Loading weights:  82%|████████▏ | 140/170 [00:00<00:00, 714.33it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 743.37it/s]
+  Ep 10: loss=16.0940 (191s)
+  Ep 20: loss=7.5587 (382s)
+  Ep 30: loss=7.3731 (573s)
+  Ep 40: loss=6.5307 (764s)
+  Ep 50: loss=6.0313 (955s)
+  [Chronos β=0.05] late_max=0.9487 full_max=0.8000
+  保存: scan_beta_0.05.json
+
+--- scan_latent_32: Chronos latent=32 (seed=42, latent=32, β=0.001) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  35%|███▍      | 59/170 [00:00<00:00, 579.72it/s]Loading weights:  84%|████████▍ | 143/170 [00:00<00:00, 726.52it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 767.92it/s]
+  Ep 10: loss=16.8752 (191s)
+  Ep 20: loss=1.4037 (381s)
+  Ep 30: loss=0.7764 (572s)
+  Ep 40: loss=0.7999 (762s)
+  Ep 50: loss=0.7192 (953s)
+  [Chronos latent=32] late_max=0.9566 full_max=0.8395
+  保存: scan_latent_32.json
+
+--- scan_latent_128: Chronos latent=128 (seed=42, latent=128, β=0.001) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  34%|███▎      | 57/170 [00:00<00:00, 568.32it/s]Loading weights:  84%|████████▎ | 142/170 [00:00<00:00, 733.35it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 768.68it/s]
+  Ep 10: loss=8.9312 (191s)
+  Ep 20: loss=1.7519 (382s)
+  Ep 30: loss=1.4312 (573s)
+  Ep 40: loss=1.3151 (764s)
+  Ep 50: loss=1.0605 (955s)
+  [Chronos latent=128] late_max=0.9587 full_max=0.8430
+  保存: scan_latent_128.json
+
+--- delay_multi_threshold: 检测延迟多阈值 (seed=42, latent=64, β=0.001) ---
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  35%|███▍      | 59/170 [00:00<00:00, 574.98it/s]Loading weights:  83%|████████▎ | 141/170 [00:00<00:00, 717.10it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 736.65it/s]
+  Ep 10: loss=13.2772 (191s)
+  Ep 20: loss=1.7155 (382s)
+  Ep 30: loss=1.1883 (573s)
+  Ep 40: loss=0.9402 (764s)
+  Ep 50: loss=0.8508 (955s)
+  [检测延迟多阈值] late_max=0.9552 full_max=0.8329
+  保存: delay_multi_threshold.json
+
+=== 全部完成 (122.7 分钟) ===
+生成汇总...
+
+A组 5 种子统计:
+  late_max: 0.9565 ± 0.0028 (CI95 ±0.0024)
+  full_max: 0.8305 ± 0.0097
+
+β扫描: {'0.01': {'late_max': 0.9576480015244602, 'late_recon': 0.9239338476445174, 'full_max': 0.8330531227136742, 'full_recon': 0.7838155537170521}, '0.05': {'late_max': 0.9487271891127861, 'late_recon': 0.9091985808685079, 'full_max': 0.8000143585717772, 'full_recon': 0.7546727112282388}}
+latent扫描: {'32': {'late_max': 0.9566125617759612, 'late_recon': 0.9204603561631823, 'full_max': 0.839472663289039, 'full_recon': 0.786760002694973}, '64': {'late_max_mean': 0.9564699160293536, 'late_max_std': 0.0027901853059197055, 'full_max_mean': 0.830542576230949, 'full_max_std': 0.009656040466551597, 'n_seeds': 5, 'late_max_ci95': '±0.0024'}, '128': {'late_max': 0.9586683760658893, 'late_recon': 0.9242107014094995, 'full_max': 0.8430417329644566, 'full_recon': 0.7878309307593951}}
+DONE

@@ -1,0 +1,32 @@
+START iTransformer-AE
+加载依赖
+通道: 14 传感器
+收集训练数据
+归一化: mu [2.25,8194.37]
+训练: 2138 窗
+模型: iTransformer-AE, 539002 params, d_model=128, 3 layers, latent=32
+训练: 50 epochs, BS=64
+Ep 10: loss=0.047162 (8s)
+Ep 20: loss=0.032938 (15s)
+Ep 30: loss=0.029669 (23s)
+Ep 40: loss=0.024964 (30s)
+Ep 50: loss=0.021744 (38s)
+开始评测
+  u11: full=0.6841 late=0.8387 max=0.8669
+  u14: full=0.6649 late=0.7985 max=0.8415
+  u15: full=0.7423 late=0.8460 max=0.8819
+  u20: full=0.6542 late=0.8047 max=0.8460
+
+=== 汇总（vs CNN-AE vs Chronos-2改进）===
+  late 全窗:      0.8220  (CNN-AE: 0.851, Chronos2: 0.699)
+  late 逐通道max: 0.8591  (CNN-AE: 0.865, Chronos2: 0.780)
+  late 逐通道mean:0.8220  (CNN-AE: 0.851, Chronos2: 0.699)
+  late 后半窗:    0.8244  (CNN-AE: 0.852, Chronos2: 0.704)
+  full 全窗:      0.6864  (CNN-AE: 0.706, Chronos2: 0.614)
+  full 逐通道max: 0.7186  (CNN-AE: 0.712, Chronos2: 0.667)
+
+参考: ν=0.65 | v3=0.584 | CNN-AE=0.865
+
+最佳 late: 0.8591
+⚠️ 接近 CNN-AE → 架构可用，改进重点在预训练/条件
+DONE
