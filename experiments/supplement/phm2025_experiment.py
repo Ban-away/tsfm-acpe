@@ -68,13 +68,28 @@ if len(sensor_cols) > MAX_SENSORS:
 else:
     X = X_all
 
-# 标签：Cycles_to_WW < 阈值 = 退化
+# 标签方案（支持多种）
+import argparse
+parser_lab = argparse.ArgumentParser(add_help=False)
+parser_lab.add_argument("--label_mode", type=str, default="abs200", choices=["abs200", "lifefrac10", "p70"])
+args_lab, _ = parser_lab.parse_known_args()
+
 rul = df["Cycles_to_WW"].values.astype(float)
 rul = np.nan_to_num(rul, nan=np.nanmax(rul))
-# 阈值：后30%为退化（RUL较小的）
-threshold = np.percentile(rul, 70)
-labels = (rul < threshold).astype(int)
-log(f"标签: Cycles_to_WW < {threshold:.0f} = 退化, 异常率={labels.mean():.1%}")
+
+if args_lab.label_mode == "abs200":
+    threshold = 200
+    labels = (rul < threshold).astype(int)
+    log(f"标签: Cycles_to_WW < {threshold} = 即将失效, 异常率={labels.mean():.1%}, 平凡F1={2*labels.mean()/(1+labels.mean()):.3f}")
+elif args_lab.label_mode == "lifefrac10":
+    max_ww = df.groupby("ESN")["Cycles_to_WW"].transform("max")
+    rul_pct = df["Cycles_to_WW"].values / max_ww.values
+    labels = (rul_pct < 0.10).astype(int)
+    log(f"标签: 寿命占比<10% = 即将失效, 异常率={labels.mean():.1%}, 平凡F1={2*labels.mean()/(1+labels.mean()):.3f}")
+else:
+    threshold = np.percentile(rul, 70)
+    labels = (rul < threshold).astype(int)
+    log(f"标签(v1): Cycles_to_WW < {threshold:.0f} = 退化, 异常率={labels.mean():.1%}, 平凡F1={2*labels.mean()/(1+labels.mean()):.3f}")
 
 # 按ESN分组创建窗口
 esns = df["ESN"].unique()

@@ -111,21 +111,26 @@ def load_uci525():
     return X, labels, conds, f"UCI525真实电厂({len(sensor_cols)}传感器+3工况)"
 
 def load_hai():
-    # 优先读csv（已解压），回退到gz
-    csv_files = sorted(glob.glob("/root/autodl-tmp/data/HAI_LogHub/hai-20.07/*.csv"))
-    if not csv_files:
-        csv_files = sorted(glob.glob("/root/autodl-tmp/data/HAI_LogHub/**/*.csv", recursive=True))
-    if not csv_files:
-        # 回退到gz
-        import gzip
-        gz_files = sorted(glob.glob("/root/autodl-tmp/data/HAI_LogHub/**/*.gz", recursive=True))
-        dfs = [pd.read_csv(gzip.open(fp, "rt")) for fp in gz_files[:4]]
+    # 优先读HAI 22.04 test文件（train文件Attack全为0，不能用于异常检测）
+    test_files = sorted(glob.glob("/root/autodl-tmp/data/HAI_LogHub/hai-22.04/test*.csv"))
+    if test_files:
+        dfs = [pd.read_csv(f, on_bad_lines="skip", low_memory=False) for f in test_files]
+        df = pd.concat(dfs, ignore_index=True)
     else:
-        dfs = []
-        for fp in csv_files[:4]:
-            sep = ';' if '20.07' in fp else ','
-            dfs.append(pd.read_csv(fp, sep=sep))
-    df = pd.concat(dfs, ignore_index=True)
+        # 回退到20.07/21.03 csv
+        csv_files = sorted(glob.glob("/root/autodl-tmp/data/HAI_LogHub/hai-20.07/*.csv"))
+        if not csv_files:
+            csv_files = sorted(glob.glob("/root/autodl-tmp/data/HAI_LogHub/**/*.csv", recursive=True))
+        if not csv_files:
+            import gzip
+            gz_files = sorted(glob.glob("/root/autodl-tmp/data/HAI_LogHub/**/*.gz", recursive=True))
+            dfs = [pd.read_csv(gzip.open(fp, "rt")) for fp in gz_files[:4]]
+        else:
+            dfs = []
+            for fp in csv_files[:4]:
+                sep = ';' if '20.07' in fp else ','
+                dfs.append(pd.read_csv(fp, sep=sep))
+        df = pd.concat(dfs, ignore_index=True)
     exclude = ["time", "timestamp", "date", "label", "attack", "P1", "P2"]
     sensor_cols = [c for c in df.columns if c.lower() not in exclude and df[c].dtype in ["float64", "int64", "float32"]]
     X_all = df[sensor_cols].values.astype(np.float32)
