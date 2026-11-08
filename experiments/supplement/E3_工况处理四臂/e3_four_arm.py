@@ -245,9 +245,9 @@ for ep in range(EP):
             else:
                 loss = r
             if torch.isnan(loss) or torch.isinf(loss):
-                    opt.zero_grad()
-                    continue
-                opt.zero_grad(); loss.backward()
+                opt.zero_grad()
+                continue
+            opt.zero_grad(); loss.backward()
             torch.nn.utils.clip_grad_norm_(pipe.model.parameters(), GRAD_CLIP)
             opt.step()
     sch.step()
@@ -271,9 +271,7 @@ with torch.no_grad():
         xh, target, _, _ = head(h, conds, ctxs)
         sq = (target - xh)**2
         val_sq_list.append(sq.cpu().numpy())
-_vsq = np.concatenate(val_sq_list)
-            _vmed = np.nanmedian(_vsq) if np.isnan(_vsq).any() else 0.0
-            val_sq = np.nan_to_num(_vsq, nan=_vmed, posinf=_vmed, neginf=_vmed)
+val_sq = np.nan_to_num(np.concatenate(val_sq_list), nan=0.0, posinf=1e10, neginf=0.0)
 
 # 测试集
 test_sq_dict = {}; all_y = []; all_yl = []
@@ -292,15 +290,13 @@ for u in TEST:
             xh, target, _, _ = head(h, conds, ctxs)
             sq = (target - xh)**2
             sc_list.append(sq.cpu().numpy())
-    _sq = np.concatenate(sc_list)[:len(wt)]
-            _med = np.nanmedian(_sq) if np.isnan(_sq).any() else 0.0
-            test_sq_dict[u] = np.nan_to_num(_sq, nan=_med, posinf=_med, neginf=_med)
+        test_sq_dict[u] = np.nan_to_num(np.concatenate(sc_list)[:len(wt)], nan=0.0, posinf=1e10, neginf=0.0)
     all_y.extend(td["y"]); all_yl.extend(td["yl"])
     # 保存原始max分数
     max_scores = test_sq_dict[u].mean(axis=2).max(axis=1) if test_sq_dict[u].ndim == 3 else test_sq_dict[u]
     raw_scores[f"scores_{u}"] = max_scores
     raw_scores[f"labels_{u}"] = td["y"]
-    log(f"  unit {u}: {len(wt)} windows, {int(td["y"].sum())} anomaly")
+    log(f"  unit {u}: {len(wt)} windows, {int(td['y'].sum())} anomaly")
 all_y = np.asarray(all_y, dtype=bool); all_yl = np.asarray(all_yl, dtype=bool)
 
 # === 评分（与主线完全一致：4分数×6阈值=24组合）===
@@ -310,8 +306,9 @@ for sname, sfn in score_types.items():
     val_scores = sfn(val_sq)
     test_scores = {u: sfn(test_sq_dict[u]) for u in TEST}
     all_s = np.concatenate([test_scores[u] for u in TEST])
-    _amed = np.nanmedian(all_s) if np.isnan(all_s).any() else 0.0; all_s = np.nan_to_num(all_s, nan=_amed, posinf=_amed, neginf=_amed); auc_l = roc_auc_score(all_yl, all_s) if len(np.unique(all_yl)) > 1 else 0
-    auc_f = roc_auc_score(all_y, np.nan_to_num(all_s, nan=_amed, posinf=_amed, neginf=_amed)) if len(np.unique(all_y)) > 1 else 0
+    all_s = np.nan_to_num(all_s, nan=0.0, posinf=1e10, neginf=0.0)
+    auc_l = roc_auc_score(all_yl, all_s) if len(np.unique(all_yl)) > 1 else 0
+    auc_f = roc_auc_score(all_y, all_s) if len(np.unique(all_y)) > 1 else 0
     for pv in threshold_pcts:
         thr = np.percentile(val_scores, pv)
         m = compute_all_metrics(all_s, all_y, all_yl, thr)
