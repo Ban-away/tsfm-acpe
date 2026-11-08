@@ -36,28 +36,35 @@ WD=0.001; LR_ENC=1e-3; LR_HEAD=5e-3; GRAD_CLIP=1.0; LOSS_TYPE="mae"; DROP=0.2
 # ============================================================
 
 def load_petrobras():
-    """Petrobras真实燃机：79测点，role=normal/test-0/test-1。"""
+    """Petrobras真实燃机：79测点，选Top-14高方差传感器（匹配N-CMAPSS）。"""
     fp = "/root/autodl-tmp/data/Petrobras/Petrobras_DataSet.csv"
     df = pd.read_csv(fp)
     
     # 传感器列（排除role和offset_seconds）
     sensor_cols = [c for c in df.columns if c not in ["role", "offset_seconds"]]
-    # 传感器名标准化（去掉特殊字符）
-    sensors = [f"S{i}" for i in range(len(sensor_cols))]
     
-    X = df[sensor_cols].values.astype(np.float32)  # (23311, 79)
-    X = np.nan_to_num(X, nan=0.0)
+    # 按方差选Top-14（高方差=信息量大）
+    X_all = df[sensor_cols].values.astype(np.float32)
+    X_all = np.nan_to_num(X_all)
+    variances = np.var(X_all, axis=0)
+    top_idx = np.argsort(variances)[-14:]  # Top-14
+    top_cols = [sensor_cols[i] for i in sorted(top_idx)]
+    
+    sensors = [f"S{i}" for i in range(len(top_cols))]
+    X = df[top_cols].values.astype(np.float32)  # (23311, 14)
+    X = np.nan_to_num(X)
+    print(f"  Selected {len(top_cols)} sensors (top variance from {len(sensor_cols)} total)")
     
     # 标签：normal=0, test-0=1(早期异常), test-1=1(晚期异常)
     roles = df["role"].values
     labels = (roles != "normal").astype(int)
     
     # 无工况变量（Petrobras无显式工况）
-    conds = np.zeros((len(X), 1), dtype=np.float32)  # dummy condition
+    conds = np.zeros((len(X), 1), dtype=np.float32)
     n_cond = 1
-    use_film = False  # 无工况，不用FiLM
+    use_film = False
     
-    return X, labels, conds, n_cond, use_film, "Petrobras真实燃机", sensors
+    return X, labels, conds, n_cond, use_film, "Petrobras真实燃机(Top-14)", sensors
 
 def load_phm2024():
     """PHM2024多机型：7传感器，官方标签。"""
@@ -102,7 +109,7 @@ def load_phm2024():
     return X, labels, conds, n_cond, use_film, "PHM2024多机型", [f"S{i}" for i in range(len(sensor_cols))]
 
 def load_hai():
-    """HAI ICS攻击：79维过程+网络特征。"""
+    """HAI ICS攻击：选Top-14高方差变量（防止OOM）。"""
     import gzip
     
     # 使用hai-20.07
@@ -123,14 +130,22 @@ def load_hai():
             dfs.append(pd.read_csv(f))
     
     df = pd.concat(dfs, ignore_index=True)
-    print(f"  HAI shape: {df.shape}, columns: {list(df.columns)[:10]}...")
+    print(f"  HAI shape: {df.shape}")
     
     # HAI格式：时间戳 + 传感器 + 攻击标签
     exclude = ["time", "timestamp", "date", "label", "attack", "P1", "P2"]
     sensor_cols = [c for c in df.columns if c.lower() not in exclude and df[c].dtype in ["float64", "int64", "float32"]]
     
-    X = df[sensor_cols].values.astype(np.float32)
+    # 按方差选Top-14
+    X_all = df[sensor_cols].values.astype(np.float32)
+    X_all = np.nan_to_num(X_all)
+    variances = np.var(X_all, axis=0)
+    top_idx = np.argsort(variances)[-14:]
+    top_cols = [sensor_cols[i] for i in sorted(top_idx)]
+    
+    X = df[top_cols].values.astype(np.float32)
     X = np.nan_to_num(X)
+    print(f"  Selected {len(top_cols)} from {len(sensor_cols)} variables")
     
     # 标签
     label_col = None
@@ -329,7 +344,7 @@ def run_experiment(dataset_name, seed=42):
     sw = win_conds[train_idx].std(axis=0) + 1e-6 if n_cond > 0 else np.ones(1)
     
     def norm_x(xw):
-        return ((xw - mx) / sx)
+        return ((xw - mx[:, None]) / sx[:, None])
     def norm_w(wm):
         return (wm - mw) / sw if n_cond > 0 else np.zeros(1)
     
@@ -352,7 +367,7 @@ def run_experiment(dataset_name, seed=42):
             setattr(parent, parts[-1], IdentityNorm())
     pipe.model.train()
     
-    ctx0 = train_tensors[0][0].unsqueeze(0).cuda()
+    ctx0 = train_tensors[0][0].cuda()
     gid0 = torch.zeros(N_S, dtype=torch.long).cuda()
     with torch.enable_grad():
         h0 = pipe.model.encode(context=ctx0, group_ids=gid0)[0].last_hidden_state
@@ -400,7 +415,7 @@ def run_experiment(dataset_name, seed=42):
     val_scores = []
     with torch.no_grad():
         for i in val_idx:
-            x = torch.tensor(norm_x(windows[i]), dtype=torch.float32).unsqueeze(0).cuda()
+            x = torch.tensor(norm_x(windows[i]), dtype=torch.float32).cuda()
             c = torch.tensor(norm_w(win_conds[i]), dtype=torch.float32).unsqueeze(0).cuda() if use_film else None
             h = pipe.model.encode(context=x, group_ids=torch.zeros(N_S, dtype=torch.long).cuda())[0].last_hidden_state
             xh, _, _ = head(h, c)
