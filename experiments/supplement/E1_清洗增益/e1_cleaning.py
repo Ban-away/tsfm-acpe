@@ -36,7 +36,7 @@ OUT_DIR = "/root/autodl-tmp/logs_results/E1_清洗增益"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # 配置
-W=24; STR=24; EP=100; BS=64; LATENT=64; BETA=0.001
+W=24; STR=24; EP=100; BS=16; LATENT=64; BETA=0.001
 WD=0.001; LR_ENC=1e-3; LR_HEAD=5e-3; GRAD_CLIP=1.0; LOSS_TYPE="mae"; DROP=0.2
 
 # 传感器列表
