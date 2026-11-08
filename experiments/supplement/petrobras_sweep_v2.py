@@ -162,7 +162,7 @@ def train_and_eval(X, labels, W, EP, BS, WD, n_sensors, label_scheme, lr_head=5e
             h = pipe.model.encode(context=x, group_ids=torch.zeros(N_S, dtype=torch.long).cuda())[0].last_hidden_state
             xh, _, _ = head(h)
             val_sq.append(((x - xh)**2).squeeze(0).cpu().numpy())
-    val_sq = np.concatenate(val_sq)  # (n_val, N_S, W)
+    val_sq = np.array(val_sq)  # (n_val, N_S, W) — NOT concatenate!
 
     test_sq = []
     for i in range(len(windows)):
