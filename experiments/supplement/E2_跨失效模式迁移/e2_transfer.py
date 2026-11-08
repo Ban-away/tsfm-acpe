@@ -223,10 +223,21 @@ for ep in range(EP):
             r = nn.functional.l1_loss(xh, ctxs, reduction='none').sum(dim=(1,2)).mean()
             kl = -0.5*(1+lv-mu**2-lv.exp()).sum(dim=1).mean()
             loss = r + BETA*kl
+            if torch.isnan(loss) or torch.isinf(loss):
+                opt.zero_grad()
+                continue
             opt.zero_grad(); loss.backward()
+            # 梯度NaN检查
+            _has_nan = False
+            for _p in pipe.model.parameters():
+                if _p.grad is not None and torch.isnan(_p.grad).any():
+                    _has_nan = True; break
+            if _has_nan:
+                opt.zero_grad(); continue
             torch.nn.utils.clip_grad_norm_(pipe.model.parameters(), GRAD_CLIP)
             opt.step()
     sch.step()
+    torch.cuda.empty_cache()
     if (ep+1) % 50 == 0:
         log(f"  Ep {ep+1}: loss={loss.item():.4f} ({time.time()-t0:.0f}s)")
 
@@ -263,7 +274,7 @@ for u in test_data:
             xh, _, _ = head(h, conds)
             sq = (ctxs - xh)**2
             sc_list.append(sq.cpu().numpy())
-    test_sq_dict[u] = np.concatenate(sc_list)[:len(wt)]
+    test_sq_dict[u] = np.nan_to_num(np.concatenate(sc_list)[:len(wt)], nan=0.0, posinf=1e10, neginf=0.0)
     all_y.extend(td["y"]); all_yl.extend(td["yl"])
 all_y = np.asarray(all_y, dtype=bool); all_yl = np.asarray(all_yl, dtype=bool)
 
@@ -272,7 +283,7 @@ best_composite_5 = -1; best_combo = ""; best_metrics = {}; all_score_results = {
 for sname, sfn in score_types.items():
     val_scores = sfn(val_sq)
     test_scores = {u: sfn(test_sq_dict[u]) for u in test_data}
-    all_s = np.concatenate([test_scores[u] for u in test_data])
+    all_s = np.nan_to_num(np.concatenate([test_scores[u] for u in test_data]), nan=0.0, posinf=1e10, neginf=0.0)
     auc_l = roc_auc_score(all_yl, all_s) if len(np.unique(all_yl)) > 1 else 0
     auc_f = roc_auc_score(all_y, all_s) if len(np.unique(all_y)) > 1 else 0
     for pv in threshold_pcts:
