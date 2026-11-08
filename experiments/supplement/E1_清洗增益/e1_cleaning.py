@@ -110,9 +110,9 @@ test_X, test_W, test_Y, test_truth = make_windows(test_data, W, STR)
 log(f"  Windows: train={len(train_X)}, val={len(val_X)}, test={len(test_X)}")
 log(f"  Test anomaly ratio: {test_Y.mean():.2%}")
 
-# === 归一化（用obs训练集统计）===
-mx = train_X.mean(axis=(0, 2))
-sx = train_X.std(axis=(0, 2)) + 1e-6
+# === 归一化（用truth训练集统计——v2.0协议要求在干净数据上训练）===
+mx = train_truth.mean(axis=(0, 2))
+sx = train_truth.std(axis=(0, 2)) + 1e-6
 mw = train_W.mean(axis=0)
 sw = train_W.std(axis=0) + 1e-6
 
@@ -122,7 +122,7 @@ def normalize(X, W):
     W_norm = np.array([(W[i] - mw) / sw for i in range(n)])
     return X_norm, W_norm
 
-train_Xn, train_Wn = normalize(train_X, train_W)
+train_Xn, train_Wn = normalize(train_truth, train_W)
 val_Xn, val_Wn = normalize(val_X, val_W)
 test_Xn, test_Wn = normalize(test_X, test_W)
 
