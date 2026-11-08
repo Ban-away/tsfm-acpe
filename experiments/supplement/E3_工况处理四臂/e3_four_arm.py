@@ -258,6 +258,7 @@ for ep in range(EP):
             torch.nn.utils.clip_grad_norm_(pipe.model.parameters(), GRAD_CLIP)
             opt.step()
     sch.step()
+    torch.cuda.empty_cache()  # 防止显存碎片导致OOM
     if (ep+1) % 50 == 0:
         log(f"  Ep {ep+1}: loss={loss.item():.4f} ({time.time()-t0:.0f}s)")
 
