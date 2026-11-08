@@ -33,8 +33,8 @@ OUT_DIR = "/root/autodl-tmp/logs_results/E6_TSB_AD对标"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # C0配置（EP缩短到50，因为TSB-AD数据短）
-W=60; STR=60; EP=50; BS=16
-MAX_SENSORS = 14  # 限制传感器数防OOM; LATENT=64; BETA=0.001
+W=60; STR=60; EP=50; BS=16; LATENT=64; BETA=0.001
+MAX_SENSORS = 14; LATENT=64; BETA=0.001
 WD=0.001; LR_ENC=1e-3; LR_HEAD=5e-3; GRAD_CLIP=1.0; LOSS_TYPE="mae"; DROP=0.2
 
 from chronos import Chronos2Pipeline
