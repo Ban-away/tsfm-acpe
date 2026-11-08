@@ -189,7 +189,7 @@ def run_single_file(fp, seed=42):
             gid = torch.repeat_interleave(torch.arange(B, device="cuda"), N_S_actual)
             h = pipe.model.encode(context=context, group_ids=gid)[0].last_hidden_state
             xh, _, _ = head(h)
-            val_scores.extend(((ctxs - xh)**2).mean(axis=2).max(axis=1).cpu().numpy())
+            val_scores.extend(((ctxs - xh)**2).mean(axis=2).max(dim=1)[0].cpu().numpy())
     val_scores = np.array(val_scores)
     thr_p99 = np.percentile(val_scores, 99)
     
@@ -202,7 +202,7 @@ def run_single_file(fp, seed=42):
             gid = torch.zeros(N_S, dtype=torch.long).cuda()
             h = pipe.model.encode(context=context, group_ids=gid)[0].last_hidden_state
             xh, _, _ = head(h)
-            score = ((x - xh)**2).mean(axis=2).max(axis=1).cpu().numpy()[0]
+            score = ((x - xh)**2).mean(dim=2).max(dim=1)[0].item()
             all_scores.append(score)
     all_scores = np.nan_to_num(np.array(all_scores), nan=0.0)
     
