@@ -95,6 +95,11 @@ def run_single_file(fp, seed=42):
     log(f"\n  Processing: {fn}")
     
     features, labels = load_tsb_file(fp)
+    # Top-N传感器选择（在make_windows之前）
+    if features.shape[1] > MAX_SENSORS:
+        variances = np.var(features, axis=0)
+        top_idx = np.argsort(variances)[-MAX_SENSORS:]
+        features = features[:, top_idx]
     windows, win_labels, n_feat = make_windows(features, labels, W, STR)
     if windows is None:
         log(f"    SKIP: too short ({len(features)} rows)")
@@ -126,10 +131,7 @@ def run_single_file(fp, seed=42):
     val_tensors = [torch.tensor((windows[i] - mx[:, None]) / sx[:, None], dtype=torch.float32) for i in val_idx]
     
     if n_feat > MAX_SENSORS:
-        # Top-N传感器选择（方差排序）
-        variances = np.var(features, axis=0)
-        top_idx = np.argsort(variances)[-MAX_SENSORS:]
-        features = features[:, top_idx]
+        # Top-N already applied above, this is just a safety check
         n_feat = MAX_SENSORS
     N_S = n_feat
     torch.manual_seed(seed); np.random.seed(seed)
