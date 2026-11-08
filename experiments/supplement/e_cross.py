@@ -419,7 +419,7 @@ def run_experiment(dataset_name, seed=42):
             c = torch.tensor(norm_w(win_conds[i]), dtype=torch.float32).unsqueeze(0).cuda() if use_film else None
             h = pipe.model.encode(context=x, group_ids=torch.zeros(N_S, dtype=torch.long).cuda())[0].last_hidden_state
             xh, _, _ = head(h, c)
-            val_scores.append(((x - xh)**2).mean(axis=2).max(axis=1).item())
+            val_scores.append(float(((x - xh)**2).mean(dim=2).max(dim=1)[0]))
     val_scores = np.nan_to_num(np.array(val_scores), nan=0.0)
     thr_p99 = np.percentile(val_scores, 99)
     
@@ -431,7 +431,7 @@ def run_experiment(dataset_name, seed=42):
         with torch.no_grad():
             h = pipe.model.encode(context=x, group_ids=torch.zeros(N_S, dtype=torch.long).cuda())[0].last_hidden_state
             xh, _, _ = head(h, c)
-            test_scores.append(((x - xh)**2).mean(axis=2).max(axis=1).item())
+            test_scores.append(float(((x - xh)**2).mean(dim=2).max(dim=1)[0]))
     test_scores = np.nan_to_num(np.array(test_scores), nan=0.0)
     y = win_labels[test_idx].astype(int)
     
