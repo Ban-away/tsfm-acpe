@@ -248,7 +248,14 @@ for ep in range(EP):
                 opt.zero_grad()
                 continue
             opt.zero_grad(); loss.backward()
-            torch.nn.utils.clip_grad_norm_(pipe.model.parameters(), GRAD_CLIP)
+            # 梯度NaN检查（防止backward后梯度NaN污染权重）
+                _has_nan_grad = False
+                for _p in pipe.model.parameters():
+                    if _p.grad is not None and torch.isnan(_p.grad).any():
+                        _has_nan_grad = True; break
+                if _has_nan_grad:
+                    opt.zero_grad(); continue
+                torch.nn.utils.clip_grad_norm_(pipe.model.parameters(), GRAD_CLIP)
             opt.step()
     sch.step()
     if (ep+1) % 50 == 0:
