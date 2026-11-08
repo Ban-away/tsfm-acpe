@@ -227,9 +227,9 @@ def load_tep():
         return np.array([X[i*factor:(i+1)*factor].mean(axis=0) for i in range(n)])
     X_normal_ds = downsample(X_normal)
     X_faulty_ds = downsample(X_faulty)
-    # 限制故障数据量：正常500行 + 故障200行 → 异常率≈28.6%（平凡F1=0.445）
+    # 限制故障数据量：正常5000行 + 故障2000行 → 异常率≈28.6%（平凡F1=0.445）
     # 避免异常率95%导致任务退化为预测多数类
-    X_faulty_ds = X_faulty_ds[:200]
+    X_faulty_ds = X_faulty_ds[:2000]
     X = np.vstack([X_normal_ds, X_faulty_ds])
     X = np.nan_to_num(X)
     labels = np.concatenate([np.zeros(len(X_normal_ds)), np.ones(len(X_faulty_ds))])
