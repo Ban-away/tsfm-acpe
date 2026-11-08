@@ -121,8 +121,8 @@ def run_single_file(fp, seed=42):
     mx = train_data.mean(axis=(0, 2))
     sx = train_data.std(axis=(0, 2)) + 1e-6
     
-    train_tensors = [torch.tensor(((windows[i] - mx) / sx).T, dtype=torch.float32) for i in train_idx]
-    val_tensors = [torch.tensor(((windows[i] - mx) / sx).T, dtype=torch.float32) for i in val_idx]
+    train_tensors = [torch.tensor(((windows[i] - mx[:, None]) / sx[:, None]).T, dtype=torch.float32) for i in train_idx]
+    val_tensors = [torch.tensor(((windows[i] - mx[:, None]) / sx[:, None]).T, dtype=torch.float32) for i in val_idx]
     
     N_S = n_feat
     torch.manual_seed(seed); np.random.seed(seed)
@@ -138,7 +138,7 @@ def run_single_file(fp, seed=42):
     pipe.model.train()
     
     # 测试encode维度
-    ctx0 = train_tensors[0].unsqueeze(0).cuda()
+    ctx0 = train_tensors[0].cuda()
     gid0 = torch.zeros(N_S, dtype=torch.long).cuda()
     with torch.enable_grad():
         h0 = pipe.model.encode(context=ctx0, group_ids=gid0)[0].last_hidden_state
@@ -196,9 +196,9 @@ def run_single_file(fp, seed=42):
     # 测试集
     all_scores = []
     for i in range(n_windows):
-        x = torch.tensor(((windows[i] - mx) / sx).T, dtype=torch.float32).unsqueeze(0).cuda()
+        x = torch.tensor(((windows[i] - mx[:, None]) / sx[:, None]).T, dtype=torch.float32).unsqueeze(0).cuda()
         with torch.no_grad():
-            context = x
+            context = x.squeeze(0)
             gid = torch.zeros(N_S, dtype=torch.long).cuda()
             h = pipe.model.encode(context=context, group_ids=gid)[0].last_hidden_state
             xh, _, _ = head(h)
