@@ -118,7 +118,7 @@ sw = train_W.std(axis=0) + 1e-6
 
 def normalize(X, W):
     n = len(X)
-    X_norm = np.array([((X[i] - mx) / sx) for i in range(n)])
+    X_norm = np.array([((X[i] - mx[:, None]) / sx[:, None]) for i in range(n)])
     W_norm = np.array([(W[i] - mw) / sw for i in range(n)])
     return X_norm, W_norm
 
