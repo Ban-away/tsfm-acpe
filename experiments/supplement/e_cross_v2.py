@@ -46,6 +46,18 @@ DATASET_CONFIGS = {
         "use_film": False, "n_cond": 1,
         "desc": "ICS攻击:EP=100快速训练"
     },
+    "skab": {
+        "W": 30, "STR": 15, "EP": 100, "BS": 16, "LATENT": 64, "BETA": 0.001,
+        "WD": 0.001, "LR_ENC": 1e-3, "LR_HEAD": 5e-3, "GRAD_CLIP": 1.0, "LOSS": "mae",
+        "use_film": False, "n_cond": 1,
+        "desc": "SKAB阀故障:小样本W=30 STR=15增窗口,BS=16"
+    },
+    "tep": {
+        "W": 60, "STR": 60, "EP": 100, "BS": 32, "LATENT": 64, "BETA": 0.001,
+        "WD": 0.001, "LR_ENC": 1e-3, "LR_HEAD": 5e-3, "GRAD_CLIP": 1.0, "LOSS": "mae",
+        "use_film": False, "n_cond": 1,
+        "desc": "TEP:21故障场景,EP=100快速训练"
+    },
     "xjtu": {
         "W": 60, "STR": 60, "EP": 200, "BS": 32, "LATENT": 64, "BETA": 0.001,
         "WD": 0.001, "LR_ENC": 1e-3, "LR_HEAD": 5e-3, "GRAD_CLIP": 1.0, "LOSS": "mae",
