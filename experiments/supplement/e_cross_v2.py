@@ -212,8 +212,8 @@ def load_tep():
     sensor_cols = [c for c in df_normal.columns if c not in ["faultNumber", "simulationRun", "sample"]]
     X_normal = df_normal[sensor_cols].values.astype(np.float32)
     X_faulty = df_faulty[sensor_cols].values.astype(np.float32)
-    # 降采样：TEP每500行是一个仿真run，取每10行均值
-    def downsample(X, factor=10):
+    # 降采样：TEP每500行是一个仿真run，取每50行均值（激进的降采样防OOM）
+    def downsample(X, factor=50):
         n = len(X) // factor
         return np.array([X[i*factor:(i+1)*factor].mean(axis=0) for i in range(n)])
     X_normal_ds = downsample(X_normal)
