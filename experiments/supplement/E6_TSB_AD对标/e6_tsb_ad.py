@@ -121,8 +121,8 @@ def run_single_file(fp, seed=42):
     mx = train_data.mean(axis=(0, 2))
     sx = train_data.std(axis=(0, 2)) + 1e-6
     
-    train_tensors = [torch.tensor(((windows[i] - mx[:, None]) / sx[:, None]).T, dtype=torch.float32) for i in train_idx]
-    val_tensors = [torch.tensor(((windows[i] - mx[:, None]) / sx[:, None]).T, dtype=torch.float32) for i in val_idx]
+    train_tensors = [torch.tensor((windows[i] - mx[:, None]) / sx[:, None], dtype=torch.float32) for i in train_idx]
+    val_tensors = [torch.tensor((windows[i] - mx[:, None]) / sx[:, None], dtype=torch.float32) for i in val_idx]
     
     N_S = n_feat
     torch.manual_seed(seed); np.random.seed(seed)
@@ -196,7 +196,7 @@ def run_single_file(fp, seed=42):
     # 测试集
     all_scores = []
     for i in range(n_windows):
-        x = torch.tensor(((windows[i] - mx[:, None]) / sx[:, None]).T, dtype=torch.float32).unsqueeze(0).cuda()
+        x = torch.tensor((windows[i] - mx[:, None]) / sx[:, None], dtype=torch.float32).unsqueeze(0).cuda()
         with torch.no_grad():
             context = x.squeeze(0)
             gid = torch.zeros(N_S, dtype=torch.long).cuda()
