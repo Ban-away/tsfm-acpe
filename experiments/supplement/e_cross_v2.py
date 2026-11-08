@@ -111,11 +111,20 @@ def load_uci525():
     return X, labels, conds, f"UCI525真实电厂({len(sensor_cols)}传感器+3工况)"
 
 def load_hai():
-    import gzip
-    gz_files = sorted(glob.glob("/root/autodl-tmp/data/HAI_LogHub/hai-20.07/*.gz"))
-    if not gz_files:
+    # 优先读csv（已解压），回退到gz
+    csv_files = sorted(glob.glob("/root/autodl-tmp/data/HAI_LogHub/hai-20.07/*.csv"))
+    if not csv_files:
+        csv_files = sorted(glob.glob("/root/autodl-tmp/data/HAI_LogHub/**/*.csv", recursive=True))
+    if not csv_files:
+        # 回退到gz
+        import gzip
         gz_files = sorted(glob.glob("/root/autodl-tmp/data/HAI_LogHub/**/*.gz", recursive=True))
-    dfs = [pd.read_csv(gzip.open(fp, "rt")) for fp in gz_files[:2]]
+        dfs = [pd.read_csv(gzip.open(fp, "rt")) for fp in gz_files[:4]]
+    else:
+        dfs = []
+        for fp in csv_files[:4]:
+            sep = ';' if '20.07' in fp else ','
+            dfs.append(pd.read_csv(fp, sep=sep))
     df = pd.concat(dfs, ignore_index=True)
     exclude = ["time", "timestamp", "date", "label", "attack", "P1", "P2"]
     sensor_cols = [c for c in df.columns if c.lower() not in exclude and df[c].dtype in ["float64", "int64", "float32"]]
@@ -133,7 +142,9 @@ def load_hai():
     return X, labels, conds, f"HAI ICS攻击(Top-{X.shape[1]})"
 
 def load_xjtu():
-    csv_dir = "/root/autodl-tmp/data/XJTU-SY"
+    csv_dir = "/root/autodl-tmp/data/XJTU-SY/XJTU-SY_Bearing_Datasets"
+    if not os.path.exists(csv_dir):
+        csv_dir = "/root/autodl-tmp/data/XJTU-SY"
     cond_dirs = sorted(glob.glob(f"{csv_dir}/*"))
     all_data = []
     for d in cond_dirs[:1]:  # 第一个工况

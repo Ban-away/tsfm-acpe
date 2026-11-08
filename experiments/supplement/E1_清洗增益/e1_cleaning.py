@@ -250,7 +250,7 @@ if args.arm == "c":
         for i in range(len(test_Xn)):
             x = torch.tensor(test_Xn[i], dtype=torch.float32).unsqueeze(0).cuda()
             c = torch.tensor(test_Wn[i], dtype=torch.float32).unsqueeze(0).cuda()
-            context = x; gid = torch.zeros(N_S, dtype=torch.long).cuda()
+            context = x.squeeze(0); gid = torch.zeros(N_S, dtype=torch.long).cuda()
             h = pipe.model.encode(context=context, group_ids=gid)[0].last_hidden_state
             xh, _, _ = head(h, c)
             # 反归一化回原始尺度
@@ -288,7 +288,7 @@ if args.arm == "c":
         for i in range(len(test_Xn)):
             x = torch.tensor(test_Xn[i], dtype=torch.float32).unsqueeze(0).cuda()
             c = torch.tensor(test_Wn[i], dtype=torch.float32).unsqueeze(0).cuda()
-            h = pipe.model.encode(context=x, group_ids=torch.zeros(N_S, dtype=torch.long).cuda())[0].last_hidden_state
+            h = pipe.model.encode(context=x.squeeze(0), group_ids=torch.zeros(N_S, dtype=torch.long).cuda())[0].last_hidden_state
             xh, _, _ = head(h, c)
             score = ((x - xh)**2).mean().item()
             detect_scores.append(score)
@@ -300,7 +300,7 @@ else:
         for i in range(len(test_Xn)):
             x = torch.tensor(test_Xn[i], dtype=torch.float32).unsqueeze(0).cuda()
             c = torch.tensor(test_Wn[i], dtype=torch.float32).unsqueeze(0).cuda()
-            h = pipe.model.encode(context=x, group_ids=torch.zeros(N_S, dtype=torch.long).cuda())[0].last_hidden_state
+            h = pipe.model.encode(context=x.squeeze(0), group_ids=torch.zeros(N_S, dtype=torch.long).cuda())[0].last_hidden_state
             xh, _, _ = head(h, c)
             score = ((x - xh)**2).mean(dim=(1,2)).max().item()
             detect_scores.append(score)
