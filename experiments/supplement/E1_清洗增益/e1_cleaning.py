@@ -314,7 +314,7 @@ with torch.no_grad():
     for i in range(len(val_Xn)):
         x = torch.tensor(val_Xn[i], dtype=torch.float32).unsqueeze(0).cuda()
         c = torch.tensor(val_Wn[i], dtype=torch.float32).unsqueeze(0).cuda()
-        h = pipe.model.encode(context=x, group_ids=torch.zeros(N_S, dtype=torch.long).cuda())[0].last_hidden_state
+        h = pipe.model.encode(context=x.squeeze(0), group_ids=torch.zeros(N_S, dtype=torch.long).cuda())[0].last_hidden_state
         xh, _, _ = head(h, c)
         val_scores.append(((x - xh)**2).mean(dim=(1,2)).max().item())
 val_scores = np.nan_to_num(np.array(val_scores), nan=0.0)
