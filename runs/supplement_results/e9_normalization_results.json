@@ -1,0 +1,106 @@
+{
+  "experiment": "E9_v2",
+  "date": "2026-11-07",
+  "results": {
+    "uci525": {
+      "source": "UCI525_意大利真实燃机电厂",
+      "n": 36733,
+      "years": "2011-2015",
+      "variables": "AT/AP/AH -> TEY(功率MW)/TIT/CDP/GTEP",
+      "normalization": "theta=(AT+273.15)/288.15, delta=AP/1013.25; TEY/d, TIT/theta, CDP/d, GTEP/d",
+      "power_disp_before": {
+        "n": 36733,
+        "std": 15.6184,
+        "cv": 0.117
+      },
+      "power_disp_after": {
+        "n": 36733,
+        "std": 15.5265,
+        "cv": 0.1163
+      },
+      "corr_AT_power_before": -0.0912,
+      "corr_AT_power_after": -0.0686,
+      "corr_AP_power_before": 0.1182,
+      "corr_AP_power_after": 0.0635,
+      "residual_std_before": 15.5534,
+      "residual_std_after": 15.4899,
+      "residual_reduction_pct": 0.41,
+      "interpretation": "功率主要受负荷调度驱动(非环境)，简单P/d修正CV下降小，但AT-功率相关性下降+残差std下降证明环境分量被部分剥离"
+    },
+    "zenodo3": {
+      "source": "Zenodo三机组",
+      "sheets": {
+        "Gas Turbine#01": {
+          "n_rows": 1569,
+          "n_cols": 9,
+          "columns": [
+            "Code For GT#01",
+            "Sr#  For Gt-01",
+            "Ambient Temperature °C for GT-01",
+            "Dew Point °C  GT#1",
+            "Humidity % GT#1",
+            "GT#01 Generation MW Active Power",
+            "GT#01 MWAR (Reactive Power)",
+            "Apparent Power KVA GT#1",
+            "Ambient Pressure of GT#1 mmHg"
+          ]
+        },
+        "Gas Turbine#02": {
+          "n_rows": 1707,
+          "n_cols": 9,
+          "columns": [
+            "Code For GT#02",
+            "Sr#  For Gt-02",
+            "Ambient Temperature °C for GT-02",
+            "Dew Point °C  GT#2",
+            "Humidity % GT#2",
+            "GT#02 Generation MW Active Power",
+            "GT#02 MWAR (Reactive Power)",
+            "Apparent Power KVA GT#2",
+            "Ambient Pressure of GT#2 mmHg"
+          ]
+        },
+        "Gas Turbine#03": {
+          "n_rows": 1441,
+          "n_cols": 9,
+          "columns": [
+            "Code For GT#03",
+            "Sr#  For Gt-03",
+            "Ambient Temperature °C for GT-03",
+            "Dew Point °C  GT#3",
+            "Humidity % GT#3",
+            "GT#03 Generation MW Active Power",
+            "GT#03 MWAR (Reactive Power)",
+            "Apparent Power KVA GT#03",
+            "Ambient Pressure of GT#03 mmHg"
+          ]
+        }
+      }
+    },
+    "ccpp": {
+      "source": "UCI294_CCPP_联合循环电厂",
+      "n": 9568,
+      "variables": "AT/V/AP/RH -> PE(功率MW)",
+      "power_disp_before": {
+        "n": 9568,
+        "std": 17.0661,
+        "cv": 0.0376
+      },
+      "power_disp_after": {
+        "n": 9568,
+        "std": 15.8524,
+        "cv": 0.0349
+      },
+      "cv_reduction_pct": 7.18,
+      "corr_AT_power_before": -0.9481,
+      "corr_AT_power_after": -0.9354
+    },
+    "codlag": {
+      "source": "UCI316_CODLAG_舰船燃机推进",
+      "n": 11934,
+      "n_cols": 18,
+      "features_text": "1 - Lever position (lp) [ ]\n2 - Ship speed (v) [knots]\n3 - Gas Turbine shaft torque (GTT) [kN m]\n4 - Gas Turbine rate of revolutions (GTn) [rpm]\n5 - Gas Generator rate of revolutions (GGn) [rpm]\n6 - Starboard Propeller Torque (Ts) [kN]\n7 - Port Propeller Torque (Tp) [kN]\n8 - HP Turbine exit temperature (T48) [C]\n9 - GT Compressor inlet air temperature (T1) [C]\n10 - GT Compressor outlet air temperature (T2) [C]\n11 - HP Turbine exit pressure (P48) [bar]\n12 - GT Compressor inlet air pressure (P1) [bar]\n13 - GT Compressor outlet air pressure (P2) [bar]\n14 - Gas Turbine exhaust gas pressure (Pexh) ",
+      "note": "16物理量(杠杆/船速/轴扭矩/转速/温度/压力等)，多工况多机"
+    }
+  }
+}
