@@ -161,7 +161,7 @@ def train_and_eval(X, labels, W, EP, BS, WD, n_sensors, label_scheme, lr_head=5e
             x = x.cuda()
             h = pipe.model.encode(context=x, group_ids=torch.zeros(N_S, dtype=torch.long).cuda())[0].last_hidden_state
             xh, _, _ = head(h)
-            val_sq.append(((x - xh)**2).cpu().numpy())
+            val_sq.append(((x - xh)**2).squeeze(0).cpu().numpy())
     val_sq = np.concatenate(val_sq)  # (n_val, N_S, W)
 
     test_sq = []
@@ -170,7 +170,7 @@ def train_and_eval(X, labels, W, EP, BS, WD, n_sensors, label_scheme, lr_head=5e
         with torch.no_grad():
             h = pipe.model.encode(context=x, group_ids=torch.zeros(N_S, dtype=torch.long).cuda())[0].last_hidden_state
             xh, _, _ = head(h)
-            test_sq.append(((x - xh)**2).cpu().numpy())
+            test_sq.append(((x - xh)**2).squeeze(0).cpu().numpy())
     test_sq = np.array(test_sq)  # (n_windows, N_S, W)
     y = win_labels.astype(int)
 
