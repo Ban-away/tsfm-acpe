@@ -174,7 +174,46 @@ def load_xjtu():
     conds = np.zeros((n, 1), dtype=np.float32)
     return X, labels, conds, f"XJTU-SY轴承振动({X.shape[1]}通道,降采样1Hz)"
 
-LOADERS = {"petrobras": load_petrobras, "phm2024": load_phm2024, "uci525": load_uci525, "hai": load_hai, "xjtu": load_xjtu}
+def load_skab():
+    csvs = sorted(glob.glob("/root/autodl-tmp/data/SKAB/data/valve1/*.csv"))
+    if not csvs:
+        csvs = sorted(glob.glob("/root/autodl-tmp/data/SKAB/data/*/*.csv"))
+    dfs = [pd.read_csv(f, sep=";") for f in csvs]
+    df = pd.concat(dfs, ignore_index=True)
+    exclude = ["datetime", "anomaly", "changepoint"]
+    sensor_cols = [c for c in df.columns if c not in exclude and df[c].dtype in ["float64", "int64", "float32"]]
+    X = df[sensor_cols].values.astype(np.float32)
+    X = np.nan_to_num(X)
+    label_col = "anomaly" if "anomaly" in df.columns else df.columns[-1]
+    labels = df[label_col].fillna(0).astype(int).values
+    conds = np.zeros((len(X), 1), dtype=np.float32)
+    return X, labels, conds, f"SKAB阀故障({len(sensor_cols)}传感器,{len(csvs)}文件)"
+
+def load_tep():
+    import pyreadr
+    # 正常数据
+    rdata = pyreadr.read_r("/root/autodl-tmp/data/TEP/TEP_FaultFree_Training.RData")
+    df_normal = rdata[list(rdata.keys())[0]]
+    # 故障数据
+    rdata_f = pyreadr.read_r("/root/autodl-tmp/data/TEP/TEP_Faulty_Training.RData")
+    df_faulty = rdata_f[list(rdata_f.keys())[0]]
+    sensor_cols = [c for c in df_normal.columns if c not in ["faultNumber", "simulationRun", "sample"]]
+    X_normal = df_normal[sensor_cols].values.astype(np.float32)
+    X_faulty = df_faulty[sensor_cols].values.astype(np.float32)
+    # 降采样：TEP每500行是一个仿真run，取每10行均值
+    def downsample(X, factor=10):
+        n = len(X) // factor
+        return np.array([X[i*factor:(i+1)*factor].mean(axis=0) for i in range(n)])
+    X_normal_ds = downsample(X_normal)
+    X_faulty_ds = downsample(X_faulty)
+    X = np.vstack([X_normal_ds, X_faulty_ds])
+    X = np.nan_to_num(X)
+    labels = np.concatenate([np.zeros(len(X_normal_ds)), np.ones(len(X_faulty_ds))])
+    n_faults = df_faulty["faultNumber"].nunique() if "faultNumber" in df_faulty.columns else "?"
+    conds = np.zeros((len(X), 1), dtype=np.float32)
+    return X, labels, conds, f"TEP田纳西伊士曼({len(sensor_cols)}变量,{n_faults}故障)"
+
+LOADERS = {"petrobras": load_petrobras, "phm2024": load_phm2024, "uci525": load_uci525, "hai": load_hai, "xjtu": load_xjtu, "skab": load_skab, "tep": load_tep}
 
 # === 模型 ===
 from chronos import Chronos2Pipeline
