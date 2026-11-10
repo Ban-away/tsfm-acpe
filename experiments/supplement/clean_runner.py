@@ -26,6 +26,7 @@ parser.add_argument("--EP", type=int, default=200)
 parser.add_argument("--BS", type=int, default=16)
 parser.add_argument("--n_sensors", type=int, default=14)
 parser.add_argument("--seed", type=int, default=42)
+parser.add_argument("--frozen", action="store_true")
 args = parser.parse_args()
 
 MODEL = "/root/autodl-tmp/models/amazon/chronos-2"
@@ -293,21 +294,30 @@ for nm, mod in list(pipe.model.named_modules()):
         parts = nm.split('.'); parent = pipe.model
         for p in parts[:-1]: parent = getattr(parent, p)
         setattr(parent, parts[-1], IN())
-pipe.model.train()
+if args.frozen:
+    pipe.model.eval()
+    for p in pipe.model.parameters(): p.requires_grad = False
+    pipe.model.train = lambda *a, **k: None
+else:
+    pipe.model.train()
 ctx0 = train_t[0].cuda(); gid0 = torch.zeros(N_S, dtype=torch.long).cuda()
-with torch.enable_grad():
+with (torch.enable_grad() if not args.frozen else torch.no_grad()):
     h0 = pipe.model.encode(context=ctx0, group_ids=gid0)[0].last_hidden_state
 N_S_a, _, D_M = h0.shape
 log(f"N_S={N_S_a} D_M={D_M}")
 head = Head(N_S_a, D_M, W, LATENT).cuda()
-opt = torch.optim.AdamW([{"params": pipe.model.parameters(), "lr": LR_ENC},
+if args.frozen:
+    opt = torch.optim.AdamW([{"params": head.parameters(), "lr": LR_HEAD}], weight_decay=WD)
+else:
+    opt = torch.optim.AdamW([{"params": pipe.model.parameters(), "lr": LR_ENC},
                          {"params": head.parameters(), "lr": LR_HEAD}], weight_decay=WD)
 sch = torch.optim.lr_scheduler.CosineAnnealingLR(opt, T_max=EP)
 all_params = [p for g in opt.param_groups for p in g["params"]]
 t0 = time.time()
 for ep in range(EP):
     perm = np.random.permutation(len(train_t))
-    pipe.model.train(); head.train()
+    head.train()
+    if not args.frozen: pipe.model.train()
     for bi in range(0, len(perm), BS):
         idxp = perm[bi:bi + BS]; B = len(idxp)
         ctxs = torch.stack([train_t[i] for i in idxp]).cuda()
@@ -315,7 +325,11 @@ for ep in range(EP):
         context = ctxs.reshape(B * N_S_a, W)
         gid = torch.repeat_interleave(torch.arange(B, device="cuda"), N_S_a)
         with torch.enable_grad():
-            h = pipe.model.encode(context=context, group_ids=gid)[0].last_hidden_state
+            if args.frozen:
+                with torch.no_grad():
+                    h = pipe.model.encode(context=context, group_ids=gid)[0].last_hidden_state
+            else:
+                h = pipe.model.encode(context=context, group_ids=gid)[0].last_hidden_state
             xh, mu, lv = head(h)
             r = nn.functional.l1_loss(xh, ctxs, reduction='none').sum((1, 2)).mean()
             kl = -0.5 * (1 + lv - mu ** 2 - lv.exp()).sum(1).mean()
@@ -373,7 +387,7 @@ result = {
     "primary": primary, "threshold_free": {"pr_auc": round(float(pr), 4), "auc": round(float(auc), 4)},
     "all_thresholds": all_thr, "time": round(time.time() - t0, 1)
 }
-tag = f"clean_{args.dataset}_W{W}_EP{EP}_s{args.seed}"
+tag = f"clean_{args.dataset}_W{W}_EP{EP}_{"frz" if args.frozen else "full"}_s{args.seed}"
 with open(f"{OUT}/{tag}.json", "w") as f:
     json.dump(result, f, indent=2)
 log(f"PRIMARY(P{PRIMARY_PCT} fixed): F1={primary['f1']:.4f} SCORE={primary['score']:.4f} AUC={auc:.4f} PR={pr:.4f}")
