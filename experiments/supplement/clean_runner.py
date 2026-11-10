@@ -107,11 +107,40 @@ def load_zenodo(turbine_idx):
     y = np.zeros(n, dtype=int); y[int(n * 0.7):] = 1  # 合成末段标签=漂移检测定位
     return {"series": (X, y)}, len(cols), f"Zenodo {sheet} (drift framing, {n} rows)"
 
+def load_hai(version):
+    base = f"/root/autodl-tmp/data/HAI_LogHub/hai-{version}"
+    sep = ";" if version == "20.07" else ","
+    train_files = sorted(glob.glob(f"{base}/train*.csv"))
+    test_files = sorted(glob.glob(f"{base}/test*.csv"))
+    train_dfs = [pd.read_csv(f, sep=sep, on_bad_lines="skip", low_memory=False) for f in train_files]
+    train_df = pd.concat(train_dfs, ignore_index=True)
+    test_dfs = [pd.read_csv(f, sep=sep, on_bad_lines="skip", low_memory=False) for f in test_files]
+    test_df = pd.concat(test_dfs, ignore_index=True)
+    exclude = ["time", "timestamp", "date", "label", "attack", "Attack", "anomaly", "P1", "P2"]
+    cols = [c for c in train_df.columns if c not in exclude and train_df[c].dtype in ["float64", "int64", "float32", "int32"]]
+    cols = [c for c in cols if c in test_df.columns]  # train/test共有列
+    label_col = None
+    for ctest in ["Attack", "attack", "label", "Label"]:
+        if ctest in test_df.columns:
+            label_col = ctest; break
+    groups = {}
+    _san = lambda s: pd.to_numeric(s.astype(str).str.replace(chr(0), "", regex=False).str.strip(), errors="coerce")
+    X_tr = np.nan_to_num(train_df[cols].apply(_san).values.astype(np.float32))
+    groups["train_0"] = (X_tr, np.zeros(len(X_tr), dtype=int))
+    X_te = np.nan_to_num(test_df[cols].apply(_san).values.astype(np.float32))
+    if label_col is not None:
+        y_te = (pd.to_numeric(test_df[label_col], errors="coerce").fillna(0).values > 0).astype(int)
+    else:
+        y_te = np.zeros(len(X_te), dtype=int)
+    groups["test_0"] = (X_te, y_te)
+    return groups, len(cols), f"HAI {version} (train={len(X_tr)}, test={len(X_te)}, labels={'real Attack' if label_col else 'none'})"
+
 GROUP_LOADERS = {
     "fd001": lambda: load_fd(1), "fd002": lambda: load_fd(2), "fd003": lambda: load_fd(3), "fd004": lambda: load_fd(4),
     "skab": lambda: load_skab(), "uci525_noco": lambda: load_uci525_noco(),
     "codlag": lambda: load_codlag(),
     "zenodo_t1": lambda: load_zenodo(0), "zenodo_t2": lambda: load_zenodo(1), "zenodo_t3": lambda: load_zenodo(2),
+    "hai_2204": lambda: load_hai("22.04"), "hai_2007": lambda: load_hai("20.07"), "hai_2103": lambda: load_hai("21.03"),
 }
 
 groups, n_feat, ds_name = GROUP_LOADERS[args.dataset]()
@@ -139,6 +168,23 @@ if args.dataset.startswith("fd"):
     n_tr = int(len(gnames) * 0.65)
     train_groups, test_groups = gnames[:n_tr], gnames[n_tr:]
     split_mode = "engine_disjoint_65_35"
+elif args.dataset.startswith("hai"):
+    # HAI官方划分: train文件(无攻击)→训练+验证(时序85/15), test文件→测试(真实Attack标签)
+    tr_items = []
+    for g in gnames:
+        if g.startswith("train_"):
+            ws, ls = all_group_windows[g]
+            tr_items += list(zip(ws, ls))
+    nv = int(len(tr_items) * 0.15)
+    tr_w = tr_items[:len(tr_items) - nv]; va_w = tr_items[len(tr_items) - nv:]
+    te_items = []
+    for g in gnames:
+        if g.startswith("test_"):
+            ws, ls = all_group_windows[g]
+            te_items += list(zip(ws, ls))
+    te_w = te_items
+    split_mode = "hai_official_train_test"
+    train_groups = test_groups = None
 elif args.dataset == "skab":
     # 文件不相交: 前75%文件=训练域, 后25%=测试域
     n_tr = int(len(gnames) * 0.75)
@@ -182,6 +228,12 @@ if train_groups is not None:
         te_items += list(zip(ws, ls))
     te_w = te_items
 
+if len(tr_w) > 2500:
+    _rng = np.random.RandomState(args.seed)
+    tr_w = [tr_w[i] for i in _rng.choice(len(tr_w), 2500, replace=False)]
+if len(va_w) > 1000:
+    _rng2 = np.random.RandomState(args.seed + 1)
+    va_w = [va_w[i] for i in _rng2.choice(len(va_w), 1000, replace=False)]
 log(f"=== {ds_name} W={W} EP={EP} BS={BS} N_S={N_S} seed={args.seed} ===")
 log(f"Split: {split_mode} | train(norm)={len(tr_w)} val(norm)={len(va_w)} test={len(te_w)} "
     f"(test anomaly={sum(l for _, l in te_w)})")
