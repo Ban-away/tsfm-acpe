@@ -154,7 +154,7 @@ if args.mode == "random_init":
 if args.mode == "frozen_direct":
     pipe.model.eval()
     for p in pipe.model.parameters(): p.requires_grad = False
-    pipe.model.train = lambda: None  # 禁用train模式
+    pipe.model.train = lambda *a, **k: None  # 禁用train模式
 else:
     pipe.model.train()
 
