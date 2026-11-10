@@ -118,17 +118,17 @@ groups, n_feat, ds_name = GROUP_LOADERS[args.dataset]()
 N_S = min(n_feat, args.n_sensors)
 
 # ============ 按组构窗（不跨组边界），标签=窗口内异常点占多数 ============
-def build_windows(Xg, yg):
+def build_windows(Xg, yg, label_mode="majority"):
     ws, ls = [], []
     for t in range(W - 1, len(Xg), STR):
         win = Xg[t - W + 1:t + 1]
-        lab = 1 if yg[t - W + 1:t + 1].sum() > W // 2 else 0
+        lab = 1 if yg[t - W + 1:t + 1].sum() > (W // 2 if label_mode == "majority" else 0) else 0
         ws.append(win.T); ls.append(lab)
     return ws, ls
 
 all_group_windows = {}
 for gname, (Xg, yg) in groups.items():
-    ws, ls = build_windows(Xg, yg)
+    ws, ls = build_windows(Xg, yg, "any" if args.dataset == "uci525_noco" else "majority")
     if len(ws) > 0:
         all_group_windows[gname] = (ws, ls)
 
@@ -139,11 +139,24 @@ if args.dataset.startswith("fd"):
     n_tr = int(len(gnames) * 0.65)
     train_groups, test_groups = gnames[:n_tr], gnames[n_tr:]
     split_mode = "engine_disjoint_65_35"
-elif args.dataset in ("skab", "uci525_noco"):
+elif args.dataset == "skab":
     # 文件不相交: 前75%文件=训练域, 后25%=测试域
     n_tr = int(len(gnames) * 0.75)
     train_groups, test_groups = gnames[:n_tr], gnames[n_tr:]
     split_mode = "file_disjoint_75_25"
+elif args.dataset == "uci525_noco":
+    # temporal split across files (anomalies scattered): [0,60%)train(norm) [60,75%)val(norm) [75,100%)test
+    items = []
+    for g in gnames:
+        ws, ls = all_group_windows[g]
+        items += list(zip(ws, ls))
+    n = len(items)
+    i1, i2 = int(n * 0.60), int(n * 0.75)
+    tr_w = [(w, l) for w, l in items[:i1] if l == 0]
+    va_w = [(w, l) for w, l in items[i1:i2] if l == 0]
+    te_w = items[i2:]
+    split_mode = "temporal_across_files_60_15_25"
+    train_groups = test_groups = None
 else:
     # 单序列时序不相交: [0,55%)训练 [55%,65%)验证 [65%,100%)测试(含65-70%正常段供FPR)
     ws, ls = all_group_windows["series"]
