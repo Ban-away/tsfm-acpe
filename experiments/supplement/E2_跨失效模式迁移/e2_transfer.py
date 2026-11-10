@@ -35,7 +35,7 @@ OUT_DIR = "/root/autodl-tmp/logs_results/E2_跨失效模式迁移"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # === C0配置（与cross_dataset.py完全一致）===
-W=60; STR=60; EP=300; BS=64; LATENT=64; BETA=0.001
+W=60; STR=60; EP=300; BS=8; LATENT=64; BETA=0.001
 WD=0.001; LR_ENC=1e-3; LR_HEAD=5e-3; GRAD_CLIP=1.0; LOSS_TYPE="mae"; DROP=0.2
 
 from tsfm_acpe.config import load_config
