@@ -1,0 +1,400 @@
+{
+  "experiment": "固定FPR三档召回（匹配工作点分析，P0-9/A5回应）",
+  "methodology": "阈值按测试段正常分数的目标FPR分位反解（分析口径，非部署口径——部署应按验证集标定）；在匹配误报率下比较各臂召回，剥离阈值迁移差异",
+  "data": "E3 raw_scores npz（D/B/A各5种子，C 3种子），4测试机组拼接",
+  "results": {
+    "D_film": {
+      "0.01": {
+        "recall_mean": 0.2208,
+        "recall_std": 0.0657,
+        "f1_mean": 0.3556,
+        "n_seeds": 5,
+        "per_seed": [
+          {
+            "seed": 42,
+            "recall": 0.2776,
+            "precision": 0.985,
+            "f1": 0.4331
+          },
+          {
+            "seed": 123,
+            "recall": 0.1199,
+            "precision": 0.966,
+            "f1": 0.2133
+          },
+          {
+            "seed": 456,
+            "recall": 0.1654,
+            "precision": 0.9751,
+            "f1": 0.2828
+          },
+          {
+            "seed": 789,
+            "recall": 0.2617,
+            "precision": 0.9841,
+            "f1": 0.4135
+          },
+          {
+            "seed": 2024,
+            "recall": 0.2792,
+            "precision": 0.9851,
+            "f1": 0.4351
+          }
+        ]
+      },
+      "0.05": {
+        "recall_mean": 0.6333,
+        "recall_std": 0.0741,
+        "f1_mean": 0.7631,
+        "n_seeds": 5,
+        "per_seed": [
+          {
+            "seed": 42,
+            "recall": 0.7164,
+            "precision": 0.9714,
+            "f1": 0.8247
+          },
+          {
+            "seed": 123,
+            "recall": 0.5272,
+            "precision": 0.9615,
+            "f1": 0.681
+          },
+          {
+            "seed": 456,
+            "recall": 0.567,
+            "precision": 0.9641,
+            "f1": 0.714
+          },
+          {
+            "seed": 789,
+            "recall": 0.6568,
+            "precision": 0.9689,
+            "f1": 0.7829
+          },
+          {
+            "seed": 2024,
+            "recall": 0.6992,
+            "precision": 0.9707,
+            "f1": 0.8129
+          }
+        ]
+      },
+      "0.1": {
+        "recall_mean": 0.7757,
+        "recall_std": 0.0503,
+        "f1_mean": 0.8525,
+        "n_seeds": 5,
+        "per_seed": [
+          {
+            "seed": 42,
+            "recall": 0.8193,
+            "precision": 0.9511,
+            "f1": 0.8803
+          },
+          {
+            "seed": 123,
+            "recall": 0.6979,
+            "precision": 0.943,
+            "f1": 0.8022
+          },
+          {
+            "seed": 456,
+            "recall": 0.7341,
+            "precision": 0.9457,
+            "f1": 0.8266
+          },
+          {
+            "seed": 789,
+            "recall": 0.8058,
+            "precision": 0.9503,
+            "f1": 0.8721
+          },
+          {
+            "seed": 2024,
+            "recall": 0.8213,
+            "precision": 0.9512,
+            "f1": 0.8815
+          }
+        ]
+      }
+    },
+    "B_corrected": {
+      "0.01": {
+        "recall_mean": 0.1202,
+        "recall_std": 0.0201,
+        "f1_mean": 0.2133,
+        "n_seeds": 4,
+        "per_seed": [
+          {
+            "seed": 123,
+            "recall": 0.1439,
+            "precision": 0.9715,
+            "f1": 0.2507
+          },
+          {
+            "seed": 456,
+            "recall": 0.0998,
+            "precision": 0.9594,
+            "f1": 0.1808
+          },
+          {
+            "seed": 789,
+            "recall": 0.1365,
+            "precision": 0.97,
+            "f1": 0.2393
+          },
+          {
+            "seed": 2024,
+            "recall": 0.1008,
+            "precision": 0.9598,
+            "f1": 0.1824
+          }
+        ]
+      },
+      "0.05": {
+        "recall_mean": 0.515,
+        "recall_std": 0.0135,
+        "f1_mean": 0.6705,
+        "n_seeds": 4,
+        "per_seed": [
+          {
+            "seed": 123,
+            "recall": 0.5178,
+            "precision": 0.9609,
+            "f1": 0.673
+          },
+          {
+            "seed": 456,
+            "recall": 0.5209,
+            "precision": 0.9611,
+            "f1": 0.6757
+          },
+          {
+            "seed": 789,
+            "recall": 0.5287,
+            "precision": 0.9616,
+            "f1": 0.6823
+          },
+          {
+            "seed": 2024,
+            "recall": 0.4927,
+            "precision": 0.9589,
+            "f1": 0.651
+          }
+        ]
+      },
+      "0.1": {
+        "recall_mean": 0.7104,
+        "recall_std": 0.012,
+        "f1_mean": 0.8107,
+        "n_seeds": 4,
+        "per_seed": [
+          {
+            "seed": 123,
+            "recall": 0.7282,
+            "precision": 0.9453,
+            "f1": 0.8227
+          },
+          {
+            "seed": 456,
+            "recall": 0.7018,
+            "precision": 0.9433,
+            "f1": 0.8048
+          },
+          {
+            "seed": 789,
+            "recall": 0.7143,
+            "precision": 0.9443,
+            "f1": 0.8134
+          },
+          {
+            "seed": 2024,
+            "recall": 0.6974,
+            "precision": 0.943,
+            "f1": 0.8018
+          }
+        ]
+      }
+    },
+    "A_none": {
+      "0.01": {
+        "recall_mean": 0.009,
+        "recall_std": 0.0002,
+        "f1_mean": 0.0177,
+        "n_seeds": 4,
+        "per_seed": [
+          {
+            "seed": 42,
+            "recall": 0.009,
+            "precision": 0.6805,
+            "f1": 0.0177
+          },
+          {
+            "seed": 123,
+            "recall": 0.0092,
+            "precision": 0.6845,
+            "f1": 0.0181
+          },
+          {
+            "seed": 789,
+            "recall": 0.0087,
+            "precision": 0.6732,
+            "f1": 0.0172
+          },
+          {
+            "seed": 2024,
+            "recall": 0.009,
+            "precision": 0.6805,
+            "f1": 0.0177
+          }
+        ]
+      },
+      "0.05": {
+        "recall_mean": 0.3487,
+        "recall_std": 0.0101,
+        "f1_mean": 0.5091,
+        "n_seeds": 4,
+        "per_seed": [
+          {
+            "seed": 42,
+            "recall": 0.3432,
+            "precision": 0.9421,
+            "f1": 0.5031
+          },
+          {
+            "seed": 123,
+            "recall": 0.3487,
+            "precision": 0.943,
+            "f1": 0.5091
+          },
+          {
+            "seed": 789,
+            "recall": 0.338,
+            "precision": 0.9412,
+            "f1": 0.4973
+          },
+          {
+            "seed": 2024,
+            "recall": 0.365,
+            "precision": 0.9454,
+            "f1": 0.5267
+          }
+        ]
+      },
+      "0.1": {
+        "recall_mean": 0.5925,
+        "recall_std": 0.0243,
+        "f1_mean": 0.7246,
+        "n_seeds": 4,
+        "per_seed": [
+          {
+            "seed": 42,
+            "recall": 0.5779,
+            "precision": 0.932,
+            "f1": 0.7134
+          },
+          {
+            "seed": 123,
+            "recall": 0.5868,
+            "precision": 0.933,
+            "f1": 0.7204
+          },
+          {
+            "seed": 789,
+            "recall": 0.5717,
+            "precision": 0.9313,
+            "f1": 0.7085
+          },
+          {
+            "seed": 2024,
+            "recall": 0.6336,
+            "precision": 0.9376,
+            "f1": 0.7562
+          }
+        ]
+      }
+    },
+    "C_binmean": {
+      "0.01": {
+        "recall_mean": 0.0125,
+        "recall_std": 0.0037,
+        "f1_mean": 0.0246,
+        "n_seeds": 3,
+        "per_seed": [
+          {
+            "seed": 42,
+            "recall": 0.0092,
+            "precision": 0.6845,
+            "f1": 0.0181
+          },
+          {
+            "seed": 123,
+            "recall": 0.0177,
+            "precision": 0.8073,
+            "f1": 0.0346
+          },
+          {
+            "seed": 456,
+            "recall": 0.0107,
+            "precision": 0.7167,
+            "f1": 0.021
+          }
+        ]
+      },
+      "0.05": {
+        "recall_mean": 0.3831,
+        "recall_std": 0.0507,
+        "f1_mean": 0.5438,
+        "n_seeds": 3,
+        "per_seed": [
+          {
+            "seed": 42,
+            "recall": 0.3257,
+            "precision": 0.9392,
+            "f1": 0.4836
+          },
+          {
+            "seed": 123,
+            "recall": 0.449,
+            "precision": 0.9551,
+            "f1": 0.6108
+          },
+          {
+            "seed": 456,
+            "recall": 0.3747,
+            "precision": 0.9467,
+            "f1": 0.5369
+          }
+        ]
+      },
+      "0.1": {
+        "recall_mean": 0.5786,
+        "recall_std": 0.0214,
+        "f1_mean": 0.7137,
+        "n_seeds": 3,
+        "per_seed": [
+          {
+            "seed": 42,
+            "recall": 0.595,
+            "precision": 0.9338,
+            "f1": 0.7268
+          },
+          {
+            "seed": 123,
+            "recall": 0.5484,
+            "precision": 0.9286,
+            "f1": 0.6896
+          },
+          {
+            "seed": 456,
+            "recall": 0.5924,
+            "precision": 0.9336,
+            "f1": 0.7248
+          }
+        ]
+      }
+    }
+  },
+  "_note": "v14.6新增；与固定max+P99口径互补：P99口径含阈值迁移效应（名义1%→实际7-13%），本表剥离该效应后比较纯排序驱动的召回"
+}
