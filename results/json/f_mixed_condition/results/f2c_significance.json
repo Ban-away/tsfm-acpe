@@ -1,0 +1,88 @@
+{
+  "experiment": "F2c paired significance tests (G5/G3 vs G1, paired by seed)",
+  "method": "scipy.stats.ttest_rel (two-sided), Holm-Bonferroni over 4-test family",
+  "note": "n=5配对样本（种子42/123/456/789/2024），df=4；配对dz为标准化效应量",
+  "tests": [
+    {
+      "dataset": "fd002",
+      "comparison": "G5_freq vs G1_mean",
+      "n_pairs": 5,
+      "mean_gx": 0.7607,
+      "mean_g1": 0.7017,
+      "delta": 0.0589,
+      "t_stat": 5.269,
+      "p_value": 0.00622,
+      "paired_dz": 2.36,
+      "per_seed_delta": {
+        "123": 0.0999,
+        "2024": 0.044,
+        "42": 0.0446,
+        "456": 0.0658,
+        "789": 0.0403
+      },
+      "p_holm": 0.01284,
+      "significant_holm": true
+    },
+    {
+      "dataset": "fd002",
+      "comparison": "G3_token vs G1_mean",
+      "n_pairs": 5,
+      "mean_gx": 0.5648,
+      "mean_g1": 0.7017,
+      "delta": -0.1369,
+      "t_stat": -5.842,
+      "p_value": 0.00428,
+      "paired_dz": -2.61,
+      "per_seed_delta": {
+        "123": -0.1724,
+        "2024": -0.1933,
+        "42": -0.156,
+        "456": -0.0776,
+        "789": -0.0853
+      },
+      "p_holm": 0.01284,
+      "significant_holm": true
+    },
+    {
+      "dataset": "fd004",
+      "comparison": "G5_freq vs G1_mean",
+      "n_pairs": 5,
+      "mean_gx": 0.7695,
+      "mean_g1": 0.728,
+      "delta": 0.0415,
+      "t_stat": 2.243,
+      "p_value": 0.08831,
+      "paired_dz": 1.0,
+      "per_seed_delta": {
+        "123": 0.04,
+        "2024": 0.0701,
+        "42": -0.0207,
+        "456": 0.0868,
+        "789": 0.0313
+      },
+      "p_holm": 0.08831,
+      "significant_holm": false
+    },
+    {
+      "dataset": "fd004",
+      "comparison": "G3_token vs G1_mean",
+      "n_pairs": 5,
+      "mean_gx": 0.5396,
+      "mean_g1": 0.728,
+      "delta": -0.1884,
+      "t_stat": -20.345,
+      "p_value": 3e-05,
+      "paired_dz": -9.1,
+      "per_seed_delta": {
+        "123": -0.1962,
+        "2024": -0.1952,
+        "42": -0.2133,
+        "456": -0.1584,
+        "789": -0.179
+      },
+      "p_holm": 0.00012,
+      "significant_holm": true
+    }
+  ],
+  "conclusion": "G5仅在fd002显著优于G1（Holm后）；G3逐token在两个数据集上均显著劣于G1"
+}
