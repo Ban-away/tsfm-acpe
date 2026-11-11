@@ -1,0 +1,125 @@
+{
+  "experiment": "A5-3: FPR-calibrated detection delay tradeoff curve (FD001, 46 engines)",
+  "protocol": "\u540cdelay_multithr.py\uff08W60/EP50/BS32/random split 60/20/20/seed42\uff09\uff1b\u9608\u503c=\u9a8c\u8bc1\u6b63\u5e38\u5206\u6570\u76ee\u6807FPR\u5206\u4f4d\uff08\u5148\u9a8c\uff09\uff1brealized FPR\u6309\u6d4b\u8bd5\u6b63\u5e38\u7a97\u53e3\u5b9e\u6d4b",
+  "seed": 42,
+  "n_test_engines": 46,
+  "curve": {
+    "P80": {
+      "thr": 0.47692262530326845,
+      "realized_test_fpr": 0.0625,
+      "alarmed": 15,
+      "total": 46,
+      "pos_count": 10,
+      "pos_mean_advance": 28.1,
+      "neg_count": 5,
+      "neg_mean_lag": -14.6
+    },
+    "P90": {
+      "thr": 0.4862996757030487,
+      "realized_test_fpr": 0.0417,
+      "alarmed": 14,
+      "total": 46,
+      "pos_count": 9,
+      "pos_mean_advance": 21.3,
+      "neg_count": 5,
+      "neg_mean_lag": -14.6
+    },
+    "P95": {
+      "thr": 0.49601842761039733,
+      "realized_test_fpr": 0.0417,
+      "alarmed": 14,
+      "total": 46,
+      "pos_count": 9,
+      "pos_mean_advance": 21.3,
+      "neg_count": 5,
+      "neg_mean_lag": -14.6
+    },
+    "P99": {
+      "thr": 0.522692608833313,
+      "realized_test_fpr": 0.0,
+      "alarmed": 8,
+      "total": 46,
+      "pos_count": 4,
+      "pos_mean_advance": 12.2,
+      "neg_count": 4,
+      "neg_mean_lag": -17.8
+    },
+    "FPR@1%": {
+      "thr": 0.522692608833313,
+      "target_fpr": 0.01,
+      "realized_test_fpr": 0.0,
+      "alarmed": 8,
+      "total": 46,
+      "pos_count": 4,
+      "pos_mean_advance": 12.2,
+      "pos_range": [
+        6,
+        16
+      ],
+      "neg_count": 4,
+      "neg_mean_lag": -17.8
+    },
+    "FPR@2%": {
+      "thr": 0.5098279476165771,
+      "target_fpr": 0.02,
+      "realized_test_fpr": 0.0208,
+      "alarmed": 11,
+      "total": 46,
+      "pos_count": 6,
+      "pos_mean_advance": 17.5,
+      "pos_range": [
+        6,
+        35
+      ],
+      "neg_count": 5,
+      "neg_mean_lag": -14.6
+    },
+    "FPR@5%": {
+      "thr": 0.49601842761039733,
+      "target_fpr": 0.05,
+      "realized_test_fpr": 0.0417,
+      "alarmed": 14,
+      "total": 46,
+      "pos_count": 9,
+      "pos_mean_advance": 21.3,
+      "pos_range": [
+        6,
+        40
+      ],
+      "neg_count": 5,
+      "neg_mean_lag": -14.6
+    },
+    "FPR@10%": {
+      "thr": 0.4862996757030487,
+      "target_fpr": 0.1,
+      "realized_test_fpr": 0.0417,
+      "alarmed": 14,
+      "total": 46,
+      "pos_count": 9,
+      "pos_mean_advance": 21.3,
+      "pos_range": [
+        6,
+        40
+      ],
+      "neg_count": 5,
+      "neg_mean_lag": -14.6
+    },
+    "FPR@20%": {
+      "thr": 0.47692262530326845,
+      "target_fpr": 0.2,
+      "realized_test_fpr": 0.0625,
+      "alarmed": 15,
+      "total": 46,
+      "pos_count": 10,
+      "pos_mean_advance": 28.1,
+      "pos_range": [
+        6,
+        89
+      ],
+      "neg_count": 5,
+      "neg_mean_lag": -14.6
+    }
+  },
+  "npz": "delay_fpr_scores_s42.npz",
+  "note": "k=1\uff1bdelay=\u9000\u5316\u8d77\u70b9(70%\u5bff\u547d)-\u9996\u544a\u8b66\u5468\u671f\uff0c\u6b63\u503c=\u63d0\u524d\uff1b\u4e0edetection_delay_fixed_stats.json\uff08P80-99\u53e3\u5f84\uff09\u540c\u534f\u8bae\u53ef\u5bf9\u7167"
+}

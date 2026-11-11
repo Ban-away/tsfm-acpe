@@ -9,20 +9,74 @@
   "source": "cnn_fair_s789.log",
   "note": "从运行日志提取P99指标；完整指标需重跑（服务器已无GPU）",
   "missing_fields": {
-    "absent": [
-      "precision",
-      "f1_recall",
-      "fpr",
-      "all_thresholds"
-    ],
-    "reason": "单种子脚本仅向日志输出主指标行（P99 score/F1/AUC/PR/ep）；原始分数npz未保存，无法本地复算细分阈值表",
-    "non_reproduction_note": "重跑无法复现归档值（CUDA训练非确定性+CUDA/CPU随机流不同），故不采用重跑补档，以联合约束式记录",
+    "absent": [],
+    "note": "原缺失的precision/f1_recall/fpr/all_thresholds已由精确复现重跑回填（2026-11-11）——此前\"重跑无法复现归档值\"的判断被证伪（同硬件+固定种子+小conv模型训练可复现）",
     "joint_constraint": {
       "formula": "precision + (1-fpr) = 5*score - f1 - pr_auc - auc",
       "value": 1.8964
-    },
-    "recall_formula": "recall = f1*precision/(2*precision-f1)（给定precision即可复算）"
+    }
   },
   "protocol": "engine_disjoint + full_data + EP300 + early_stop(patience30) + AdamW wd=1e-3 + cosine + 验证集P99先验阈值",
-  "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+  "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5",
+  "precision": 0.9077,
+  "f1_recall": 0.2458,
+  "fpr": 0.0113,
+  "all_thresholds": {
+    "P80": {
+      "f1": 0.7375,
+      "precision": 0.6516,
+      "recall": 0.8495,
+      "fpr": 0.2059,
+      "score": 0.7796
+    },
+    "P85": {
+      "f1": 0.7345,
+      "precision": 0.6905,
+      "recall": 0.7844,
+      "fpr": 0.1593,
+      "score": 0.7961
+    },
+    "P90": {
+      "f1": 0.6989,
+      "precision": 0.7271,
+      "recall": 0.6729,
+      "fpr": 0.1145,
+      "score": 0.8052
+    },
+    "P93": {
+      "f1": 0.6881,
+      "precision": 0.7914,
+      "recall": 0.6086,
+      "fpr": 0.0727,
+      "score": 0.8243
+    },
+    "P95": {
+      "f1": 0.661,
+      "precision": 0.8457,
+      "recall": 0.5424,
+      "fpr": 0.0449,
+      "score": 0.8353
+    },
+    "P97": {
+      "f1": 0.6476,
+      "precision": 0.8808,
+      "recall": 0.512,
+      "fpr": 0.0314,
+      "score": 0.8423
+    },
+    "P99": {
+      "f1": 0.3869,
+      "precision": 0.9077,
+      "recall": 0.2458,
+      "fpr": 0.0113,
+      "score": 0.7996
+    }
+  },
+  "best_val_loss": 0.00695,
+  "time_s": 301.2,
+  "field_completion": {
+    "source": "baseline_cnn_ae_fair_rerun_s789.json（2026-11-11 GPU重跑，**精确复现**：score/f1/auc/pr/早停epoch逐位一致）",
+    "verified": "重跑P99 score与归档逐位一致（delta +0.0000），故补齐字段即原跑真实字段",
+    "npz": "raw_scores_cnn_fair_rerun_s789.npz（val/test原始分数+标签，可独立复算全部指标）"
+  }
 }

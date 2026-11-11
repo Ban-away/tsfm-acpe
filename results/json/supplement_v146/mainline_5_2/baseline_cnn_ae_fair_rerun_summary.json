@@ -1,0 +1,12 @@
+{
+  "experiment": "B4 rerun summary (reproducibility check, NOT replacing archived n=5 statistics)",
+  "seeds": {
+    "789": 0.7996,
+    "2024": 0.9162
+  },
+  "archived": {
+    "789": 0.7996,
+    "2024": 0.9162
+  },
+  "note": "\u4e24\u7248\u5e76\u5b58\uff1a\u5f52\u6863\u539f\u503c\uff08\u7edf\u8ba1\u53e3\u5f84\uff09+ \u91cd\u8dd1\u7248\uff08\u5168\u5b57\u6bb5+npz\uff0c\u590d\u73b0\u6027\u68c0\u67e5\uff09"
+}
