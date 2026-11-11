@@ -1,0 +1,38 @@
+{
+  "experiment": "Mainline vs CNN-AE fair (n=5 vs n=5, actual PR-AUC)",
+  "mainline_fixed": 0.9221,
+  "mainline_std": 0.0083,
+  "mainline_per_seed": [
+    0.9272,
+    0.9087,
+    0.9167,
+    0.9316,
+    0.9263
+  ],
+  "cnnae_fair": 0.842,
+  "cnnae_fair_std": 0.0529,
+  "cnnae_fair_per_seed": [
+    0.7817,
+    0.8925,
+    0.8201,
+    0.7996,
+    0.9162
+  ],
+  "gap": 0.0801,
+  "ttest_ind": {
+    "t": 2.993,
+    "p": 0.0172,
+    "significant": true
+  },
+  "ttest_welch": {
+    "t": 2.993,
+    "p": 0.0378,
+    "significant": true
+  },
+  "ttest_n3vsn3_reference": {
+    "t": 2.615,
+    "p": 0.0591,
+    "significant": false
+  },
+  "note": "v14.6: n=5 vs n=5真实PR-AUC口径；n=3 vs n=3作参考保留"
+}

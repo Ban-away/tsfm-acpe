@@ -1,0 +1,202 @@
+{
+  "experiment": "mainline",
+  "method": "Chronos-FRD",
+  "dataset": "N-CMAPSS DS02",
+  "config": {
+    "W": 60,
+    "EP": 300,
+    "BS": 64,
+    "N_S": 14,
+    "LATENT": 64,
+    "BETA": 0.001,
+    "use_film": true,
+    "use_vae": true
+  },
+  "unified_score_formula": "(F1 + PR-AUC + AUC_late + Precision + (1-FPR)) / 5",
+  "results": {
+    "seed42": 0.9272,
+    "seed123": 0.9087,
+    "seed456": 0.9167,
+    "seed789": 0.9316,
+    "seed2024": 0.9263
+  },
+  "mean": 0.9221,
+  "std_population": 0.0083,
+  "n_seeds": 5,
+  "source": "E3 D_film臂固定规则max+P99（D＝主线定义）；per-seed明细见e3_D_film_seed*.json与final_statistics_actual_pr.json；PR-AUC全部为实际计算值（老3种子=原运行值，新2种子=npz复算）",
+  "comparison": {
+    "CNN-AE_5000w_EP100": 0.866,
+    "CNN-AE_full_EP300": 0.777,
+    "LOF": 0.781,
+    "note": "基线用5000窗+EP100，本文用41956窗+EP300，训练条件不同"
+  },
+  "fixed_rule_primary": {
+    "rule": "max pooling + P99 (validation percentile) —— 先验固定规则，无24组合测试选择",
+    "per_seed": [
+      0.9272,
+      0.9087,
+      0.9167,
+      0.9316,
+      0.9263
+    ],
+    "mean": 0.9221,
+    "std": 0.0083,
+    "n_seeds": 5,
+    "pr_auc_source": "老3种子=原E3运行值；新2种子=npz复算（new_seed_pr_auc.json）",
+    "formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5",
+    "fixed_rule_primary_n3_legacy": {
+      "per_seed": [
+        0.9272,
+        0.9087,
+        0.9167
+      ],
+      "mean": 0.9175,
+      "std": 0.0076,
+      "note": "v14.1老3种子值（新种子并入后由顶层字段取代）"
+    }
+  },
+  "fixed_rule_stats": {
+    "D_vs_A_n5": {
+      "t": 8.651,
+      "p": 0.001,
+      "significant": true
+    },
+    "D_vs_B_n5": {
+      "t": 2.184,
+      "p": 0.0943,
+      "significant": false
+    },
+    "fixed_rule_stats_n3_legacy": {
+      "D_vs_A": {
+        "t": 5.444,
+        "p": 0.0321
+      },
+      "vs_cnnae_0866": {
+        "t": 9.62,
+        "p": 0.0106
+      }
+    }
+  },
+  "historical_best24": {
+    "mean": 0.9052,
+    "note": "原n=3报告值：24组合(4池化×6阈值)按composite_8测试集选优——含选择自由度且选择准则与统一公式错配，降级为历史参考；其per-seed值=各自选优工作点的unified_score_late",
+    "per_seed": {
+      "seed42": 0.9272,
+      "seed123": 0.8903,
+      "seed456": 0.8982
+    }
+  },
+  "cnn_ae_fair_n5": {
+    "per_seed": [
+      0.7817,
+      0.8925,
+      0.8201,
+      0.7996,
+      0.9162
+    ],
+    "mean": 0.842,
+    "std": 0.0529,
+    "n_seeds": 5,
+    "note": "s789/s2024已归档独立JSON（baseline_cnn_ae_fair_s{seed}.json，含f1/auc/pr/早停epoch；precision/f1_recall/fpr/all_thresholds未存档，见该JSON的missing_fields约束说明）"
+  },
+  "a1_tests": {
+    "D_vs_B_paired": {
+      "t": 2.184,
+      "p": 0.0943,
+      "significant": false
+    },
+    "D_vs_A_paired": {
+      "t": 8.651,
+      "p": 0.001,
+      "significant": true
+    },
+    "A1_independent_n5_vs_n5": {
+      "t": 2.993,
+      "p": 0.0172,
+      "significant": true
+    },
+    "A1_welch": {
+      "t": 2.993,
+      "p": 0.0378,
+      "significant": true
+    },
+    "A1_onesample": {
+      "t": 19.347,
+      "p": 0.0,
+      "significant": true
+    },
+    "A1_n3_vs_n5": {
+      "t": 2.13,
+      "p": 0.0772,
+      "significant": false
+    },
+    "A1_n3_vs_n3": {
+      "t": 2.615,
+      "p": 0.0591,
+      "significant": false
+    },
+    "holm_family3": {
+      "D_vs_A_adj": 0.003,
+      "A1_adj": 0.0344,
+      "D_vs_B_adj": 0.0943,
+      "note": "Holm校正后DvsA/A1仍显著"
+    }
+  },
+  "n_seeds_mainline": 5,
+  "n_seeds_cnnae_fair": 5,
+  "note_v145": "v14.5: 主线n=5(真实PR-AUC from npz) + CNN-AE fair n=5; 旧n=3数据保留作参考",
+  "statistical_tests": {
+    "D_vs_B_paired_n5": {
+      "t": 2.184,
+      "p": 0.0943,
+      "significant": false,
+      "note": "4/5种子D>B，d_z=1.09大效应"
+    },
+    "D_vs_A_paired_n5": {
+      "t": 8.651,
+      "p": 0.001,
+      "significant": true,
+      "note": "FiLM效应"
+    },
+    "A1_vs_cnnae_fair_indep_n5vsn5": {
+      "t": 2.993,
+      "p": 0.0172,
+      "significant": true,
+      "note": "独立双样本；Welch p=0.0378"
+    },
+    "A1_vs_cnnae_fair_welch": {
+      "t": 2.993,
+      "p": 0.0378,
+      "significant": true
+    },
+    "holm_family3": {
+      "D_vs_A_adj": 0.003,
+      "A1_adj": 0.0344,
+      "D_vs_B_adj": 0.0943,
+      "note": "Holm校正后DvsA/A1仍显著，DvsB仍不显著"
+    },
+    "ci95_mean_n5": [
+      0.9118,
+      0.9324
+    ]
+  },
+  "statistical_tests_n3_legacy": {
+    "vs_CNN_AE_0866": {
+      "t_statistic": 3.497,
+      "p_value": 0.0729,
+      "significant_at_005": false,
+      "note": "p=0.073，边缘显著，95%CI下界恰为0.866"
+    },
+    "FiLM_effect_D_vs_A": {
+      "t_statistic": 4.728,
+      "p_value": 0.0419,
+      "significant_at_005": true,
+      "note": "p=0.042，FiLM提升统计显著"
+    },
+    "ci_95": [
+      0.8658,
+      0.9446
+    ]
+  },
+  "note_v146": "v14.6终稿：顶层全面n=5（固定规则max+P99，真实PR-AUC）；老n=3选优口径与旧检验移至*_n3_legacy字段作历史参考；主线与CNN-AE公平版同为先验验证集P99阈值口径"
+}

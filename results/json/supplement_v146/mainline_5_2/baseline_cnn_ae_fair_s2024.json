@@ -1,0 +1,28 @@
+{
+  "experiment": "CNN-AE fair s2024",
+  "seed": 2024,
+  "score": 0.9162,
+  "f1": 0.694,
+  "auc": 0.9864,
+  "pr_auc": 0.9588,
+  "early_stop_ep": 300,
+  "source": "cnn_fair_s2024.log",
+  "note": "从运行日志提取P99指标；完整指标需重跑（服务器已无GPU）",
+  "missing_fields": {
+    "absent": [
+      "precision",
+      "f1_recall",
+      "fpr",
+      "all_thresholds"
+    ],
+    "reason": "单种子脚本仅向日志输出主指标行（P99 score/F1/AUC/PR/ep）；原始分数npz未保存，无法本地复算细分阈值表",
+    "non_reproduction_note": "重跑无法复现归档值（CUDA训练非确定性+CUDA/CPU随机流不同），故不采用重跑补档，以联合约束式记录",
+    "joint_constraint": {
+      "formula": "precision + (1-fpr) = 5*score - f1 - pr_auc - auc",
+      "value": 1.9418
+    },
+    "recall_formula": "recall = f1*precision/(2*precision-f1)（给定precision即可复算）"
+  },
+  "protocol": "engine_disjoint + full_data + EP300 + early_stop(patience30) + AdamW wd=1e-3 + cosine + 验证集P99先验阈值",
+  "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+}
