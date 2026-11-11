@@ -178,7 +178,8 @@
     "ci95_mean_n5": [
       0.9118,
       0.9324
-    ]
+    ],
+    "_precision_note": "t检验基于4位小数per_seed数组（可精确复现）；全精度复算DvsA t=8.665 p=0.0010，结论不变"
   },
   "statistical_tests_n3_legacy": {
     "vs_CNN_AE_0866": {

@@ -110,6 +110,17 @@
       "t": 2.615,
       "p": 0.0591,
       "significant": false
+    },
+    "_precision_note": {
+      "note": "t检验基于下方4位小数per_seed数组计算（读者可用per_seed精确复现）；若从e3明细JSON全精度中间量复算：DvsA t=8.665(p=0.0010)、DvsB t=2.185(p=0.0942)——舍入差异，结论不变",
+      "D_vs_A_full_precision": {
+        "t": 8.665,
+        "p": 0.001
+      },
+      "D_vs_B_full_precision": {
+        "t": 2.185,
+        "p": 0.0942
+      }
     }
   }
 }

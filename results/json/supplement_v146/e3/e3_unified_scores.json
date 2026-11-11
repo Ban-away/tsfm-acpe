@@ -228,7 +228,7 @@
     "pr_auc_source": "npz_actual (raw_scores npz本地复算)"
   },
   "_meta": {
-    "note": "老9条目=各自选优工作点（v14.0选优口径，历史参考）；新6条目(v14.5补充)=各自选优工作点+真实PR-AUC(npz)。统计口径以e3_fixed_rule_scores.json(固定max+P99)为准",
+    "note": "老12条目（D/B/A/C四臂×3种子）=各自选优工作点（v14.0选优口径，历史参考）；新6条目(v14.5补充,D/B/A×s789/s2024)=各自选优工作点+真实PR-AUC(npz)。统计口径以e3_fixed_rule_scores.json(固定max+P99, n=5)为准",
     "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
   }
 }
