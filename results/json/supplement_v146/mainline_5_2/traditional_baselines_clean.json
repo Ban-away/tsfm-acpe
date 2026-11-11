@@ -1,6 +1,6 @@
 {
   "experiment": "W7: traditional baselines under CLEAN protocol (same split/window/normalization/P95 as mainline)",
-  "protocol_note": "\u5212\u5206/\u7a97\u53e3/\u4f20\u611f\u5668\u9009\u62e9/\u5f52\u4e00\u5316/\u5148\u9a8cP95\u5168\u90e8\u590d\u523bclean_runner.py\u2014\u2014\u9996\u6b21\u8de8\u6570\u636e\u96c6\u540c\u534f\u8bae\u57fa\u7ebf\uff08P0-12\u56de\u5e94\uff09",
+  "protocol_note": "划分/窗口/传感器选择/归一化/先验P95全部复刻clean_runner.py——首次跨数据集同协议基线（P0-12回应）",
   "results": {
     "fd001": {
       "dataset": "fd001",
@@ -1022,5 +1022,6 @@
         }
       }
     }
-  }
+  },
+  "_deprecated": "协议失配版：FD001/FD003用了W30（归档为W60）、FD002/FD004用了N_S=14（归档为N7）——已被traditional_baselines_clean_v2.json（协议对齐版）替代，本文件仅留档（2026-11-11）"
 }
