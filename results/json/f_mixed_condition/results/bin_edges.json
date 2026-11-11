@@ -1,0 +1,26 @@
+{
+ "edge_source": "train",
+ "n_rows_used": 4495287,
+ "units_used": [
+  2,
+  5,
+  10,
+  16,
+  18
+ ],
+ "cols": [
+  "alt",
+  "Mach"
+ ],
+ "edges": {
+  "alt": [
+   19059.0,
+   26057.0
+  ],
+  "Mach": [
+   0.592640995979309,
+   0.6697530150413511
+  ]
+ },
+ "note": "bin index = np.digitize(w, edges)；两列各 3 箱 → 3x3=9 个工况格"
+}

@@ -1,0 +1,20 @@
+{
+ "edge_source": "pooled",
+ "n_rows_used": 6517190,
+ "units_used": "all",
+ "cols": [
+  "alt",
+  "Mach"
+ ],
+ "edges": {
+  "alt": [
+   18103.0,
+   25005.0
+  ],
+  "Mach": [
+   0.580797016620636,
+   0.6639569997787479
+  ]
+ },
+ "note": "bin index = np.digitize(w, edges)；两列各 3 箱 → 3x3=9 个工况格"
+}
