@@ -770,6 +770,73 @@
       "n_common_engines": 88,
       "per_engine_auc_correlation_s42_vs_s789": 0.5563,
       "note": "发动机级难度跨种子高度相关则难度为数据属性而非训练噪声"
+    },
+    "four_seed": {
+      "s42": {
+        "overall_auc": 0.7298,
+        "engine_auc_mean": 0.7384,
+        "engine_auc_std": 0.2633,
+        "fail_engines_below_random": 15,
+        "per_condition_auc": {
+          "cond0": 0.7087,
+          "cond1": 0.7672,
+          "cond2": 0.7012,
+          "cond3": 0.7094,
+          "cond4": 0.7085,
+          "cond5": 0.7613
+        }
+      },
+      "s123": {
+        "overall_auc": 0.708,
+        "engine_auc_mean": 0.7215,
+        "engine_auc_std": 0.2556,
+        "fail_engines_below_random": 15,
+        "per_condition_auc": {
+          "cond0": 0.6983,
+          "cond1": 0.7468,
+          "cond2": 0.6668,
+          "cond3": 0.6625,
+          "cond4": 0.6894,
+          "cond5": 0.7605
+        }
+      },
+      "s456": {
+        "overall_auc": 0.6981,
+        "engine_auc_mean": 0.7178,
+        "engine_auc_std": 0.2645,
+        "fail_engines_below_random": 16,
+        "per_condition_auc": {
+          "cond0": 0.6613,
+          "cond1": 0.7637,
+          "cond2": 0.6264,
+          "cond3": 0.7101,
+          "cond4": 0.6964,
+          "cond5": 0.7366
+        }
+      },
+      "s789": {
+        "overall_auc": 0.7911,
+        "engine_auc_mean": 0.8352,
+        "engine_auc_std": 0.2372,
+        "fail_engines_below_random": 10,
+        "per_condition_auc": {
+          "cond0": 0.7951,
+          "cond1": 0.8247,
+          "cond2": 0.6819,
+          "cond3": 0.8492,
+          "cond4": 0.8004,
+          "cond5": 0.7901
+        }
+      },
+      "cross_seed_correlations": {
+        "s42_vs_s123": 0.8748,
+        "s42_vs_s456": 0.7879,
+        "s42_vs_s789": 0.5563,
+        "s123_vs_s456": 0.8199,
+        "s123_vs_s789": 0.6473,
+        "s456_vs_s789": 0.5414
+      },
+      "four_seed_conclusion": "四种子全部与归档clean逐位复现；逐机组难度跨种子相关r≈0.5-0.65，发动机级fail率10-17%——异质性为稳定数据属性"
     }
   }
 }

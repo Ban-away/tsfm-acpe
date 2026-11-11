@@ -1,0 +1,13 @@
+{
+  "method": "cnn_ae_full",
+  "f1": 0.3404,
+  "pr_auc": 0.7647,
+  "auc": 0.8898,
+  "score": 0.7769,
+  "_archived_meta": {
+    "seed": 42,
+    "protocol": "全量41956窗+EP300裸跑（无早停/无正则/单跑）",
+    "note": "训练条件未存档于原JSON，按5_2日志记载回填（2026-11-11）；公平版见baseline_cnn_ae_fair_ncmapss.json（5种子+早停+AdamW+cosine，0.8420）",
+    "superseded_by": "baseline_cnn_ae_fair_ncmapss.json（CNN-AE fair 0.8420±0.0529（同协议，5种子+早停+正则））——引用fair版勿混用旧口径"
+  }
+}

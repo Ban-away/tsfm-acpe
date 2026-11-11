@@ -66,7 +66,7 @@
     "pr_auc": 0.8825,
     "pr_auc_source": "npz_actual"
   },
-  "vus_pr": null,
+  "vus_pr": 0.8846,
   "all_scores": {
     "max_P85": {
       "f1": 0.825919537225794,
@@ -627,5 +627,7 @@
     "composite_5": "(auc_late + auc_full + f1 + acc + (1-fpr)) / 5 —— 脚本内部5指标合成，不含PR-AUC",
     "unified_score": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5 —— 论文统一综合得分（真实PR-AUC）",
     "note": "pr_auc为run级全局量；vus_pr=None（E3全部运行一致，论文不使用VUS-PR）"
-  }
+  },
+  "vus_roc": 0.7756,
+  "vus_note": "v14.7修复计算：get_metrics(metric='vus', slidingWindow=60)——原调用漏slidingWindow且metric串'VUS-PR'非法"
 }

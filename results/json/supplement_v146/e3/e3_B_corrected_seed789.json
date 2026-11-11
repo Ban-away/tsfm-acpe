@@ -39,8 +39,7 @@
     "score": "max",
     "threshold": "P90",
     "threshold_source": "validation_set",
-    "composite_8": 0.8640117534526232,
-    "pr_auc": 0.9295
+    "composite_8": 0.8640117534526232
   },
   "best_score_5": "max_P95",
   "best_composite_5": 0.872405945913111,
@@ -61,10 +60,9 @@
     "threshold": "P95",
     "threshold_source": "validation_set",
     "composite_8": 0.8568091441038163,
-    "composite_5": 0.872405945913111,
-    "pr_auc": 0.9295
+    "composite_5": 0.872405945913111
   },
-  "vus_pr": null,
+  "vus_pr": 0.9309,
   "all_scores": {
     "max_P85": {
       "f1": 0.8764930376482722,
@@ -83,11 +81,7 @@
       "threshold": "P85",
       "threshold_source": "validation_set",
       "composite_8": 0.8557014289438548,
-      "composite_5": 0.8390865095657537,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8573,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8390865095657537
     },
     "max_P90": {
       "f1": 0.8756610924351755,
@@ -106,11 +100,7 @@
       "threshold": "P90",
       "threshold_source": "validation_set",
       "composite_8": 0.8640117534526232,
-      "composite_5": 0.8595262072572796,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8829,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8595262072572796
     },
     "max_P93": {
       "f1": 0.8634257196328313,
@@ -129,11 +119,7 @@
       "threshold": "P93",
       "threshold_source": "validation_set",
       "composite_8": 0.8625675042269901,
-      "composite_5": 0.8701352397169326,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.9006,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8701352397169326
     },
     "max_P95": {
       "f1": 0.8490375802016498,
@@ -152,11 +138,7 @@
       "threshold": "P95",
       "threshold_source": "validation_set",
       "composite_8": 0.8568091441038163,
-      "composite_5": 0.872405945913111,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.9085,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.872405945913111
     },
     "max_P97": {
       "f1": 0.8141036411204186,
@@ -175,11 +157,7 @@
       "threshold": "P97",
       "threshold_source": "validation_set",
       "composite_8": 0.8386288722504809,
-      "composite_5": 0.8667584454928001,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.9127,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8667584454928001
     },
     "max_P99": {
       "f1": 0.7687124431146757,
@@ -198,11 +176,7 @@
       "threshold": "P99",
       "threshold_source": "validation_set",
       "composite_8": 0.8135262597862067,
-      "composite_5": 0.853413004375026,
-      "pr_auc": 0.9295,
-      "unified_score": 0.9094,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.853413004375026
     },
     "mean_P85": {
       "f1": 0.86494005973569,
@@ -221,11 +195,7 @@
       "threshold": "P85",
       "threshold_source": "validation_set",
       "composite_8": 0.8365184881421056,
-      "composite_5": 0.8137470136702726,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8381,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8137470136702726
     },
     "mean_P90": {
       "f1": 0.8583963369183262,
@@ -244,11 +214,7 @@
       "threshold": "P90",
       "threshold_source": "validation_set",
       "composite_8": 0.8402663725422873,
-      "composite_5": 0.8309762063668007,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.861,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8309762063668007
     },
     "mean_P93": {
       "f1": 0.8444109765010742,
@@ -267,11 +233,7 @@
       "threshold": "P93",
       "threshold_source": "validation_set",
       "composite_8": 0.8373177659299407,
-      "composite_5": 0.8402400140068359,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8769,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8402400140068359
     },
     "mean_P95": {
       "f1": 0.8255691447941,
@@ -290,11 +252,7 @@
       "threshold": "P95",
       "threshold_source": "validation_set",
       "composite_8": 0.8291915253779405,
-      "composite_5": 0.8419514857288874,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.885,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8419514857288874
     },
     "mean_P97": {
       "f1": 0.7902548977291802,
@@ -313,11 +271,7 @@
       "threshold": "P97",
       "threshold_source": "validation_set",
       "composite_8": 0.8110180334841346,
-      "composite_5": 0.8364623350857319,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8887,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8364623350857319
     },
     "mean_P99": {
       "f1": 0.6318507085730322,
@@ -336,11 +290,7 @@
       "threshold": "P99",
       "threshold_source": "validation_set",
       "composite_8": 0.7340471702911363,
-      "composite_5": 0.7958040265775509,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8796,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.7958040265775509
     },
     "top3_P85": {
       "f1": 0.8726023475522474,
@@ -359,11 +309,7 @@
       "threshold": "P85",
       "threshold_source": "validation_set",
       "composite_8": 0.8476293698535088,
-      "composite_5": 0.8267943054247373,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8464,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8267943054247373
     },
     "top3_P90": {
       "f1": 0.8675533746556474,
@@ -382,11 +328,7 @@
       "threshold": "P90",
       "threshold_source": "validation_set",
       "composite_8": 0.8553989676042814,
-      "composite_5": 0.8513983028997242,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8783,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8513983028997242
     },
     "top3_P93": {
       "f1": 0.8557198443579768,
@@ -405,11 +347,7 @@
       "threshold": "P93",
       "threshold_source": "validation_set",
       "composite_8": 0.8526639552295155,
-      "composite_5": 0.8585933895603699,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8913,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8585933895603699
     },
     "top3_P95": {
       "f1": 0.8466349422161795,
@@ -428,11 +366,7 @@
       "threshold": "P95",
       "threshold_source": "validation_set",
       "composite_8": 0.8493438980560286,
-      "composite_5": 0.8607853282122514,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8972,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8607853282122514
     },
     "top3_P97": {
       "f1": 0.8055349405089656,
@@ -451,11 +385,7 @@
       "threshold": "P97",
       "threshold_source": "validation_set",
       "composite_8": 0.8279484329150189,
-      "composite_5": 0.8545709195589138,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.9023,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8545709195589138
     },
     "top3_P99": {
       "f1": 0.7030950861518824,
@@ -474,11 +404,7 @@
       "threshold": "P99",
       "threshold_source": "validation_set",
       "composite_8": 0.7753085580544774,
-      "composite_5": 0.827229402483329,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.897,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.827229402483329
     },
     "latehalf_P85": {
       "f1": 0.864428091439408,
@@ -497,11 +423,7 @@
       "threshold": "P85",
       "threshold_source": "validation_set",
       "composite_8": 0.8385535329366873,
-      "composite_5": 0.818795296044558,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8434,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.818795296044558
     },
     "latehalf_P90": {
       "f1": 0.8558079725675096,
@@ -520,11 +442,7 @@
       "threshold": "P90",
       "threshold_source": "validation_set",
       "composite_8": 0.8400639810932871,
-      "composite_5": 0.8332102488509413,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8637,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8332102488509413
     },
     "latehalf_P93": {
       "f1": 0.8428327000422193,
@@ -543,11 +461,7 @@
       "threshold": "P93",
       "threshold_source": "validation_set",
       "composite_8": 0.8373927065199218,
-      "composite_5": 0.8416990490743101,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8783,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8416990490743101
     },
     "latehalf_P95": {
       "f1": 0.8269112030917697,
@@ -566,11 +480,7 @@
       "threshold": "P95",
       "threshold_source": "validation_set",
       "composite_8": 0.8306496732354401,
-      "composite_5": 0.8433574388654949,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8854,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8433574388654949
     },
     "latehalf_P97": {
       "f1": 0.771868456706491,
@@ -589,11 +499,7 @@
       "threshold": "P97",
       "threshold_source": "validation_set",
       "composite_8": 0.8041392932004201,
-      "composite_5": 0.8367379519373586,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8938,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8367379519373586
     },
     "latehalf_P99": {
       "f1": 0.6757877055620275,
@@ -612,19 +518,11 @@
       "threshold": "P99",
       "threshold_source": "validation_set",
       "composite_8": 0.7566019416411003,
-      "composite_5": 0.8112474512432432,
-      "pr_auc": 0.9295,
-      "pr_auc_source": "npz_actual (raw_scores npz本地复算)",
-      "unified_score": 0.8877,
-      "unified_formula": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5"
+      "composite_5": 0.8112474512432432
     }
   },
   "n_test_pos": 23701,
   "n_test_neg": 9991,
-  "_formulas": {
-    "composite_5": "(auc_late + auc_full + f1 + acc + (1-fpr)) / 5 —— 脚本内部5指标合成，不含PR-AUC（无需PR回填，历史值原样保留）",
-    "composite_8": "(auc_late + auc_full + f1 + acc + prec + rec + (1-fpr) + (1-fnr)) / 8  [rec与(1-fnr)数值相同] —— 脚本内部8指标合成，不含PR-AUC",
-    "unified_score": "(f1 + pr_auc + auc_late + prec + (1-fpr)) / 5 —— 论文统一综合得分（真实PR-AUC），见all_scores[*].unified_score",
-    "note": "pr_auc为run级全局量（与工作点无关，PR曲线对全部阈值积分），各all_scores条目共用同一pr_auc"
-  }
+  "vus_roc": 0.8761,
+  "vus_note": "v14.7修复计算：get_metrics(metric='vus', slidingWindow=60)——原调用漏slidingWindow且metric串'VUS-PR'非法"
 }
