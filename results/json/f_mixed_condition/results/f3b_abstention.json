@@ -1,0 +1,660 @@
+{
+  "experiment": "F3-b abstention arm (post-hoc selective evaluation, zero-GPU)",
+  "protocol": "协议§5.1裁定+§5.2三口径；动机=回答\"为何不弃权\"（弃权代价量化），不再写抑制混合误报",
+  "arm": "D_film (FiLM主线) 5种子，DS02",
+  "theta_def": "机组内纯窗负样本P99（transductive，与F2a同口径——descriptive声明）",
+  "calibers": {
+    "1_common_subset": "纯窗（J=0）上的FPR/recall/AUC（机组内θ）",
+    "2_selective": "coverage=纯窗占比；评分窗风险；弃权窗双边界（as-alarm悲观/as-noalarm乐观）",
+    "3_full_set": "既有全量口径（引用0.9221±0.0083主表，不重算）"
+  },
+  "AURC_note": "二元弃权（纯/混二分）下risk-coverage退化为单点，AURC不适用——如实声明",
+  "results": {
+    "s123": {
+      "per_unit": {
+        "11": {
+          "n_win": 11057,
+          "n_pure": 10447,
+          "n_mixed": 610,
+          "coverage": 0.9448,
+          "caliber1_pure": {
+            "fpr": 0.0101,
+            "recall": 0.1812,
+            "auc": 0.8928
+          },
+          "caliber2_selective": {
+            "coverage": 0.9448,
+            "risk_fpr_scored": 0.0101,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0562,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.1846,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.1713
+          },
+          "full_reference": {
+            "fpr": 0.0099,
+            "recall": 0.1846,
+            "auc": 0.8948
+          }
+        },
+        "14": {
+          "n_win": 2611,
+          "n_pure": 2611,
+          "n_mixed": 0,
+          "coverage": 1.0,
+          "caliber1_pure": {
+            "fpr": 0.0102,
+            "recall": 0.0146,
+            "auc": 0.8504
+          },
+          "caliber2_selective": {
+            "coverage": 1.0,
+            "risk_fpr_scored": 0.0102,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.0146,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.0146
+          },
+          "full_reference": {
+            "fpr": 0.0102,
+            "recall": 0.0146,
+            "auc": 0.8504
+          }
+        },
+        "15": {
+          "n_win": 7223,
+          "n_pure": 6879,
+          "n_mixed": 344,
+          "coverage": 0.9524,
+          "caliber1_pure": {
+            "fpr": 0.0103,
+            "recall": 0.1089,
+            "auc": 0.9103
+          },
+          "caliber2_selective": {
+            "coverage": 0.9524,
+            "risk_fpr_scored": 0.0103,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0504,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.1082,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.1039
+          },
+          "full_reference": {
+            "fpr": 0.0098,
+            "recall": 0.1082,
+            "auc": 0.9092
+          }
+        },
+        "20": {
+          "n_win": 12801,
+          "n_pure": 12152,
+          "n_mixed": 649,
+          "coverage": 0.9493,
+          "caliber1_pure": {
+            "fpr": 0.0102,
+            "recall": 0.2503,
+            "auc": 0.8363
+          },
+          "caliber2_selective": {
+            "coverage": 0.9493,
+            "risk_fpr_scored": 0.0102,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0559,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.2497,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.238
+          },
+          "full_reference": {
+            "fpr": 0.0099,
+            "recall": 0.2497,
+            "auc": 0.8375
+          }
+        }
+      },
+      "eq_weight": {
+        "coverage": 0.9616,
+        "fpr_pure": 0.0102,
+        "fpr_full": 0.01,
+        "auc_pure": 0.8725,
+        "auc_full": 0.873
+      }
+    },
+    "s2024": {
+      "per_unit": {
+        "11": {
+          "n_win": 11057,
+          "n_pure": 10447,
+          "n_mixed": 610,
+          "coverage": 0.9448,
+          "caliber1_pure": {
+            "fpr": 0.0101,
+            "recall": 0.3303,
+            "auc": 0.9381
+          },
+          "caliber2_selective": {
+            "coverage": 0.9448,
+            "risk_fpr_scored": 0.0101,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0562,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.3392,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.3122
+          },
+          "full_reference": {
+            "fpr": 0.0102,
+            "recall": 0.3392,
+            "auc": 0.9393
+          }
+        },
+        "14": {
+          "n_win": 2611,
+          "n_pure": 2611,
+          "n_mixed": 0,
+          "coverage": 1.0,
+          "caliber1_pure": {
+            "fpr": 0.0102,
+            "recall": 0.0167,
+            "auc": 0.9297
+          },
+          "caliber2_selective": {
+            "coverage": 1.0,
+            "risk_fpr_scored": 0.0102,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.0167,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.0167
+          },
+          "full_reference": {
+            "fpr": 0.0102,
+            "recall": 0.0167,
+            "auc": 0.9297
+          }
+        },
+        "15": {
+          "n_win": 7223,
+          "n_pure": 6879,
+          "n_mixed": 344,
+          "coverage": 0.9524,
+          "caliber1_pure": {
+            "fpr": 0.0103,
+            "recall": 0.2935,
+            "auc": 0.9611
+          },
+          "caliber2_selective": {
+            "coverage": 0.9524,
+            "risk_fpr_scored": 0.0103,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0504,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.291,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.2799
+          },
+          "full_reference": {
+            "fpr": 0.0098,
+            "recall": 0.291,
+            "auc": 0.9601
+          }
+        },
+        "20": {
+          "n_win": 12801,
+          "n_pure": 12152,
+          "n_mixed": 649,
+          "coverage": 0.9493,
+          "caliber1_pure": {
+            "fpr": 0.0102,
+            "recall": 0.359,
+            "auc": 0.879
+          },
+          "caliber2_selective": {
+            "coverage": 0.9493,
+            "risk_fpr_scored": 0.0102,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0559,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.3577,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.3414
+          },
+          "full_reference": {
+            "fpr": 0.0096,
+            "recall": 0.3577,
+            "auc": 0.8805
+          }
+        }
+      },
+      "eq_weight": {
+        "coverage": 0.9616,
+        "fpr_pure": 0.0102,
+        "fpr_full": 0.01,
+        "auc_pure": 0.927,
+        "auc_full": 0.9274
+      }
+    },
+    "s42": {
+      "per_unit": {
+        "11": {
+          "n_win": 11057,
+          "n_pure": 10447,
+          "n_mixed": 610,
+          "coverage": 0.9448,
+          "caliber1_pure": {
+            "fpr": 0.0101,
+            "recall": 0.3448,
+            "auc": 0.9354
+          },
+          "caliber2_selective": {
+            "coverage": 0.9448,
+            "risk_fpr_scored": 0.0101,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0562,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.3541,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.3259
+          },
+          "full_reference": {
+            "fpr": 0.0105,
+            "recall": 0.3541,
+            "auc": 0.9369
+          }
+        },
+        "14": {
+          "n_win": 2611,
+          "n_pure": 2611,
+          "n_mixed": 0,
+          "coverage": 1.0,
+          "caliber1_pure": {
+            "fpr": 0.0102,
+            "recall": 0.016,
+            "auc": 0.9285
+          },
+          "caliber2_selective": {
+            "coverage": 1.0,
+            "risk_fpr_scored": 0.0102,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.016,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.016
+          },
+          "full_reference": {
+            "fpr": 0.0102,
+            "recall": 0.016,
+            "auc": 0.9285
+          }
+        },
+        "15": {
+          "n_win": 7223,
+          "n_pure": 6879,
+          "n_mixed": 344,
+          "coverage": 0.9524,
+          "caliber1_pure": {
+            "fpr": 0.0103,
+            "recall": 0.286,
+            "auc": 0.9612
+          },
+          "caliber2_selective": {
+            "coverage": 0.9524,
+            "risk_fpr_scored": 0.0103,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0504,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.2842,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.2727
+          },
+          "full_reference": {
+            "fpr": 0.0098,
+            "recall": 0.2842,
+            "auc": 0.9604
+          }
+        },
+        "20": {
+          "n_win": 12801,
+          "n_pure": 12152,
+          "n_mixed": 649,
+          "coverage": 0.9493,
+          "caliber1_pure": {
+            "fpr": 0.0102,
+            "recall": 0.3541,
+            "auc": 0.8703
+          },
+          "caliber2_selective": {
+            "coverage": 0.9493,
+            "risk_fpr_scored": 0.0102,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0559,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.3532,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.3367
+          },
+          "full_reference": {
+            "fpr": 0.0096,
+            "recall": 0.3532,
+            "auc": 0.8718
+          }
+        }
+      },
+      "eq_weight": {
+        "coverage": 0.9616,
+        "fpr_pure": 0.0102,
+        "fpr_full": 0.01,
+        "auc_pure": 0.9238,
+        "auc_full": 0.9244
+      }
+    },
+    "s456": {
+      "per_unit": {
+        "11": {
+          "n_win": 11057,
+          "n_pure": 10447,
+          "n_mixed": 610,
+          "coverage": 0.9448,
+          "caliber1_pure": {
+            "fpr": 0.0101,
+            "recall": 0.2075,
+            "auc": 0.9002
+          },
+          "caliber2_selective": {
+            "coverage": 0.9448,
+            "risk_fpr_scored": 0.0101,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0562,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.2108,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.1962
+          },
+          "full_reference": {
+            "fpr": 0.0099,
+            "recall": 0.2108,
+            "auc": 0.9023
+          }
+        },
+        "14": {
+          "n_win": 2611,
+          "n_pure": 2611,
+          "n_mixed": 0,
+          "coverage": 1.0,
+          "caliber1_pure": {
+            "fpr": 0.0102,
+            "recall": 0.0167,
+            "auc": 0.8998
+          },
+          "caliber2_selective": {
+            "coverage": 1.0,
+            "risk_fpr_scored": 0.0102,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.0167,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.0167
+          },
+          "full_reference": {
+            "fpr": 0.0102,
+            "recall": 0.0167,
+            "auc": 0.8998
+          }
+        },
+        "15": {
+          "n_win": 7223,
+          "n_pure": 6879,
+          "n_mixed": 344,
+          "coverage": 0.9524,
+          "caliber1_pure": {
+            "fpr": 0.0103,
+            "recall": 0.1687,
+            "auc": 0.9389
+          },
+          "caliber2_selective": {
+            "coverage": 0.9524,
+            "risk_fpr_scored": 0.0103,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0504,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.1674,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.1609
+          },
+          "full_reference": {
+            "fpr": 0.0098,
+            "recall": 0.1674,
+            "auc": 0.9377
+          }
+        },
+        "20": {
+          "n_win": 12801,
+          "n_pure": 12152,
+          "n_mixed": 649,
+          "coverage": 0.9493,
+          "caliber1_pure": {
+            "fpr": 0.0102,
+            "recall": 0.2714,
+            "auc": 0.8462
+          },
+          "caliber2_selective": {
+            "coverage": 0.9493,
+            "risk_fpr_scored": 0.0102,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0559,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.2708,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.2581
+          },
+          "full_reference": {
+            "fpr": 0.0099,
+            "recall": 0.2708,
+            "auc": 0.8474
+          }
+        }
+      },
+      "eq_weight": {
+        "coverage": 0.9616,
+        "fpr_pure": 0.0102,
+        "fpr_full": 0.01,
+        "auc_pure": 0.8963,
+        "auc_full": 0.8968
+      }
+    },
+    "s789": {
+      "per_unit": {
+        "11": {
+          "n_win": 11057,
+          "n_pure": 10447,
+          "n_mixed": 610,
+          "coverage": 0.9448,
+          "caliber1_pure": {
+            "fpr": 0.0101,
+            "recall": 0.2943,
+            "auc": 0.9236
+          },
+          "caliber2_selective": {
+            "coverage": 0.9448,
+            "risk_fpr_scored": 0.0101,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0562,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.3031,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.2782
+          },
+          "full_reference": {
+            "fpr": 0.0102,
+            "recall": 0.3031,
+            "auc": 0.9253
+          }
+        },
+        "14": {
+          "n_win": 2611,
+          "n_pure": 2611,
+          "n_mixed": 0,
+          "coverage": 1.0,
+          "caliber1_pure": {
+            "fpr": 0.0102,
+            "recall": 0.0153,
+            "auc": 0.919
+          },
+          "caliber2_selective": {
+            "coverage": 1.0,
+            "risk_fpr_scored": 0.0102,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.0153,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.0153
+          },
+          "full_reference": {
+            "fpr": 0.0102,
+            "recall": 0.0153,
+            "auc": 0.919
+          }
+        },
+        "15": {
+          "n_win": 7223,
+          "n_pure": 6879,
+          "n_mixed": 344,
+          "coverage": 0.9524,
+          "caliber1_pure": {
+            "fpr": 0.0103,
+            "recall": 0.2755,
+            "auc": 0.9556
+          },
+          "caliber2_selective": {
+            "coverage": 0.9524,
+            "risk_fpr_scored": 0.0103,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0504,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.2736,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.2627
+          },
+          "full_reference": {
+            "fpr": 0.0098,
+            "recall": 0.2736,
+            "auc": 0.9549
+          }
+        },
+        "20": {
+          "n_win": 12801,
+          "n_pure": 12152,
+          "n_mixed": 649,
+          "coverage": 0.9493,
+          "caliber1_pure": {
+            "fpr": 0.0102,
+            "recall": 0.318,
+            "auc": 0.8636
+          },
+          "caliber2_selective": {
+            "coverage": 0.9493,
+            "risk_fpr_scored": 0.0102,
+            "abstained_as_alarm": {
+              "fpr_bound": 0.0559,
+              "note": "悲观界：弃权负窗全记报警"
+            },
+            "abstained_as_noalarm": {
+              "recall_bound": 0.3176,
+              "note": "乐观界：弃权正窗全记漏检→recall=纯窗命中/全部正窗"
+            },
+            "recall_all_pos": 0.3024
+          },
+          "full_reference": {
+            "fpr": 0.0099,
+            "recall": 0.3176,
+            "auc": 0.8648
+          }
+        }
+      },
+      "eq_weight": {
+        "coverage": 0.9616,
+        "fpr_pure": 0.0102,
+        "fpr_full": 0.01,
+        "auc_pure": 0.9154,
+        "auc_full": 0.916
+      }
+    }
+  },
+  "summary": {
+    "n_seeds": 5,
+    "coverage_mean": 0.9616,
+    "fpr_pure_mean": 0.0102,
+    "fpr_full_mean": 0.01,
+    "fpr_delta_abstain_cost": 0.0002,
+    "auc_pure_mean": 0.907,
+    "auc_full_mean": 0.9075
+  },
+  "conclusion": "弃权代价量化：按真值分层弃权混合窗（覆盖损失3.8%）使FPR恶化0.02pp、AUC变化-0.0005——弃权无收益（混合窗FPR本就更低，弃掉它们反而抬高了剩余纯窗的FPR占比）——直接回答审稿人\"为何不弃权\"",
+  "limitation": "后验口径（用离线真值分层）；在线判据不可用（F6召回0.136）；训练侧纯窗重训臂未跑（F2a已证混合窗分数无差异，二阶效应）"
+}
