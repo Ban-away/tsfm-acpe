@@ -1,0 +1,532 @@
+{
+  "experiment": "F4 changepoint benchmark v3 (protocol-aligned: 200/200, overseg rate)",
+  "methods": "PELT/BinSeg/WBS(ruptures l2+BIC) + CUSUM(滑动) + RecBin(本文S2判据)",
+  "ground_truth": {
+    "DS02注入": "200条拼接两工况稳态段(边界=拼接点, 精确)",
+    "E5合成": "200条clean相位边界(share累乘, 无phase列; 行数与duration/dt一致性已核查)"
+  },
+  "e5_truth_check": [
+    {
+      "file": "run_0001.csv",
+      "n_rows": 7783,
+      "duration_s": 389.1,
+      "dt": 0.05,
+      "n_from_meta": 7782
+    },
+    {
+      "file": "run_0002.csv",
+      "n_rows": 7170,
+      "duration_s": 358.45000000000005,
+      "dt": 0.05,
+      "n_from_meta": 7169
+    },
+    {
+      "file": "run_0003.csv",
+      "n_rows": 6251,
+      "duration_s": 312.5,
+      "dt": 0.05,
+      "n_from_meta": 6250
+    },
+    {
+      "file": "run_0004.csv",
+      "n_rows": 7342,
+      "duration_s": 367.05,
+      "dt": 0.05,
+      "n_from_meta": 7341
+    },
+    {
+      "file": "run_0005.csv",
+      "n_rows": 8435,
+      "duration_s": 421.70000000000005,
+      "dt": 0.05,
+      "n_from_meta": 8434
+    }
+  ],
+  "metrics": "tol5/15/30为Hungarian一对一匹配容差; overseg_rate_per1000_tol15=(检出-匹配)/(样本/1000)",
+  "protocol_deviations": [
+    "BOCPD(NIG共轭)未纳入: 纯Python实现在长序列实测挂起(v2实测>1.5h无产出), 以滑动CUSUM替代",
+    "GT-SysID真实瞬态档未纳入(无公开对齐真值), 第二档用E5合成clean"
+  ],
+  "results": {
+    "DS02注入|EGT单变量|PELT": {
+      "tol5": {
+        "precision": 0.112,
+        "recall": 0.995,
+        "f1": 0.202,
+        "loc_err_median": 1.0
+      },
+      "tol15": {
+        "precision": 0.113,
+        "recall": 1.0,
+        "f1": 0.203,
+        "loc_err_median": 1.0
+      },
+      "tol30": {
+        "precision": 0.113,
+        "recall": 1.0,
+        "f1": 0.203,
+        "loc_err_median": 1.0
+      },
+      "overseg_rate_per1000_tol15": 19.648,
+      "n_detected_total": 1774,
+      "n_true_total": 200,
+      "time_ms_per_seq": 52.5
+    },
+    "DS02注入|EGT单变量|BinSeg": {
+      "tol5": {
+        "precision": 0.113,
+        "recall": 1.0,
+        "f1": 0.203,
+        "loc_err_median": 1.0
+      },
+      "tol15": {
+        "precision": 0.113,
+        "recall": 1.0,
+        "f1": 0.203,
+        "loc_err_median": 1.0
+      },
+      "tol30": {
+        "precision": 0.113,
+        "recall": 1.0,
+        "f1": 0.203,
+        "loc_err_median": 1.0
+      },
+      "overseg_rate_per1000_tol15": 19.585,
+      "n_detected_total": 1769,
+      "n_true_total": 200,
+      "time_ms_per_seq": 29.5
+    },
+    "DS02注入|EGT单变量|WBS": {
+      "tol5": {
+        "precision": 0.216,
+        "recall": 0.985,
+        "f1": 0.355,
+        "loc_err_median": 1.0
+      },
+      "tol15": {
+        "precision": 0.216,
+        "recall": 0.985,
+        "f1": 0.355,
+        "loc_err_median": 1.0
+      },
+      "tol30": {
+        "precision": 0.216,
+        "recall": 0.985,
+        "f1": 0.355,
+        "loc_err_median": 1.0
+      },
+      "overseg_rate_per1000_tol15": 8.913,
+      "n_detected_total": 911,
+      "n_true_total": 200,
+      "time_ms_per_seq": 14.1
+    },
+    "DS02注入|EGT单变量|CUSUM": {
+      "tol5": {
+        "precision": 0.016,
+        "recall": 0.045,
+        "f1": 0.023,
+        "loc_err_median": 3.0
+      },
+      "tol15": {
+        "precision": 0.307,
+        "recall": 0.88,
+        "f1": 0.455,
+        "loc_err_median": 9.0
+      },
+      "tol30": {
+        "precision": 0.347,
+        "recall": 0.995,
+        "f1": 0.514,
+        "loc_err_median": 9.0
+      },
+      "overseg_rate_per1000_tol15": 4.968,
+      "n_detected_total": 574,
+      "n_true_total": 200,
+      "time_ms_per_seq": 2.5
+    },
+    "DS02注入|EGT单变量|RecBin(ours)": {
+      "tol5": {
+        "precision": 0.032,
+        "recall": 0.645,
+        "f1": 0.061,
+        "loc_err_median": 2.0
+      },
+      "tol15": {
+        "precision": 0.045,
+        "recall": 0.9,
+        "f1": 0.086,
+        "loc_err_median": 4.0
+      },
+      "tol30": {
+        "precision": 0.048,
+        "recall": 0.955,
+        "f1": 0.091,
+        "loc_err_median": 4.0
+      },
+      "overseg_rate_per1000_tol15": 47.746,
+      "n_detected_total": 4005,
+      "n_true_total": 200,
+      "time_ms_per_seq": 2.5
+    },
+    "DS02注入|多变量MD|PELT": {
+      "tol5": {
+        "precision": 0.171,
+        "recall": 0.995,
+        "f1": 0.292,
+        "loc_err_median": 1.0
+      },
+      "tol15": {
+        "precision": 0.171,
+        "recall": 0.995,
+        "f1": 0.292,
+        "loc_err_median": 1.0
+      },
+      "tol30": {
+        "precision": 0.171,
+        "recall": 0.995,
+        "f1": 0.292,
+        "loc_err_median": 1.0
+      },
+      "overseg_rate_per1000_tol15": 12.046,
+      "n_detected_total": 1164,
+      "n_true_total": 200,
+      "time_ms_per_seq": 62.8
+    },
+    "DS02注入|多变量MD|BinSeg": {
+      "tol5": {
+        "precision": 0.17,
+        "recall": 0.995,
+        "f1": 0.291,
+        "loc_err_median": 1.0
+      },
+      "tol15": {
+        "precision": 0.17,
+        "recall": 0.995,
+        "f1": 0.291,
+        "loc_err_median": 1.0
+      },
+      "tol30": {
+        "precision": 0.17,
+        "recall": 0.995,
+        "f1": 0.291,
+        "loc_err_median": 1.0
+      },
+      "overseg_rate_per1000_tol15": 12.121,
+      "n_detected_total": 1170,
+      "n_true_total": 200,
+      "time_ms_per_seq": 23.9
+    },
+    "DS02注入|多变量MD|WBS": {
+      "tol5": {
+        "precision": 0.289,
+        "recall": 0.99,
+        "f1": 0.447,
+        "loc_err_median": 1.0
+      },
+      "tol15": {
+        "precision": 0.289,
+        "recall": 0.99,
+        "f1": 0.447,
+        "loc_err_median": 1.0
+      },
+      "tol30": {
+        "precision": 0.289,
+        "recall": 0.99,
+        "f1": 0.447,
+        "loc_err_median": 1.0
+      },
+      "overseg_rate_per1000_tol15": 6.079,
+      "n_detected_total": 685,
+      "n_true_total": 200,
+      "time_ms_per_seq": 12.8
+    },
+    "DS02注入|多变量MD|CUSUM": {
+      "tol5": {
+        "precision": 0.017,
+        "recall": 0.04,
+        "f1": 0.023,
+        "loc_err_median": 4.0
+      },
+      "tol15": {
+        "precision": 0.407,
+        "recall": 0.98,
+        "f1": 0.576,
+        "loc_err_median": 9.0
+      },
+      "tol30": {
+        "precision": 0.414,
+        "recall": 0.995,
+        "f1": 0.584,
+        "loc_err_median": 9.0
+      },
+      "overseg_rate_per1000_tol15": 3.558,
+      "n_detected_total": 481,
+      "n_true_total": 200,
+      "time_ms_per_seq": 2.4
+    },
+    "DS02注入|多变量MD|RecBin(ours)": {
+      "tol5": {
+        "precision": 0.043,
+        "recall": 0.745,
+        "f1": 0.081,
+        "loc_err_median": 3.0
+      },
+      "tol15": {
+        "precision": 0.056,
+        "recall": 0.97,
+        "f1": 0.105,
+        "loc_err_median": 3.5
+      },
+      "tol30": {
+        "precision": 0.057,
+        "recall": 0.995,
+        "f1": 0.108,
+        "loc_err_median": 4.0
+      },
+      "overseg_rate_per1000_tol15": 41.118,
+      "n_detected_total": 3488,
+      "n_true_total": 200,
+      "time_ms_per_seq": 2.2
+    },
+    "E5合成|EGT单变量|PELT": {
+      "tol5": {
+        "precision": 0.012,
+        "recall": 0.518,
+        "f1": 0.023,
+        "loc_err_median": 2.0
+      },
+      "tol15": {
+        "precision": 0.015,
+        "recall": 0.675,
+        "f1": 0.029,
+        "loc_err_median": 3.0
+      },
+      "tol30": {
+        "precision": 0.018,
+        "recall": 0.822,
+        "f1": 0.036,
+        "loc_err_median": 4.0
+      },
+      "overseg_rate_per1000_tol15": 36.899,
+      "n_detected_total": 53910,
+      "n_true_total": 1200,
+      "time_ms_per_seq": 9462.8
+    },
+    "E5合成|EGT单变量|BinSeg": {
+      "tol5": {
+        "precision": 0.011,
+        "recall": 0.463,
+        "f1": 0.022,
+        "loc_err_median": 3.0
+      },
+      "tol15": {
+        "precision": 0.016,
+        "recall": 0.67,
+        "f1": 0.032,
+        "loc_err_median": 4.0
+      },
+      "tol30": {
+        "precision": 0.02,
+        "recall": 0.797,
+        "f1": 0.038,
+        "loc_err_median": 4.0
+      },
+      "overseg_rate_per1000_tol15": 33.449,
+      "n_detected_total": 48939,
+      "n_true_total": 1200,
+      "time_ms_per_seq": 1646.4
+    },
+    "E5合成|EGT单变量|WBS": {
+      "tol5": {
+        "precision": 0.013,
+        "recall": 0.187,
+        "f1": 0.024,
+        "loc_err_median": 3.0
+      },
+      "tol15": {
+        "precision": 0.033,
+        "recall": 0.49,
+        "f1": 0.062,
+        "loc_err_median": 7.0
+      },
+      "tol30": {
+        "precision": 0.042,
+        "recall": 0.616,
+        "f1": 0.078,
+        "loc_err_median": 9.0
+      },
+      "overseg_rate_per1000_tol15": 11.908,
+      "n_detected_total": 17724,
+      "n_true_total": 1200,
+      "time_ms_per_seq": 609.1
+    },
+    "E5合成|EGT单变量|CUSUM": {
+      "tol5": {
+        "precision": 0.018,
+        "recall": 0.019,
+        "f1": 0.019,
+        "loc_err_median": 2.0
+      },
+      "tol15": {
+        "precision": 0.042,
+        "recall": 0.043,
+        "f1": 0.043,
+        "loc_err_median": 7.0
+      },
+      "tol30": {
+        "precision": 0.074,
+        "recall": 0.077,
+        "f1": 0.075,
+        "loc_err_median": 14.0
+      },
+      "overseg_rate_per1000_tol15": 0.828,
+      "n_detected_total": 1244,
+      "n_true_total": 1200,
+      "time_ms_per_seq": 49.9
+    },
+    "E5合成|EGT单变量|RecBin(ours)": {
+      "tol5": {
+        "precision": 0.011,
+        "recall": 0.046,
+        "f1": 0.018,
+        "loc_err_median": 3.0
+      },
+      "tol15": {
+        "precision": 0.032,
+        "recall": 0.134,
+        "f1": 0.051,
+        "loc_err_median": 8.0
+      },
+      "tol30": {
+        "precision": 0.064,
+        "recall": 0.271,
+        "f1": 0.104,
+        "loc_err_median": 16.0
+      },
+      "overseg_rate_per1000_tol15": 3.418,
+      "n_detected_total": 5080,
+      "n_true_total": 1200,
+      "time_ms_per_seq": 3.0
+    },
+    "E5合成|多变量MD|PELT": {
+      "tol5": {
+        "precision": 0.013,
+        "recall": 0.397,
+        "f1": 0.026,
+        "loc_err_median": 3.0
+      },
+      "tol15": {
+        "precision": 0.028,
+        "recall": 0.814,
+        "f1": 0.054,
+        "loc_err_median": 6.0
+      },
+      "tol30": {
+        "precision": 0.03,
+        "recall": 0.875,
+        "f1": 0.058,
+        "loc_err_median": 6.0
+      },
+      "overseg_rate_per1000_tol15": 23.826,
+      "n_detected_total": 35264,
+      "n_true_total": 1200,
+      "time_ms_per_seq": 8684.6
+    },
+    "E5合成|多变量MD|BinSeg": {
+      "tol5": {
+        "precision": 0.015,
+        "recall": 0.417,
+        "f1": 0.029,
+        "loc_err_median": 3.0
+      },
+      "tol15": {
+        "precision": 0.03,
+        "recall": 0.808,
+        "f1": 0.057,
+        "loc_err_median": 5.0
+      },
+      "tol30": {
+        "precision": 0.032,
+        "recall": 0.868,
+        "f1": 0.061,
+        "loc_err_median": 6.0
+      },
+      "overseg_rate_per1000_tol15": 22.07,
+      "n_detected_total": 32730,
+      "n_true_total": 1200,
+      "time_ms_per_seq": 1507.8
+    },
+    "E5合成|多变量MD|WBS": {
+      "tol5": {
+        "precision": 0.003,
+        "recall": 0.025,
+        "f1": 0.006,
+        "loc_err_median": 3.0
+      },
+      "tol15": {
+        "precision": 0.04,
+        "recall": 0.288,
+        "f1": 0.07,
+        "loc_err_median": 13.0
+      },
+      "tol30": {
+        "precision": 0.086,
+        "recall": 0.627,
+        "f1": 0.152,
+        "loc_err_median": 16.0
+      },
+      "overseg_rate_per1000_tol15": 5.822,
+      "n_detected_total": 8724,
+      "n_true_total": 1200,
+      "time_ms_per_seq": 313.2
+    },
+    "E5合成|多变量MD|CUSUM": {
+      "tol5": {
+        "precision": 0.003,
+        "recall": 0.003,
+        "f1": 0.003,
+        "loc_err_median": 1.0
+      },
+      "tol15": {
+        "precision": 0.01,
+        "recall": 0.009,
+        "f1": 0.01,
+        "loc_err_median": 8.0
+      },
+      "tol30": {
+        "precision": 0.023,
+        "recall": 0.021,
+        "f1": 0.022,
+        "loc_err_median": 16.0
+      },
+      "overseg_rate_per1000_tol15": 0.761,
+      "n_detected_total": 1106,
+      "n_true_total": 1200,
+      "time_ms_per_seq": 48.7
+    },
+    "E5合成|多变量MD|RecBin(ours)": {
+      "tol5": {
+        "precision": 0.011,
+        "recall": 0.043,
+        "f1": 0.017,
+        "loc_err_median": 3.0
+      },
+      "tol15": {
+        "precision": 0.032,
+        "recall": 0.124,
+        "f1": 0.051,
+        "loc_err_median": 7.0
+      },
+      "tol30": {
+        "precision": 0.065,
+        "recall": 0.255,
+        "f1": 0.104,
+        "loc_err_median": 16.0
+      },
+      "overseg_rate_per1000_tol15": 3.143,
+      "n_detected_total": 4672,
+      "n_true_total": 1200,
+      "time_ms_per_seq": 3.0
+    }
+  }
+}
