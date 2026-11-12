@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "what": "DS02 arm A (no FiLM) vs arm D (FiLM): cond-norm degradation cross-arm verdict",
+    "inputs": [
+      "e3_A_none_seed42{,_cond}.json",
+      "e3_A_none_seed123{,_cond}.json",
+      "e3_D_film_seed42{,_cond}.json",
+      "raw_scores_{A_none_seed42,A_none_seed123,D_film_seed42}{,_cond}.npz"
+    ],
+    "caveat": "single/dual seed, descriptive only; not a unit-level conclusion",
+    "date": "2026-11-12"
+  },
+  "summary": {
+    "A_s42_base": {
+      "composite_8": 0.835,
+      "auc_full": 0.8352,
+      "auc_late": 0.9567,
+      "f1": 0.8549,
+      "rec": 0.848
+    },
+    "A_s42_cond": {
+      "composite_8": 0.4906,
+      "auc_full": 0.6328,
+      "auc_late": 0.7607,
+      "f1": 0.2671,
+      "rec": 0.164
+    },
+    "A_s123_base": {
+      "composite_8": 0.8418,
+      "auc_full": 0.8419,
+      "auc_late": 0.9562,
+      "f1": 0.8619,
+      "rec": 0.8574
+    },
+    "A_s123_cond": {
+      "composite_8": 0.4827,
+      "auc_full": 0.6309,
+      "auc_late": 0.7548,
+      "f1": 0.2544,
+      "rec": 0.1552
+    },
+    "D_s42_base": {
+      "composite_8": 0.8916,
+      "auc_full": 0.9043,
+      "auc_late": 0.9864,
+      "f1": 0.8896,
+      "rec": 0.8447
+    },
+    "D_s42_cond": {
+      "composite_8": 0.6254,
+      "auc_full": 0.7191,
+      "auc_late": 0.8463,
+      "f1": 0.5142,
+      "rec": 0.3702
+    }
+  },
+  "perunit": {
+    "A_s42": {
+      "arm": "A",
+      "base_tag": "A_none_seed42",
+      "cond_tag": "A_none_seed42_cond",
+      "units": {
+        "11": {
+          "n": 11057,
+          "n_pos": 7713,
+          "auc_global": 0.8649,
+          "auc_cond": 0.5797,
+          "neg_P90_ratio": 49.442,
+          "neg_P99_ratio": 27.75,
+          "delta_auc": -0.2852
+        },
+        "14": {
+          "n": 2611,
+          "n_pos": 1436,
+          "auc_global": 0.8233,
+          "auc_cond": 0.7511,
+          "neg_P90_ratio": 0.459,
+          "neg_P99_ratio": 0.736,
+          "delta_auc": -0.0722
+        },
+        "15": {
+          "n": 7223,
+          "n_pos": 4880,
+          "auc_global": 0.8896,
+          "auc_cond": 0.7309,
+          "neg_P90_ratio": 4.244,
+          "neg_P99_ratio": 7.979,
+          "delta_auc": -0.1587
+        },
+        "20": {
+          "n": 12801,
+          "n_pos": 9672,
+          "auc_global": 0.8107,
+          "auc_cond": 0.5885,
+          "neg_P90_ratio": 49.087,
+          "neg_P99_ratio": 180.346,
+          "delta_auc": -0.2222
+        }
+      },
+      "auc_eq_global": 0.8471,
+      "auc_eq_cond": 0.6625,
+      "delta_auc_eq": -0.1846,
+      "n_units_degraded": 4
+    },
+    "A_s123": {
+      "arm": "A",
+      "base_tag": "A_none_seed123",
+      "cond_tag": "A_none_seed123_cond",
+      "units": {
+        "11": {
+          "n": 11057,
+          "n_pos": 7713,
+          "auc_global": 0.8698,
+          "auc_cond": 0.5735,
+          "neg_P90_ratio": 86.697,
+          "neg_P99_ratio": 67.381,
+          "delta_auc": -0.2963
+        },
+        "14": {
+          "n": 2611,
+          "n_pos": 1436,
+          "auc_global": 0.8335,
+          "auc_cond": 0.7264,
+          "neg_P90_ratio": 0.68,
+          "neg_P99_ratio": 0.919,
+          "delta_auc": -0.1071
+        },
+        "15": {
+          "n": 7223,
+          "n_pos": 4880,
+          "auc_global": 0.9017,
+          "auc_cond": 0.7225,
+          "neg_P90_ratio": 7.402,
+          "neg_P99_ratio": 8.542,
+          "delta_auc": -0.1792
+        },
+        "20": {
+          "n": 12801,
+          "n_pos": 9672,
+          "auc_global": 0.8016,
+          "auc_cond": 0.5775,
+          "neg_P90_ratio": 106.841,
+          "neg_P99_ratio": 265.191,
+          "delta_auc": -0.2241
+        }
+      },
+      "auc_eq_global": 0.8517,
+      "auc_eq_cond": 0.65,
+      "delta_auc_eq": -0.2017,
+      "n_units_degraded": 4
+    },
+    "D_s42": {
+      "arm": "D",
+      "base_tag": "D_film_seed42",
+      "cond_tag": "D_film_seed42_cond",
+      "units": {
+        "11": {
+          "n": 11057,
+          "n_pos": 7713,
+          "auc_global": 0.9372,
+          "auc_cond": 0.6704,
+          "neg_P90_ratio": 267.065,
+          "neg_P99_ratio": 138.394,
+          "delta_auc": -0.2668
+        },
+        "14": {
+          "n": 2611,
+          "n_pos": 1436,
+          "auc_global": 0.9294,
+          "auc_cond": 0.8738,
+          "neg_P90_ratio": 2.94,
+          "neg_P99_ratio": 1.274,
+          "delta_auc": -0.0556
+        },
+        "15": {
+          "n": 7223,
+          "n_pos": 4880,
+          "auc_global": 0.9608,
+          "auc_cond": 0.8294,
+          "neg_P90_ratio": 41.929,
+          "neg_P99_ratio": 14.44,
+          "delta_auc": -0.1314
+        },
+        "20": {
+          "n": 12801,
+          "n_pos": 9672,
+          "auc_global": 0.8721,
+          "auc_cond": 0.6909,
+          "neg_P90_ratio": 174.585,
+          "neg_P99_ratio": 205.583,
+          "delta_auc": -0.1812
+        }
+      },
+      "auc_eq_global": 0.9249,
+      "auc_eq_cond": 0.7661,
+      "delta_auc_eq": -0.1588,
+      "n_units_degraded": 4
+    }
+  },
+  "verdict": {
+    "delta_auc_full": {
+      "A_s42": -0.2024,
+      "A_s123": -0.211,
+      "A_mean": -0.2067,
+      "D_s42": -0.1852
+    },
+    "tail_explosion_A": {
+      "11": 27.75,
+      "14": 0.736,
+      "15": 7.979,
+      "20": 180.346
+    },
+    "interpretation": "A_arm_degrades_clearly: cond normalization damage is NOT FiLM-specific -> 3x3 hard-binned cond normalization artifact on DS02 sparse occupancy; hypothesis 'FiLM depends on global bias' REJECTED in its strong form"
+  }
+}
