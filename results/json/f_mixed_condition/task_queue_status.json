@@ -1,23 +1,24 @@
 {
- "updated": "2026-11-12T15:50+08:00",
+ "updated": "2026-11-12T18:15+08:00",
  "gpu0": {
-  "running": "D arm s42 cond (N1, started 14:59, EP300, expect ~16:01)",
-  "queue_v0queue5_gpu0": [
-   "A arm s123 cond bs32_acc2 (N2 seed2)",
-   "D arm s456 cond (N3 seed3)"
-  ],
-  "waits_for": "v0queue3_gpu0_done.txt"
+  "running": "fd004 G5_freq s456 cond (fill 3seed matrix gap, ~15min)",
+  "queue": []
  },
  "gpu1": {
-  "running": "A arm s42 cond bs32_acc2 (N2, OOM fix: BS64->32x2 accumulation, mem 23.5GB->6.7GB)",
-  "queue_v0queue4_gpu1": [
-   "D arm s123 cond (N3 seed2)"
-  ]
+  "running": "A arm s456 cond bs32_acc2 (last DS02 paired run, ~19:20 done)",
+  "queue": []
  },
  "notes": [
   "A arm DS02 OOM at BS64 even with expandable_segments (2 crashes 15:11/15:30) -> patched verify0_condnorm_ds02.py with --bs/--acc gradient accumulation; EBS=64 preserved so protocol unchanged; config now records BS=32,ACC=2",
   "fd002 3-seed cond confirmed: G1 score +0.0462 / AUC_eq +0.0616, 3/3 positive (commit 3850378)",
   "fd004 cond negative on fine-tuned protocol (d619a4d) -> report per-dataset",
   "next CPU tasks: T-W1 transition-window stratification, T-W2 GMM soft-assignment probe, N4 mixed/pure ratio under cond, N5 matched-scoring control"
+ ],
+ "verdict_interim": [
+  "DS02 N1/N2 STRONG-FORM REJECTED: cond-norm damages BOTH arms (A 0.835/0.842->0.491/0.483 composite8; D 0.892->0.625); D_cond still beats A_cond by ~+0.135 (2/2, s456 pending) -> FiLM value is NOT merely absorbing normalization bias on DS02",
+  "tail explosion on sparse cells: A arm neg_P99_ratio u11=27.8 u20=180.3 -> 3x3 hard-binned cond-norm artifact on DS02 occupancy",
+  "fd004 G1 cond 3-seed confirmed negative: d_score -0.0308 (1/3 pos), d_auc -0.0232 (1/3 pos)",
+  "fd002 G1 cond 3-seed positive: d_score +0.0462, d_auc +0.0616 (3/3)",
+  "pending: fd004 G5 s456 cond (GPU0), DS02 A s456 cond (GPU1) -> then final ad_compare with 3 paired seeds"
  ]
 }
