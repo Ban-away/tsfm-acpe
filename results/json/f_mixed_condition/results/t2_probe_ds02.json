@@ -1,0 +1,20 @@
+{
+  "experiment": "T2 probe: DS02 frozen-feature supervised ceiling",
+  "protocol": "W=60主协议窗口, mx/sx=训练机组全行(与e3一致), N_CH通道全保留",
+  "probe": "PCA100+LR(C=grid, 10%val选C); train=训练机组30k子采样带标签窗(监督上界语义)",
+  "n_train": 30000,
+  "n_test": 33692,
+  "test_auc_pooled": 0.8177,
+  "test_auc_equal_weight": 0.832,
+  "channel_mean_auc_pooled": 0.5323,
+  "per_unit_auc": {
+    "11": 0.8198,
+    "14": 0.8615,
+    "15": 0.8287,
+    "20": 0.8179
+  },
+  "pca_var_explained": 0.9726,
+  "C_best": 1.0,
+  "reference_measured": "e3_D_film 5种子: unified 0.9221±0.0083 (AUC见per-seed JSON)",
+  "pair_residual_probe": "不适用(DS02无SENSOR/MODEL配对结构)"
+}

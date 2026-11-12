@@ -1,0 +1,44 @@
+{
+  "experiment": "T2: 探针上界预测器4点验证",
+  "points": [
+    {
+      "dataset": "aero_GasPath",
+      "probe_auc": 0.5885,
+      "measured_unified": 0.6055,
+      "measured_auc": 0.5055,
+      "probe_type": "channel_mean28+LR"
+    },
+    {
+      "dataset": "ds02",
+      "probe_auc": 0.8177,
+      "probe_auc_eq": 0.832,
+      "channel_mean_auc": 0.5323,
+      "probe_type": "PCA100+LR",
+      "measured_unified": 0.9221,
+      "measured_auc_eq": null,
+      "measured_auc_pooled": 0.9043410809317434
+    },
+    {
+      "dataset": "fd002",
+      "probe_auc": 0.537,
+      "probe_auc_eq": 0.3316,
+      "channel_mean_auc": 0.5041,
+      "probe_type": "PCA100+LR",
+      "measured_unified": 0.7017,
+      "measured_auc_eq": 0.5954
+    },
+    {
+      "dataset": "fd004",
+      "probe_auc": 0.5364,
+      "probe_auc_eq": 0.3614,
+      "channel_mean_auc": 0.4916,
+      "probe_type": "PCA100+LR",
+      "measured_unified": 0.728,
+      "measured_auc_eq": 0.6764
+    }
+  ],
+  "kendall_tau": 0.0,
+  "p_tau": 1.0,
+  "max_abs_diff_unified": 0.1916,
+  "verdict": "失败: 序关系不一致, aero_diag结论退为个案"
+}

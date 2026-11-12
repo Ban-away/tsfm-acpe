@@ -1,0 +1,128 @@
+{
+  "experiment": "T1: 条件编码2×2补空格判定(G6超集/G7连续形状)",
+  "reference": "G1/G5复用f2c_summary.json(W=30/EP=200实际协议)",
+  "arms": {
+    "G6_concat|fd002": {
+      "n_seeds": 5,
+      "score_mean": 0.7418,
+      "score_std": 0.0173,
+      "delta_vs_G1": 0.0401,
+      "delta_vs_G5": -0.0189,
+      "G1_ref": 0.7017,
+      "G5_ref": 0.7607,
+      "per_seed": {
+        "42": 0.7607,
+        "123": 0.7472,
+        "456": 0.7507,
+        "789": 0.7097,
+        "2024": 0.7405
+      }
+    },
+    "G6_concat|fd004": {
+      "n_seeds": 5,
+      "score_mean": 0.7661,
+      "score_std": 0.0193,
+      "delta_vs_G1": 0.0381,
+      "delta_vs_G5": -0.0034,
+      "G1_ref": 0.728,
+      "G5_ref": 0.7695,
+      "per_seed": {
+        "42": 0.7377,
+        "123": 0.7853,
+        "456": 0.7662,
+        "789": 0.7526,
+        "2024": 0.7887
+      }
+    },
+    "G7_meanstd|fd002": {
+      "n_seeds": 5,
+      "score_mean": 0.7206,
+      "score_std": 0.0204,
+      "delta_vs_G1": 0.0189,
+      "delta_vs_G5": -0.0401,
+      "G1_ref": 0.7017,
+      "G5_ref": 0.7607,
+      "per_seed": {
+        "42": 0.7526,
+        "123": 0.71,
+        "456": 0.6958,
+        "789": 0.7096,
+        "2024": 0.7348
+      }
+    },
+    "G7_meanstd|fd004": {
+      "n_seeds": 5,
+      "score_mean": 0.751,
+      "score_std": 0.029,
+      "delta_vs_G1": 0.023,
+      "delta_vs_G5": -0.0185,
+      "G1_ref": 0.728,
+      "G5_ref": 0.7695,
+      "per_seed": {
+        "42": 0.6948,
+        "123": 0.7569,
+        "456": 0.7648,
+        "789": 0.778,
+        "2024": 0.7603
+      }
+    }
+  },
+  "paired_tests": [
+    {
+      "dataset": "fd002",
+      "comparison": "G7_meanstd vs G1",
+      "delta": 0.0188,
+      "t": 1.67,
+      "p": 0.17026,
+      "dz": 0.75,
+      "p_holm": 0.34052,
+      "sig": false
+    },
+    {
+      "dataset": "fd002",
+      "comparison": "G6_concat vs G1",
+      "delta": 0.04,
+      "t": 2.641,
+      "p": 0.05754,
+      "dz": 1.18,
+      "p_holm": 0.23016,
+      "sig": false
+    },
+    {
+      "dataset": "fd004",
+      "comparison": "G7_meanstd vs G1",
+      "delta": 0.023,
+      "t": 1.039,
+      "p": 0.35728,
+      "dz": 0.46,
+      "p_holm": 0.35728,
+      "sig": false
+    },
+    {
+      "dataset": "fd004",
+      "comparison": "G6_concat vs G1",
+      "delta": 0.0381,
+      "t": 2.368,
+      "p": 0.077,
+      "dz": 1.06,
+      "p_holm": 0.231,
+      "sig": false
+    }
+  ],
+  "superset_sanity": {
+    "fd002": {
+      "G6": 0.7418,
+      "floor": 0.7507,
+      "pass": false
+    },
+    "fd004": {
+      "G6": 0.7661,
+      "floor": 0.7595,
+      "pass": true
+    }
+  },
+  "verdict": [
+    "fd002: G7=0.7206(ΔG1=+0.0189, ΔG5=-0.0401, 不显著) G6=0.7418 → 中间态, 如实报",
+    "fd004: G7不显著且G6≈G5 → 离散化正则解释"
+  ]
+}
