@@ -1,0 +1,181 @@
+{
+  "experiment": "格内(cond)归一化对微调主协议的迁移性：cond vs base 同 seed 配对",
+  "note": "oracle 阈值分只作上界诊断，不可用于论文主张；论文口径仍为 fixed P95 + 逐机组等权 AUC",
+  "n_pairs": 3,
+  "pairs": [
+    {
+      "arm": "G1_mean",
+      "dataset": "fd002",
+      "seed": 42,
+      "score_P95": {
+        "base": 0.7178,
+        "cond": 0.7414,
+        "delta": 0.0236
+      },
+      "score_oracle": {
+        "base": 0.7509,
+        "cond": 0.761,
+        "delta": 0.0101,
+        "thr_base": "P99",
+        "thr_cond": "P99"
+      },
+      "auc_eq": {
+        "base": 0.6153,
+        "cond": 0.6661,
+        "delta": 0.0508
+      },
+      "pooled": {
+        "base": 0.8304,
+        "cond": 0.8663,
+        "delta": 0.0359
+      },
+      "f1": {
+        "base": 0.5792,
+        "cond": 0.636,
+        "delta": 0.0568
+      },
+      "per_unit": {
+        "n_units": 91,
+        "mean_delta": 0.0508,
+        "median_delta": 0.0,
+        "n_up_gt005": 30,
+        "n_down_gt005": 15,
+        "n_up": 30,
+        "n_down": 15,
+        "max_gain": 1.0,
+        "max_loss": -0.8
+      }
+    },
+    {
+      "arm": "G1_mean",
+      "dataset": "fd004",
+      "seed": 42,
+      "score_P95": {
+        "base": 0.7518,
+        "cond": 0.7023,
+        "delta": -0.0495
+      },
+      "score_oracle": {
+        "base": 0.7584,
+        "cond": 0.7079,
+        "delta": -0.0505,
+        "thr_base": "P97",
+        "thr_cond": "P97"
+      },
+      "auc_eq": {
+        "base": 0.6893,
+        "cond": 0.6616,
+        "delta": -0.0277
+      },
+      "pooled": {
+        "base": 0.85,
+        "cond": 0.8268,
+        "delta": -0.0232
+      },
+      "f1": {
+        "base": 0.5625,
+        "cond": 0.5116,
+        "delta": -0.0509
+      },
+      "per_unit": {
+        "n_units": 88,
+        "mean_delta": -0.0277,
+        "median_delta": 0.0,
+        "n_up_gt005": 26,
+        "n_down_gt005": 27,
+        "n_up": 27,
+        "n_down": 28,
+        "max_gain": 0.625,
+        "max_loss": -1.0
+      }
+    },
+    {
+      "arm": "G5_freq",
+      "dataset": "fd002",
+      "seed": 42,
+      "score_P95": {
+        "base": 0.7624,
+        "cond": 0.743,
+        "delta": -0.0194
+      },
+      "score_oracle": {
+        "base": 0.7998,
+        "cond": 0.766,
+        "delta": -0.0338,
+        "thr_base": "P99",
+        "thr_cond": "P99"
+      },
+      "auc_eq": {
+        "base": 0.6447,
+        "cond": 0.6776,
+        "delta": 0.0329
+      },
+      "pooled": {
+        "base": 0.8645,
+        "cond": 0.8731,
+        "delta": 0.0086
+      },
+      "f1": {
+        "base": 0.6805,
+        "cond": 0.6303,
+        "delta": -0.0502
+      },
+      "per_unit": {
+        "n_units": 91,
+        "mean_delta": 0.033,
+        "median_delta": 0.0,
+        "n_up_gt005": 25,
+        "n_down_gt005": 22,
+        "n_up": 26,
+        "n_down": 22,
+        "max_gain": 1.0,
+        "max_loss": -0.8
+      }
+    }
+  ],
+  "summary": [
+    {
+      "arm": "G1_mean",
+      "dataset": "fd002",
+      "seed": 42,
+      "d_score_P95": 0.0236,
+      "d_score_oracle": 0.0101,
+      "d_auc_eq": 0.0508,
+      "consistent_all3": true,
+      "signs": {
+        "P95": 1,
+        "oracle": 1,
+        "auc": 1
+      }
+    },
+    {
+      "arm": "G1_mean",
+      "dataset": "fd004",
+      "seed": 42,
+      "d_score_P95": -0.0495,
+      "d_score_oracle": -0.0505,
+      "d_auc_eq": -0.0277,
+      "consistent_all3": true,
+      "signs": {
+        "P95": -1,
+        "oracle": -1,
+        "auc": -1
+      }
+    },
+    {
+      "arm": "G5_freq",
+      "dataset": "fd002",
+      "seed": 42,
+      "d_score_P95": -0.0194,
+      "d_score_oracle": -0.0338,
+      "d_auc_eq": 0.0329,
+      "consistent_all3": false,
+      "signs": {
+        "P95": -1,
+        "oracle": -1,
+        "auc": 1
+      }
+    }
+  ],
+  "caveat": "每格 n=1 seed，仅作方向性判断；5 seed 复现前不得写入结论"
+}
