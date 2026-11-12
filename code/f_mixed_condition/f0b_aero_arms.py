@@ -59,11 +59,13 @@ paired = {
 
 # ==== 温度对照: 各臂按温度分组的flight级AUC ====
 # 测试文件温度(E3/E4需从原始数据重估: col5开尔文-273.15)
+import torch as _torch
+_cal = _torch.load('/root/autodl-tmp/aero_features.pt', weights_only=False)['meta']['temp_cal']
 def temp_of_file(fn):
     with open(os.path.join(TEST, fn)) as f:
         rows = [l.split(',') for l in f.readlines()[:300]]
     col5 = [float(r[5].strip()) for r in rows]
-    return float(np.median(col5)) - 273.15
+    return _cal['slope'] * float(np.median(col5)) + _cal['intercept']  # 标定后摄氏(与E1/E2 per_file一致)
 
 file_temp = {}
 for fn in os.listdir(TEST):
@@ -84,7 +86,8 @@ def bucket_auc(scores_by_file):
             out[name] = {'n_files': len(grp), 'auc': round(float(roc_auc_score(ys, ss)), 4)}
     return out, {'q1': round(float(q1), 1), 'q2': round(float(q2), 1)}
 
-temp_contrast = {'file_temps_c': {fn: round(t, 1) for fn, t in sorted(file_temp.items())}}
+temp_contrast = {'file_temps_c': {fn: round(t, 1) for fn, t in sorted(file_temp.items())},
+    'temp_scale_note': '标定后摄氏=col5×%.4f%+.2f(R2=1.0000), 与E1/E2 per_file.temp_c同口径; v1版曾用col5-273.15(偏+14.95, 分桶不变因单调平移)' % (_cal['slope'], _cal['intercept'])}
 
 # E1/E2: 用per_file (取种子42)
 for arm in ['E1_film', 'E2_nofcond']:

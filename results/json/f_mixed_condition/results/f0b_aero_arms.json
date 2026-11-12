@@ -274,17 +274,18 @@
   },
   "temperature_contrast": {
     "file_temps_c": {
-      "TestFanFaultRandTemp1.txt": 5.8,
-      "TestFanFaultRandTemp2.txt": 26.8,
-      "TestHPCFaultRandTemp1.txt": 8.8,
-      "TestHPCFaultRandTemp2.txt": 37.8,
-      "TestHPTFaultRandTemp1.txt": 35.8,
-      "TestHPTFaultRandTemp2.txt": 33.8,
-      "TestLPTFaultRandTemp1.txt": 0.8,
-      "TestLPTFaultRandTemp2.txt": 29.8,
-      "TestNonFaultRandTemp1.txt": 23.8,
-      "TestNonFaultRandTemp2.txt": -0.2
+      "TestFanFaultRandTemp1.txt": -9.1,
+      "TestFanFaultRandTemp2.txt": 11.9,
+      "TestHPCFaultRandTemp1.txt": -6.1,
+      "TestHPCFaultRandTemp2.txt": 22.9,
+      "TestHPTFaultRandTemp1.txt": 20.9,
+      "TestHPTFaultRandTemp2.txt": 18.9,
+      "TestLPTFaultRandTemp1.txt": -14.1,
+      "TestLPTFaultRandTemp2.txt": 14.9,
+      "TestNonFaultRandTemp1.txt": 8.9,
+      "TestNonFaultRandTemp2.txt": -15.1
     },
+    "temp_scale_note": "标定后摄氏=col5×1.0000-288.10(R2=1.0000), 与E1/E2 per_file.temp_c同口径; v1版曾用col5-273.15(偏+14.95, 分桶不变因单调平移)",
     "E1_film": {
       "flight_auc_by_temp_bucket": {
         "low": {
@@ -336,8 +337,8 @@
       }
     },
     "bucket_q": {
-      "q1": 8.8,
-      "q2": 29.8
+      "q1": -6.1,
+      "q2": 14.9
     }
   },
   "conclusion": "四臂统一分: E1(FiLM)=0.6055±0.0012, E2(无FiLM)=0.6074±0.0005, E3(机载残差)=0.9396, E4(Mahalanobis)=0.6642；E1-E2 Δ=-0.0019 (配对t=-4.765, p=0.00887)；FiLM无增益(方向为负), 与DS02侧δ≈0结论一致性需讨论；测试温度范围见file_temps_c(与训练温度范围的外推程度决定温度对照的解释力)"
