@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "what": "DS02 FiLM 相对贡献 (同 seed D-A 配对差): 基线 5 seed vs cond 3 seed",
+    "dataset": "N-CMAPSS DS02-006, units 11/14/15/20",
+    "date": "2026-11-12",
+    "arms": {
+      "D": "FiLM conditioned",
+      "A": "no FiLM (none)"
+    },
+    "caveat": "DS02 only; per-unit protocol; no cross-unit merged AUC; composite compared with zero-ability floor (1.5+prec)/5; 5 vs 3 seeds -> no paired test, interval separation only",
+    "why": "test whether the single-seed 4.3x gap amplification (a89841b) is seed noise or systematic",
+    "cond_paired_seeds": [
+      42,
+      123
+    ],
+    "cond_unpaired_seeds": [
+      456
+    ]
+  },
+  "per_seed": {
+    "s42_base": {
+      "A": {
+        "composite_8": 0.8349782193339008,
+        "composite_5": 0.8305319840005894,
+        "score_rule": "max_P85",
+        "auc_full": 0.8351708829410964,
+        "auc_late": 0.9567365867129453,
+        "f1": 0.8548946215520725,
+        "prec": 0.8618782161234991,
+        "rec": 0.8480232901565334,
+        "floor_8": 0.4723756432246998
+      },
+      "D": {
+        "composite_8": 0.8916340206190937,
+        "composite_5": 0.900818930917605,
+        "score_rule": "max_P99",
+        "auc_full": 0.9043410809317434,
+        "auc_late": 0.9864032862200118,
+        "f1": 0.8896196231781018,
+        "prec": 0.9395973154362416,
+        "rec": 0.8446900974642421,
+        "floor_8": 0.4879194630872483
+      }
+    },
+    "s123_base": {
+      "A": {
+        "composite_8": 0.8417800679015542,
+        "composite_5": 0.8407230495213696,
+        "score_rule": "top3_P90",
+        "auc_full": 0.8418673679861515,
+        "auc_late": 0.956226102712375,
+        "f1": 0.8618868884789109,
+        "prec": 0.8663881309686221,
+        "rec": 0.8574321758575587,
+        "floor_8": 0.4732776261937245
+      },
+      "D": {
+        "composite_8": 0.84806134491939,
+        "composite_5": 0.8617971643811732,
+        "score_rule": "max_P93",
+        "auc_full": 0.8655131059242716,
+        "auc_late": 0.9780114075426519,
+        "f1": 0.8473460246360582,
+        "prec": 0.9030025299536971,
+        "rec": 0.7981519767098435,
+        "floor_8": 0.48060050599073945
+      }
+    },
+    "s456_base": {
+      "A": {
+        "composite_8": 0.8301892824947811,
+        "composite_5": 0.8323931230876287,
+        "score_rule": "max_P85",
+        "auc_full": 0.8328499003391902,
+        "auc_late": 0.9575363330682779,
+        "f1": 0.8525785580307277,
+        "prec": 0.8517348829375105,
+        "rec": 0.8534239061642969,
+        "floor_8": 0.47034697658750213
+      },
+      "D": {
+        "composite_8": 0.8689254504247965,
+        "composite_5": 0.8718230333851562,
+        "score_rule": "max_P97",
+        "auc_full": 0.8814883481627707,
+        "auc_late": 0.980821975807225,
+        "f1": 0.8736139967195189,
+        "prec": 0.9068743189248093,
+        "rec": 0.8427070587738914,
+        "floor_8": 0.48137486378496186
+      }
+    },
+    "s789_base": {
+      "A": {
+        "composite_8": 0.8277475571368725,
+        "composite_5": 0.8267806849892315,
+        "score_rule": "top3_P85",
+        "auc_full": 0.8295421281879314,
+        "auc_late": 0.9526113664025847,
+        "f1": 0.8500264522272776,
+        "prec": 0.8526789504967309,
+        "rec": 0.8473904054681237,
+        "floor_8": 0.4705357900993462
+      },
+      "D": {
+        "composite_8": 0.8772441847669139,
+        "composite_5": 0.8950508967197566,
+        "score_rule": "top3_P97",
+        "auc_full": 0.892311985474493,
+        "auc_late": 0.9816875317435896,
+        "f1": 0.885034965034965,
+        "prec": 0.9030473346798982,
+        "rec": 0.8677271001223577,
+        "floor_8": 0.4806094669359796
+      }
+    },
+    "s2024_base": {
+      "A": {
+        "composite_8": 0.8471407989714312,
+        "composite_5": 0.8514184872610953,
+        "score_rule": "max_P93",
+        "auc_full": 0.8505281900244122,
+        "auc_late": 0.9636159403075498,
+        "f1": 0.8592258288491582,
+        "prec": 0.8844418635815429,
+        "rec": 0.8354077887008987,
+        "floor_8": 0.4768883727163086
+      },
+      "D": {
+        "composite_8": 0.8901414667436853,
+        "composite_5": 0.8997842169980579,
+        "score_rule": "max_P99",
+        "auc_full": 0.9054955121817981,
+        "auc_late": 0.9856361916008592,
+        "f1": 0.8876232006585534,
+        "prec": 0.9389061470394428,
+        "rec": 0.8416522509598751,
+        "floor_8": 0.48778122940788854
+      }
+    },
+    "s42_cond": {
+      "A": {
+        "composite_8": 0.4906458480189983,
+        "composite_5": 0.5590879261199921,
+        "score_rule": "latehalf_P85",
+        "auc_full": 0.6327780019527385,
+        "auc_late": 0.7607311371047581,
+        "f1": 0.2671249355559374,
+        "prec": 0.7204301075268817,
+        "rec": 0.16395932661069154,
+        "floor_8": 0.4440860215053764
+      },
+      "D": {
+        "composite_8": 0.6254191910497299,
+        "composite_5": 0.6650433801237469,
+        "score_rule": "latehalf_P85",
+        "auc_full": 0.719063971210645,
+        "auc_late": 0.8462525884609284,
+        "f1": 0.5141517726340463,
+        "prec": 0.8413078914565155,
+        "rec": 0.37019535040715584,
+        "floor_8": 0.46826157829130305
+      }
+    },
+    "s123_cond": {
+      "A": {
+        "composite_8": 0.4826723648382553,
+        "composite_5": 0.5538736709238241,
+        "score_rule": "latehalf_P85",
+        "auc_full": 0.6308594975256643,
+        "auc_late": 0.754787972513632,
+        "f1": 0.25437443806625637,
+        "prec": 0.7050028752156412,
+        "rec": 0.15518332559807604,
+        "floor_8": 0.44100057504312823
+      },
+      "D": {
+        "composite_8": 0.6199191792573715,
+        "composite_5": 0.6550294149299195,
+        "score_rule": "latehalf_P85",
+        "auc_full": 0.7195424301769486,
+        "auc_late": 0.8491250603838836,
+        "f1": 0.5010208610741235,
+        "prec": 0.8387160689518526,
+        "rec": 0.3572001181384752,
+        "floor_8": 0.4677432137903705
+      }
+    },
+    "s456_cond": {
+      "A": null,
+      "D": {
+        "composite_8": 0.6122155008283837,
+        "composite_5": 0.6456198851696032,
+        "score_rule": "latehalf_P85",
+        "auc_full": 0.710904488525982,
+        "auc_late": 0.8388503454081577,
+        "f1": 0.49113200809427443,
+        "prec": 0.8332828435827527,
+        "rec": 0.34817096325049574,
+        "floor_8": 0.46665656871655053
+      },
+      "note": "arm missing -> excluded from gap"
+    }
+  },
+  "gap": {
+    "base": {
+      "per_seed": {
+        "s42": {
+          "d_composite_8": 0.0567,
+          "d_composite_5": 0.0703,
+          "d_auc_full": 0.0692,
+          "d_auc_late": 0.0297,
+          "A_above_floor_8": 0.3626,
+          "D_above_floor_8": 0.4037,
+          "A_composite_8": 0.835,
+          "D_composite_8": 0.8916,
+          "A_rule": "max_P85",
+          "D_rule": "max_P99"
+        },
+        "s123": {
+          "d_composite_8": 0.0063,
+          "d_composite_5": 0.0211,
+          "d_auc_full": 0.0236,
+          "d_auc_late": 0.0218,
+          "A_above_floor_8": 0.3685,
+          "D_above_floor_8": 0.3675,
+          "A_composite_8": 0.8418,
+          "D_composite_8": 0.8481,
+          "A_rule": "top3_P90",
+          "D_rule": "max_P93"
+        },
+        "s456": {
+          "d_composite_8": 0.0387,
+          "d_composite_5": 0.0394,
+          "d_auc_full": 0.0486,
+          "d_auc_late": 0.0233,
+          "A_above_floor_8": 0.3598,
+          "D_above_floor_8": 0.3876,
+          "A_composite_8": 0.8302,
+          "D_composite_8": 0.8689,
+          "A_rule": "max_P85",
+          "D_rule": "max_P97"
+        },
+        "s789": {
+          "d_composite_8": 0.0495,
+          "d_composite_5": 0.0683,
+          "d_auc_full": 0.0628,
+          "d_auc_late": 0.0291,
+          "A_above_floor_8": 0.3572,
+          "D_above_floor_8": 0.3966,
+          "A_composite_8": 0.8277,
+          "D_composite_8": 0.8772,
+          "A_rule": "top3_P85",
+          "D_rule": "top3_P97"
+        },
+        "s2024": {
+          "d_composite_8": 0.043,
+          "d_composite_5": 0.0484,
+          "d_auc_full": 0.055,
+          "d_auc_late": 0.022,
+          "A_above_floor_8": 0.3703,
+          "D_above_floor_8": 0.4024,
+          "A_composite_8": 0.8471,
+          "D_composite_8": 0.8901,
+          "A_rule": "max_P93",
+          "D_rule": "max_P99"
+        }
+      },
+      "d_composite_8": {
+        "mean": 0.0388,
+        "std": 0.0194,
+        "min": 0.0063,
+        "max": 0.0567,
+        "n": 5,
+        "n_pos": 5,
+        "vals": [
+          0.0567,
+          0.0063,
+          0.0387,
+          0.0495,
+          0.043
+        ]
+      },
+      "d_composite_5": {
+        "mean": 0.0495,
+        "std": 0.0206,
+        "min": 0.0211,
+        "max": 0.0703,
+        "n": 5,
+        "n_pos": 5,
+        "vals": [
+          0.0703,
+          0.0211,
+          0.0394,
+          0.0683,
+          0.0484
+        ]
+      },
+      "d_auc_full": {
+        "mean": 0.0518,
+        "std": 0.0176,
+        "min": 0.0236,
+        "max": 0.0692,
+        "n": 5,
+        "n_pos": 5,
+        "vals": [
+          0.0692,
+          0.0236,
+          0.0486,
+          0.0628,
+          0.055
+        ]
+      },
+      "d_auc_late": {
+        "mean": 0.0252,
+        "std": 0.0039,
+        "min": 0.0218,
+        "max": 0.0297,
+        "n": 5,
+        "n_pos": 5,
+        "vals": [
+          0.0297,
+          0.0218,
+          0.0233,
+          0.0291,
+          0.022
+        ]
+      }
+    },
+    "cond": {
+      "per_seed": {
+        "s42": {
+          "d_composite_8": 0.1348,
+          "d_composite_5": 0.106,
+          "d_auc_full": 0.0863,
+          "d_auc_late": 0.0855,
+          "A_above_floor_8": 0.0466,
+          "D_above_floor_8": 0.1572,
+          "A_composite_8": 0.4906,
+          "D_composite_8": 0.6254,
+          "A_rule": "latehalf_P85",
+          "D_rule": "latehalf_P85"
+        },
+        "s123": {
+          "d_composite_8": 0.1372,
+          "d_composite_5": 0.1012,
+          "d_auc_full": 0.0887,
+          "d_auc_late": 0.0943,
+          "A_above_floor_8": 0.0417,
+          "D_above_floor_8": 0.1522,
+          "A_composite_8": 0.4827,
+          "D_composite_8": 0.6199,
+          "A_rule": "latehalf_P85",
+          "D_rule": "latehalf_P85"
+        }
+      },
+      "d_composite_8": {
+        "mean": 0.136,
+        "std": 0.0017,
+        "min": 0.1348,
+        "max": 0.1372,
+        "n": 2,
+        "n_pos": 2,
+        "vals": [
+          0.1348,
+          0.1372
+        ]
+      },
+      "d_composite_5": {
+        "mean": 0.1036,
+        "std": 0.0034,
+        "min": 0.1012,
+        "max": 0.106,
+        "n": 2,
+        "n_pos": 2,
+        "vals": [
+          0.106,
+          0.1012
+        ]
+      },
+      "d_auc_full": {
+        "mean": 0.0875,
+        "std": 0.0017,
+        "min": 0.0863,
+        "max": 0.0887,
+        "n": 2,
+        "n_pos": 2,
+        "vals": [
+          0.0863,
+          0.0887
+        ]
+      },
+      "d_auc_late": {
+        "mean": 0.0899,
+        "std": 0.0062,
+        "min": 0.0855,
+        "max": 0.0943,
+        "n": 2,
+        "n_pos": 2,
+        "vals": [
+          0.0855,
+          0.0943
+        ]
+      }
+    }
+  },
+  "verdict": {
+    "base_gap_8": {
+      "mean": 0.0388,
+      "std": 0.0194,
+      "min": 0.0063,
+      "max": 0.0567,
+      "n": 5,
+      "n_pos": 5,
+      "vals": [
+        0.0567,
+        0.0063,
+        0.0387,
+        0.0495,
+        0.043
+      ]
+    },
+    "cond_gap_8": {
+      "mean": 0.136,
+      "std": 0.0017,
+      "min": 0.1348,
+      "max": 0.1372,
+      "n": 2,
+      "n_pos": 2,
+      "vals": [
+        0.1348,
+        0.1372
+      ]
+    },
+    "base_gap_auc_full": {
+      "mean": 0.0518,
+      "std": 0.0176,
+      "min": 0.0236,
+      "max": 0.0692,
+      "n": 5,
+      "n_pos": 5,
+      "vals": [
+        0.0692,
+        0.0236,
+        0.0486,
+        0.0628,
+        0.055
+      ]
+    },
+    "cond_gap_auc_full": {
+      "mean": 0.0875,
+      "std": 0.0017,
+      "min": 0.0863,
+      "max": 0.0887,
+      "n": 2,
+      "n_pos": 2,
+      "vals": [
+        0.0863,
+        0.0887
+      ]
+    },
+    "ratio_composite8": 3.51,
+    "ratio_auc_full": 1.69,
+    "interval_separated_8": true,
+    "interval_separated_auc_full": true,
+    "cond_A_above_floor_8": [
+      0.0466,
+      0.0417
+    ],
+    "cond_D_above_floor_8": [
+      0.1572,
+      0.1522
+    ],
+    "rule_confound": true,
+    "statement": "SEED-ROBUST (受选点规则混杂限制): 基线 5 seed 上 D-A 综合8 差 +0.0388 (std 0.0194, 5/5 正), cond 2 配对 seed 上 +0.1360 (std 0.0017, 2/2 正), 比值 3.5x; 两协议区间不重叠。auc_full 差 +0.0518 -> +0.0875 (比值 1.7x, 区间不重叠)。但基线 5 个基线 seed 中单臂最多出现 4 种不同选点规则而 cond 全部收敛到同一规则, 故区间窄化含选点方差坍缩的成分 -> 3.5x 只能作为上限表述, 严格对照须固定规则 (latehalf_P85) 重算基线。"
+  },
+  "rule_selection": {
+    "base_per_seed": {
+      "s42": [
+        "max_P85",
+        "max_P99"
+      ],
+      "s123": [
+        "top3_P90",
+        "max_P93"
+      ],
+      "s456": [
+        "max_P85",
+        "max_P97"
+      ],
+      "s789": [
+        "top3_P85",
+        "top3_P97"
+      ],
+      "s2024": [
+        "max_P93",
+        "max_P99"
+      ]
+    },
+    "cond_per_seed": {
+      "s42": [
+        "latehalf_P85",
+        "latehalf_P85"
+      ],
+      "s123": [
+        "latehalf_P85",
+        "latehalf_P85"
+      ]
+    },
+    "n_distinct_rules_base_per_arm": 4,
+    "n_distinct_rules_cond_per_arm": 1,
+    "confound_present": true,
+    "note": "baseline seeds each pick a different (A,D) rule pair, cond seeds collapse to a single rule -> part of the interval-width difference is rule-selection variance, not FiLM"
+  }
+}
