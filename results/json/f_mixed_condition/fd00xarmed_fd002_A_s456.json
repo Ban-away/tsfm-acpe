@@ -1,0 +1,100 @@
+{
+  "dataset": "fd002",
+  "arm": "A",
+  "W": 30,
+  "EP": 200,
+  "BS": 16,
+  "n_sensors": 7,
+  "seed": 456,
+  "cond_keys": [
+    "(0.0, 0.0, 100.0)",
+    "(10.0, 0.25, 100.0)",
+    "(20.0, 0.7, 100.0)",
+    "(25.0, 0.62, 60.0)",
+    "(35.0, 0.84, 100.0)",
+    "(42.0, 0.84, 100.0)"
+  ],
+  "n_cond": 6,
+  "te_unseen_keys": [],
+  "protocol": {
+    "split": "engine_disjoint_65_35",
+    "test_excludes_train": true,
+    "normalization": "train_only",
+    "threshold_rule": "fixed P95 (a-priori, no test selection)",
+    "window_label": "majority",
+    "cond_key_round": [
+      0,
+      2,
+      0
+    ],
+    "arm": "A",
+    "use_film": false,
+    "per_cond_norm": false
+  },
+  "primary": {
+    "f1": 0.6266,
+    "pr_auc": 0.7138,
+    "auc": 0.8281,
+    "precision": 0.7374,
+    "recall": 0.5448,
+    "fpr": 0.061,
+    "score": 0.769,
+    "threshold": "P95(fixed a-priori)"
+  },
+  "threshold_free": {
+    "pr_auc": 0.7138,
+    "auc": 0.8281
+  },
+  "all_thresholds": {
+    "P80": {
+      "f1": 0.5871,
+      "precision": 0.517,
+      "recall": 0.6791,
+      "fpr": 0.1995,
+      "score": 0.6893
+    },
+    "P85": {
+      "f1": 0.6075,
+      "precision": 0.5597,
+      "recall": 0.6642,
+      "fpr": 0.1643,
+      "score": 0.709
+    },
+    "P90": {
+      "f1": 0.5882,
+      "precision": 0.5797,
+      "recall": 0.597,
+      "fpr": 0.1362,
+      "score": 0.7147
+    },
+    "P93": {
+      "f1": 0.621,
+      "precision": 0.6754,
+      "recall": 0.5746,
+      "fpr": 0.0869,
+      "score": 0.7503
+    },
+    "P95": {
+      "f1": 0.6266,
+      "precision": 0.7374,
+      "recall": 0.5448,
+      "fpr": 0.061,
+      "score": 0.769
+    },
+    "P97": {
+      "f1": 0.6306,
+      "precision": 0.7955,
+      "recall": 0.5224,
+      "fpr": 0.0423,
+      "score": 0.7851
+    },
+    "P99": {
+      "f1": 0.534,
+      "precision": 0.8947,
+      "recall": 0.3806,
+      "fpr": 0.0141,
+      "score": 0.7913
+    }
+  },
+  "time": 4331.2
+}

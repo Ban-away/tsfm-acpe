@@ -1,0 +1,129 @@
+[
+ {
+  "file": "raw_scores_A_none_seed123_fixed99.npz",
+  "VUS_PR": 0.9552747425257447,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_A_none_seed2024_fixed99.npz",
+  "VUS_PR": 0.9532927659187453,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_A_none_seed42_fixed99.npz",
+  "VUS_PR": 0.9547026997249359,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_A_none_seed456_fixed99.npz",
+  "VUS_PR": 0.9506469174833727,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_A_none_seed789_fixed99.npz",
+  "VUS_PR": 0.9609487122445965,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_B_corrected_seed123_fixed99.npz",
+  "VUS_PR": 0.9670187083190527,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_B_corrected_seed2024_fixed99.npz",
+  "VUS_PR": 0.9639838231261159,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_B_corrected_seed42_fixed99.npz",
+  "VUS_PR": 0.9664412652857121,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_B_corrected_seed456_fixed99.npz",
+  "VUS_PR": 0.9653861898528455,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_B_corrected_seed789_fixed99.npz",
+  "VUS_PR": 0.9668783126474914,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_const_seed123_fixed99.npz",
+  "VUS_PR": 0.9481041287871759,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_const_seed2024_fixed99.npz",
+  "VUS_PR": 0.9626079632203441,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_const_seed42_fixed99.npz",
+  "VUS_PR": 0.9555693428511401,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_const_seed456_fixed99.npz",
+  "VUS_PR": 0.9548270909100415,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_const_seed789_fixed99.npz",
+  "VUS_PR": 0.9573903451356893,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_film_seed123_fixed99.npz",
+  "VUS_PR": 0.9665198649928092,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_film_seed2024_fixed99.npz",
+  "VUS_PR": 0.9786148724314913,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_film_seed42_fixed99.npz",
+  "VUS_PR": 0.9787804409779233,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_film_seed456_fixed99.npz",
+  "VUS_PR": 0.9703119562543121,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_film_seed789_fixed99.npz",
+  "VUS_PR": 0.9761488399328933,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_shuf_seed123_fixed99.npz",
+  "VUS_PR": 0.9459907560245766,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_shuf_seed2024_fixed99.npz",
+  "n": 33692,
+  "sw": 3369,
+  "VUS_PR": 0.951583630132471,
+  "cached": false
+ },
+ {
+  "file": "raw_scores_D_shuf_seed42_fixed99.npz",
+  "VUS_PR": 0.9495298146014813,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_shuf_seed456_fixed99.npz",
+  "VUS_PR": 0.949743990762847,
+  "cached": true
+ },
+ {
+  "file": "raw_scores_D_shuf_seed789_fixed99.npz",
+  "VUS_PR": 0.9545674252775493,
+  "cached": true
+ }
+]
