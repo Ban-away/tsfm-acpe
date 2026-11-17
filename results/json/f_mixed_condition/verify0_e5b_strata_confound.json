@@ -1,0 +1,94 @@
+{
+  "E5b_metropt3": {
+    "dataset": "MetroPT-3",
+    "W": 60,
+    "n_windows": 25273,
+    "state_levels": [
+      0,
+      1
+    ],
+    "global_state1_frac": 0.8369568370174851,
+    "splits": {
+      "split-1": {
+        "n": 112,
+        "n_pure": 0,
+        "pure_share": 0.0
+      },
+      "split0": {
+        "n": 8380,
+        "n_pure": 0,
+        "pure_share": 0.0
+      },
+      "split1": {
+        "n": 8380,
+        "n_pure": 621,
+        "pure_share": 0.07410501193317423
+      },
+      "split2": {
+        "n": 8401,
+        "n_pure": 603,
+        "pure_share": 0.07177716938459708
+      }
+    },
+    "test_pure": {
+      "n_probe": 400,
+      "state1_frac_mean": 0.003958333333333333,
+      "state1_frac_median": 0.0,
+      "frac_windows_state1_dominant": 0.0025
+    },
+    "test_mixed": {
+      "n_probe": 400,
+      "state1_frac_mean": 0.8665,
+      "state1_frac_median": 0.85,
+      "frac_windows_state1_dominant": 0.985
+    },
+    "C1_collinearity_delta": 0.8625416666666668,
+    "C1_verdict": "COLLINEAR: 分层与模式高度列线，pure/mixed 对比不可作机制归因",
+    "C2_train_pure_share": 0.0,
+    "C2_verdict": "TRAIN_NO_PURE: 训练集无纯窗，窗构成与评估集范畴不同"
+  },
+  "E5_metropt2022": {
+    "dataset": "MetroPT-2022",
+    "W": 600,
+    "n_windows": 178174,
+    "state_levels": [
+      0,
+      1,
+      2
+    ],
+    "global_state1_frac": 0.8698863368452553,
+    "splits": {
+      "split0": {
+        "n": 106891,
+        "n_pure": 37129,
+        "pure_share": 0.3473538464417023
+      },
+      "split1": {
+        "n": 35642,
+        "n_pure": 6102,
+        "pure_share": 0.17120251388810953
+      },
+      "split2": {
+        "n": 35641,
+        "n_pure": 7051,
+        "pure_share": 0.19783395527622682
+      }
+    },
+    "test_pure": {
+      "n_probe": 400,
+      "state1_frac_mean": 0.8355791666666668,
+      "state1_frac_median": 0.8116666666666666,
+      "frac_windows_state1_dominant": 1.0
+    },
+    "test_mixed": {
+      "n_probe": 400,
+      "state1_frac_mean": 0.8570958333333334,
+      "state1_frac_median": 0.8183333333333334,
+      "frac_windows_state1_dominant": 0.995
+    },
+    "C1_collinearity_delta": 0.02151666666666663,
+    "C1_verdict": "ORTHOGONAL: 分层与模式基本正交，对比可用",
+    "C2_train_pure_share": 0.3473538464417023,
+    "C2_verdict": "TRAIN_HAS_PURE"
+  }
+}

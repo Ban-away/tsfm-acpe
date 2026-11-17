@@ -1,0 +1,180 @@
+{
+  "E5b_metropt3": {
+    "m0": {
+      "theta": 102.28018188476562,
+      "p99_pure": 69.56194305419922,
+      "p99_mixed": 25.20228385925293,
+      "fpr_pure": 0.0,
+      "fpr_mixed": 0.0,
+      "mean_pure": 42.29249954223633,
+      "mean_mixed": 4.455491065979004,
+      "ratio_mean": 0.10534943817944434,
+      "ratio_p99": 0.36229988342356334,
+      "inject_mean": 0.4657142857142857,
+      "theta_saturated": true,
+      "theta_over_p99": 1.4703468217538715,
+      "n_pure_test": 652,
+      "n_mixed_test": 7749,
+      "train_time_s": 1526.6880724430084,
+      "inject_channels": {
+        "TP2": 0.83,
+        "TP3": 0.015,
+        "H1": 0.0,
+        "DV_pressure": 0.83,
+        "Reservoirs": 0.01,
+        "Oil_temperature": 0.83,
+        "Motor_current": 0.745
+      }
+    },
+    "m1": {
+      "theta": 64.85971069335938,
+      "p99_pure": 106.84172821044922,
+      "p99_mixed": 133.87741088867188,
+      "fpr_pure": 0.015337423312883436,
+      "fpr_mixed": 0.16815072912633888,
+      "mean_pure": 25.743925094604492,
+      "mean_mixed": 23.31638526916504,
+      "ratio_mean": 0.9057043626207479,
+      "ratio_p99": 1.2530442284214056,
+      "inject_mean": 0.7314285714285714,
+      "theta_saturated": false,
+      "theta_over_p99": 0.6070634739790369,
+      "n_pure_test": 652,
+      "n_mixed_test": 7749,
+      "train_time_s": 1529.21071267128,
+      "inject_channels": {
+        "TP2": 0.9,
+        "TP3": 0.245,
+        "H1": 0.895,
+        "DV_pressure": 0.835,
+        "Reservoirs": 0.42,
+        "Oil_temperature": 0.905,
+        "Motor_current": 0.92
+      }
+    },
+    "m2": {
+      "theta": 49.18735885620117,
+      "p99_pure": 10.263978004455566,
+      "p99_mixed": 9.158353805541992,
+      "fpr_pure": 0.0,
+      "fpr_mixed": 0.0001290489095367144,
+      "mean_pure": 4.661782264709473,
+      "mean_mixed": 1.5263208150863647,
+      "ratio_mean": 0.3274114337430315,
+      "ratio_p99": 0.8922811215657686,
+      "inject_mean": 0.8700000000000001,
+      "theta_saturated": true,
+      "theta_over_p99": 4.792231514413716,
+      "n_pure_test": 652,
+      "n_mixed_test": 7749,
+      "train_time_s": 2333.8817040920258,
+      "inject_channels": {
+        "TP2": 0.9,
+        "TP3": 0.88,
+        "H1": 0.86,
+        "DV_pressure": 0.8,
+        "Reservoirs": 0.86,
+        "Oil_temperature": 0.88,
+        "Motor_current": 0.91
+      }
+    }
+  },
+  "E5_metropt2022": {
+    "m0": {
+      "n": 3,
+      "theta_mean": 0.14705770711104074,
+      "p99_pure": 0.42824233571688336,
+      "p99_mixed": 0.682719091574351,
+      "fpr_pure": 0.13476979742173115,
+      "fpr_mixed": 0.92570167851278,
+      "mean_pure": 0.15396003921826681,
+      "mean_mixed": 0.3728484312693278,
+      "ratio_mean": 2.4217221115457517,
+      "ratio_p99": 1.5942354004572437,
+      "inject_mean": 0.7879166666666667,
+      "theta_saturated": false
+    },
+    "m1": {
+      "n": 4,
+      "theta_mean": 0.15125076472759247,
+      "p99_pure": 0.6911325454711914,
+      "p99_mixed": 1.157117873430252,
+      "fpr_pure": 0.14016574585635358,
+      "fpr_mixed": 0.9174908803730586,
+      "mean_pure": 0.17260481044650078,
+      "mean_mixed": 0.4062877744436264,
+      "ratio_mean": 2.3538612475088354,
+      "ratio_p99": 1.674234386750471,
+      "inject_mean": 0.879375,
+      "theta_saturated": false
+    },
+    "m2": {
+      "n": 4,
+      "theta_mean": 0.03369687031954527,
+      "p99_pure": 0.07087342906743288,
+      "p99_mixed": 0.12189288623631,
+      "fpr_pure": 0.07425414364640884,
+      "fpr_mixed": 0.1095013350381708,
+      "mean_pure": 0.018490328919142485,
+      "mean_mixed": 0.03329479042440653,
+      "ratio_mean": 1.800659716222648,
+      "ratio_p99": 1.7198672032692874,
+      "inject_mean": 0.8803125,
+      "theta_saturated": false
+    }
+  },
+  "judgments": {
+    "J1_threshold_saturation": {
+      "saturated_arms": [
+        "m0",
+        "m2"
+      ],
+      "verdict": "FPR_PARTIAL: 仅 ['m0', 'm2'] 饱和"
+    },
+    "J2_threshold_free_ratio": {
+      "E5b_ratio_mean": {
+        "m0": 0.10534943817944434,
+        "m1": 0.9057043626207479,
+        "m2": 0.3274114337430315
+      },
+      "E5_ratio_mean": {
+        "m0": 2.4217221115457517,
+        "m1": 2.3538612475088354,
+        "m2": 1.800659716222648
+      },
+      "E5b_m0_below_one": true,
+      "E5_m0_above_one": true,
+      "sign_flip_m0": true,
+      "all_E5b_below_one": true,
+      "all_E5_above_one": true,
+      "verdict": "RATIO_REVERSAL: 免阈值分数比跨数据集整体反向（E5b 三臂全 <1，E5 三臂全 >1）→ '混合窗分数抬升'不是混合本身的函数"
+    },
+    "J3_inject_order": {
+      "inject_by_arm": {
+        "m0": 0.4657142857142857,
+        "m1": 0.7314285714285714,
+        "m2": 0.8700000000000001
+      },
+      "order": [
+        "m0",
+        "m1",
+        "m2"
+      ],
+      "expected_order": [
+        "m0",
+        "m1",
+        "m2"
+      ],
+      "verdict": "DOSE_RESPONSE_REPRODUCED: 检出率单调 m0<m1<m2，与 E5 同序"
+    },
+    "J4_threshold_transfer": {
+      "theta_over_p99_pure": {
+        "m0": 1.4703468217538715,
+        "m1": 0.6070634739790369,
+        "m2": 4.792231514413716
+      },
+      "verdict": "THRESHOLD_NONTRANSFER: 先验阈值（val 派生）与测试分布 p99 之比在 0.61–4.79 间跨臂摆动 → 同一脚本的 P99 先验在 MetroPT-3 上不可迁移（第三例，与 UCI525 跨年漂移、E5 30 天失效一致）"
+    }
+  },
+  "conclusion": "E5b 支持『逐 token 条件化 > 窗级条件 > 无条件』的**方向性**证据（注入检出 m0 0.466 → m1 0.731 → m2 0.870，三臂单调、与 E5 同序）。但 E5b 的 FPR 指标几乎不可用：m0 theta 102.3 > 测试 p99_pure 69.6、m2 theta 49.2 > p99_pure 10.3，两臂 FPR 皆构造性为 0；仅 m1（theta 64.9 < p99 106.8）给出可用 FPR（纯 1.53% / 混 16.82%），且 n=1。更关键：免阈值分数比 mixed/pure 在 E5b 三臂全部 <1（0.105 / 0.906 / 0.327），在 E5 三臂全部 >1（2.42 / 2.35 / 1.80）——方向整体反向，与阈值、与条件化方式均无关。→ (a) E5b 不得并入 E5 表；(b) 论文禁写『混合工况窗口分数系统性抬升』，只能写『MetroPT-2022 上混合窗分数抬升、MetroPT-3 上相反』；(c) 机制归因（瞬态含量 vs 采样率 vs 模式占比）为待检验假说，不写成结论。"
+}
