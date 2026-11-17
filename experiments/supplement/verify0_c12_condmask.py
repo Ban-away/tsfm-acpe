@@ -168,18 +168,19 @@ log(f"  encode OK: N_S={N_S} D_M={D_M} T={T_TOK}")
 
 
 def sq_batch(items, cond_mode, perm=None):
-    """items: list of (x(W,ns), c(W,4))；cond_mode in {true, zero, shuf}"""
+    """items: list of (x(W,ns), c(W,4))；cond_mode in {true, zero, shuf}
+    perm: 长度 == len(items) 的置换（先整体置换 cond，再按批切）"""
+    cs_all = np.stack([c for _, c in items])
+    if cond_mode == "zero":
+        cs_all = np.zeros_like(cs_all)
+    elif cond_mode == "shuf":
+        cs_all = cs_all[perm]
     out = []
     with torch.no_grad():
         for bi in range(0, len(items), args.bs):
-            blk = items[bi:bi + args.bs]; B = len(blk)
-            ctxs = torch.tensor(np.stack([a for a, _ in blk]), dtype=torch.float32).cuda()
-            cs = np.stack([c for _, c in blk])
-            if cond_mode == "zero":
-                cs = np.zeros_like(cs)
-            elif cond_mode == "shuf":
-                cs = cs[perm[bi:bi + B]]
-            conds = torch.tensor(np.ascontiguousarray(cs), dtype=torch.float32).cuda()
+            B = len(items[bi:bi + args.bs])
+            ctxs = torch.tensor(np.stack([a for a, _ in items[bi:bi + args.bs]]), dtype=torch.float32).cuda()
+            conds = torch.tensor(np.ascontiguousarray(cs_all[bi:bi + B]), dtype=torch.float32).cuda()
             gid = torch.repeat_interleave(torch.arange(B, device="cuda"), N_S)
             h = pipe.model.encode(context=ctxs.reshape(B * N_S, W), group_ids=gid)[0].last_hidden_state
             xh, target = head(h, cond_of(conds), ctxs)
