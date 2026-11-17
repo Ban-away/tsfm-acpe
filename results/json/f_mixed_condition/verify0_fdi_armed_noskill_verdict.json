@@ -1,0 +1,70 @@
+{
+  "prev": 0.16667,
+  "zero_skill_floor": 0.33333,
+  "A": {
+    "runs": [
+      {
+        "seed": 42,
+        "auc": 0.4301,
+        "pr_auc": 0.16,
+        "f1_p95": 0.1127,
+        "score": 0.3622,
+        "score_minus_floor": 0.0289
+      },
+      {
+        "seed": 123,
+        "auc": 0.4592,
+        "pr_auc": 0.1612,
+        "f1_p95": 0.0588,
+        "score": 0.343,
+        "score_minus_floor": 0.0097
+      }
+    ],
+    "auc_mean_sd": [
+      0.4446,
+      0.0146
+    ],
+    "auc_all_below_half": true,
+    "pr_auc_mean": 0.1606,
+    "pr_le_prev": true,
+    "score_mean_minus_floor": 0.0193,
+    "f1_mean": 0.0857
+  },
+  "D": {
+    "runs": [
+      {
+        "seed": 42,
+        "auc": 0.4357,
+        "pr_auc": 0.1607,
+        "f1_p95": 0.0845,
+        "score": 0.3479,
+        "score_minus_floor": 0.0146
+      },
+      {
+        "seed": 123,
+        "auc": 0.4223,
+        "pr_auc": 0.1498,
+        "f1_p95": 0.1096,
+        "score": 0.3533,
+        "score_minus_floor": 0.02
+      }
+    ],
+    "auc_mean_sd": [
+      0.429,
+      0.0067
+    ],
+    "auc_all_below_half": true,
+    "pr_auc_mean": 0.1552,
+    "pr_le_prev": true,
+    "score_mean_minus_floor": 0.0173,
+    "f1_mean": 0.097
+  },
+  "verdict": {
+    "P1_auc_below_random": true,
+    "P2_pr_not_above_prevalence": true,
+    "P3_score_gain_vs_floor_lt_0.05": true,
+    "arm_diff_A_minus_D": 0.0156,
+    "conclusion": "FDI-Bench DS02 armed 管线 n=2×2 全部 AUC<0.50、PR-AUC≤患病率、综合分距零能力下限 +0.010~+0.029 → 结构性不可辨识，与臂（A 无条件 / D FiLM）无关；不得作为 FiLM 增益的证据，亦不得作为反证。论文中仅作「闭环补偿导致退化不可辨识」的数据集披露。",
+    "cost_note": "单 run ≈36 min（EP200，q29 手表 18:29→19:06 实测）。若按 n=5 补满两臂，需再 6 run ≈3.6 GPU·h，对已冻结结论无边际信息增益。注：s42 的 time 字段 416.8s 与 s123 的 2175.2s 差 5×，口径不一致（疑复用 ckpt / 仅计评测段），成本估计一律用 q29 手表而非该字段。"
+  }
+}

@@ -9,7 +9,7 @@ import json, os, statistics as st
 D = r"D:\Personal\wxw\西北工业大学\学习\0-毕业论文\方案与实验\实验结果\F_混合工况专项"
 FILES = {
     "m0": ["e5_m0_seed42.json"],
-    "m1": ["e5_m1_seed42.json"],
+    "m1": ["e5_m1_seed42.json", "e5_m1_seed123.json", "e5_m1_seed456.json"],
     "m2": ["e5_m2fix_seed42.json", "e5_m2fix_seed123.json",
            "e5_m2fix_seed456.json", "e5_m2fix_seed789.json"],
 }
@@ -77,9 +77,23 @@ for c in CH:
     print(f"{c:<18}" + "".join(f"{out[a]['det_' + c]:>8.3f}" for a in ("m0", "m1", "m2")))
 print(f"{'mean':<18}" + "".join(f"{out[a]['det_mean']:>8.3f}" for a in ("m0", "m1", "m2")))
 
-out["note"] = ("m0/m1 仅 seed42 单点，n=1 不可作区间估计；m2 为 n=4。"
-               "m2 相对 m1 的 −74.9pp 远超 m2 自身 sd(3.55pp)，量级分离稳健；"
-               "但精确效应量待 m0/m1 补至 n=3 后重算（q27 队列）。")
+print("\n纯窗 FPR 与混合惩罚（m1 n=3 定稿）")
+p1 = out["m1"]["fpr_pure_mean_sd"]
+p2 = out["m2"]["fpr_pure_mean_sd"]
+print(f"  纯窗 FPR：m1 {p1[0]:.2f}±{p1[1]:.2f}%  →  m2 {p2[0]:.2f}±{p2[1]:.2f}%  （Δ {p2[0]-p1[0]:+.2f}pp）")
+print(f"  混合惩罚：m1 {out['m1']['gap_pct'] and (out['m1']['fpr_mixed_mean_sd'][0]-p1[0]):.2f}pp"
+      f"  →  m2 {(out['m2']['fpr_mixed_mean_sd'][0]-p2[0]):.2f}pp")
+print(f"  注入检出：m1 {out['m1']['det_mean']:.3f}  vs  m2 {out['m2']['det_mean']:.3f}"
+      f"  （Δ {out['m2']['det_mean']-out['m1']['det_mean']:+.3f}，差 <1 sd）")
+
+out["note"] = ("m1 已补至 n=3（seed 42/123/456），m2 为 n=4；m0 仍 n=1（seed42），"
+               "m0 区间估计待 q28 第二段（m0_s123/s456，约 20:05 落盘）。"
+               "m1 − m2 的 mixed FPR 差值 74.6pp ≈ 32× m2 sd(2.34pp)、≈115× m1 sd(0.64pp)，"
+               "量级分离稳健，不依赖 m0 补点。"
+               "机制重述（n=3 后修正）：逐 token 条件化的收益不是注入灵敏度（m1 87.92% ≈ m2 88.03%），"
+               "而是分数尺度稳定性——混合惩罚 78.1pp→3.5pp、纯窗 FPR 14.1%→7.4%（两者同时下降）。"
+               "故论文只可写'逐 token 条件化使阈值在混合工况下可迁移'，不可写'提升检出能力'。")
+
 json.dump(out, open(os.path.join(D, "e5_m0m1m2_verdict.json"), "w", encoding="utf-8"),
           ensure_ascii=False, indent=2)
 print(f"\n[ok] -> {os.path.join(D, 'e5_m0m1m2_verdict.json')}")
