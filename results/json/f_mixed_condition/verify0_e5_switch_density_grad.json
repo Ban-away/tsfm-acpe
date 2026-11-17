@@ -1,0 +1,147 @@
+{
+  "arms": {
+    "m0": {
+      "n_mixed": 26591,
+      "theta": 0.14851976931095123,
+      "purity_quantiles": [
+        0.5,
+        0.7933333516120911,
+        0.800000011920929,
+        0.8066666722297668,
+        0.8333333134651184,
+        0.9483333230018616
+      ],
+      "bins_low_to_high_purity": [
+        {
+          "n": 5045,
+          "purity_med": 0.7733333110809326,
+          "score_mean": 0.6756486035462531,
+          "fpr_at_theta": 1.0
+        },
+        {
+          "n": 5071,
+          "purity_med": 0.79666668176651,
+          "score_mean": 0.25776477839802875,
+          "fpr_at_theta": 1.0
+        },
+        {
+          "n": 4998,
+          "purity_med": 0.8016666769981384,
+          "score_mean": 0.24472963151668442,
+          "fpr_at_theta": 1.0
+        },
+        {
+          "n": 6153,
+          "purity_med": 0.8149999976158142,
+          "score_mean": 0.27807712704354953,
+          "fpr_at_theta": 0.999512432959532
+        },
+        {
+          "n": 5324,
+          "purity_med": 0.8883333206176758,
+          "score_mean": 0.3267155104421029,
+          "fpr_at_theta": 0.6140120210368144
+        }
+      ],
+      "spearman_rho_purity_score": -0.6556616530651795,
+      "monotone_decreasing": false,
+      "verdict": "WEAK_GRADIENT"
+    },
+    "m1": {
+      "n_mixed": 26591,
+      "theta": 0.14394241571426392,
+      "purity_quantiles": [
+        0.5,
+        0.7933333516120911,
+        0.800000011920929,
+        0.8066666722297668,
+        0.8333333134651184,
+        0.9483333230018616
+      ],
+      "bins_low_to_high_purity": [
+        {
+          "n": 5045,
+          "purity_med": 0.7733333110809326,
+          "score_mean": 0.7691181185224247,
+          "fpr_at_theta": 1.0
+        },
+        {
+          "n": 5071,
+          "purity_med": 0.79666668176651,
+          "score_mean": 0.2678208883945064,
+          "fpr_at_theta": 1.0
+        },
+        {
+          "n": 4998,
+          "purity_med": 0.8016666769981384,
+          "score_mean": 0.2504214820157246,
+          "fpr_at_theta": 1.0
+        },
+        {
+          "n": 6153,
+          "purity_med": 0.8149999976158142,
+          "score_mean": 0.2912161321358508,
+          "fpr_at_theta": 1.0
+        },
+        {
+          "n": 5324,
+          "purity_med": 0.8883333206176758,
+          "score_mean": 0.3595825372337959,
+          "fpr_at_theta": 0.6436889556724268
+        }
+      ],
+      "spearman_rho_purity_score": -0.6576791677004591,
+      "monotone_decreasing": false,
+      "verdict": "WEAK_GRADIENT"
+    },
+    "m2": {
+      "n_mixed": 26591,
+      "theta": 0.030781112611293793,
+      "purity_quantiles": [
+        0.5,
+        0.7933333516120911,
+        0.800000011920929,
+        0.8066666722297668,
+        0.8333333134651184,
+        0.9483333230018616
+      ],
+      "bins_low_to_high_purity": [
+        {
+          "n": 5045,
+          "purity_med": 0.7733333110809326,
+          "score_mean": 0.05904691260413251,
+          "fpr_at_theta": 0.24142715559960357
+        },
+        {
+          "n": 5071,
+          "purity_med": 0.79666668176651,
+          "score_mean": 0.018891659171418388,
+          "fpr_at_theta": 0.05837112995464405
+        },
+        {
+          "n": 4998,
+          "purity_med": 0.8016666769981384,
+          "score_mean": 0.01944641367707099,
+          "fpr_at_theta": 0.050220088035214085
+        },
+        {
+          "n": 6153,
+          "purity_med": 0.8149999976158142,
+          "score_mean": 0.02160787308669148,
+          "fpr_at_theta": 0.06452137168860718
+        },
+        {
+          "n": 5324,
+          "purity_med": 0.8883333206176758,
+          "score_mean": 0.029721889010218414,
+          "fpr_at_theta": 0.11758076634109692
+        }
+      ],
+      "spearman_rho_purity_score": -0.3665059570462775,
+      "monotone_decreasing": false,
+      "verdict": "WEAK_GRADIENT"
+    }
+  },
+  "note": "purity = 窗内主模式占比；mixed 定义为 purity<0.999 的窗",
+  "overall": "SPLIT_VERDICT: m0=WEAK_GRADIENT, m1=WEAK_GRADIENT, m2=WEAK_GRADIENT"
+}
