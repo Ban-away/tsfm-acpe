@@ -1,0 +1,134 @@
+{
+  "m0": {
+    "n": 1,
+    "fpr_pure_pct": [
+      13.028
+    ],
+    "fpr_mixed_pct": [
+      92.261
+    ],
+    "gap_pct": [
+      79.233
+    ],
+    "fpr_pure_mean_sd": [
+      13.028,
+      0.0
+    ],
+    "fpr_mixed_mean_sd": [
+      92.261,
+      0.0
+    ],
+    "score_ratio_mean": 2.441,
+    "p99_ratio_mean": 1.634,
+    "theta": [
+      0.14852
+    ],
+    "train_time_s": [
+      2734.5
+    ],
+    "det_TP2": 1.0,
+    "det_TP3": 1.0,
+    "det_H1": 1.0,
+    "det_DV_pressure": 1.0,
+    "det_Reservoirs": 0.135,
+    "det_Oil_temperature": 0.16,
+    "det_Flowmeter": 1.0,
+    "det_Motor_current": 1.0,
+    "det_mean": 0.7869
+  },
+  "m1": {
+    "n": 1,
+    "fpr_pure_pct": [
+      14.398
+    ],
+    "fpr_mixed_pct": [
+      92.866
+    ],
+    "gap_pct": [
+      78.468
+    ],
+    "fpr_pure_mean_sd": [
+      14.398,
+      0.0
+    ],
+    "fpr_mixed_mean_sd": [
+      92.866,
+      0.0
+    ],
+    "score_ratio_mean": 2.378,
+    "p99_ratio_mean": 1.767,
+    "theta": [
+      0.14394
+    ],
+    "train_time_s": [
+      2415.6
+    ],
+    "det_TP2": 1.0,
+    "det_TP3": 1.0,
+    "det_H1": 1.0,
+    "det_DV_pressure": 1.0,
+    "det_Reservoirs": 0.145,
+    "det_Oil_temperature": 0.78,
+    "det_Flowmeter": 1.0,
+    "det_Motor_current": 1.0,
+    "det_mean": 0.8656
+  },
+  "m2": {
+    "n": 4,
+    "fpr_pure_pct": [
+      6.298,
+      6.0,
+      7.923,
+      9.481
+    ],
+    "fpr_mixed_pct": [
+      10.485,
+      6.081,
+      11.135,
+      16.099
+    ],
+    "gap_pct": [
+      4.186,
+      0.081,
+      3.213,
+      6.619
+    ],
+    "fpr_pure_mean_sd": [
+      7.425,
+      1.394
+    ],
+    "fpr_mixed_mean_sd": [
+      10.95,
+      3.552
+    ],
+    "score_ratio_mean": 1.835,
+    "p99_ratio_mean": 1.753,
+    "theta": [
+      0.03078,
+      0.04014,
+      0.04001,
+      0.02386
+    ],
+    "train_time_s": [
+      2210.2,
+      2213.4,
+      2213.2,
+      2206.5
+    ],
+    "det_TP2": 1.0,
+    "det_TP3": 1.0,
+    "det_H1": 1.0,
+    "det_DV_pressure": 1.0,
+    "det_Reservoirs": 0.06,
+    "det_Oil_temperature": 0.9825,
+    "det_Flowmeter": 1.0,
+    "det_Motor_current": 1.0,
+    "det_mean": 0.8803
+  },
+  "delta": {
+    "m1_minus_m0_pp": 0.61,
+    "m2_minus_m1_pp": -81.92,
+    "m2_minus_m0_pp": -81.31
+  },
+  "note": "m0/m1 仅 seed42 单点，n=1 不可作区间估计；m2 为 n=4。m2 相对 m1 的 −74.9pp 远超 m2 自身 sd(3.55pp)，量级分离稳健；但精确效应量待 m0/m1 补至 n=3 后重算（q27 队列）。"
+}
