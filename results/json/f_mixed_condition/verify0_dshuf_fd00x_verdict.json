@@ -1,0 +1,149 @@
+{
+  "script": "verify0_dshuf_fd00x_verdict.py",
+  "metric": "primary.auc (armed pipeline, engine_disjoint_65_35, P95 a-priori)",
+  "caveats": [
+    "FD00x score 口径与 DS02 paper-5 不可比，一律用 AUC 裁决",
+    "配对检验 n<=4，p 为正态近似，仅作方向性证据",
+    "禁止跨数据集比高度（患病率不同）"
+  ],
+  "datasets": {
+    "fd002": {
+      "arms": {
+        "D": {
+          "n": 4,
+          "auc_mean": 0.8075,
+          "auc_sd0": 0.0143,
+          "per_seed": {
+            "s123": 0.7891,
+            "s42": 0.7995,
+            "s456": 0.8148,
+            "s789": 0.8265
+          }
+        },
+        "Dshuf": {
+          "n": 4,
+          "auc_mean": 0.8253,
+          "auc_sd0": 0.0135,
+          "per_seed": {
+            "s123": 0.8293,
+            "s42": 0.8339,
+            "s456": 0.8357,
+            "s789": 0.8022
+          }
+        },
+        "A": {
+          "n": 4,
+          "auc_mean": 0.8259,
+          "auc_sd0": 0.0118,
+          "per_seed": {
+            "s123": 0.8305,
+            "s42": 0.8385,
+            "s456": 0.8281,
+            "s789": 0.8067
+          }
+        },
+        "B": {
+          "n": 4,
+          "auc_mean": 0.8306,
+          "auc_sd0": 0.0038,
+          "per_seed": {
+            "s123": 0.8308,
+            "s42": 0.8309,
+            "s456": 0.8249,
+            "s789": 0.8356
+          }
+        }
+      },
+      "pair_Dshuf_minus_D": {
+        "n": 4,
+        "per_seed_diff": {
+          "s123": 0.0402,
+          "s42": 0.0344,
+          "s456": 0.0209,
+          "s789": -0.0243
+        },
+        "mean": 0.0178,
+        "t": 1.219,
+        "p_normal_approx": 0.2229,
+        "n_positive": 3,
+        "n_negative": 1
+      },
+      "pair_Dshuf_minus_A": {
+        "n": 4,
+        "mean": -0.0007,
+        "n_positive": 1,
+        "n_negative": 3
+      },
+      "verdict": "reversal_dshuf_above_D"
+    },
+    "fd004": {
+      "arms": {
+        "D": {
+          "n": 4,
+          "auc_mean": 0.8227,
+          "auc_sd0": 0.0128,
+          "per_seed": {
+            "s123": 0.828,
+            "s42": 0.8206,
+            "s456": 0.8035,
+            "s789": 0.8387
+          }
+        },
+        "Dshuf": {
+          "n": 4,
+          "auc_mean": 0.7871,
+          "auc_sd0": 0.0109,
+          "per_seed": {
+            "s123": 0.7767,
+            "s42": 0.7907,
+            "s456": 0.7777,
+            "s789": 0.8033
+          }
+        },
+        "A": {
+          "n": 4,
+          "auc_mean": 0.7207,
+          "auc_sd0": 0.0509,
+          "per_seed": {
+            "s123": 0.7335,
+            "s42": 0.7841,
+            "s456": 0.6422,
+            "s789": 0.7229
+          }
+        },
+        "B": {
+          "n": 4,
+          "auc_mean": 0.8031,
+          "auc_sd0": 0.0003,
+          "per_seed": {
+            "s123": 0.8032,
+            "s42": 0.8027,
+            "s456": 0.803,
+            "s789": 0.8034
+          }
+        }
+      },
+      "pair_Dshuf_minus_D": {
+        "n": 4,
+        "per_seed_diff": {
+          "s123": -0.0513,
+          "s42": -0.0299,
+          "s456": -0.0258,
+          "s789": -0.0354
+        },
+        "mean": -0.0356,
+        "t": -6.368,
+        "p_normal_approx": 0.0,
+        "n_positive": 0,
+        "n_negative": 4
+      },
+      "pair_Dshuf_minus_A": {
+        "n": 4,
+        "mean": 0.0664,
+        "n_positive": 4,
+        "n_negative": 0
+      },
+      "verdict": "dshuf_below_D_condition_info_helps"
+    }
+  }
+}
