@@ -1,0 +1,619 @@
+{
+  "experiment": "F2c condition aggregation ablation summary (50 runs)",
+  "protocol": "G1窗均值/G2窗众数/G3逐token/G4前后两段/G5频率编码 × FD002/FD004 × 5种子, W=30/STR=30/EP=200/BS=16/N_S=7/P95(修正: 原误记W=200/EP=20, 以f2c JSON protocol字段为准)",
+  "metrics": "primary.score=统一分(threshold=P99 val), auc_eq=等权AUC, pr_auc=PR-AUC",
+  "G1_mean|fd002": {
+    "n_seeds": 5,
+    "score_mean": 0.7017,
+    "score_std": 0.0248,
+    "auc_eq_mean": 0.5954,
+    "auc_eq_std": 0.0171,
+    "delta_score_vs_G1": 0.0,
+    "delta_auc_vs_G1": 0.0,
+    "per_seed": {
+      "123": {
+        "score": 0.6557,
+        "auc_eq": 0.565
+      },
+      "2024": {
+        "score": 0.7279,
+        "auc_eq": 0.5942
+      },
+      "42": {
+        "score": 0.7178,
+        "auc_eq": 0.6153
+      },
+      "456": {
+        "score": 0.7039,
+        "auc_eq": 0.6072
+      },
+      "789": {
+        "score": 0.7034,
+        "auc_eq": 0.5954
+      }
+    }
+  },
+  "G1_mean|fd004": {
+    "n_seeds": 5,
+    "score_mean": 0.728,
+    "score_std": 0.0206,
+    "auc_eq_mean": 0.6764,
+    "auc_eq_std": 0.0124,
+    "delta_score_vs_G1": 0.0,
+    "delta_auc_vs_G1": 0.0,
+    "per_seed": {
+      "123": {
+        "score": 0.745,
+        "auc_eq": 0.6892
+      },
+      "2024": {
+        "score": 0.7188,
+        "auc_eq": 0.678
+      },
+      "42": {
+        "score": 0.7518,
+        "auc_eq": 0.6893
+      },
+      "456": {
+        "score": 0.6937,
+        "auc_eq": 0.657
+      },
+      "789": {
+        "score": 0.7306,
+        "auc_eq": 0.6687
+      }
+    }
+  },
+  "G2_mode|fd002": {
+    "n_seeds": 5,
+    "score_mean": 0.6845,
+    "score_std": 0.0377,
+    "auc_eq_mean": 0.5832,
+    "auc_eq_std": 0.0394,
+    "delta_score_vs_G1": -0.0172,
+    "delta_auc_vs_G1": -0.0123,
+    "per_seed": {
+      "123": {
+        "score": 0.7249,
+        "auc_eq": 0.616
+      },
+      "2024": {
+        "score": 0.6362,
+        "auc_eq": 0.5383
+      },
+      "42": {
+        "score": 0.7041,
+        "auc_eq": 0.6136
+      },
+      "456": {
+        "score": 0.6421,
+        "auc_eq": 0.5317
+      },
+      "789": {
+        "score": 0.7154,
+        "auc_eq": 0.6162
+      }
+    }
+  },
+  "G2_mode|fd004": {
+    "n_seeds": 5,
+    "score_mean": 0.6975,
+    "score_std": 0.0176,
+    "auc_eq_mean": 0.6268,
+    "auc_eq_std": 0.0093,
+    "delta_score_vs_G1": -0.0305,
+    "delta_auc_vs_G1": -0.0497,
+    "per_seed": {
+      "123": {
+        "score": 0.6982,
+        "auc_eq": 0.628
+      },
+      "2024": {
+        "score": 0.6688,
+        "auc_eq": 0.6136
+      },
+      "42": {
+        "score": 0.7089,
+        "auc_eq": 0.6213
+      },
+      "456": {
+        "score": 0.721,
+        "auc_eq": 0.6295
+      },
+      "789": {
+        "score": 0.6904,
+        "auc_eq": 0.6415
+      }
+    }
+  },
+  "G3_token|fd002": {
+    "n_seeds": 5,
+    "score_mean": 0.5648,
+    "score_std": 0.0533,
+    "auc_eq_mean": 0.5288,
+    "auc_eq_std": 0.0319,
+    "delta_score_vs_G1": -0.1369,
+    "delta_auc_vs_G1": -0.0667,
+    "per_seed": {
+      "123": {
+        "score": 0.4833,
+        "auc_eq": 0.4843
+      },
+      "2024": {
+        "score": 0.5346,
+        "auc_eq": 0.5124
+      },
+      "42": {
+        "score": 0.5618,
+        "auc_eq": 0.5508
+      },
+      "456": {
+        "score": 0.6263,
+        "auc_eq": 0.5764
+      },
+      "789": {
+        "score": 0.6181,
+        "auc_eq": 0.5199
+      }
+    }
+  },
+  "G3_token|fd004": {
+    "n_seeds": 5,
+    "score_mean": 0.5396,
+    "score_std": 0.01,
+    "auc_eq_mean": 0.5497,
+    "auc_eq_std": 0.0077,
+    "delta_score_vs_G1": -0.1884,
+    "delta_auc_vs_G1": -0.1268,
+    "per_seed": {
+      "123": {
+        "score": 0.5488,
+        "auc_eq": 0.5557
+      },
+      "2024": {
+        "score": 0.5236,
+        "auc_eq": 0.556
+      },
+      "42": {
+        "score": 0.5385,
+        "auc_eq": 0.5548
+      },
+      "456": {
+        "score": 0.5353,
+        "auc_eq": 0.5363
+      },
+      "789": {
+        "score": 0.5516,
+        "auc_eq": 0.5456
+      }
+    }
+  },
+  "G4_2seg|fd002": {
+    "n_seeds": 5,
+    "score_mean": 0.6136,
+    "score_std": 0.0184,
+    "auc_eq_mean": 0.5311,
+    "auc_eq_std": 0.0104,
+    "delta_score_vs_G1": -0.0881,
+    "delta_auc_vs_G1": -0.0643,
+    "per_seed": {
+      "123": {
+        "score": 0.6165,
+        "auc_eq": 0.5217
+      },
+      "2024": {
+        "score": 0.599,
+        "auc_eq": 0.5264
+      },
+      "42": {
+        "score": 0.6337,
+        "auc_eq": 0.5444
+      },
+      "456": {
+        "score": 0.5868,
+        "auc_eq": 0.5203
+      },
+      "789": {
+        "score": 0.6321,
+        "auc_eq": 0.5426
+      }
+    }
+  },
+  "G4_2seg|fd004": {
+    "n_seeds": 5,
+    "score_mean": 0.7022,
+    "score_std": 0.0182,
+    "auc_eq_mean": 0.6289,
+    "auc_eq_std": 0.0238,
+    "delta_score_vs_G1": -0.0258,
+    "delta_auc_vs_G1": -0.0475,
+    "per_seed": {
+      "123": {
+        "score": 0.6961,
+        "auc_eq": 0.6148
+      },
+      "2024": {
+        "score": 0.7068,
+        "auc_eq": 0.6406
+      },
+      "42": {
+        "score": 0.67,
+        "auc_eq": 0.5908
+      },
+      "456": {
+        "score": 0.7181,
+        "auc_eq": 0.6599
+      },
+      "789": {
+        "score": 0.7198,
+        "auc_eq": 0.6384
+      }
+    }
+  },
+  "G5_freq|fd002": {
+    "n_seeds": 5,
+    "score_mean": 0.7607,
+    "score_std": 0.0102,
+    "auc_eq_mean": 0.6412,
+    "auc_eq_std": 0.0053,
+    "delta_score_vs_G1": 0.0589,
+    "delta_auc_vs_G1": 0.0458,
+    "per_seed": {
+      "123": {
+        "score": 0.7556,
+        "auc_eq": 0.6399
+      },
+      "2024": {
+        "score": 0.7719,
+        "auc_eq": 0.6428
+      },
+      "42": {
+        "score": 0.7624,
+        "auc_eq": 0.6447
+      },
+      "456": {
+        "score": 0.7697,
+        "auc_eq": 0.6317
+      },
+      "789": {
+        "score": 0.7437,
+        "auc_eq": 0.647
+      }
+    }
+  },
+  "G5_freq|fd004": {
+    "n_seeds": 5,
+    "score_mean": 0.7695,
+    "score_std": 0.0213,
+    "auc_eq_mean": 0.6888,
+    "auc_eq_std": 0.0094,
+    "delta_score_vs_G1": 0.0415,
+    "delta_auc_vs_G1": 0.0124,
+    "per_seed": {
+      "123": {
+        "score": 0.785,
+        "auc_eq": 0.6988
+      },
+      "2024": {
+        "score": 0.7889,
+        "auc_eq": 0.6909
+      },
+      "42": {
+        "score": 0.7311,
+        "auc_eq": 0.6723
+      },
+      "456": {
+        "score": 0.7805,
+        "auc_eq": 0.6965
+      },
+      "789": {
+        "score": 0.7619,
+        "auc_eq": 0.6856
+      }
+    }
+  },
+  "ranking_fd002": [
+    "G5_freq",
+    "G1_mean",
+    "G2_mode",
+    "G4_2seg",
+    "G3_token"
+  ],
+  "ranking_fd004": [
+    "G5_freq",
+    "G1_mean",
+    "G4_2seg",
+    "G2_mode",
+    "G3_token"
+  ],
+  "rank_auc_correction": {
+    "bug": "f2c rank_auc用0-based秩套1-based公式→逐机组AUC被低估1/n_neg(FD002均值0.2251, FD004 0.1888)",
+    "impact": "绝对unified score与eq AUC被低估; 配对Δscore/ΔAUC不受影响(偏移相消); 显著性检验不受影响",
+    "offset_mean_1_over_nneg": {
+      "fd002": 0.2251,
+      "fd004": 0.1888
+    },
+    "corrected_per_arm": {
+      "G1_mean|fd002": {
+        "auc_eq_reported": 0.5954,
+        "auc_eq_corrected": 0.8205,
+        "score_reported": 0.7017,
+        "score_corrected": 0.7467,
+        "per_seed_corrected": {
+          "123": {
+            "score": 0.7007,
+            "auc_eq": 0.7901
+          },
+          "2024": {
+            "score": 0.7729,
+            "auc_eq": 0.8193
+          },
+          "42": {
+            "score": 0.7628,
+            "auc_eq": 0.8404
+          },
+          "456": {
+            "score": 0.7489,
+            "auc_eq": 0.8323
+          },
+          "789": {
+            "score": 0.7484,
+            "auc_eq": 0.8205
+          }
+        }
+      },
+      "G1_mean|fd004": {
+        "auc_eq_reported": 0.6764,
+        "auc_eq_corrected": 0.8652,
+        "score_reported": 0.728,
+        "score_corrected": 0.7658,
+        "per_seed_corrected": {
+          "123": {
+            "score": 0.7828,
+            "auc_eq": 0.878
+          },
+          "2024": {
+            "score": 0.7566,
+            "auc_eq": 0.8668
+          },
+          "42": {
+            "score": 0.7896,
+            "auc_eq": 0.8781
+          },
+          "456": {
+            "score": 0.7315,
+            "auc_eq": 0.8458
+          },
+          "789": {
+            "score": 0.7684,
+            "auc_eq": 0.8575
+          }
+        }
+      },
+      "G2_mode|fd002": {
+        "auc_eq_reported": 0.5832,
+        "auc_eq_corrected": 0.8083,
+        "score_reported": 0.6845,
+        "score_corrected": 0.7295,
+        "per_seed_corrected": {
+          "123": {
+            "score": 0.7699,
+            "auc_eq": 0.8411
+          },
+          "2024": {
+            "score": 0.6812,
+            "auc_eq": 0.7634
+          },
+          "42": {
+            "score": 0.7491,
+            "auc_eq": 0.8387
+          },
+          "456": {
+            "score": 0.6871,
+            "auc_eq": 0.7568
+          },
+          "789": {
+            "score": 0.7604,
+            "auc_eq": 0.8413
+          }
+        }
+      },
+      "G2_mode|fd004": {
+        "auc_eq_reported": 0.6268,
+        "auc_eq_corrected": 0.8156,
+        "score_reported": 0.6975,
+        "score_corrected": 0.7353,
+        "per_seed_corrected": {
+          "123": {
+            "score": 0.736,
+            "auc_eq": 0.8168
+          },
+          "2024": {
+            "score": 0.7066,
+            "auc_eq": 0.8024
+          },
+          "42": {
+            "score": 0.7467,
+            "auc_eq": 0.8101
+          },
+          "456": {
+            "score": 0.7588,
+            "auc_eq": 0.8183
+          },
+          "789": {
+            "score": 0.7282,
+            "auc_eq": 0.8303
+          }
+        }
+      },
+      "G3_token|fd002": {
+        "auc_eq_reported": 0.5288,
+        "auc_eq_corrected": 0.7539,
+        "score_reported": 0.5648,
+        "score_corrected": 0.6098,
+        "per_seed_corrected": {
+          "123": {
+            "score": 0.5283,
+            "auc_eq": 0.7094
+          },
+          "2024": {
+            "score": 0.5796,
+            "auc_eq": 0.7375
+          },
+          "42": {
+            "score": 0.6068,
+            "auc_eq": 0.7759
+          },
+          "456": {
+            "score": 0.6713,
+            "auc_eq": 0.8015
+          },
+          "789": {
+            "score": 0.6631,
+            "auc_eq": 0.745
+          }
+        }
+      },
+      "G3_token|fd004": {
+        "auc_eq_reported": 0.5497,
+        "auc_eq_corrected": 0.7385,
+        "score_reported": 0.5396,
+        "score_corrected": 0.5774,
+        "per_seed_corrected": {
+          "123": {
+            "score": 0.5866,
+            "auc_eq": 0.7445
+          },
+          "2024": {
+            "score": 0.5614,
+            "auc_eq": 0.7448
+          },
+          "42": {
+            "score": 0.5763,
+            "auc_eq": 0.7436
+          },
+          "456": {
+            "score": 0.5731,
+            "auc_eq": 0.7251
+          },
+          "789": {
+            "score": 0.5894,
+            "auc_eq": 0.7344
+          }
+        }
+      },
+      "G4_2seg|fd002": {
+        "auc_eq_reported": 0.5311,
+        "auc_eq_corrected": 0.7562,
+        "score_reported": 0.6136,
+        "score_corrected": 0.6586,
+        "per_seed_corrected": {
+          "123": {
+            "score": 0.6615,
+            "auc_eq": 0.7468
+          },
+          "2024": {
+            "score": 0.644,
+            "auc_eq": 0.7515
+          },
+          "42": {
+            "score": 0.6787,
+            "auc_eq": 0.7695
+          },
+          "456": {
+            "score": 0.6318,
+            "auc_eq": 0.7454
+          },
+          "789": {
+            "score": 0.6771,
+            "auc_eq": 0.7677
+          }
+        }
+      },
+      "G4_2seg|fd004": {
+        "auc_eq_reported": 0.6289,
+        "auc_eq_corrected": 0.8177,
+        "score_reported": 0.7022,
+        "score_corrected": 0.74,
+        "per_seed_corrected": {
+          "123": {
+            "score": 0.7339,
+            "auc_eq": 0.8036
+          },
+          "2024": {
+            "score": 0.7446,
+            "auc_eq": 0.8294
+          },
+          "42": {
+            "score": 0.7078,
+            "auc_eq": 0.7796
+          },
+          "456": {
+            "score": 0.7559,
+            "auc_eq": 0.8487
+          },
+          "789": {
+            "score": 0.7576,
+            "auc_eq": 0.8272
+          }
+        }
+      },
+      "G5_freq|fd002": {
+        "auc_eq_reported": 0.6412,
+        "auc_eq_corrected": 0.8663,
+        "score_reported": 0.7607,
+        "score_corrected": 0.8057,
+        "per_seed_corrected": {
+          "123": {
+            "score": 0.8006,
+            "auc_eq": 0.865
+          },
+          "2024": {
+            "score": 0.8169,
+            "auc_eq": 0.8679
+          },
+          "42": {
+            "score": 0.8074,
+            "auc_eq": 0.8698
+          },
+          "456": {
+            "score": 0.8147,
+            "auc_eq": 0.8568
+          },
+          "789": {
+            "score": 0.7887,
+            "auc_eq": 0.8721
+          }
+        }
+      },
+      "G5_freq|fd004": {
+        "auc_eq_reported": 0.6888,
+        "auc_eq_corrected": 0.8776,
+        "score_reported": 0.7695,
+        "score_corrected": 0.8073,
+        "per_seed_corrected": {
+          "123": {
+            "score": 0.8228,
+            "auc_eq": 0.8876
+          },
+          "2024": {
+            "score": 0.8267,
+            "auc_eq": 0.8797
+          },
+          "42": {
+            "score": 0.7689,
+            "auc_eq": 0.8611
+          },
+          "456": {
+            "score": 0.8183,
+            "auc_eq": 0.8853
+          },
+          "789": {
+            "score": 0.7997,
+            "auc_eq": 0.8744
+          }
+        }
+      }
+    }
+  }
+}
