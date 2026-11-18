@@ -1,0 +1,134 @@
+{
+  "purpose": "E5b 塌缩解释变量分离：绝对 θ vs θ/p99_pure",
+  "generated_by": "verify0_e5b_theta_abs_vs_ratio.py (zero-GPU)",
+  "input": "verify0_e5b_theta_basis_n11.json",
+  "n_runs": 11,
+  "global": {
+    "abs_theta_vs_inject": {
+      "spearman_rho": -0.8364,
+      "spearman_p": 0.0013,
+      "pearson_r": -0.7933,
+      "pearson_p": 0.0036
+    },
+    "ratio_vs_inject": {
+      "spearman_rho": -0.3545,
+      "spearman_p": 0.2847,
+      "pearson_r": -0.2003,
+      "pearson_p": 0.5548
+    },
+    "theta_range": [
+      43.789,
+      102.2802
+    ],
+    "ratio_range": [
+      0.5362,
+      4.7922
+    ],
+    "step_separation_abs_theta": {
+      "theta_cut": 66.223,
+      "n_low": 6,
+      "n_high": 5,
+      "min_inject_low": 0.7314,
+      "max_inject_high": 0.5821,
+      "gap": 0.1493,
+      "separated": true
+    }
+  },
+  "per_arm": {
+    "m0": {
+      "n": 3,
+      "abs_theta_vs_inject": {
+        "spearman_rho": -0.5,
+        "spearman_p": 0.6667,
+        "pearson_r": -0.565,
+        "pearson_p": 0.6178
+      },
+      "ratio_vs_inject": {
+        "spearman_rho": 1.0,
+        "spearman_p": 0.0,
+        "pearson_r": 0.9997,
+        "pearson_p": 0.0157
+      },
+      "inject_vals": [
+        0.5821,
+        0.4657,
+        0.4936
+      ],
+      "inject_range": [
+        0.4657,
+        0.5821
+      ]
+    },
+    "m1": {
+      "n": 3,
+      "abs_theta_vs_inject": {
+        "spearman_rho": -1.0,
+        "spearman_p": 0.0,
+        "pearson_r": -0.9969,
+        "pearson_p": 0.0505
+      },
+      "ratio_vs_inject": {
+        "spearman_rho": -0.5,
+        "spearman_p": 0.6667,
+        "pearson_r": -0.8856,
+        "pearson_p": 0.3075
+      },
+      "inject_vals": [
+        0.905,
+        0.7314,
+        0.8271
+      ],
+      "inject_range": [
+        0.7314,
+        0.905
+      ]
+    },
+    "m2": {
+      "n": 5,
+      "abs_theta_vs_inject": {
+        "spearman_rho": -1.0,
+        "spearman_p": 0.0,
+        "pearson_r": -0.9917,
+        "pearson_p": 0.0009
+      },
+      "ratio_vs_inject": {
+        "spearman_rho": -0.6,
+        "spearman_p": 0.2848,
+        "pearson_r": -0.2281,
+        "pearson_p": 0.7121
+      },
+      "inject_vals": [
+        0.4729,
+        0.3964,
+        0.87,
+        0.8929,
+        0.8957
+      ],
+      "inject_range": [
+        0.3964,
+        0.8957
+      ]
+    }
+  },
+  "discriminating_runs": [
+    {
+      "arm": "m2",
+      "seed": 42,
+      "ratio": 4.7922,
+      "ratio_rank_desc": 1,
+      "theta": 49.1874,
+      "inject_mean": 0.87,
+      "note": "θ/p99 排名靠前但注入检出完好 → ratio 非充分条件"
+    }
+  ],
+  "criteria_roles": {
+    "role_comparability": "θ/p99 组内离散 >3× 仅表示「跨臂绝对阈值不可直接比」，是筛查规则，不是塌缩机制",
+    "role_explanation": "塌缩（inject < 0.6）的解释变量按本轮统计判读见 verdict"
+  },
+  "verdict": "EXPLAIN_ABS_THETA",
+  "caveats": [
+    "绝对 θ 是分数尺度内量，跨数据集不可比（E5 主集 θ 量级 0.16，E5b 为 43–102）",
+    "n=11 且 θ 与臂部分混同（m1 居中），臂间差异与 θ 效应不可完全分离",
+    "塌缩判定阈值 inject<0.6 沿用 m2 双峰分界（0.396–0.473 vs 0.870–0.896），非新设"
+  ]
+}
