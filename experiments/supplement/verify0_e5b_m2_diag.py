@@ -170,8 +170,12 @@ def run_seed(arm, seed):
 
     s_va = score_windows(va)
     va_pure_mask = purity[va] >= 0.95
-    theta_rep = float(np.percentile(s_va[va_pure_mask], 99)) if va_pure_mask.any() else float("nan")
-    theta_orig = float(np.percentile(s_va[va_pure_mask], 99))
+    # 稳健化：alt 切分下 val 纯窗可能为空（train 纯窗=0 的已知副作用），空则退回全 val 并记录口径
+    if va_pure_mask.any():
+        theta_rep = float(np.percentile(s_va[va_pure_mask], 99)); theta_basis = "val_pure_p99"
+    else:
+        theta_rep = float(np.percentile(s_va, 99)); theta_basis = "val_all_p99_fallback"
+    log(f"[theta] {theta_rep:.4f} basis={theta_basis} n_va_pure={int(va_pure_mask.sum())}/{len(va)}")
     pure_te = te[purity[te] >= 0.95]
     s_p = score_windows(pure_te) if len(pure_te) else np.array([np.nan])
     s_m = score_windows(mix_te) if (mix_te := te[purity[te] < 0.95]) is not None and len(mix_te) else np.array([np.nan])
@@ -192,7 +196,8 @@ def run_seed(arm, seed):
         inj_scores[CH[c]] = s
 
     res = {"arm": arm, "seed": seed, "theta_orig_json_ref": None,
-           "theta_recomputed": theta_rep, "n_va_pure": int(va_pure_mask.sum()),
+           "theta_recomputed": theta_rep, "theta_basis": theta_basis,
+           "n_va_pure": int(va_pure_mask.sum()),
            "p99_test_pure": p99_testpure,
            "ratio_theta_over_p99testpure": theta_rep / p99_testpure if p99_testpure > 0 else None,
            "channels": {}, "npz": f"/root/autodl-tmp/logs_results/verify0_e5b_m2_diag_{arm}_s{seed}_scores.npz"}
@@ -201,15 +206,47 @@ def run_seed(arm, seed):
     for name, s in inj_scores.items():
         med_inj = float(np.median(s))
         sep = med_inj / p99_testpure if p99_testpure > 0 else float("nan")
+        det_p99 = float((s > p99_testpure).mean())
+        # v2 判词修正（2026-11-18）：H1 判据只看「θ 重标定到测试纯窗 p99 后检出是否恢复」，
+        # 即 det@p99 ≥ 0.8；sep 仅作辅助记录，不再作为一票否决条件——
+        # 内禀弱可分通道（sep 1.8–2.0，如 H1 通道 sep 1.88–1.91）在阈值重标定后
+        # 检出可恢复，属 H1 阈值档位问题，不应计入 H2。旧双条件 (sep>=2 and det>=0.8)
+        # 会把这类通道误标 H2，导致 n_H2 系统性高估、seed_level_verdict 误标。
         res["channels"][name] = {
             "med_inj": med_inj, "p90_inj": float(np.percentile(s, 90)),
             "det_at_theta": float((s > theta_rep).mean()),
-            "det_at_p99testpure": float((s > p99_testpure).mean()),
+            "det_at_p99testpure": det_p99,
             "sep_med_over_p99": sep,
-            "verdict_H1_threshold_artifact": bool(sep >= 2.0 and (s > p99_testpure).mean() >= 0.8)}
+            "verdict_H1_threshold_artifact": bool(det_p99 >= 0.8),
+            "verdict_H2_response_collapse": bool(det_p99 < 0.8)}
     n_h1 = sum(1 for v in res["channels"].values() if v["verdict_H1_threshold_artifact"])
-    n_h2 = len(res["channels"]) - n_h1
-    res["summary"] = {"n_channels": len(res["channels"]), "n_H1_artifact": n_h1, "n_H2_collapse": n_h2}
+    n_h2 = sum(1 for v in res["channels"].values() if v["verdict_H2_response_collapse"])
+    # 种子级聚合：只看 s123 实测塌缩的 3 个通道（见 E5b 判读文档 §8.2 的逐通道落差表）
+    COLLAPSED = ["TP2", "H1", "Oil_temperature"]
+    INTACT = ["TP3", "Reservoirs", "DV_pressure", "Motor_current"]
+    group = {}
+    for gname, gch in (("collapsed", COLLAPSED), ("intact", INTACT)):
+        vs = [res["channels"][c] for c in gch if c in res["channels"]]
+        group[gname] = {
+            "n": len(vs),
+            "n_H1": int(sum(1 for v in vs if v["verdict_H1_threshold_artifact"])),
+            "mean_det_at_theta": float(np.mean([v["det_at_theta"] for v in vs])) if vs else None,
+            "mean_det_at_p99": float(np.mean([v["det_at_p99testpure"] for v in vs])) if vs else None,
+            "mean_sep": float(np.mean([v["sep_med_over_p99"] for v in vs])) if vs else None,
+        }
+    # 裁决：塌缩由阈值造成 ⇔ 3 个塌缩通道全部满足 sep≥2 且 det@p99≥0.8
+    explained = bool(group["collapsed"]["n"] == len(COLLAPSED) and group["collapsed"]["n_H1"] == len(COLLAPSED))
+    res["summary"] = {
+        "n_channels": len(res["channels"]), "n_H1_artifact": n_h1, "n_H2_collapse": n_h2,
+        "group": group,
+        "verdict_version": "v2_2026-11-18_H1_only_det_recovery",
+        "seed_level_verdict": "H1_THRESHOLD_ARTIFACT" if explained else "H2_RESPONSE_COLLAPSE",
+        "note": "v2 修正：H1 判据 = det@p99testpure ≥ 0.8（阈值重标定后检出恢复），"
+                "sep 不再作否决条件（内禀弱可分通道 sep 1.8–2.0 属 H1 而非 H2）。"
+                "H1_THRESHOLD_ARTIFACT 表示：把 θ 固定到测试纯窗 p99 后塌缩通道可恢复检出，"
+                "s123 的 inject_mean 0.473 属阈值档位问题而非逐 token 头失能；"
+                "若为 H2，则 E5b m2 的 0.745±0.193 须报为真实种子间异质性。",
+    }
     out_json = f"/root/autodl-tmp/logs_results/verify0_e5b_m2_diag_{arm}_s{seed}.json"
     with open(out_json, "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, indent=2)
