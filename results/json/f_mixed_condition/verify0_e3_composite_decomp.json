@@ -1,0 +1,109 @@
+{
+  "arms": {
+    "D_film": {
+      "n": 5,
+      "paper5_mean": 0.9221,
+      "paper5_sd": 0.0083,
+      "fpr_mean": 0.0998,
+      "f1": 0.8381,
+      "pr_auc": 0.9409,
+      "auc_late": 0.9831,
+      "prec": 0.948
+    },
+    "B_corrected": {
+      "n": 5,
+      "paper5_mean": 0.9114,
+      "paper5_sd": 0.0028,
+      "fpr_mean": 0.0937,
+      "f1": 0.7997,
+      "pr_auc": 0.9286,
+      "auc_late": 0.9759,
+      "prec": 0.9464
+    },
+    "A_none": {
+      "n": 5,
+      "paper5_mean": 0.8847,
+      "paper5_sd": 0.0085,
+      "fpr_mean": 0.0808,
+      "f1": 0.6941,
+      "pr_auc": 0.9073,
+      "auc_late": 0.9616,
+      "prec": 0.9416
+    },
+    "D_const": {
+      "n": 5,
+      "paper5_mean": 0.8856,
+      "paper5_sd": 0.0129,
+      "fpr_mean": 0.078,
+      "f1": 0.692,
+      "pr_auc": 0.9082,
+      "auc_late": 0.9626,
+      "prec": 0.9434
+    },
+    "D_shuf": {
+      "n": 3,
+      "paper5_mean": 0.8654,
+      "paper5_sd": 0.0045,
+      "fpr_mean": 0.0812,
+      "f1": 0.6294,
+      "pr_auc": 0.8935,
+      "auc_late": 0.9523,
+      "prec": 0.9328
+    }
+  },
+  "decomp_vs_A_none": [
+    {
+      "arm": "D_film",
+      "delta_paper5": 0.0373,
+      "contrib": {
+        "f1": 0.0288,
+        "pr_auc": 0.0067,
+        "auc_late": 0.0043,
+        "prec": 0.0013,
+        "fpr": -0.0038
+      },
+      "sum": 0.0373,
+      "fpr_contrib_share": 0.085
+    },
+    {
+      "arm": "B_corrected",
+      "delta_paper5": 0.0266,
+      "contrib": {
+        "f1": 0.0211,
+        "pr_auc": 0.0043,
+        "auc_late": 0.0029,
+        "prec": 0.001,
+        "fpr": -0.0026
+      },
+      "sum": 0.0266,
+      "fpr_contrib_share": 0.081
+    },
+    {
+      "arm": "D_const",
+      "delta_paper5": 0.0009,
+      "contrib": {
+        "f1": -0.0004,
+        "pr_auc": 0.0002,
+        "auc_late": 0.0002,
+        "prec": 0.0004,
+        "fpr": 0.0006
+      },
+      "sum": 0.0009,
+      "fpr_contrib_share": 0.32
+    },
+    {
+      "arm": "D_shuf",
+      "delta_paper5": -0.0194,
+      "contrib": {
+        "f1": -0.0129,
+        "pr_auc": -0.0028,
+        "auc_late": -0.0019,
+        "prec": -0.0018,
+        "fpr": -0.0001
+      },
+      "sum": -0.0194,
+      "fpr_contrib_share": 0.004
+    }
+  ],
+  "note": "paper-5 = (F1 + PR-AUC + AUC_late + Precision + (1−FPR)) / 5；FPR 项由 val-P99 先验 θ 的实现值决定"
+}
