@@ -1,0 +1,26 @@
+{
+  "verdict_id": "verify0_anone_provenance",
+  "date": "2026-11-18",
+  "question": "A_none 综合分 0.8847±0.0085（paper5_recomputed，fixed99 重跑）与 0.8776±0.0047（v14.7 台账，orig 运行）哪个是论文可引用值",
+  "method": "对orig运行（实验结果/E3_工况处理四臂/e3_{A_none,D_film}_seed*.json 的 all_scores.max_P99 + raw_scores npz 池化 PR-AUC）逐 seed 重算 paper-5，并与 fmix fixed99 重跑（bs32/acc2）对照",
+  "key_facts": {
+    "A_none_orig": {"mean": 0.8776, "sd_ddof0": 0.0047, "n": 5, "seeds": [42, 123, 456, 789, 2024], "config": "BS64 单批，与 D 臂同模型族", "per_seed_paper5": [0.8708, 0.8779, 0.879, 0.8752, 0.8852]},
+    "A_none_fixed99": {"mean": 0.8847, "sd_ddof0": 0.0085, "n": 5, "config": "BS32/ACC2/EBS64", "note": "5/5 seed final_loss 与 orig 全不同 → 不同训练运行，非同 checkpoint"},
+    "D_film_orig_vs_fixed99": "config 同（BS64/ACC1）、seed42 final_loss 逐位相同（4.43422842）→ fixed99 的 D 是 orig checkpoint 重评，两处 0.9221 一致",
+    "B_corrected": "orig BS8 vs fixed99 BS32/ACC2 → 亦非同模型；fixed99 B 0.9114 仅作敏感性参考，台账 0.9107（orig）为主值",
+    "PR_AUC_crosscheck": "orig A s789 pr 0.8961 / s2024 0.9094 与 final_statistics_actual_pr.json new_seed_pr_auc 逐位一致；台账 0.8776 复算成立",
+    "paper5_recomputed_json_caveat": "其 agg.sd 字段为 ddof=1（0.00949），协议要求 ddof=0（0.00849）；引用须自行换算"
+  },
+  "paired_decomposition_orig_same_family": {
+    "D_minus_A": {"delta_paper5": 0.0444, "sd_ddof0": 0.0103, "f1_share": "77% (+0.0343)", "pr": "+0.0079 (18%)", "auc_late": "+0.0049 (11%)", "prec": "+0.0016 (4%)", "fpr_item": "-0.0043 (扣分，D 实现 FPR 9.98% > A 7.83%)"},
+    "note": "同模型族（双方 BS64）口径；原审计 §2 用 fmix A（bs32/acc2）得 +0.0373，跨模型族，仅作参考"
+  },
+  "verdict": "USE_LEDGER_08776",
+  "ruling": [
+    "论文/答辩 A 臂主值 = 0.8776±0.0047（n=5，ddof=0，orig BS64 运行，与 D 臂同模型族，DvsA 配对 t=8.651 p=0.001 有效）",
+    "撤回『暂引 0.8847』：0.8847±0.0085 来自 fixed99 bs32/acc2 非同模型重跑，仅作敏感性参考，禁作 A 臂主值，禁与 D/B/D_const/D_shuf 任何臂做配对比较",
+    "C2 裁决中『D_const 0.8856 ≈ A 0.8847』的排序仅在 fixed99 重跑族内成立；与 orig A 0.8776 并列时顺序为 D_const > A，引用时必须注明族别",
+    "paper5_recomputed.json 的 agg.sd 为 ddof=1，后续引用一律重算为 ddof=0"
+  ],
+  "consistency": "不影响任何已定结论：D>B>A 排序、DvsA 显著性、效应量 ≈1.8× 红线均不受影响"
+}

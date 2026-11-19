@@ -1,0 +1,14 @@
+{
+  "experiment": "E1 Chronos-FRD cleaning",
+  "clean_mode": "quantile",
+  "seed": 123,
+  "f1": 0.0193,
+  "pr_auc": 0.5508,
+  "auc": 0.8341,
+  "precision": 0.2021,
+  "fpr": 0.0182,
+  "score": 0.5176,
+  "data_delta": 0.237463,
+  "protocol": "EP50+5000w+E3\u534f\u8bae(\u53d1\u52a8\u673a\u4e0d\u76f8\u4ea4)+FiLM+P99\u56fa\u5b9a",
+  "time": 1868.1
+}

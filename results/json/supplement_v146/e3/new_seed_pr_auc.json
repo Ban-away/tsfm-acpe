@@ -1,0 +1,26 @@
+{
+  "D_film_s789": {
+    "pr_auc": 0.945,
+    "auc_full": 0.8989
+  },
+  "D_film_s2024": {
+    "pr_auc": 0.9491,
+    "auc_full": 0.9055
+  },
+  "B_corrected_s789": {
+    "pr_auc": 0.9295,
+    "auc_full": 0.8739
+  },
+  "B_corrected_s2024": {
+    "pr_auc": 0.9248,
+    "auc_full": 0.8662
+  },
+  "A_none_s789": {
+    "pr_auc": 0.8961,
+    "auc_full": 0.8254
+  },
+  "A_none_s2024": {
+    "pr_auc": 0.9094,
+    "auc_full": 0.8505
+  }
+}

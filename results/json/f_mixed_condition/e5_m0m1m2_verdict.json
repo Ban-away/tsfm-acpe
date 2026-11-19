@@ -1,0 +1,154 @@
+{
+  "m0": {
+    "n": 3,
+    "fpr_pure_pct": [
+      13.028,
+      13.79,
+      13.613
+    ],
+    "fpr_mixed_pct": [
+      92.261,
+      93.37,
+      92.08
+    ],
+    "gap_pct": [
+      79.233,
+      79.58,
+      78.467
+    ],
+    "fpr_pure_mean_sd": [
+      13.477,
+      0.326
+    ],
+    "fpr_mixed_mean_sd": [
+      92.57,
+      0.57
+    ],
+    "score_ratio_mean": 2.421,
+    "p99_ratio_mean": 1.595,
+    "theta": [
+      0.14852,
+      0.14244,
+      0.15021
+    ],
+    "train_time_s": [
+      2734.5,
+      2767.2,
+      2717.8
+    ],
+    "det_TP2": 1.0,
+    "det_TP3": 1.0,
+    "det_H1": 1.0,
+    "det_DV_pressure": 1.0,
+    "det_Reservoirs": 0.1433,
+    "det_Oil_temperature": 0.16,
+    "det_Flowmeter": 1.0,
+    "det_Motor_current": 1.0,
+    "det_mean": 0.7879
+  },
+  "m1": {
+    "n": 3,
+    "fpr_pure_pct": [
+      14.398,
+      14.077,
+      13.867
+    ],
+    "fpr_mixed_pct": [
+      92.866,
+      92.388,
+      91.343
+    ],
+    "gap_pct": [
+      78.468,
+      78.311,
+      77.476
+    ],
+    "fpr_pure_mean_sd": [
+      14.114,
+      0.218
+    ],
+    "fpr_mixed_mean_sd": [
+      92.199,
+      0.636
+    ],
+    "score_ratio_mean": 2.333,
+    "p99_ratio_mean": 1.726,
+    "theta": [
+      0.14394,
+      0.14112,
+      0.16013
+    ],
+    "train_time_s": [
+      2415.6,
+      2755.7,
+      2714.6
+    ],
+    "det_TP2": 1.0,
+    "det_TP3": 1.0,
+    "det_H1": 1.0,
+    "det_DV_pressure": 1.0,
+    "det_Reservoirs": 0.1483,
+    "det_Oil_temperature": 0.885,
+    "det_Flowmeter": 1.0,
+    "det_Motor_current": 1.0,
+    "det_mean": 0.8792
+  },
+  "m2": {
+    "n": 4,
+    "fpr_pure_pct": [
+      6.298,
+      6.0,
+      7.923,
+      9.481
+    ],
+    "fpr_mixed_pct": [
+      10.485,
+      6.081,
+      11.135,
+      16.099
+    ],
+    "gap_pct": [
+      4.186,
+      0.081,
+      3.213,
+      6.619
+    ],
+    "fpr_pure_mean_sd": [
+      7.425,
+      1.394
+    ],
+    "fpr_mixed_mean_sd": [
+      10.95,
+      3.552
+    ],
+    "score_ratio_mean": 1.835,
+    "p99_ratio_mean": 1.753,
+    "theta": [
+      0.03078,
+      0.04014,
+      0.04001,
+      0.02386
+    ],
+    "train_time_s": [
+      2210.2,
+      2213.4,
+      2213.2,
+      2206.5
+    ],
+    "det_TP2": 1.0,
+    "det_TP3": 1.0,
+    "det_H1": 1.0,
+    "det_DV_pressure": 1.0,
+    "det_Reservoirs": 0.06,
+    "det_Oil_temperature": 0.9825,
+    "det_Flowmeter": 1.0,
+    "det_Motor_current": 1.0,
+    "det_mean": 0.8803
+  },
+  "delta": {
+    "m1_minus_m0_pp": -0.37,
+    "m2_minus_m1_pp": -81.25,
+    "m2_minus_m0_pp": -81.62
+  },
+  "note": "三臂均 n=3（seed 42/123/456；m2 另有 seed789 共 n=4）。m1 − m0 的 mixed FPR 差为零附近（|Δ|<1 pp，小于两臂 sd 的 1 倍）→ 窗级 cond 零改善；m1 − m2 的 mixed FPR 差值 81.3pp ≈ 23× m2 sd(3.55pp)。机制：逐 token 条件化的收益不是注入灵敏度（m1 87.9% ≈ m2 88.0%，m0 78.8%），而是分数尺度可迁移性——混合惩罚 79.1pp→3.5pp、纯窗 FPR 13.5%→7.4%。论文只可写『逐 token 条件化使阈值在混合工况下可迁移』，不可写『提升检出能力』。另：Reservoirs 三臂均 ≈0.14 且 m2 更差，禁单引检出均值。"
+}

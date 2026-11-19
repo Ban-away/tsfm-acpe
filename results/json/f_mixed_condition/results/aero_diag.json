@@ -1,0 +1,68 @@
+{
+  "experiment": "E1/E2头失效根因诊断（冻结pooled特征信号缺失判定）",
+  "motivation": "审查提出E1/E2结果不能进论文, 候选原因=容量/归一化/阈值错位——本诊断逐一排除并给出机制",
+  "data": "aero_features.pt (585/195/360窗, N_S=28, L_tok=190, D_M=768, 冻结Chronos-2)",
+  "D0_var_axis_check": {
+    "X_tr_shape": [
+      585,
+      28,
+      3000
+    ],
+    "var_axis": "(0,2)→per-channel(28) 正确",
+    "meta_good_len": 28,
+    "note": "窗为(n_ch,W)方向(v4已修); 若错位N_S会是3000"
+  },
+  "D3a_pairdiff_probe": {
+    "val_auc": 1.0,
+    "test_auc": 1.0,
+    "note": "6对SENSOR/MODEL差值+逻辑回归——超E3(0.958), 探针工具有效"
+  },
+  "D3b_pooled_feat_supervised": {
+    "PCA100_LR_C0.01": {
+      "val": 0.6445,
+      "test": 0.5695
+    },
+    "PCA100_LR_C0.1": {
+      "val": 0.6382,
+      "test": 0.5712
+    },
+    "PCA100_LR_C1.0": {
+      "val": 0.6313,
+      "test": 0.5669
+    },
+    "channel_mean28_LR": {
+      "val": 0.6159,
+      "test": 0.5885
+    },
+    "note": "监督探针也近随机→pooled冻结特征不携带故障信号"
+  },
+  "D3c_mahalanobis": {
+    "PCA100": {
+      "val": 0.8519,
+      "test": 0.6307
+    },
+    "channel_mean28": {
+      "val": 0.5316,
+      "test": 0.5445
+    },
+    "note": "val→test大幅退化=温度漂移显著, 但检测先失效"
+  },
+  "D2_linear_recon_head": {
+    "val_auc": 0.4979,
+    "test_auc": 0.4958,
+    "note": "去VAE瓶颈(768→3000直连)仍地板→容量非因"
+  },
+  "D1_channel_error_ratio": {
+    "log2_fault_over_normal_range": [
+      -0.27,
+      0.16
+    ],
+    "mean": -0.073,
+    "note": "全通道重构误差对故障不敏感"
+  },
+  "D4_score_temp": {
+    "temp_-16_-5_auc": 0.495,
+    "note": "分数-温度关系同样地板"
+  },
+  "conclusion": "根因=特征层信号缺失：气路故障可检测结构=SENSOR/MODEL配对残差(探针1.0)，边际通道统计几乎不变(0.59)；冻结Chronos池化特征≈时间形状摘要≈边际统计(0.57-0.59监督上限)。容量(线性头也崩)/归一化(输入已z-score)/阈值(AUC无阈值也崩)三候选全排除。E1/E2以带诊断证据的阴性对照入论文：基础模型时序形状特征≠物理一致性特征，划定Chronos-FRD适用域(渐变退化型N-CMAPSS✓/配对一致性型GasPath✗)；FiLM增益在地板上不可检验，与DS02侧δ≈0方向一致。"
+}

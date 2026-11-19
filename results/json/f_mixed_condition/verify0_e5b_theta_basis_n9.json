@@ -1,0 +1,184 @@
+{
+  "purpose": "E5b theta 基座裁决 n=9 复核（补 m0 seed123/456）",
+  "generated_by": "verify0_e5b_theta_basis_n9.py (zero-GPU)",
+  "n_runs": 9,
+  "rows": [
+    {
+      "arm": "m0",
+      "seed": 42,
+      "theta": 102.28018188476562,
+      "p99_pure": 69.56194305419922,
+      "ratio": 1.4703468217538715,
+      "mean_pure": 42.29249954223633,
+      "inject_mean": 0.4657142857142857,
+      "fpr_pure_pct": 0.0,
+      "fpr_mixed_pct": 0.0
+    },
+    {
+      "arm": "m0",
+      "seed": 123,
+      "theta": 98.2231216430664,
+      "p99_pure": 65.15278625488281,
+      "ratio": 1.507581291440244,
+      "mean_pure": 39.49245834350586,
+      "inject_mean": 0.5821428571428572,
+      "fpr_pure_pct": 0.0,
+      "fpr_mixed_pct": 0.0
+    },
+    {
+      "arm": "m0",
+      "seed": 456,
+      "theta": 97.42218780517578,
+      "p99_pure": 65.89784240722656,
+      "ratio": 1.4783820569289559,
+      "mean_pure": 40.15639877319336,
+      "inject_mean": 0.4935714285714286,
+      "fpr_pure_pct": 0.0,
+      "fpr_mixed_pct": 0.0
+    },
+    {
+      "arm": "m1",
+      "seed": 42,
+      "theta": 64.85971069335938,
+      "p99_pure": 106.84172821044922,
+      "ratio": 0.6070634739790369,
+      "mean_pure": 25.743925094604492,
+      "inject_mean": 0.7314285714285714,
+      "fpr_pure_pct": 1.5337423312883436,
+      "fpr_mixed_pct": 16.815072912633887
+    },
+    {
+      "arm": "m1",
+      "seed": 123,
+      "theta": 51.184715270996094,
+      "p99_pure": 95.18544006347656,
+      "ratio": 0.5377368139167336,
+      "mean_pure": 32.22495651245117,
+      "inject_mean": 0.9049999999999999,
+      "fpr_pure_pct": 2.147239263803681,
+      "fpr_mixed_pct": 16.879597367402248
+    },
+    {
+      "arm": "m1",
+      "seed": 456,
+      "theta": 56.3699836730957,
+      "p99_pure": 105.12501525878906,
+      "ratio": 0.5362185540171215,
+      "mean_pure": 23.38852882385254,
+      "inject_mean": 0.8271428571428572,
+      "fpr_pure_pct": 1.2269938650306749,
+      "fpr_mixed_pct": 16.89250225835592
+    },
+    {
+      "arm": "m2",
+      "seed": 42,
+      "theta": 49.18735885620117,
+      "p99_pure": 10.263978004455566,
+      "ratio": 4.792231514413716,
+      "mean_pure": 4.661782264709473,
+      "inject_mean": 0.8700000000000001,
+      "fpr_pure_pct": 0.0,
+      "fpr_mixed_pct": 0.012904890953671441
+    },
+    {
+      "arm": "m2",
+      "seed": 123,
+      "theta": 67.58529663085938,
+      "p99_pure": 22.825531005859375,
+      "ratio": 2.9609517786688095,
+      "mean_pure": 6.524266719818115,
+      "inject_mean": 0.47285714285714286,
+      "fpr_pure_pct": 0.0,
+      "fpr_mixed_pct": 0.24519292811975738
+    },
+    {
+      "arm": "m2",
+      "seed": 456,
+      "theta": 44.41677474975586,
+      "p99_pure": 31.33792495727539,
+      "ratio": 1.417348940949713,
+      "mean_pure": 5.735068321228027,
+      "inject_mean": 0.8928571428571429,
+      "fpr_pure_pct": 0.3067484662576687,
+      "fpr_mixed_pct": 0.1290489095367144
+    }
+  ],
+  "global": {
+    "spearman_rho_theta_inject": -0.8833,
+    "pearson_r": -0.8638,
+    "r2_linear": 0.7462,
+    "slope": -0.007109,
+    "intercept": 1.1923,
+    "ratio_dispersion_max_over_min": 8.937
+  },
+  "per_arm": {
+    "m0": {
+      "n": 3,
+      "theta": [
+        102.2802,
+        98.2231,
+        97.4222
+      ],
+      "theta_mean": 99.3085,
+      "inject_mean_vals": [
+        0.4657,
+        0.5821,
+        0.4936
+      ],
+      "inject_mean": 0.5138,
+      "inject_sd_ddof0": 0.0496,
+      "within_arm_rho": -0.5,
+      "ratio_min": 1.4703,
+      "ratio_max": 1.5076
+    },
+    "m1": {
+      "n": 3,
+      "theta": [
+        64.8597,
+        51.1847,
+        56.37
+      ],
+      "theta_mean": 57.4715,
+      "inject_mean_vals": [
+        0.7314,
+        0.905,
+        0.8271
+      ],
+      "inject_mean": 0.8212,
+      "inject_sd_ddof0": 0.071,
+      "within_arm_rho": -1.0,
+      "ratio_min": 0.5362,
+      "ratio_max": 0.6071
+    },
+    "m2": {
+      "n": 3,
+      "theta": [
+        49.1874,
+        67.5853,
+        44.4168
+      ],
+      "theta_mean": 53.7298,
+      "inject_mean_vals": [
+        0.87,
+        0.4729,
+        0.8929
+      ],
+      "inject_mean": 0.7452,
+      "inject_sd_ddof0": 0.1928,
+      "within_arm_rho": -1.0,
+      "ratio_min": 1.4173,
+      "ratio_max": 4.7922
+    }
+  },
+  "arm_gap": {
+    "m1_minus_m2": 0.076,
+    "pooled_noise": 0.1453,
+    "gap_lt_noise": true
+  },
+  "verdict": "THETA_DOMINATED",
+  "criteria": {
+    "rho_le_-0.6": true,
+    "dispersion_gt_3x": true,
+    "gap_lt_noise": true
+  }
+}

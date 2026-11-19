@@ -1,0 +1,125 @@
+{
+  "purpose": "E5b q41 重训产物身份裁决（预注册容差，见 ledger）",
+  "generated_by": "verify0_e5b_identity_verdict.py (zero-GPU)",
+  "overall": "MIXED",
+  "runs": {
+    "m1_s123": {
+      "verdict": "SAME_INSTANCE",
+      "checks": {
+        "theta_rel": {
+          "delta": 0.0,
+          "tol": 0.1,
+          "pass": true
+        },
+        "p99_pure_rel": {
+          "delta": 0.0,
+          "tol": 0.1,
+          "pass": true
+        },
+        "inject_mean_abs": {
+          "delta": 0.0,
+          "tol": 0.05,
+          "pass": true
+        }
+      },
+      "expected": {
+        "theta": 51.1847,
+        "p99_pure": 95.1854,
+        "theta_over_p99": 0.5377,
+        "inject_mean": 0.905
+      },
+      "retrain": {
+        "theta": 51.184715270996094,
+        "p99_pure": 95.18544006347656,
+        "inject_mean": 0.9049999999999999
+      },
+      "retrain_theta_over_p99": 0.5377,
+      "collapsed_channels_retrain": []
+    },
+    "m1_s456": {
+      "verdict": "SAME_INSTANCE",
+      "checks": {
+        "theta_rel": {
+          "delta": 0.0,
+          "tol": 0.1,
+          "pass": true
+        },
+        "p99_pure_rel": {
+          "delta": 0.0,
+          "tol": 0.1,
+          "pass": true
+        },
+        "inject_mean_abs": {
+          "delta": 0.0,
+          "tol": 0.05,
+          "pass": true
+        }
+      },
+      "expected": {
+        "theta": 56.37,
+        "p99_pure": 105.125,
+        "theta_over_p99": 0.5362,
+        "inject_mean": 0.8271
+      },
+      "retrain": {
+        "theta": 56.3699836730957,
+        "p99_pure": 105.12501525878906,
+        "inject_mean": 0.8271428571428572
+      },
+      "retrain_theta_over_p99": 0.5362,
+      "collapsed_channels_retrain": []
+    },
+    "m2_s123": {
+      "verdict": "NEW_INSTANCE",
+      "checks": {
+        "theta_rel": {
+          "delta": 0.0371,
+          "tol": 0.1,
+          "pass": true
+        },
+        "p99_pure_rel": {
+          "delta": 0.0657,
+          "tol": 0.1,
+          "pass": true
+        },
+        "inject_mean_abs": {
+          "delta": 0.0765,
+          "tol": 0.05,
+          "pass": false
+        }
+      },
+      "expected": {
+        "theta": 67.5853,
+        "p99_pure": 22.8255,
+        "theta_over_p99": 2.961,
+        "inject_mean": 0.4729
+      },
+      "retrain": {
+        "theta": 70.09601593017578,
+        "p99_pure": 21.326801300048828,
+        "inject_mean": 0.3964285714285714
+      },
+      "retrain_theta_over_p99": 3.2868,
+      "collapsed_channels_retrain": [
+        "TP2",
+        "H1",
+        "Oil_temperature"
+      ]
+    }
+  },
+  "pending": [
+    "m2_s456"
+  ],
+  "arm_n_after": {
+    "m0": 3,
+    "m1": 3,
+    "m2": 4
+  },
+  "new_instances": [
+    "m2_s123r"
+  ],
+  "notes": [
+    "m2_s123 判 NEW_INSTANCE（inject_mean 偏差 0.0765 > 0.05；theta 相对差 0.0371）→ m2 臂（逐 token FiLM）训练路径非逐位确定；新实例 θ/p99=3.2868（原 2.961）仍为臂内最高，且塌缩通道模式（TP2/H1/Oil_temperature det<0.10）在新实例复现 → 「塌缩跟随 θ 基座（伪影）而非检测能力」在新独立实例中复现，THETA_DOMINATED 裁决获得跨实例支持",
+    "按预注册分支：m2 记入 seed 123r（n=3→4）；若 m2_s456 亦 NEW 则升至 n=5。逐窗分数 npz 禁止与归档 JSON 配对（仅自配 θ）"
+  ]
+}

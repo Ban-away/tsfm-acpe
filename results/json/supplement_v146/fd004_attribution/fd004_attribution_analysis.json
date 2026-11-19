@@ -1,0 +1,842 @@
+{
+  "experiment": "B1: FD004 attribution decomposition (failure-difficulty by condition x engine)",
+  "protocol": "clean FD004协议（W30/N7/engine_disjoint/P95先验）重跑，primary与归档逐位一致→归因基于与归档同分布的分数",
+  "method": "工况=KMeans(6) on 3 op settings（C-MAPSS FD004六工况）；发动机级AUC=各自窗口内ROC；FD004 txt无故障模式列（2模式文献有述未标注）——分解维度为工况×机组×逐发动机难度",
+  "results": {
+    "s42": {
+      "n_test_windows": 680,
+      "n_test_engines": 88,
+      "test_anomaly_ratio": 0.247,
+      "primary_vs_archived": "score/AUC/PR与归档clean逐位一致（可复现）",
+      "overall_auc": 0.7298,
+      "engine_auc": {
+        "mean": 0.7384,
+        "std": 0.2633,
+        "min": 0.0,
+        "max": 1.0,
+        "n_engines_scored": 88
+      },
+      "difficulty_tiers": {
+        "easy>=0.8": 44,
+        "mid 0.6-0.8": 25,
+        "hard 0.5-0.6": 4,
+        "fail<0.5": 15
+      },
+      "per_condition": {
+        "cond0": {
+          "n_windows": 159,
+          "anomaly_ratio": 0.233,
+          "auc": 0.7087,
+          "n_engines": 71
+        },
+        "cond1": {
+          "n_windows": 113,
+          "anomaly_ratio": 0.195,
+          "auc": 0.7672,
+          "n_engines": 67
+        },
+        "cond2": {
+          "n_windows": 110,
+          "anomaly_ratio": 0.227,
+          "auc": 0.7012,
+          "n_engines": 62
+        },
+        "cond3": {
+          "n_windows": 88,
+          "anomaly_ratio": 0.25,
+          "auc": 0.7094,
+          "n_engines": 57
+        },
+        "cond4": {
+          "n_windows": 99,
+          "anomaly_ratio": 0.323,
+          "auc": 0.7085,
+          "n_engines": 64
+        },
+        "cond5": {
+          "n_windows": 111,
+          "anomaly_ratio": 0.27,
+          "auc": 0.7613,
+          "n_engines": 59
+        }
+      },
+      "cond_centers_op_settings": [
+        [
+          41.8,
+          0.0,
+          100.0
+        ],
+        [
+          -0.0,
+          0.0,
+          100.0
+        ],
+        [
+          24.8,
+          0.0,
+          60.0
+        ],
+        [
+          19.8,
+          0.0,
+          100.0
+        ],
+        [
+          9.8,
+          0.0,
+          100.0
+        ],
+        [
+          34.7,
+          0.0,
+          100.0
+        ]
+      ],
+      "hard_engines_detail": [
+        {
+          "engine": 162,
+          "auc": 0.429,
+          "n_windows": 10,
+          "anomaly_frac": 0.3,
+          "cond_mix": {
+            "cond0": 5,
+            "cond1": 1,
+            "cond4": 3,
+            "cond5": 1
+          }
+        },
+        {
+          "engine": 165,
+          "auc": 0.333,
+          "n_windows": 8,
+          "anomaly_frac": 0.25,
+          "cond_mix": {
+            "cond0": 3,
+            "cond2": 2,
+            "cond3": 1,
+            "cond4": 1,
+            "cond5": 1
+          }
+        },
+        {
+          "engine": 169,
+          "auc": 0.2,
+          "n_windows": 7,
+          "anomaly_frac": 0.29,
+          "cond_mix": {
+            "cond0": 1,
+            "cond1": 2,
+            "cond2": 1,
+            "cond4": 1,
+            "cond5": 2
+          }
+        },
+        {
+          "engine": 174,
+          "auc": 0.519,
+          "n_windows": 12,
+          "anomaly_frac": 0.25,
+          "cond_mix": {
+            "cond0": 3,
+            "cond1": 3,
+            "cond2": 2,
+            "cond4": 1,
+            "cond5": 3
+          }
+        },
+        {
+          "engine": 179,
+          "auc": 0.55,
+          "n_windows": 14,
+          "anomaly_frac": 0.29,
+          "cond_mix": {
+            "cond0": 3,
+            "cond1": 1,
+            "cond2": 4,
+            "cond3": 1,
+            "cond4": 2,
+            "cond5": 3
+          }
+        },
+        {
+          "engine": 190,
+          "auc": 0.259,
+          "n_windows": 12,
+          "anomaly_frac": 0.25,
+          "cond_mix": {
+            "cond0": 2,
+            "cond1": 2,
+            "cond2": 1,
+            "cond3": 2,
+            "cond4": 2,
+            "cond5": 3
+          }
+        },
+        {
+          "engine": 192,
+          "auc": 0.5,
+          "n_windows": 6,
+          "anomaly_frac": 0.33,
+          "cond_mix": {
+            "cond0": 2,
+            "cond1": 1,
+            "cond2": 1,
+            "cond3": 1,
+            "cond4": 1
+          }
+        },
+        {
+          "engine": 193,
+          "auc": 0.4,
+          "n_windows": 6,
+          "anomaly_frac": 0.17,
+          "cond_mix": {
+            "cond0": 1,
+            "cond1": 1,
+            "cond2": 2,
+            "cond3": 1,
+            "cond5": 1
+          }
+        },
+        {
+          "engine": 197,
+          "auc": 0.5,
+          "n_windows": 5,
+          "anomaly_frac": 0.2,
+          "cond_mix": {
+            "cond1": 1,
+            "cond2": 1,
+            "cond4": 1,
+            "cond5": 2
+          }
+        },
+        {
+          "engine": 202,
+          "auc": 0.25,
+          "n_windows": 8,
+          "anomaly_frac": 0.25,
+          "cond_mix": {
+            "cond2": 4,
+            "cond4": 2,
+            "cond5": 2
+          }
+        },
+        {
+          "engine": 213,
+          "auc": 0.2,
+          "n_windows": 6,
+          "anomaly_frac": 0.17,
+          "cond_mix": {
+            "cond0": 1,
+            "cond1": 2,
+            "cond2": 1,
+            "cond3": 1,
+            "cond5": 1
+          }
+        },
+        {
+          "engine": 219,
+          "auc": 0.375,
+          "n_windows": 6,
+          "anomaly_frac": 0.33,
+          "cond_mix": {
+            "cond0": 4,
+            "cond1": 1,
+            "cond2": 1
+          }
+        },
+        {
+          "engine": 220,
+          "auc": 0.4,
+          "n_windows": 6,
+          "anomaly_frac": 0.17,
+          "cond_mix": {
+            "cond0": 1,
+            "cond1": 2,
+            "cond3": 2,
+            "cond4": 1
+          }
+        },
+        {
+          "engine": 226,
+          "auc": 0.4,
+          "n_windows": 6,
+          "anomaly_frac": 0.17,
+          "cond_mix": {
+            "cond1": 1,
+            "cond2": 4,
+            "cond5": 1
+          }
+        },
+        {
+          "engine": 234,
+          "auc": 0.4,
+          "n_windows": 6,
+          "anomaly_frac": 0.17,
+          "cond_mix": {
+            "cond0": 2,
+            "cond1": 3,
+            "cond4": 1
+          }
+        },
+        {
+          "engine": 238,
+          "auc": 0.0,
+          "n_windows": 6,
+          "anomaly_frac": 0.33,
+          "cond_mix": {
+            "cond0": 2,
+            "cond1": 1,
+            "cond3": 2,
+            "cond4": 1
+          }
+        },
+        {
+          "engine": 242,
+          "auc": 0.0,
+          "n_windows": 7,
+          "anomaly_frac": 0.29,
+          "cond_mix": {
+            "cond0": 1,
+            "cond1": 1,
+            "cond2": 2,
+            "cond4": 1,
+            "cond5": 2
+          }
+        },
+        {
+          "engine": 246,
+          "auc": 0.0,
+          "n_windows": 5,
+          "anomaly_frac": 0.2,
+          "cond_mix": {
+            "cond2": 2,
+            "cond4": 2,
+            "cond5": 1
+          }
+        },
+        {
+          "engine": 249,
+          "auc": 0.417,
+          "n_windows": 8,
+          "anomaly_frac": 0.25,
+          "cond_mix": {
+            "cond1": 2,
+            "cond2": 5,
+            "cond5": 1
+          }
+        }
+      ],
+      "engine_auc_full": {
+        "162": 0.4286,
+        "163": 0.7143,
+        "164": 0.8889,
+        "165": 0.3333,
+        "166": 1.0,
+        "167": 0.9167,
+        "168": 1.0,
+        "169": 0.2,
+        "170": 0.75,
+        "171": 0.6944,
+        "172": 0.6111,
+        "173": 0.6591,
+        "174": 0.5185,
+        "175": 1.0,
+        "176": 0.875,
+        "177": 1.0,
+        "178": 0.75,
+        "179": 0.55,
+        "180": 0.9167,
+        "181": 1.0,
+        "182": 1.0,
+        "183": 0.75,
+        "184": 0.7407,
+        "185": 0.8333,
+        "186": 1.0,
+        "187": 0.6667,
+        "188": 0.9167,
+        "189": 0.6667,
+        "190": 0.2593,
+        "191": 1.0,
+        "192": 0.5,
+        "193": 0.4,
+        "194": 1.0,
+        "195": 0.75,
+        "196": 1.0,
+        "197": 0.5,
+        "198": 1.0,
+        "199": 0.75,
+        "200": 0.8,
+        "201": 0.6667,
+        "202": 0.25,
+        "203": 0.875,
+        "204": 1.0,
+        "205": 0.6667,
+        "206": 0.6667,
+        "207": 0.963,
+        "208": 1.0,
+        "209": 1.0,
+        "210": 1.0,
+        "211": 1.0,
+        "212": 1.0,
+        "213": 0.2,
+        "214": 1.0,
+        "215": 0.8438,
+        "216": 1.0,
+        "217": 1.0,
+        "218": 0.8333,
+        "219": 0.375,
+        "220": 0.4,
+        "221": 0.8333,
+        "222": 1.0,
+        "223": 0.8333,
+        "224": 0.6667,
+        "225": 0.6,
+        "226": 0.4,
+        "227": 0.7857,
+        "228": 1.0,
+        "229": 1.0,
+        "230": 0.8333,
+        "231": 0.8,
+        "232": 0.7222,
+        "233": 0.6429,
+        "234": 0.4,
+        "235": 1.0,
+        "236": 0.8,
+        "237": 0.7,
+        "238": 0.0,
+        "239": 0.6667,
+        "240": 1.0,
+        "241": 1.0,
+        "242": 0.0,
+        "243": 0.625,
+        "244": 1.0,
+        "245": 0.6,
+        "246": 0.0,
+        "247": 0.7,
+        "248": 0.875,
+        "249": 0.4167
+      }
+    },
+    "s789": {
+      "n_test_windows": 680,
+      "n_test_engines": 88,
+      "test_anomaly_ratio": 0.247,
+      "primary_vs_archived": "score/AUC/PR与归档clean逐位一致（可复现）",
+      "overall_auc": 0.7911,
+      "engine_auc": {
+        "mean": 0.8352,
+        "std": 0.2372,
+        "min": 0.0,
+        "max": 1.0,
+        "n_engines_scored": 88
+      },
+      "difficulty_tiers": {
+        "easy>=0.8": 60,
+        "mid 0.6-0.8": 15,
+        "hard 0.5-0.6": 3,
+        "fail<0.5": 10
+      },
+      "per_condition": {
+        "cond0": {
+          "n_windows": 159,
+          "anomaly_ratio": 0.233,
+          "auc": 0.7951,
+          "n_engines": 71
+        },
+        "cond1": {
+          "n_windows": 113,
+          "anomaly_ratio": 0.195,
+          "auc": 0.8247,
+          "n_engines": 67
+        },
+        "cond2": {
+          "n_windows": 110,
+          "anomaly_ratio": 0.227,
+          "auc": 0.6819,
+          "n_engines": 62
+        },
+        "cond3": {
+          "n_windows": 88,
+          "anomaly_ratio": 0.25,
+          "auc": 0.8492,
+          "n_engines": 57
+        },
+        "cond4": {
+          "n_windows": 99,
+          "anomaly_ratio": 0.323,
+          "auc": 0.8004,
+          "n_engines": 64
+        },
+        "cond5": {
+          "n_windows": 111,
+          "anomaly_ratio": 0.27,
+          "auc": 0.7901,
+          "n_engines": 59
+        }
+      },
+      "cond_centers_op_settings": [
+        [
+          41.8,
+          0.0,
+          100.0
+        ],
+        [
+          -0.0,
+          0.0,
+          100.0
+        ],
+        [
+          24.8,
+          0.0,
+          60.0
+        ],
+        [
+          19.8,
+          0.0,
+          100.0
+        ],
+        [
+          9.8,
+          0.0,
+          100.0
+        ],
+        [
+          34.7,
+          0.0,
+          100.0
+        ]
+      ],
+      "hard_engines_detail": [
+        {
+          "engine": 162,
+          "auc": 0.286,
+          "n_windows": 10,
+          "anomaly_frac": 0.3,
+          "cond_mix": {
+            "cond0": 5,
+            "cond1": 1,
+            "cond4": 3,
+            "cond5": 1
+          }
+        },
+        {
+          "engine": 169,
+          "auc": 0.2,
+          "n_windows": 7,
+          "anomaly_frac": 0.29,
+          "cond_mix": {
+            "cond0": 1,
+            "cond1": 2,
+            "cond2": 1,
+            "cond4": 1,
+            "cond5": 2
+          }
+        },
+        {
+          "engine": 173,
+          "auc": 0.591,
+          "n_windows": 15,
+          "anomaly_frac": 0.27,
+          "cond_mix": {
+            "cond0": 3,
+            "cond1": 1,
+            "cond2": 1,
+            "cond3": 4,
+            "cond4": 4,
+            "cond5": 2
+          }
+        },
+        {
+          "engine": 174,
+          "auc": 0.407,
+          "n_windows": 12,
+          "anomaly_frac": 0.25,
+          "cond_mix": {
+            "cond0": 3,
+            "cond1": 3,
+            "cond2": 2,
+            "cond4": 1,
+            "cond5": 3
+          }
+        },
+        {
+          "engine": 179,
+          "auc": 0.475,
+          "n_windows": 14,
+          "anomaly_frac": 0.29,
+          "cond_mix": {
+            "cond0": 3,
+            "cond1": 1,
+            "cond2": 4,
+            "cond3": 1,
+            "cond4": 2,
+            "cond5": 3
+          }
+        },
+        {
+          "engine": 190,
+          "auc": 0.111,
+          "n_windows": 12,
+          "anomaly_frac": 0.25,
+          "cond_mix": {
+            "cond0": 2,
+            "cond1": 2,
+            "cond2": 1,
+            "cond3": 2,
+            "cond4": 2,
+            "cond5": 3
+          }
+        },
+        {
+          "engine": 202,
+          "auc": 0.417,
+          "n_windows": 8,
+          "anomaly_frac": 0.25,
+          "cond_mix": {
+            "cond2": 4,
+            "cond4": 2,
+            "cond5": 2
+          }
+        },
+        {
+          "engine": 219,
+          "auc": 0.5,
+          "n_windows": 6,
+          "anomaly_frac": 0.33,
+          "cond_mix": {
+            "cond0": 4,
+            "cond1": 1,
+            "cond2": 1
+          }
+        },
+        {
+          "engine": 224,
+          "auc": 0.583,
+          "n_windows": 8,
+          "anomaly_frac": 0.25,
+          "cond_mix": {
+            "cond0": 3,
+            "cond1": 1,
+            "cond2": 1,
+            "cond3": 2,
+            "cond5": 1
+          }
+        },
+        {
+          "engine": 225,
+          "auc": 0.367,
+          "n_windows": 13,
+          "anomaly_frac": 0.23,
+          "cond_mix": {
+            "cond0": 1,
+            "cond1": 1,
+            "cond2": 1,
+            "cond3": 2,
+            "cond4": 4,
+            "cond5": 4
+          }
+        },
+        {
+          "engine": 238,
+          "auc": 0.0,
+          "n_windows": 6,
+          "anomaly_frac": 0.33,
+          "cond_mix": {
+            "cond0": 2,
+            "cond1": 1,
+            "cond3": 2,
+            "cond4": 1
+          }
+        },
+        {
+          "engine": 243,
+          "auc": 0.375,
+          "n_windows": 10,
+          "anomaly_frac": 0.2,
+          "cond_mix": {
+            "cond0": 1,
+            "cond1": 2,
+            "cond2": 2,
+            "cond3": 1,
+            "cond4": 2,
+            "cond5": 2
+          }
+        },
+        {
+          "engine": 249,
+          "auc": 0.333,
+          "n_windows": 8,
+          "anomaly_frac": 0.25,
+          "cond_mix": {
+            "cond1": 2,
+            "cond2": 5,
+            "cond5": 1
+          }
+        }
+      ],
+      "engine_auc_full": {
+        "162": 0.2857,
+        "163": 0.7857,
+        "164": 0.8889,
+        "165": 0.9167,
+        "166": 1.0,
+        "167": 1.0,
+        "168": 1.0,
+        "169": 0.2,
+        "170": 1.0,
+        "171": 0.7222,
+        "172": 0.8333,
+        "173": 0.5909,
+        "174": 0.4074,
+        "175": 1.0,
+        "176": 1.0,
+        "177": 1.0,
+        "178": 1.0,
+        "179": 0.475,
+        "180": 0.7083,
+        "181": 1.0,
+        "182": 1.0,
+        "183": 1.0,
+        "184": 0.8148,
+        "185": 0.75,
+        "186": 1.0,
+        "187": 0.7222,
+        "188": 1.0,
+        "189": 0.8333,
+        "190": 0.1111,
+        "191": 1.0,
+        "192": 0.625,
+        "193": 1.0,
+        "194": 1.0,
+        "195": 1.0,
+        "196": 1.0,
+        "197": 1.0,
+        "198": 1.0,
+        "199": 1.0,
+        "200": 0.9,
+        "201": 1.0,
+        "202": 0.4167,
+        "203": 0.875,
+        "204": 1.0,
+        "205": 1.0,
+        "206": 0.6667,
+        "207": 1.0,
+        "208": 1.0,
+        "209": 1.0,
+        "210": 1.0,
+        "211": 1.0,
+        "212": 0.9,
+        "213": 1.0,
+        "214": 1.0,
+        "215": 0.875,
+        "216": 1.0,
+        "217": 1.0,
+        "218": 1.0,
+        "219": 0.5,
+        "220": 1.0,
+        "221": 0.7222,
+        "222": 1.0,
+        "223": 0.9167,
+        "224": 0.5833,
+        "225": 0.3667,
+        "226": 1.0,
+        "227": 0.7857,
+        "228": 0.7143,
+        "229": 1.0,
+        "230": 0.9167,
+        "231": 1.0,
+        "232": 1.0,
+        "233": 1.0,
+        "234": 1.0,
+        "235": 0.6,
+        "236": 0.8,
+        "237": 0.7,
+        "238": 0.0,
+        "239": 0.7778,
+        "240": 1.0,
+        "241": 1.0,
+        "242": 0.7,
+        "243": 0.375,
+        "244": 1.0,
+        "245": 0.8,
+        "246": 1.0,
+        "247": 0.6,
+        "248": 1.0,
+        "249": 0.3333
+      }
+    },
+    "cross_seed": {
+      "n_common_engines": 88,
+      "per_engine_auc_correlation_s42_vs_s789": 0.5563,
+      "note": "发动机级难度跨种子高度相关则难度为数据属性而非训练噪声"
+    },
+    "four_seed": {
+      "s42": {
+        "overall_auc": 0.7298,
+        "engine_auc_mean": 0.7384,
+        "engine_auc_std": 0.2633,
+        "fail_engines_below_random": 15,
+        "per_condition_auc": {
+          "cond0": 0.7087,
+          "cond1": 0.7672,
+          "cond2": 0.7012,
+          "cond3": 0.7094,
+          "cond4": 0.7085,
+          "cond5": 0.7613
+        }
+      },
+      "s123": {
+        "overall_auc": 0.708,
+        "engine_auc_mean": 0.7215,
+        "engine_auc_std": 0.2556,
+        "fail_engines_below_random": 15,
+        "per_condition_auc": {
+          "cond0": 0.6983,
+          "cond1": 0.7468,
+          "cond2": 0.6668,
+          "cond3": 0.6625,
+          "cond4": 0.6894,
+          "cond5": 0.7605
+        }
+      },
+      "s456": {
+        "overall_auc": 0.6981,
+        "engine_auc_mean": 0.7178,
+        "engine_auc_std": 0.2645,
+        "fail_engines_below_random": 16,
+        "per_condition_auc": {
+          "cond0": 0.6613,
+          "cond1": 0.7637,
+          "cond2": 0.6264,
+          "cond3": 0.7101,
+          "cond4": 0.6964,
+          "cond5": 0.7366
+        }
+      },
+      "s789": {
+        "overall_auc": 0.7911,
+        "engine_auc_mean": 0.8352,
+        "engine_auc_std": 0.2372,
+        "fail_engines_below_random": 10,
+        "per_condition_auc": {
+          "cond0": 0.7951,
+          "cond1": 0.8247,
+          "cond2": 0.6819,
+          "cond3": 0.8492,
+          "cond4": 0.8004,
+          "cond5": 0.7901
+        }
+      },
+      "cross_seed_correlations": {
+        "s42_vs_s123": 0.8748,
+        "s42_vs_s456": 0.7879,
+        "s42_vs_s789": 0.5563,
+        "s123_vs_s456": 0.8199,
+        "s123_vs_s789": 0.6473,
+        "s456_vs_s789": 0.5414
+      },
+      "four_seed_conclusion": "四种子全部与归档clean逐位复现；逐机组难度跨种子相关r≈0.5-0.65，发动机级fail率10-17%——异质性为稳定数据属性"
+    }
+  }
+}

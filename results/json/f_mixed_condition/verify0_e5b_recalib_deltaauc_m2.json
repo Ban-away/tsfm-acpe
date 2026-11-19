@@ -1,0 +1,28 @@
+{
+ "123": {
+  "n_normal": 8401,
+  "per_channel": {
+   "DV_pressure": 0.9656,
+   "H1": 0.9896,
+   "Motor_current": 0.9883,
+   "Oil_temperature": 0.9691,
+   "Reservoirs": 0.9892,
+   "TP2": 0.9882,
+   "TP3": 0.9892
+  },
+  "deltaAUC_mean": 0.4827
+ },
+ "456": {
+  "n_normal": 8401,
+  "per_channel": {
+   "DV_pressure": 0.9681,
+   "H1": 0.9939,
+   "Motor_current": 0.9894,
+   "Oil_temperature": 0.9729,
+   "Reservoirs": 0.9916,
+   "TP2": 0.9887,
+   "TP3": 0.9917
+  },
+  "deltaAUC_mean": 0.4852
+ }
+}

@@ -1,0 +1,44 @@
+{
+  "obs": {
+    "zabs_early_mean": 0.7966,
+    "zabs_late_mean": 0.7957,
+    "ratio_late_over_early": 0.9989,
+    "d_late_minus_early_sd": -0.0122,
+    "n_early": 560,
+    "n_late": 280
+  },
+  "hp": {
+    "zabs_early_mean": 0.8034,
+    "zabs_late_mean": 1.1306,
+    "ratio_late_over_early": 1.4073,
+    "d_late_minus_early_sd": 1.6736,
+    "n_early": 560,
+    "n_late": 280
+  },
+  "per_channel_delta_obs": {
+    "NH_obs": 0.1136,
+    "NL_obs": 0.067,
+    "WFE_obs": 0.0439,
+    "PS0_obs": -9.6543,
+    "P2_obs": -62.8006,
+    "P023_obs": 877.4709,
+    "P030_obs": -9289.9973,
+    "P044_obs": -1150.1585,
+    "P050_obs": -114.844,
+    "P134_obs": -168.3307,
+    "T2_obs": -0.0767,
+    "T023_obs": 1.0257,
+    "T030_obs": 1.2946,
+    "T050_obs": 13.5017
+  },
+  "global_obs": {
+    "zabs_early_mean": 0.7978,
+    "zabs_late_mean": 0.7945,
+    "ratio": 0.9959
+  },
+  "global_hp": {
+    "zabs_early_mean": 0.8017,
+    "zabs_late_mean": 1.032,
+    "ratio": 1.2872
+  }
+}

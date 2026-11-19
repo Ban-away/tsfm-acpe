@@ -1,0 +1,36 @@
+{
+  "arm": "m1",
+  "seed": 42,
+  "theta": 0.14394241571426392,
+  "W": 600,
+  "n_pure_test": 9050,
+  "n_mixed_test": 26591,
+  "fpr_pure": 0.1439779005524862,
+  "fpr_mixed": 0.9286600729570156,
+  "score_mean_pure": 0.16121962666511536,
+  "score_mean_mixed": 0.3834454119205475,
+  "score_p99_pure": 0.6260786056518555,
+  "score_p99_mixed": 1.1064218282699585,
+  "train_time_s": 2415.603653907776,
+  "inject_channels": [
+    "TP2",
+    "TP3",
+    "H1",
+    "DV_pressure",
+    "Reservoirs",
+    "Oil_temperature",
+    "Flowmeter",
+    "Motor_current"
+  ],
+  "inject_shift3sigma_det": {
+    "TP2": 1.0,
+    "TP3": 1.0,
+    "H1": 1.0,
+    "DV_pressure": 1.0,
+    "Reservoirs": 0.145,
+    "Oil_temperature": 0.78,
+    "Flowmeter": 1.0,
+    "Motor_current": 1.0
+  },
+  "inject_mean": 0.865625
+}

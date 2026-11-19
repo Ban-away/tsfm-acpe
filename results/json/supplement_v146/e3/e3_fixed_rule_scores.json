@@ -1,0 +1,137 @@
+{
+  "A_none": {
+    "fixed_per_seed": [
+      0.8708,
+      0.8779,
+      0.879,
+      0.8752,
+      0.8852
+    ],
+    "fixed_mean": 0.8776,
+    "fixed_std": 0.0047,
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+    ],
+    "fixed_rule": "max pooling + P99 (validation percentile) —— 统一固定工作点（与CNN-AE公平版P99先验阈值口径一致）",
+    "pr_auc_source": "老3种子=原E3运行实际值(e3_unified_scores.json)；新2种子=raw_scores npz本地复算(new_seed_pr_auc.json)",
+    "best24_mean_n3_legacy": 0.8489,
+    "selection_gain_n3_legacy": -0.027,
+    "best24_note": "n=3时代24组合选优历史参考（选优口径，非统计口径）"
+  },
+  "B_corrected": {
+    "fixed_per_seed": [
+      0.911,
+      0.915,
+      0.9109,
+      0.9094,
+      0.9074
+    ],
+    "fixed_mean": 0.9107,
+    "fixed_std": 0.0025,
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+    ],
+    "fixed_rule": "max pooling + P99 (validation percentile) —— 统一固定工作点（与CNN-AE公平版P99先验阈值口径一致）",
+    "pr_auc_source": "老3种子=原E3运行实际值(e3_unified_scores.json)；新2种子=raw_scores npz本地复算(new_seed_pr_auc.json)",
+    "best24_mean_n3_legacy": 0.8905,
+    "selection_gain_n3_legacy": -0.0218,
+    "best24_note": "n=3时代24组合选优历史参考（选优口径，非统计口径）"
+  },
+  "C_binmean": {
+    "fixed_per_seed": [
+      0.6565,
+      0.6512,
+      0.6646,
+      0.661,
+      0.6574
+    ],
+    "fixed_mean": 0.6581,
+    "fixed_std": 0.0045,
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+    ],
+    "fixed_rule": "max pooling + P99 (validation percentile)",
+    "pr_auc_source": "老3种子=e3_unified_scores.json原运行值；新2种子=raw_scores npz本地复算",
+    "best24_mean_n3_legacy": 0.6695,
+    "note": "v14.7: C臂扩至n=5（FPR仍=1.0，分箱去均值破坏分数尺度——阈值机制失效，5种子一致）"
+  },
+  "D_film": {
+    "fixed_per_seed": [
+      0.9272,
+      0.9087,
+      0.9167,
+      0.9316,
+      0.9263
+    ],
+    "fixed_mean": 0.9221,
+    "fixed_std": 0.0083,
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+    ],
+    "fixed_rule": "max pooling + P99 (validation percentile) —— 统一固定工作点（与CNN-AE公平版P99先验阈值口径一致）",
+    "pr_auc_source": "老3种子=原E3运行实际值(e3_unified_scores.json)；新2种子=raw_scores npz本地复算(new_seed_pr_auc.json)",
+    "best24_mean_n3_legacy": 0.9052,
+    "selection_gain_n3_legacy": -0.0123,
+    "best24_note": "n=3时代24组合选优历史参考（选优口径，非统计口径）"
+  },
+  "stats": {
+    "n_seeds": "D/B/A/C均=5",
+    "D_vs_B_paired_n5": {
+      "t": 2.184,
+      "p": 0.0943,
+      "significant": false,
+      "note": "4/5种子D>B，配对Cohen d_z=1.09（大效应），未达0.05"
+    },
+    "D_vs_A_paired_n5": {
+      "t": 8.651,
+      "p": 0.001,
+      "significant": true
+    },
+    "A1_mainline_vs_cnnae_fair_n5vsn5": {
+      "t": 2.993,
+      "p": 0.0172,
+      "significant": true,
+      "note": "独立双样本；Welch p=0.0378"
+    },
+    "holm_correction_family3": {
+      "method": "Holm-Bonferroni（3个主检验族）",
+      "D_vs_A_adj": 0.003,
+      "A1_adj": 0.0344,
+      "D_vs_B_adj": 0.0943,
+      "note": "校正后DvsA与A1仍显著，DvsB仍不显著"
+    },
+    "stats_n3_legacy": {
+      "FiLM_D_vs_A_fixed": {
+        "t": 5.444,
+        "p": 0.0321
+      },
+      "mainline_vs_cnnAe_0866_fixed": {
+        "t": 9.62,
+        "p": 0.0106,
+        "note": "CNN-AE旧值0.866(5000窗EP100)对照"
+      }
+    }
+  },
+  "_note_v146": "v14.6：D/B/A并至n=5（真实PR-AUC）；C维持n=3；统计=固定max+P99工作点（各臂各种子统一）",
+  "_note_v147": "v14.7: C臂s789/s2024落地并npz复算PR后并入——四臂全部n=5"
+}

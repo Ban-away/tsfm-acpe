@@ -1,0 +1,114 @@
+{
+  "experiment": "GasPath E2_nofcond seed=123 (v4 frozen-encoder)",
+  "arm": "E2_nofcond",
+  "seed": 123,
+  "protocol_note": "v4: 编码器冻结+特征缓存(v3全量微调W=3000在24GB OOM, 实测BS=2单窗带梯度编码23.5GB); 仅训练重构头(VAE+FiLM), EP=60, BS=64, 评估取mu; 温度标定 col5开尔文→摄氏(线性回归自校准R2=1.000)",
+  "window_level": {
+    "auc": 0.5116,
+    "pr_auc": 0.802,
+    "f1": 0.8698,
+    "precision": 0.8012,
+    "fpr": 0.9444,
+    "unified": 0.608
+  },
+  "flight_level": {
+    "auc": 0.4375
+  },
+  "condition_extrapolation": {
+    "train_temps_c": [
+      -15.0,
+      0.0,
+      30.0
+    ],
+    "test_temps_c": [
+      -15.1,
+      -14.1,
+      -9.1,
+      -6.1,
+      8.9,
+      11.9,
+      14.9,
+      18.9,
+      20.9,
+      22.9
+    ],
+    "delta_support_z": 1.0748624925530785,
+    "per_temp_auc": {}
+  },
+  "n_train": 585,
+  "n_val": 195,
+  "n_test": 360,
+  "per_file": [
+    {
+      "file": "TestFanFaultRandTemp1.txt",
+      "label": 1,
+      "temp_c": -9.1,
+      "mean_score": 0.1983,
+      "n_windows": 36
+    },
+    {
+      "file": "TestFanFaultRandTemp2.txt",
+      "label": 1,
+      "temp_c": 11.9,
+      "mean_score": 0.19,
+      "n_windows": 36
+    },
+    {
+      "file": "TestHPCFaultRandTemp1.txt",
+      "label": 1,
+      "temp_c": -6.1,
+      "mean_score": 0.21,
+      "n_windows": 36
+    },
+    {
+      "file": "TestHPCFaultRandTemp2.txt",
+      "label": 1,
+      "temp_c": 22.9,
+      "mean_score": 0.1911,
+      "n_windows": 36
+    },
+    {
+      "file": "TestHPTFaultRandTemp1.txt",
+      "label": 1,
+      "temp_c": 20.9,
+      "mean_score": 0.2133,
+      "n_windows": 36
+    },
+    {
+      "file": "TestHPTFaultRandTemp2.txt",
+      "label": 1,
+      "temp_c": 18.9,
+      "mean_score": 0.2144,
+      "n_windows": 36
+    },
+    {
+      "file": "TestLPTFaultRandTemp1.txt",
+      "label": 1,
+      "temp_c": -14.1,
+      "mean_score": 0.1899,
+      "n_windows": 36
+    },
+    {
+      "file": "TestLPTFaultRandTemp2.txt",
+      "label": 1,
+      "temp_c": 14.9,
+      "mean_score": 0.1801,
+      "n_windows": 36
+    },
+    {
+      "file": "TestNonFaultRandTemp1.txt",
+      "label": 0,
+      "temp_c": 8.9,
+      "mean_score": 0.1975,
+      "n_windows": 36
+    },
+    {
+      "file": "TestNonFaultRandTemp2.txt",
+      "label": 0,
+      "temp_c": -15.1,
+      "mean_score": 0.203,
+      "n_windows": 36
+    }
+  ],
+  "time": 2.8
+}

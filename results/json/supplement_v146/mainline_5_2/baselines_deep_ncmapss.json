@@ -1,0 +1,27 @@
+{
+  "mlp_ae": {
+    "method": "MLP-AE",
+    "f1": 0.0172,
+    "pr_auc": 0.4842,
+    "auc": 0.736,
+    "precision": 0.2742,
+    "recall": 0.0089,
+    "fpr": 0.01,
+    "score": 0.5003
+  },
+  "cnn_ae": {
+    "method": "CNN-AE",
+    "f1": 0.5533,
+    "pr_auc": 0.8896,
+    "auc": 0.9554,
+    "precision": 0.9435,
+    "recall": 0.3914,
+    "fpr": 0.01,
+    "score": 0.8664
+  },
+  "_archived_meta": {
+    "protocol": "5000窗+EP100（5_2日志记载），时序70/30划分+固定P99（旧口径）",
+    "note": "训练条件/seed未存档于原JSON，按5_2日志回填（2026-11-11）",
+    "superseded_by": "fair版：CNN-AE（baseline_cnn_ae_fair_ncmapss.json 0.842）、MLP-AE（baseline_mlp_ae_fair_ncmapss.json 0.513）、LSTM-AE（0.440）、LSTM-VAE（0.444）——同协议4架构；旧版为5000窗/EP100旧口径"
+  }
+}

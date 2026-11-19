@@ -1,0 +1,220 @@
+{
+  "experiment": "C1: lstm_ae same-protocol fair comparison (3 seeds)",
+  "method": "lstm_ae (from scratch, 29152 params)",
+  "protocol": {
+    "split": "engine_disjoint (TRAIN=[2,5,10,16,18] TEST=[11,14,15,20])",
+    "training": "full normal windows + EP300 + AdamW(wd=1e-3) + cosine + early stop(patience=30, val 15%)",
+    "threshold": "P99 validation percentile"
+  },
+  "seeds": {
+    "42": {
+      "primary": {
+        "f1": 0.0173,
+        "pr_auc": 0.3176,
+        "auc": 0.539,
+        "precision": 0.3366,
+        "f1_recall": 0.0089,
+        "fpr": 0.0079,
+        "score": 0.4405,
+        "threshold": "P99 (validation percentile)"
+      },
+      "all_thresholds": {
+        "P80": {
+          "f1": 0.2299,
+          "precision": 0.2761,
+          "recall": 0.1969,
+          "fpr": 0.2339,
+          "score": 0.4257
+        },
+        "P85": {
+          "f1": 0.2003,
+          "precision": 0.2922,
+          "recall": 0.1523,
+          "fpr": 0.1673,
+          "score": 0.4364
+        },
+        "P90": {
+          "f1": 0.1412,
+          "precision": 0.2723,
+          "recall": 0.0953,
+          "fpr": 0.1154,
+          "score": 0.431
+        },
+        "P93": {
+          "f1": 0.1169,
+          "precision": 0.3038,
+          "recall": 0.0724,
+          "fpr": 0.0752,
+          "score": 0.4404
+        },
+        "P95": {
+          "f1": 0.0908,
+          "precision": 0.3134,
+          "recall": 0.0531,
+          "fpr": 0.0528,
+          "score": 0.4416
+        },
+        "P97": {
+          "f1": 0.0528,
+          "precision": 0.28,
+          "recall": 0.0292,
+          "fpr": 0.034,
+          "score": 0.4311
+        },
+        "P99": {
+          "f1": 0.0173,
+          "precision": 0.3366,
+          "recall": 0.0089,
+          "fpr": 0.0079,
+          "score": 0.4405
+        }
+      },
+      "early_stop_ep": 160,
+      "best_val_loss": 0.18176,
+      "time_s": 822.9,
+      "npz": "raw_scores_lstm_ae_fair_s42.npz"
+    },
+    "123": {
+      "primary": {
+        "f1": 0.0173,
+        "pr_auc": 0.3164,
+        "auc": 0.5356,
+        "precision": 0.3333,
+        "f1_recall": 0.0089,
+        "fpr": 0.008,
+        "score": 0.4389,
+        "threshold": "P99 (validation percentile)"
+      },
+      "all_thresholds": {
+        "P80": {
+          "f1": 0.2299,
+          "precision": 0.2761,
+          "recall": 0.1969,
+          "fpr": 0.2339,
+          "score": 0.4248
+        },
+        "P85": {
+          "f1": 0.2002,
+          "precision": 0.2921,
+          "recall": 0.1523,
+          "fpr": 0.1674,
+          "score": 0.4354
+        },
+        "P90": {
+          "f1": 0.1416,
+          "precision": 0.2731,
+          "recall": 0.0956,
+          "fpr": 0.1153,
+          "score": 0.4303
+        },
+        "P93": {
+          "f1": 0.1169,
+          "precision": 0.3038,
+          "recall": 0.0724,
+          "fpr": 0.0752,
+          "score": 0.4395
+        },
+        "P95": {
+          "f1": 0.0908,
+          "precision": 0.3129,
+          "recall": 0.0531,
+          "fpr": 0.0529,
+          "score": 0.4406
+        },
+        "P97": {
+          "f1": 0.0528,
+          "precision": 0.28,
+          "recall": 0.0292,
+          "fpr": 0.034,
+          "score": 0.4302
+        },
+        "P99": {
+          "f1": 0.0173,
+          "precision": 0.3333,
+          "recall": 0.0089,
+          "fpr": 0.008,
+          "score": 0.4389
+        }
+      },
+      "early_stop_ep": 130,
+      "best_val_loss": 0.18187,
+      "time_s": 688.8,
+      "npz": "raw_scores_lstm_ae_fair_s123.npz"
+    },
+    "456": {
+      "primary": {
+        "f1": 0.0173,
+        "pr_auc": 0.319,
+        "auc": 0.5425,
+        "precision": 0.3366,
+        "f1_recall": 0.0089,
+        "fpr": 0.0079,
+        "score": 0.4415,
+        "threshold": "P99 (validation percentile)"
+      },
+      "all_thresholds": {
+        "P80": {
+          "f1": 0.2296,
+          "precision": 0.2758,
+          "recall": 0.1966,
+          "fpr": 0.2339,
+          "score": 0.4266
+        },
+        "P85": {
+          "f1": 0.201,
+          "precision": 0.2932,
+          "recall": 0.1529,
+          "fpr": 0.167,
+          "score": 0.4377
+        },
+        "P90": {
+          "f1": 0.1412,
+          "precision": 0.2723,
+          "recall": 0.0953,
+          "fpr": 0.1154,
+          "score": 0.4319
+        },
+        "P93": {
+          "f1": 0.1169,
+          "precision": 0.3038,
+          "recall": 0.0724,
+          "fpr": 0.0752,
+          "score": 0.4414
+        },
+        "P95": {
+          "f1": 0.0908,
+          "precision": 0.3129,
+          "recall": 0.0531,
+          "fpr": 0.0529,
+          "score": 0.4425
+        },
+        "P97": {
+          "f1": 0.0528,
+          "precision": 0.28,
+          "recall": 0.0292,
+          "fpr": 0.034,
+          "score": 0.4321
+        },
+        "P99": {
+          "f1": 0.0173,
+          "precision": 0.3366,
+          "recall": 0.0089,
+          "fpr": 0.0079,
+          "score": 0.4415
+        }
+      },
+      "early_stop_ep": 150,
+      "best_val_loss": 0.18185,
+      "time_s": 797.2,
+      "npz": "raw_scores_lstm_ae_fair_s456.npz"
+    }
+  },
+  "n_seeds": 3,
+  "unified_score_mean": 0.4403,
+  "unified_score_std": 0.0011,
+  "n_params": 29152,
+  "comparison": {
+    "mainline_chronos_frd_n5": 0.9221,
+    "cnn_ae_fair_n5": 0.842
+  }
+}

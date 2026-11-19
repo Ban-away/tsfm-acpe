@@ -1,0 +1,303 @@
+{
+  "n_runs": 11,
+  "rows": [
+    {
+      "arm": "m1",
+      "seed": 456,
+      "theta": 0.1601,
+      "p99_pure": 0.7188,
+      "theta_over_p99": 0.2228,
+      "mean_pure": 0.2036,
+      "inject_mean": 0.8856,
+      "fpr_pure_pct": 13.8674,
+      "fpr_mixed_pct": 91.3429,
+      "per_channel": {
+        "TP2": 1.0,
+        "TP3": 1.0,
+        "H1": 1.0,
+        "DV_pressure": 1.0,
+        "Reservoirs": 0.145,
+        "Oil_temperature": 0.94,
+        "Flowmeter": 1.0,
+        "Motor_current": 1.0
+      },
+      "pred_by_theta": 0.8378,
+      "residual": 0.0478
+    },
+    {
+      "arm": "m1",
+      "seed": 789,
+      "theta": 0.1598,
+      "p99_pure": 0.7763,
+      "theta_over_p99": 0.2059,
+      "mean_pure": 0.1667,
+      "inject_mean": 0.88,
+      "fpr_pure_pct": 13.7238,
+      "fpr_mixed_pct": 90.399,
+      "per_channel": {
+        "TP2": 1.0,
+        "TP3": 1.0,
+        "H1": 1.0,
+        "DV_pressure": 1.0,
+        "Reservoirs": 0.14,
+        "Oil_temperature": 0.9,
+        "Flowmeter": 1.0,
+        "Motor_current": 1.0
+      },
+      "pred_by_theta": 0.8379,
+      "residual": 0.0421
+    },
+    {
+      "arm": "m0",
+      "seed": 456,
+      "theta": 0.1502,
+      "p99_pure": 0.4512,
+      "theta_over_p99": 0.3329,
+      "mean_pure": 0.1604,
+      "inject_mean": 0.7888,
+      "fpr_pure_pct": 13.6133,
+      "fpr_mixed_pct": 92.08,
+      "per_channel": {
+        "TP2": 1.0,
+        "TP3": 1.0,
+        "H1": 1.0,
+        "DV_pressure": 1.0,
+        "Reservoirs": 0.145,
+        "Oil_temperature": 0.165,
+        "Flowmeter": 1.0,
+        "Motor_current": 1.0
+      },
+      "pred_by_theta": 0.841,
+      "residual": -0.0522
+    },
+    {
+      "arm": "m0",
+      "seed": 42,
+      "theta": 0.1485,
+      "p99_pure": 0.4133,
+      "theta_over_p99": 0.3593,
+      "mean_pure": 0.1446,
+      "inject_mean": 0.7869,
+      "fpr_pure_pct": 13.0276,
+      "fpr_mixed_pct": 92.2605,
+      "per_channel": {
+        "TP2": 1.0,
+        "TP3": 1.0,
+        "H1": 1.0,
+        "DV_pressure": 1.0,
+        "Reservoirs": 0.135,
+        "Oil_temperature": 0.16,
+        "Flowmeter": 1.0,
+        "Motor_current": 1.0
+      },
+      "pred_by_theta": 0.8416,
+      "residual": -0.0547
+    },
+    {
+      "arm": "m1",
+      "seed": 42,
+      "theta": 0.1439,
+      "p99_pure": 0.6261,
+      "theta_over_p99": 0.2299,
+      "mean_pure": 0.1612,
+      "inject_mean": 0.8656,
+      "fpr_pure_pct": 14.3978,
+      "fpr_mixed_pct": 92.866,
+      "per_channel": {
+        "TP2": 1.0,
+        "TP3": 1.0,
+        "H1": 1.0,
+        "DV_pressure": 1.0,
+        "Reservoirs": 0.145,
+        "Oil_temperature": 0.78,
+        "Flowmeter": 1.0,
+        "Motor_current": 1.0
+      },
+      "pred_by_theta": 0.843,
+      "residual": 0.0226
+    },
+    {
+      "arm": "m0",
+      "seed": 123,
+      "theta": 0.1424,
+      "p99_pure": 0.4202,
+      "theta_over_p99": 0.339,
+      "mean_pure": 0.1568,
+      "inject_mean": 0.7881,
+      "fpr_pure_pct": 13.7901,
+      "fpr_mixed_pct": 93.3699,
+      "per_channel": {
+        "TP2": 1.0,
+        "TP3": 1.0,
+        "H1": 1.0,
+        "DV_pressure": 1.0,
+        "Reservoirs": 0.15,
+        "Oil_temperature": 0.155,
+        "Flowmeter": 1.0,
+        "Motor_current": 1.0
+      },
+      "pred_by_theta": 0.8435,
+      "residual": -0.0554
+    },
+    {
+      "arm": "m1",
+      "seed": 123,
+      "theta": 0.1411,
+      "p99_pure": 0.6434,
+      "theta_over_p99": 0.2194,
+      "mean_pure": 0.159,
+      "inject_mean": 0.8862,
+      "fpr_pure_pct": 14.0773,
+      "fpr_mixed_pct": 92.3884,
+      "per_channel": {
+        "TP2": 1.0,
+        "TP3": 1.0,
+        "H1": 1.0,
+        "DV_pressure": 1.0,
+        "Reservoirs": 0.155,
+        "Oil_temperature": 0.935,
+        "Flowmeter": 1.0,
+        "Motor_current": 1.0
+      },
+      "pred_by_theta": 0.8439,
+      "residual": 0.0423
+    },
+    {
+      "arm": "m2",
+      "seed": 123,
+      "theta": 0.0401,
+      "p99_pure": 0.0817,
+      "theta_over_p99": 0.4914,
+      "mean_pure": 0.0168,
+      "inject_mean": 0.8762,
+      "fpr_pure_pct": 6.0,
+      "fpr_mixed_pct": 6.081,
+      "per_channel": {
+        "TP2": 1.0,
+        "TP3": 1.0,
+        "H1": 1.0,
+        "DV_pressure": 1.0,
+        "Reservoirs": 0.045,
+        "Oil_temperature": 0.965,
+        "Flowmeter": 1.0,
+        "Motor_current": 1.0
+      },
+      "pred_by_theta": 0.8764,
+      "residual": -0.0002
+    },
+    {
+      "arm": "m2",
+      "seed": 456,
+      "theta": 0.04,
+      "p99_pure": 0.084,
+      "theta_over_p99": 0.4762,
+      "mean_pure": 0.0265,
+      "inject_mean": 0.8812,
+      "fpr_pure_pct": 7.9227,
+      "fpr_mixed_pct": 11.1353,
+      "per_channel": {
+        "TP2": 1.0,
+        "TP3": 1.0,
+        "H1": 1.0,
+        "DV_pressure": 1.0,
+        "Reservoirs": 0.055,
+        "Oil_temperature": 0.995,
+        "Flowmeter": 1.0,
+        "Motor_current": 1.0
+      },
+      "pred_by_theta": 0.8764,
+      "residual": 0.0048
+    },
+    {
+      "arm": "m2",
+      "seed": 42,
+      "theta": 0.0308,
+      "p99_pure": 0.0616,
+      "theta_over_p99": 0.4998,
+      "mean_pure": 0.0156,
+      "inject_mean": 0.88,
+      "fpr_pure_pct": 6.2983,
+      "fpr_mixed_pct": 10.4848,
+      "per_channel": {
+        "TP2": 1.0,
+        "TP3": 1.0,
+        "H1": 1.0,
+        "DV_pressure": 1.0,
+        "Reservoirs": 0.055,
+        "Oil_temperature": 0.985,
+        "Flowmeter": 1.0,
+        "Motor_current": 1.0
+      },
+      "pred_by_theta": 0.8794,
+      "residual": 0.0006
+    },
+    {
+      "arm": "m2",
+      "seed": 789,
+      "theta": 0.0239,
+      "p99_pure": 0.0562,
+      "theta_over_p99": 0.4244,
+      "mean_pure": 0.0151,
+      "inject_mean": 0.8838,
+      "fpr_pure_pct": 9.4807,
+      "fpr_mixed_pct": 16.0994,
+      "per_channel": {
+        "TP2": 1.0,
+        "TP3": 1.0,
+        "H1": 1.0,
+        "DV_pressure": 1.0,
+        "Reservoirs": 0.085,
+        "Oil_temperature": 0.985,
+        "Flowmeter": 1.0,
+        "Motor_current": 1.0
+      },
+      "pred_by_theta": 0.8816,
+      "residual": 0.0022
+    }
+  ],
+  "theta_range": [
+    0.0239,
+    0.1601
+  ],
+  "theta_over_p99_range": [
+    0.2059,
+    0.4998
+  ],
+  "theta_over_p99_spread_x": 2.428,
+  "spearman_theta_inject": -0.2278,
+  "ols": {
+    "intercept": 0.8892,
+    "slope_per_unit_theta": -0.321046,
+    "slope_per_10_theta": -3.2105,
+    "r2": 0.1906
+  },
+  "arm_means_inject": {
+    "m0": 0.7879,
+    "m1": 0.8794,
+    "m2": 0.8803
+  },
+  "arm_n": {
+    "m0": 3,
+    "m1": 4,
+    "m2": 4
+  },
+  "within_arm_theta_predicted_spread": {
+    "m0": 0.0025,
+    "m1": 0.0061,
+    "m2": 0.0052
+  },
+  "max_arm_gap_comparable": 0.0924,
+  "max_arm_gap_all": 0.0924,
+  "within_arm_spearman": {
+    "m0": 0.5,
+    "m1": -0.2,
+    "m2": -0.8
+  },
+  "criteria": {
+    "V1_basis_ratio_gt3": false,
+    "V2_abs_spearman_ge0.70": false,
+    "V3_arm_gap_within_half_predicted_spread": false
+  },
+  "verdict": "COMPARABLE",
+  "caveat": "m0 仅 s42 单种子且 theta 为其余 run 的 1.6-2.3 倍，其检出差基本可由 theta 回归解释（见 rows.residual），不得读作『无条件臂检出低』的独立证据；臂间绝对 theta 不可比（各臂分数尺度差约 9x），此处只主张『theta 与注入检出强共变、阈值基座跨 run 不一致』，不主张因果。"
+}

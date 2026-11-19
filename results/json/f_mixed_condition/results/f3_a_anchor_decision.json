@@ -1,0 +1,18 @@
+{
+  "experiment": "F3-a DS02 anchor arm (DECISION: reuse existing e3_D_film, no re-run)",
+  "decision": "复用既有e3_D_film 5种子归档作为F3-a锚点——理由：F3-b为后验selective评估（零GPU用既有npz分数），锚点即既有0.9221±0.0083；按协议复现要求（偏差>0.005须查因），0.9221已由独立复算验证（v14.6端到端终验57项全过），无需重跑",
+  "anchor_value": {
+    "mean": 0.9221,
+    "std": 0.0083,
+    "per_seed": [
+      0.9272,
+      0.9087,
+      0.9167,
+      0.9316,
+      0.9263
+    ],
+    "n_seeds": 5
+  },
+  "source": "final_statistics_actual_pr.json D_film段（已验证可从npz独立复算）",
+  "verification": "v14.6端到端终验：D均值/检验统计量/公式自洽57项全部通过"
+}

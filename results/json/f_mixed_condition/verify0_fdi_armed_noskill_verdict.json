@@ -1,0 +1,118 @@
+{
+  "prev": 0.16667,
+  "zero_skill_floor": 0.33333,
+  "A": {
+    "runs": [
+      {
+        "seed": 42,
+        "auc": 0.4301,
+        "pr_auc": 0.16,
+        "f1_p95": 0.1127,
+        "score": 0.3622,
+        "score_minus_floor": 0.0289
+      },
+      {
+        "seed": 123,
+        "auc": 0.4592,
+        "pr_auc": 0.1612,
+        "f1_p95": 0.0588,
+        "score": 0.343,
+        "score_minus_floor": 0.0097
+      },
+      {
+        "seed": 456,
+        "auc": 0.4303,
+        "pr_auc": 0.1571,
+        "f1_p95": 0.087,
+        "score": 0.351,
+        "score_minus_floor": 0.0177
+      },
+      {
+        "seed": 789,
+        "auc": 0.4364,
+        "pr_auc": 0.1563,
+        "f1_p95": 0.1333,
+        "score": 0.3665,
+        "score_minus_floor": 0.0332
+      },
+      {
+        "seed": 2024,
+        "auc": 0.4343,
+        "pr_auc": 0.1499,
+        "f1_p95": 0.0312,
+        "score": 0.325,
+        "score_minus_floor": -0.0083
+      }
+    ],
+    "auc_mean_sd": [
+      0.4381,
+      0.0108
+    ],
+    "auc_all_below_half": true,
+    "pr_auc_mean": 0.1569,
+    "pr_le_prev": true,
+    "score_mean_minus_floor": 0.0162,
+    "f1_mean": 0.0846
+  },
+  "D": {
+    "runs": [
+      {
+        "seed": 42,
+        "auc": 0.4357,
+        "pr_auc": 0.1607,
+        "f1_p95": 0.0845,
+        "score": 0.3479,
+        "score_minus_floor": 0.0146
+      },
+      {
+        "seed": 123,
+        "auc": 0.4223,
+        "pr_auc": 0.1498,
+        "f1_p95": 0.1096,
+        "score": 0.3533,
+        "score_minus_floor": 0.02
+      },
+      {
+        "seed": 456,
+        "auc": 0.3861,
+        "pr_auc": 0.1362,
+        "f1_p95": 0.0789,
+        "score": 0.3229,
+        "score_minus_floor": -0.0104
+      },
+      {
+        "seed": 789,
+        "auc": 0.4134,
+        "pr_auc": 0.1473,
+        "f1_p95": 0.0597,
+        "score": 0.3333,
+        "score_minus_floor": -0.0
+      },
+      {
+        "seed": 2024,
+        "auc": 0.4335,
+        "pr_auc": 0.1498,
+        "f1_p95": 0.087,
+        "score": 0.3502,
+        "score_minus_floor": 0.0169
+      }
+    ],
+    "auc_mean_sd": [
+      0.4182,
+      0.0179
+    ],
+    "auc_all_below_half": true,
+    "pr_auc_mean": 0.1488,
+    "pr_le_prev": true,
+    "score_mean_minus_floor": 0.0082,
+    "f1_mean": 0.0839
+  },
+  "verdict": {
+    "P1_auc_below_random": true,
+    "P2_pr_not_above_prevalence": true,
+    "P3_score_gain_vs_floor_lt_0.05": true,
+    "arm_diff_A_minus_D": 0.0199,
+    "conclusion": "FDI-Bench DS02 armed 管线 n=5×2（10 run）全部 AUC<0.50（A 0.4381±0.0108 / D 0.4182±0.0179，10/10 均低于随机）、PR-AUC 0.136–0.161 全 ≤ 患病率 0.1667、综合分距零能力下限仅 A +0.016 / D +0.008（个别 run 为负）→ 结构性不可辨识，与臂（A 无条件 / D FiLM）无关。臂差 A−D = +0.0199 亦不构成 FiLM 证据。不得作为 FiLM 增益的证据，亦不得作为反证；论文中仅作「闭环补偿导致故障退化不可辨识」的数据集披露。",
+    "cost_note": "单 run ≈21–37 min（EP200；q29 手表 18:29→20:12 跑完 8 run）。n=5×2 已补满，无需再跑；结论对补点无边际改善空间。注：s42 的 time 字段 416.8s 与 s123 的 2175.2s 差 5×，口径不一致（疑复用 ckpt / 仅计评测段），成本估计一律用 q29 手表而非该字段。"
+  }
+}

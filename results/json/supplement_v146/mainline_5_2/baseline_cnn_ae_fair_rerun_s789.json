@@ -1,0 +1,76 @@
+{
+  "experiment": "B4: CNN-AE fair rerun for seeds 789/2024 (full metrics + npz)",
+  "seed": 789,
+  "protocol": "engine_disjoint + full normal windows + EP300 + early_stop(patience30, val 15%) + AdamW wd=1e-3 + cosine + P99 val",
+  "primary": {
+    "f1": 0.3869,
+    "pr_auc": 0.8038,
+    "auc": 0.9109,
+    "precision": 0.9077,
+    "f1_recall": 0.2458,
+    "fpr": 0.0113,
+    "score": 0.7996,
+    "threshold": "P99 (validation percentile)"
+  },
+  "all_thresholds": {
+    "P80": {
+      "f1": 0.7375,
+      "precision": 0.6516,
+      "recall": 0.8495,
+      "fpr": 0.2059,
+      "score": 0.7796
+    },
+    "P85": {
+      "f1": 0.7345,
+      "precision": 0.6905,
+      "recall": 0.7844,
+      "fpr": 0.1593,
+      "score": 0.7961
+    },
+    "P90": {
+      "f1": 0.6989,
+      "precision": 0.7271,
+      "recall": 0.6729,
+      "fpr": 0.1145,
+      "score": 0.8052
+    },
+    "P93": {
+      "f1": 0.6881,
+      "precision": 0.7914,
+      "recall": 0.6086,
+      "fpr": 0.0727,
+      "score": 0.8243
+    },
+    "P95": {
+      "f1": 0.661,
+      "precision": 0.8457,
+      "recall": 0.5424,
+      "fpr": 0.0449,
+      "score": 0.8353
+    },
+    "P97": {
+      "f1": 0.6476,
+      "precision": 0.8808,
+      "recall": 0.512,
+      "fpr": 0.0314,
+      "score": 0.8423
+    },
+    "P99": {
+      "f1": 0.3869,
+      "precision": 0.9077,
+      "recall": 0.2458,
+      "fpr": 0.0113,
+      "score": 0.7996
+    }
+  },
+  "early_stop_ep": 80,
+  "best_val_loss": 0.00695,
+  "time_s": 301.2,
+  "npz": "raw_scores_cnn_fair_rerun_s789.npz",
+  "reproducibility_note": {
+    "archived_original_score": 0.7996,
+    "rerun_score": 0.7996,
+    "delta": 0.0,
+    "note": "CUDA\u8bad\u7ec3\u975e\u786e\u5b9a\u6027\u2192\u672c\u8dd1\u4e3a\u72ec\u7acb\u6837\u672c\u800c\u975e\u539f\u8dd1\u590d\u523b\uff1b\u539f\u5f52\u6863\u503c\uff08\u6765\u81ea2026-11-11 GPU\u8fd0\u884c\u65e5\u5fd7\uff09\u4fdd\u7559\u4e3an=5\u7edf\u8ba1\u53e3\u5f84\uff0c\u672c\u8dd1\u7528\u4e8e\u8865\u9f50\u5b57\u6bb5+\u590d\u73b0\u6027\u68c0\u67e5\uff08\u79cd\u5b50\u7ea7\u65b9\u5dee\u5df2\u5728\u00b10.053\u5185\uff09"
+  }
+}

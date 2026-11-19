@@ -1,0 +1,12 @@
+{
+  "method": "lstm_vae",
+  "f1": 0.0231,
+  "pr_auc": 0.3293,
+  "auc": 0.5939,
+  "score": 0.4549,
+  "_archived_meta": {
+    "protocol": "5000窗+EP100（5_2日志记载），时序70/30+固定P99（旧口径）",
+    "note": "训练条件/seed未存档于原JSON，按5_2日志回填（2026-11-11）",
+    "superseded_by": "baseline_lstm_vae_fair_ncmapss.json（LSTM-VAE fair 0.4441±0.0061（同协议，3种子））——引用fair版勿混用旧口径"
+  }
+}

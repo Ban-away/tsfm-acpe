@@ -1,0 +1,153 @@
+{
+  "codlag": {
+    "n_seeds": 1,
+    "unified_score_mean": 0.565,
+    "unified_score_std": 0.0,
+    "auc_mean": 0.5118,
+    "auc_std": 0.0,
+    "pr_auc_mean": 0.8466,
+    "f1_mean": 0.0165,
+    "threshold": "P95 fixed a-priori",
+    "protocol": "clean (disjoint split, train-only norm)"
+  },
+  "fd001": {
+    "n_seeds": 4,
+    "unified_score_mean": 0.8901,
+    "unified_score_std": 0.0126,
+    "auc_mean": 0.9393,
+    "pr_auc_mean": 0.881,
+    "protocol": "clean (engine_disjoint_65_35)",
+    "threshold": "P95 fixed a-priori"
+  },
+  "fd002": {
+    "n_seeds": 4,
+    "unified_score_mean": 0.7544,
+    "unified_score_std": 0.0094,
+    "auc_mean": 0.83,
+    "pr_auc_mean": 0.7074,
+    "protocol": "clean (engine_disjoint_65_35)",
+    "threshold": "P95 fixed a-priori"
+  },
+  "fd003": {
+    "n_seeds": 4,
+    "unified_score_mean": 0.739,
+    "unified_score_std": 0.0235,
+    "auc_mean": 0.9339,
+    "pr_auc_mean": 0.6177,
+    "protocol": "clean (engine_disjoint_65_35)",
+    "threshold": "P95 fixed a-priori"
+  },
+  "fd004": {
+    "n_seeds": 4,
+    "unified_score_mean": 0.6602,
+    "unified_score_std": 0.0609,
+    "auc_mean": 0.7318,
+    "pr_auc_mean": 0.5469,
+    "protocol": "clean (engine_disjoint_65_35)",
+    "threshold": "P95 fixed a-priori"
+  },
+  "skab": {
+    "n_seeds": 4,
+    "unified_score_mean": 0.7914,
+    "unified_score_std": 0.0283,
+    "auc_mean": 0.9294,
+    "auc_std": 0.0037,
+    "pr_auc_mean": 0.9405,
+    "f1_mean": 0.7561,
+    "threshold": "P95 fixed a-priori",
+    "protocol": "clean (disjoint split, train-only norm)"
+  },
+  "zenodo_t1": {
+    "n_seeds": 3,
+    "unified_score_mean": 0.6789,
+    "unified_score_std": 0.0149,
+    "auc_mean": 0.6055,
+    "pr_auc_mean": 0.7963,
+    "protocol": "clean (temporal_55_10_35, drift detection)",
+    "threshold": "P95 fixed a-priori",
+    "per_seed": {
+      "s42": 0.6579,
+      "s123": 0.6916,
+      "s456": 0.6871
+    }
+  },
+  "zenodo_t2": {
+    "n_seeds": 3,
+    "unified_score_mean": 0.5087,
+    "unified_score_std": 0.0273,
+    "auc_mean": 0.6421,
+    "pr_auc_mean": 0.9011,
+    "protocol": "clean (temporal_55_10_35, drift detection)",
+    "threshold": "P95 fixed a-priori",
+    "per_seed": {
+      "s42": 0.5244,
+      "s123": 0.5313,
+      "s456": 0.4703
+    }
+  },
+  "zenodo_t3": {
+    "n_seeds": 3,
+    "unified_score_mean": 1.0,
+    "unified_score_std": 0.0,
+    "auc_mean": 1.0,
+    "pr_auc_mean": 1.0,
+    "protocol": "clean (temporal_55_10_35, drift detection)",
+    "threshold": "P95 fixed a-priori",
+    "per_seed": {
+      "s42": 1.0,
+      "s123": 1.0,
+      "s456": 1.0
+    }
+  },
+  "uci525_noco": {
+    "n_seeds": 3,
+    "unified_score_mean": 0.8869,
+    "unified_score_std": 0.008,
+    "auc_mean": 0.8961,
+    "auc_std": 0.0053,
+    "pr_auc_mean": 0.9225,
+    "f1_mean": 0.8033,
+    "threshold": "P95 fixed a-priori",
+    "protocol": "clean (temporal split, train-only norm, CO excluded from inputs)",
+    "task": "CO代理预警(弱标签): CO>P95为标签, CO不作输入"
+  },
+  "hai_2204": {
+    "n_seeds": 2,
+    "unified_score_mean": 0.4637,
+    "unified_score_std": 0.0015,
+    "auc_mean": 0.7092,
+    "auc_std": 0.0037,
+    "pr_auc_mean": 0.2395,
+    "protocol": "clean (hai_official_train_test: train files no-attack, test files real Attack labels)",
+    "threshold": "P95 fixed a-priori"
+  },
+  "hai_2007": {
+    "n_seeds": 2,
+    "unified_score_mean": 0.4429,
+    "unified_score_std": 0.0063,
+    "auc_mean": 0.7118,
+    "auc_std": 0.0027,
+    "pr_auc_mean": 0.22,
+    "protocol": "clean (hai_official_train_test: train files no-attack, test files real Attack labels)",
+    "threshold": "P95 fixed a-priori"
+  },
+  "hai_2103": {
+    "n_seeds": 2,
+    "unified_score_mean": 0.5175,
+    "unified_score_std": 0.004,
+    "auc_mean": 0.802,
+    "auc_std": 0.002,
+    "pr_auc_mean": 0.3632,
+    "protocol": "clean (hai_official_train_test: train files no-attack, test files real Attack labels)",
+    "threshold": "P95 fixed a-priori"
+  },
+  "skab_frozen_clean": {
+    "n_seeds": 4,
+    "unified_score_mean": 0.7206,
+    "unified_score_std": 0.0059,
+    "auc_mean": 0.9308,
+    "pr_auc_mean": 0.9358,
+    "protocol": "clean (file_disjoint_75_25, frozen encoder)",
+    "note": "frozen vs full对照（干净协议）"
+  }
+}

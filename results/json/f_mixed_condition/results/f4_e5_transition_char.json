@@ -1,0 +1,105 @@
+{
+  "experiment": "F4-E5渐变转换定量表征(封口E5段崩盘定性)",
+  "transition_span_pla_samples": {
+    "median": 42.5,
+    "mean": 68.21666666666667,
+    "p25": 1.0,
+    "p75": 140.0,
+    "n_measured": 120,
+    "n_skipped_level_similar": 0
+  },
+  "tol": 15,
+  "span_over_tol_median": 2.8333333333333335,
+  "detectable_ratio_within_tol": 0.5,
+  "boundary_slope_gt_5x_bg_ratio": 0.5416666666666666,
+  "conclusion": "部分边界较锐; 边界标注与实际转换位置对齐(斜率核验)",
+  "per_file_examples": [
+    {
+      "file": "run_0001.csv",
+      "n": 7783,
+      "bounds": [
+        757,
+        1854,
+        2455,
+        6194,
+        6856,
+        7428
+      ],
+      "spans_pla": [
+        1,
+        140,
+        1,
+        140,
+        1,
+        137
+      ],
+      "slope_at_bounds": [
+        0.0,
+        0.001,
+        0.001,
+        0.001,
+        0.0,
+        0.0
+      ],
+      "slope_background": 0.0
+    },
+    {
+      "file": "run_0002.csv",
+      "n": 7170,
+      "bounds": [
+        1216,
+        2994,
+        3389,
+        6027,
+        6386,
+        6873
+      ],
+      "spans_pla": [
+        1,
+        140,
+        1,
+        140,
+        1,
+        134
+      ],
+      "slope_at_bounds": [
+        0.0,
+        0.001,
+        0.001,
+        0.001,
+        0.001,
+        0.0
+      ],
+      "slope_background": 0.0
+    },
+    {
+      "file": "run_0003.csv",
+      "n": 6251,
+      "bounds": [
+        991,
+        2437,
+        2894,
+        5094,
+        5555,
+        5900
+      ],
+      "spans_pla": [
+        1,
+        140,
+        1,
+        140,
+        1,
+        136
+      ],
+      "slope_at_bounds": [
+        0.0,
+        0.001,
+        0.001,
+        0.001,
+        0.001,
+        0.0
+      ],
+      "slope_background": 0.0
+    }
+  ]
+}

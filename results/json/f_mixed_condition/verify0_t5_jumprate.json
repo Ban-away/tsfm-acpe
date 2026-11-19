@@ -1,0 +1,1460 @@
+{
+  "experiment": "T5 工况跳变率/寿命 vs FD00x 逐机组可检测性（Spearman）",
+  "round": [
+    0,
+    2,
+    0
+  ],
+  "datasets": {
+    "fd002": {
+      "n_units": 90,
+      "n_units_total_in_file": 259,
+      "arms_used": {
+        "G1": [
+          42,
+          123,
+          456,
+          789,
+          2024
+        ],
+        "G5": [
+          42,
+          123,
+          456,
+          789,
+          2024
+        ],
+        "G6": [
+          42,
+          123,
+          456,
+          789,
+          2024
+        ],
+        "G7": [
+          42,
+          123,
+          456,
+          789,
+          2024
+        ]
+      },
+      "auc_mean": 0.6184,
+      "auc_sd": 0.2333,
+      "n_units_auc_below_0.5": 15,
+      "jump_per_100": {
+        "mean": 82.33,
+        "median": 83.15,
+        "min": 64.1,
+        "max": 91.67
+      },
+      "spearman": {
+        "jump_vs_auc": {
+          "rho": -0.221,
+          "p": 0.0334391213894214
+        },
+        "seg_ratio_vs_auc": {
+          "rho": -0.228,
+          "p": 0.028202304585121185
+        },
+        "lifetime_vs_auc": {
+          "rho": -0.11,
+          "p": 0.3012081404955236
+        },
+        "n_unique_conds_vs_auc": {
+          "rho": NaN,
+          "p": 0.0
+        }
+      },
+      "per_seed_jump": [
+        {
+          "arm": "G1",
+          "seed": 42,
+          "n": 90,
+          "rho_jump": -0.185,
+          "p": 0.0778
+        },
+        {
+          "arm": "G1",
+          "seed": 123,
+          "n": 90,
+          "rho_jump": -0.211,
+          "p": 0.043
+        },
+        {
+          "arm": "G1",
+          "seed": 456,
+          "n": 90,
+          "rho_jump": -0.158,
+          "p": 0.1326
+        },
+        {
+          "arm": "G1",
+          "seed": 789,
+          "n": 90,
+          "rho_jump": -0.172,
+          "p": 0.1007
+        },
+        {
+          "arm": "G1",
+          "seed": 2024,
+          "n": 90,
+          "rho_jump": -0.119,
+          "p": 0.2617
+        }
+      ],
+      "points": [
+        {
+          "unit": 170,
+          "jump": 88.1,
+          "life": 85,
+          "nconds": 6,
+          "auc": 0.1
+        },
+        {
+          "unit": 171,
+          "jump": 84.71,
+          "life": 243,
+          "nconds": 6,
+          "auc": 0.7
+        },
+        {
+          "unit": 172,
+          "jump": 78.74,
+          "life": 128,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 173,
+          "jump": 80.17,
+          "life": 117,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 174,
+          "jump": 88.0,
+          "life": 51,
+          "nconds": 6,
+          "auc": 0.79
+        },
+        {
+          "unit": 175,
+          "jump": 85.37,
+          "life": 83,
+          "nconds": 6,
+          "auc": 0.79
+        },
+        {
+          "unit": 176,
+          "jump": 81.91,
+          "life": 200,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 177,
+          "jump": 83.68,
+          "life": 191,
+          "nconds": 6,
+          "auc": 0.5813
+        },
+        {
+          "unit": 178,
+          "jump": 84.91,
+          "life": 54,
+          "nconds": 6,
+          "auc": 0.6667
+        },
+        {
+          "unit": 179,
+          "jump": 79.35,
+          "life": 156,
+          "nconds": 6,
+          "auc": 0.625
+        },
+        {
+          "unit": 180,
+          "jump": 83.01,
+          "life": 154,
+          "nconds": 6,
+          "auc": 0.8571
+        },
+        {
+          "unit": 181,
+          "jump": 84.85,
+          "life": 199,
+          "nconds": 6,
+          "auc": 0.4208
+        },
+        {
+          "unit": 182,
+          "jump": 79.7,
+          "life": 134,
+          "nconds": 6,
+          "auc": -0.02
+        },
+        {
+          "unit": 183,
+          "jump": 87.25,
+          "life": 150,
+          "nconds": 6,
+          "auc": 0.35
+        },
+        {
+          "unit": 184,
+          "jump": 79.37,
+          "life": 64,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 185,
+          "jump": 86.96,
+          "life": 254,
+          "nconds": 6,
+          "auc": 0.7375
+        },
+        {
+          "unit": 186,
+          "jump": 80.61,
+          "life": 166,
+          "nconds": 6,
+          "auc": 0.8
+        },
+        {
+          "unit": 187,
+          "jump": 83.13,
+          "life": 84,
+          "nconds": 6,
+          "auc": -0.1625
+        },
+        {
+          "unit": 188,
+          "jump": 83.53,
+          "life": 86,
+          "nconds": 6,
+          "auc": 0.6334
+        },
+        {
+          "unit": 189,
+          "jump": 79.1,
+          "life": 178,
+          "nconds": 6,
+          "auc": 0.31
+        },
+        {
+          "unit": 190,
+          "jump": 86.62,
+          "life": 158,
+          "nconds": 6,
+          "auc": 0.6083
+        },
+        {
+          "unit": 191,
+          "jump": 77.66,
+          "life": 95,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 192,
+          "jump": 88.75,
+          "life": 161,
+          "nconds": 6,
+          "auc": 0.65
+        },
+        {
+          "unit": 193,
+          "jump": 84.02,
+          "life": 245,
+          "nconds": 6,
+          "auc": 0.25
+        },
+        {
+          "unit": 194,
+          "jump": 71.43,
+          "life": 50,
+          "nconds": 6,
+          "auc": 0.6667
+        },
+        {
+          "unit": 195,
+          "jump": 86.21,
+          "life": 262,
+          "nconds": 6,
+          "auc": 0.6562
+        },
+        {
+          "unit": 196,
+          "jump": 86.11,
+          "life": 109,
+          "nconds": 6,
+          "auc": 0.4583
+        },
+        {
+          "unit": 197,
+          "jump": 75.86,
+          "life": 59,
+          "nconds": 6,
+          "auc": 0.725
+        },
+        {
+          "unit": 198,
+          "jump": 83.19,
+          "life": 120,
+          "nconds": 6,
+          "auc": 0.24
+        },
+        {
+          "unit": 199,
+          "jump": 83.62,
+          "life": 117,
+          "nconds": 6,
+          "auc": 0.74
+        },
+        {
+          "unit": 200,
+          "jump": 88.14,
+          "life": 60,
+          "nconds": 6,
+          "auc": 0.48
+        },
+        {
+          "unit": 201,
+          "jump": 91.67,
+          "life": 25,
+          "nconds": 6,
+          "auc": 0.7188
+        },
+        {
+          "unit": 202,
+          "jump": 84.55,
+          "life": 124,
+          "nconds": 6,
+          "auc": 0.7
+        },
+        {
+          "unit": 203,
+          "jump": 82.46,
+          "life": 115,
+          "nconds": 6,
+          "auc": 0.8208
+        },
+        {
+          "unit": 204,
+          "jump": 85.0,
+          "life": 41,
+          "nconds": 6,
+          "auc": 0.7667
+        },
+        {
+          "unit": 205,
+          "jump": 86.67,
+          "life": 31,
+          "nconds": 6,
+          "auc": 0.59
+        },
+        {
+          "unit": 206,
+          "jump": 85.71,
+          "life": 162,
+          "nconds": 6,
+          "auc": 0.69
+        },
+        {
+          "unit": 207,
+          "jump": 87.86,
+          "life": 141,
+          "nconds": 6,
+          "auc": 0.55
+        },
+        {
+          "unit": 208,
+          "jump": 85.45,
+          "life": 166,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 209,
+          "jump": 81.54,
+          "life": 131,
+          "nconds": 6,
+          "auc": 0.74
+        },
+        {
+          "unit": 210,
+          "jump": 80.66,
+          "life": 182,
+          "nconds": 6,
+          "auc": 0.6438
+        },
+        {
+          "unit": 211,
+          "jump": 79.22,
+          "life": 155,
+          "nconds": 6,
+          "auc": 0.775
+        },
+        {
+          "unit": 212,
+          "jump": 82.8,
+          "life": 187,
+          "nconds": 6,
+          "auc": 0.6
+        },
+        {
+          "unit": 213,
+          "jump": 78.48,
+          "life": 159,
+          "nconds": 6,
+          "auc": 0.8
+        },
+        {
+          "unit": 214,
+          "jump": 83.78,
+          "life": 75,
+          "nconds": 6,
+          "auc": 0.6167
+        },
+        {
+          "unit": 215,
+          "jump": 84.29,
+          "life": 71,
+          "nconds": 6,
+          "auc": 0.69
+        },
+        {
+          "unit": 216,
+          "jump": 82.83,
+          "life": 100,
+          "nconds": 6,
+          "auc": 0.555
+        },
+        {
+          "unit": 217,
+          "jump": 85.42,
+          "life": 49,
+          "nconds": 6,
+          "auc": -0.15
+        },
+        {
+          "unit": 218,
+          "jump": 68.75,
+          "life": 33,
+          "nconds": 6,
+          "auc": 0.825
+        },
+        {
+          "unit": 219,
+          "jump": 83.12,
+          "life": 161,
+          "nconds": 6,
+          "auc": 0.65
+        },
+        {
+          "unit": 220,
+          "jump": 86.79,
+          "life": 54,
+          "nconds": 6,
+          "auc": 0.77
+        },
+        {
+          "unit": 221,
+          "jump": 81.48,
+          "life": 55,
+          "nconds": 6,
+          "auc": 0.675
+        },
+        {
+          "unit": 222,
+          "jump": 83.8,
+          "life": 180,
+          "nconds": 6,
+          "auc": 0.78
+        },
+        {
+          "unit": 223,
+          "jump": 89.29,
+          "life": 29,
+          "nconds": 6,
+          "auc": 0.79
+        },
+        {
+          "unit": 224,
+          "jump": 78.57,
+          "life": 43,
+          "nconds": 6,
+          "auc": 0.6875
+        },
+        {
+          "unit": 225,
+          "jump": 74.55,
+          "life": 166,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 226,
+          "jump": 81.71,
+          "life": 165,
+          "nconds": 6,
+          "auc": 0.55
+        },
+        {
+          "unit": 227,
+          "jump": 80.45,
+          "life": 180,
+          "nconds": 6,
+          "auc": 0.6062
+        },
+        {
+          "unit": 228,
+          "jump": 86.05,
+          "life": 44,
+          "nconds": 6,
+          "auc": 0.8333
+        },
+        {
+          "unit": 229,
+          "jump": 77.78,
+          "life": 109,
+          "nconds": 6,
+          "auc": 0.725
+        },
+        {
+          "unit": 230,
+          "jump": 85.48,
+          "life": 125,
+          "nconds": 6,
+          "auc": 0.625
+        },
+        {
+          "unit": 231,
+          "jump": 83.33,
+          "life": 187,
+          "nconds": 6,
+          "auc": -0.3
+        },
+        {
+          "unit": 232,
+          "jump": 85.44,
+          "life": 159,
+          "nconds": 6,
+          "auc": 0.8333
+        },
+        {
+          "unit": 233,
+          "jump": 89.74,
+          "life": 40,
+          "nconds": 6,
+          "auc": 0.725
+        },
+        {
+          "unit": 234,
+          "jump": 83.56,
+          "life": 147,
+          "nconds": 6,
+          "auc": 0.725
+        },
+        {
+          "unit": 235,
+          "jump": 83.17,
+          "life": 102,
+          "nconds": 6,
+          "auc": 0.625
+        },
+        {
+          "unit": 236,
+          "jump": 77.66,
+          "life": 274,
+          "nconds": 6,
+          "auc": 0.8
+        },
+        {
+          "unit": 237,
+          "jump": 79.49,
+          "life": 235,
+          "nconds": 6,
+          "auc": 0.74
+        },
+        {
+          "unit": 238,
+          "jump": 77.42,
+          "life": 94,
+          "nconds": 6,
+          "auc": 0.7
+        },
+        {
+          "unit": 239,
+          "jump": 83.81,
+          "life": 106,
+          "nconds": 6,
+          "auc": 0.6708
+        },
+        {
+          "unit": 240,
+          "jump": 77.55,
+          "life": 50,
+          "nconds": 6,
+          "auc": 0.5625
+        },
+        {
+          "unit": 241,
+          "jump": 74.42,
+          "life": 44,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 242,
+          "jump": 82.38,
+          "life": 194,
+          "nconds": 6,
+          "auc": 0.8055
+        },
+        {
+          "unit": 243,
+          "jump": 64.1,
+          "life": 40,
+          "nconds": 6,
+          "auc": 0.785
+        },
+        {
+          "unit": 244,
+          "jump": 77.08,
+          "life": 49,
+          "nconds": 6,
+          "auc": 0.6667
+        },
+        {
+          "unit": 245,
+          "jump": 83.71,
+          "life": 265,
+          "nconds": 6,
+          "auc": 0.7333
+        },
+        {
+          "unit": 246,
+          "jump": 78.48,
+          "life": 80,
+          "nconds": 6,
+          "auc": 0.74
+        },
+        {
+          "unit": 247,
+          "jump": 80.23,
+          "life": 87,
+          "nconds": 6,
+          "auc": 0.72
+        },
+        {
+          "unit": 248,
+          "jump": 82.61,
+          "life": 162,
+          "nconds": 6,
+          "auc": 0.6
+        },
+        {
+          "unit": 249,
+          "jump": 80.0,
+          "life": 36,
+          "nconds": 6,
+          "auc": 0.65
+        },
+        {
+          "unit": 250,
+          "jump": 85.84,
+          "life": 234,
+          "nconds": 6,
+          "auc": 0.4625
+        },
+        {
+          "unit": 251,
+          "jump": 84.13,
+          "life": 64,
+          "nconds": 6,
+          "auc": 0.725
+        },
+        {
+          "unit": 252,
+          "jump": 83.47,
+          "life": 249,
+          "nconds": 6,
+          "auc": 0.1
+        },
+        {
+          "unit": 253,
+          "jump": 86.23,
+          "life": 139,
+          "nconds": 6,
+          "auc": 0.05
+        },
+        {
+          "unit": 254,
+          "jump": 80.0,
+          "life": 131,
+          "nconds": 6,
+          "auc": 0.7625
+        },
+        {
+          "unit": 255,
+          "jump": 84.56,
+          "life": 150,
+          "nconds": 6,
+          "auc": 0.7063
+        },
+        {
+          "unit": 256,
+          "jump": 81.03,
+          "life": 59,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 257,
+          "jump": 80.3,
+          "life": 199,
+          "nconds": 6,
+          "auc": 0.7928
+        },
+        {
+          "unit": 258,
+          "jump": 79.38,
+          "life": 98,
+          "nconds": 6,
+          "auc": 0.6667
+        },
+        {
+          "unit": 259,
+          "jump": 80.33,
+          "life": 123,
+          "nconds": 6,
+          "auc": 0.58
+        }
+      ],
+      "verdict": {
+        "jump_criterion_met": false,
+        "direction_consistent_across_seeds": true,
+        "conclusion": "跳变率不足以解释逐机组异质性 → 归因机组级随机效应"
+      }
+    },
+    "fd004": {
+      "n_units": 87,
+      "n_units_total_in_file": 248,
+      "arms_used": {
+        "G1": [
+          42,
+          123,
+          456,
+          789,
+          2024
+        ],
+        "G5": [
+          42,
+          123,
+          456,
+          789,
+          2024
+        ],
+        "G6": [
+          42,
+          123,
+          456,
+          789,
+          2024
+        ],
+        "G7": [
+          42,
+          123,
+          456,
+          789,
+          2024
+        ]
+      },
+      "auc_mean": 0.6868,
+      "auc_sd": 0.1736,
+      "n_units_auc_below_0.5": 10,
+      "jump_per_100": {
+        "mean": 82.77,
+        "median": 83.33,
+        "min": 68.29,
+        "max": 96.3
+      },
+      "spearman": {
+        "jump_vs_auc": {
+          "rho": -0.131,
+          "p": 0.22226367226612864
+        },
+        "seg_ratio_vs_auc": {
+          "rho": -0.131,
+          "p": 0.22411186206891776
+        },
+        "lifetime_vs_auc": {
+          "rho": -0.086,
+          "p": 0.42800034284602706
+        },
+        "n_unique_conds_vs_auc": {
+          "rho": NaN,
+          "p": 0.0
+        }
+      },
+      "per_seed_jump": [
+        {
+          "arm": "G1",
+          "seed": 42,
+          "n": 87,
+          "rho_jump": -0.047,
+          "p": 0.6675
+        },
+        {
+          "arm": "G1",
+          "seed": 123,
+          "n": 87,
+          "rho_jump": -0.018,
+          "p": 0.8647
+        },
+        {
+          "arm": "G1",
+          "seed": 456,
+          "n": 87,
+          "rho_jump": -0.031,
+          "p": 0.7722
+        },
+        {
+          "arm": "G1",
+          "seed": 789,
+          "n": 87,
+          "rho_jump": -0.064,
+          "p": 0.5519
+        },
+        {
+          "arm": "G1",
+          "seed": 2024,
+          "n": 87,
+          "rho_jump": -0.135,
+          "p": 0.2091
+        }
+      ],
+      "points": [
+        {
+          "unit": 162,
+          "jump": 83.67,
+          "life": 99,
+          "nconds": 6,
+          "auc": 0.3167
+        },
+        {
+          "unit": 163,
+          "jump": 86.78,
+          "life": 122,
+          "nconds": 6,
+          "auc": 0.7607
+        },
+        {
+          "unit": 164,
+          "jump": 78.57,
+          "life": 29,
+          "nconds": 6,
+          "auc": 0.8222
+        },
+        {
+          "unit": 165,
+          "jump": 80.23,
+          "life": 178,
+          "nconds": 6,
+          "auc": 0.6375
+        },
+        {
+          "unit": 166,
+          "jump": 83.87,
+          "life": 63,
+          "nconds": 6,
+          "auc": 0.7833
+        },
+        {
+          "unit": 167,
+          "jump": 83.67,
+          "life": 99,
+          "nconds": 6,
+          "auc": 0.7083
+        },
+        {
+          "unit": 168,
+          "jump": 84.93,
+          "life": 74,
+          "nconds": 6,
+          "auc": 0.8
+        },
+        {
+          "unit": 169,
+          "jump": 90.91,
+          "life": 34,
+          "nconds": 6,
+          "auc": 0.255
+        },
+        {
+          "unit": 170,
+          "jump": 85.11,
+          "life": 48,
+          "nconds": 6,
+          "auc": 0.7375
+        },
+        {
+          "unit": 171,
+          "jump": 85.59,
+          "life": 355,
+          "nconds": 6,
+          "auc": 0.7514
+        },
+        {
+          "unit": 172,
+          "jump": 78.63,
+          "life": 132,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 173,
+          "jump": 83.33,
+          "life": 151,
+          "nconds": 6,
+          "auc": 0.7125
+        },
+        {
+          "unit": 174,
+          "jump": 88.06,
+          "life": 135,
+          "nconds": 6,
+          "auc": 0.5537
+        },
+        {
+          "unit": 175,
+          "jump": 80.87,
+          "life": 116,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 176,
+          "jump": 82.07,
+          "life": 185,
+          "nconds": 6,
+          "auc": 0.6937
+        },
+        {
+          "unit": 177,
+          "jump": 86.21,
+          "life": 146,
+          "nconds": 6,
+          "auc": 0.8333
+        },
+        {
+          "unit": 178,
+          "jump": 82.73,
+          "life": 279,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 179,
+          "jump": 78.16,
+          "life": 262,
+          "nconds": 6,
+          "auc": 0.46
+        },
+        {
+          "unit": 180,
+          "jump": 78.96,
+          "life": 367,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 181,
+          "jump": 82.32,
+          "life": 199,
+          "nconds": 6,
+          "auc": 0.65
+        },
+        {
+          "unit": 182,
+          "jump": 81.44,
+          "life": 98,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 183,
+          "jump": 79.84,
+          "life": 125,
+          "nconds": 6,
+          "auc": 0.725
+        },
+        {
+          "unit": 184,
+          "jump": 81.05,
+          "life": 154,
+          "nconds": 6,
+          "auc": 0.8333
+        },
+        {
+          "unit": 185,
+          "jump": 84.16,
+          "life": 203,
+          "nconds": 6,
+          "auc": 0.6583
+        },
+        {
+          "unit": 186,
+          "jump": 86.96,
+          "life": 47,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 187,
+          "jump": 78.33,
+          "life": 121,
+          "nconds": 6,
+          "auc": 0.6
+        },
+        {
+          "unit": 188,
+          "jump": 83.97,
+          "life": 157,
+          "nconds": 6,
+          "auc": 0.8208
+        },
+        {
+          "unit": 189,
+          "jump": 81.13,
+          "life": 107,
+          "nconds": 6,
+          "auc": 0.8166
+        },
+        {
+          "unit": 190,
+          "jump": 81.91,
+          "life": 200,
+          "nconds": 6,
+          "auc": 0.1333
+        },
+        {
+          "unit": 191,
+          "jump": 87.14,
+          "life": 71,
+          "nconds": 6,
+          "auc": 0.825
+        },
+        {
+          "unit": 192,
+          "jump": 83.17,
+          "life": 203,
+          "nconds": 6,
+          "auc": 0.5938
+        },
+        {
+          "unit": 193,
+          "jump": 84.35,
+          "life": 263,
+          "nconds": 6,
+          "auc": 0.77
+        },
+        {
+          "unit": 194,
+          "jump": 83.1,
+          "life": 214,
+          "nconds": 6,
+          "auc": 0.6667
+        },
+        {
+          "unit": 195,
+          "jump": 85.95,
+          "life": 186,
+          "nconds": 6,
+          "auc": 0.725
+        },
+        {
+          "unit": 196,
+          "jump": 85.51,
+          "life": 70,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 197,
+          "jump": 82.05,
+          "life": 196,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 198,
+          "jump": 83.33,
+          "life": 115,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 199,
+          "jump": 79.55,
+          "life": 177,
+          "nconds": 6,
+          "auc": 0.6375
+        },
+        {
+          "unit": 200,
+          "jump": 85.09,
+          "life": 115,
+          "nconds": 6,
+          "auc": 0.62
+        },
+        {
+          "unit": 201,
+          "jump": 81.88,
+          "life": 139,
+          "nconds": 6,
+          "auc": 0.737
+        },
+        {
+          "unit": 202,
+          "jump": 79.19,
+          "life": 222,
+          "nconds": 6,
+          "auc": 0.3875
+        },
+        {
+          "unit": 203,
+          "jump": 73.26,
+          "life": 87,
+          "nconds": 6,
+          "auc": 0.8469
+        },
+        {
+          "unit": 204,
+          "jump": 77.78,
+          "life": 19,
+          "nconds": 6,
+          "auc": 0.8
+        },
+        {
+          "unit": 205,
+          "jump": 86.17,
+          "life": 95,
+          "nconds": 6,
+          "auc": 0.7916
+        },
+        {
+          "unit": 206,
+          "jump": 85.86,
+          "life": 291,
+          "nconds": 6,
+          "auc": 0.5958
+        },
+        {
+          "unit": 207,
+          "jump": 80.9,
+          "life": 179,
+          "nconds": 6,
+          "auc": 0.8574
+        },
+        {
+          "unit": 208,
+          "jump": 82.68,
+          "life": 180,
+          "nconds": 6,
+          "auc": 0.8535
+        },
+        {
+          "unit": 209,
+          "jump": 80.59,
+          "life": 171,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 210,
+          "jump": 77.61,
+          "life": 135,
+          "nconds": 6,
+          "auc": 0.75
+        },
+        {
+          "unit": 211,
+          "jump": 76.59,
+          "life": 206,
+          "nconds": 6,
+          "auc": 0.6167
+        },
+        {
+          "unit": 212,
+          "jump": 86.92,
+          "life": 261,
+          "nconds": 6,
+          "auc": 0.725
+        },
+        {
+          "unit": 213,
+          "jump": 82.93,
+          "life": 288,
+          "nconds": 6,
+          "auc": 0.8
+        },
+        {
+          "unit": 214,
+          "jump": 82.18,
+          "life": 102,
+          "nconds": 6,
+          "auc": 0.65
+        },
+        {
+          "unit": 215,
+          "jump": 84.51,
+          "life": 72,
+          "nconds": 6,
+          "auc": 0.8297
+        },
+        {
+          "unit": 216,
+          "jump": 84.41,
+          "life": 264,
+          "nconds": 6,
+          "auc": 0.825
+        },
+        {
+          "unit": 217,
+          "jump": 82.14,
+          "life": 141,
+          "nconds": 6,
+          "auc": 0.8
+        },
+        {
+          "unit": 218,
+          "jump": 77.42,
+          "life": 63,
+          "nconds": 6,
+          "auc": 0.7833
+        },
+        {
+          "unit": 219,
+          "jump": 76.15,
+          "life": 110,
+          "nconds": 6,
+          "auc": 0.3438
+        },
+        {
+          "unit": 220,
+          "jump": 84.38,
+          "life": 65,
+          "nconds": 6,
+          "auc": 0.53
+        },
+        {
+          "unit": 221,
+          "jump": 85.14,
+          "life": 176,
+          "nconds": 6,
+          "auc": 0.7889
+        },
+        {
+          "unit": 222,
+          "jump": 84.18,
+          "life": 178,
+          "nconds": 6,
+          "auc": 0.8
+        },
+        {
+          "unit": 223,
+          "jump": 82.89,
+          "life": 305,
+          "nconds": 6,
+          "auc": 0.775
+        },
+        {
+          "unit": 224,
+          "jump": 87.42,
+          "life": 152,
+          "nconds": 6,
+          "auc": 0.525
+        },
+        {
+          "unit": 225,
+          "jump": 86.84,
+          "life": 39,
+          "nconds": 6,
+          "auc": 0.3783
+        },
+        {
+          "unit": 226,
+          "jump": 77.59,
+          "life": 59,
+          "nconds": 6,
+          "auc": 0.77
+        },
+        {
+          "unit": 227,
+          "jump": 85.25,
+          "life": 62,
+          "nconds": 6,
+          "auc": 0.8035
+        },
+        {
+          "unit": 228,
+          "jump": 89.6,
+          "life": 126,
+          "nconds": 6,
+          "auc": 0.7214
+        },
+        {
+          "unit": 229,
+          "jump": 68.42,
+          "life": 20,
+          "nconds": 6,
+          "auc": 0.8535
+        },
+        {
+          "unit": 230,
+          "jump": 80.77,
+          "life": 157,
+          "nconds": 6,
+          "auc": 0.775
+        },
+        {
+          "unit": 231,
+          "jump": 82.97,
+          "life": 230,
+          "nconds": 6,
+          "auc": 0.8
+        },
+        {
+          "unit": 232,
+          "jump": 81.3,
+          "life": 370,
+          "nconds": 6,
+          "auc": 0.8111
+        },
+        {
+          "unit": 233,
+          "jump": 85.45,
+          "life": 111,
+          "nconds": 6,
+          "auc": 0.8464
+        },
+        {
+          "unit": 234,
+          "jump": 80.9,
+          "life": 179,
+          "nconds": 6,
+          "auc": 0.78
+        },
+        {
+          "unit": 235,
+          "jump": 83.93,
+          "life": 362,
+          "nconds": 6,
+          "auc": 0.79
+        },
+        {
+          "unit": 236,
+          "jump": 85.14,
+          "life": 176,
+          "nconds": 6,
+          "auc": 0.635
+        },
+        {
+          "unit": 237,
+          "jump": 86.36,
+          "life": 221,
+          "nconds": 6,
+          "auc": 0.575
+        },
+        {
+          "unit": 238,
+          "jump": 84.66,
+          "life": 177,
+          "nconds": 6,
+          "auc": -0.1812
+        },
+        {
+          "unit": 239,
+          "jump": 96.3,
+          "life": 28,
+          "nconds": 6,
+          "auc": 0.7167
+        },
+        {
+          "unit": 240,
+          "jump": 84.73,
+          "life": 204,
+          "nconds": 6,
+          "auc": 0.65
+        },
+        {
+          "unit": 241,
+          "jump": 68.29,
+          "life": 42,
+          "nconds": 6,
+          "auc": 0.8708
+        },
+        {
+          "unit": 242,
+          "jump": 85.59,
+          "life": 112,
+          "nconds": 6,
+          "auc": 0.66
+        },
+        {
+          "unit": 243,
+          "jump": 84.34,
+          "life": 199,
+          "nconds": 6,
+          "auc": 0.4844
+        },
+        {
+          "unit": 244,
+          "jump": 87.43,
+          "life": 184,
+          "nconds": 6,
+          "auc": 0.8333
+        },
+        {
+          "unit": 245,
+          "jump": 87.1,
+          "life": 63,
+          "nconds": 6,
+          "auc": 0.52
+        },
+        {
+          "unit": 246,
+          "jump": 75.0,
+          "life": 29,
+          "nconds": 6,
+          "auc": 0.7125
+        },
+        {
+          "unit": 247,
+          "jump": 80.65,
+          "life": 94,
+          "nconds": 6,
+          "auc": 0.405
+        },
+        {
+          "unit": 248,
+          "jump": 86.43,
+          "life": 281,
+          "nconds": 6,
+          "auc": 0.7312
+        }
+      ],
+      "verdict": {
+        "jump_criterion_met": false,
+        "direction_consistent_across_seeds": true,
+        "conclusion": "跳变率不足以解释逐机组异质性 → 归因机组级随机效应"
+      }
+    }
+  },
+  "note": "逐机组 AUC 来自 4 臂 × 5 seed，均值为跨臂跨 seed 平均；不做跨机组合并 AUC"
+}

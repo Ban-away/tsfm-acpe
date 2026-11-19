@@ -1,0 +1,1026 @@
+{
+  "experiment": "W7: traditional baselines under CLEAN protocol (same split/window/normalization/P95 as mainline)",
+  "protocol_note": "\u5212\u5206/\u7a97\u53e3/\u4f20\u611f\u5668\u9009\u62e9/\u5f52\u4e00\u5316/\u5148\u9a8cP95\u5168\u90e8\u590d\u523bclean_runner.py\u2014\u2014\u9996\u6b21\u8de8\u6570\u636e\u96c6\u540c\u534f\u8bae\u57fa\u7ebf\uff08P0-12\u56de\u5e94\uff09",
+  "results": {
+    "fd001": {
+      "dataset": "fd001",
+      "ds_name": "C-MAPSS FD001 (engines=100)",
+      "W": 60,
+      "split": "engine_disjoint_65_35",
+      "n_train": 125,
+      "n_val": 21,
+      "n_test": 112,
+      "test_anomaly_ratio": 0.2232,
+      "methods": {
+        "mad_resid": {
+          "pr_auc": 0.9341,
+          "auc": 0.9669,
+          "P95": {
+            "f1": 0.8444,
+            "precision": 0.95,
+            "recall": 0.76,
+            "fpr": 0.0115,
+            "score": 0.9368
+          },
+          "P99": {
+            "f1": 0.8444,
+            "precision": 0.95,
+            "recall": 0.76,
+            "fpr": 0.0115,
+            "score": 0.9368
+          }
+        },
+        "lof": {
+          "pr_auc": 0.942,
+          "auc": 0.9756,
+          "P95": {
+            "f1": 0.8276,
+            "precision": 0.7273,
+            "recall": 0.96,
+            "fpr": 0.1034,
+            "score": 0.8738
+          },
+          "P99": {
+            "f1": 0.8679,
+            "precision": 0.8214,
+            "recall": 0.92,
+            "fpr": 0.0575,
+            "score": 0.9099
+          }
+        },
+        "pca_recon": {
+          "pr_auc": 0.8889,
+          "auc": 0.9264,
+          "P95": {
+            "f1": 0.8095,
+            "precision": 1.0,
+            "recall": 0.68,
+            "fpr": 0.0,
+            "score": 0.925
+          },
+          "P99": {
+            "f1": 0.5294,
+            "precision": 1.0,
+            "recall": 0.36,
+            "fpr": 0.0,
+            "score": 0.8689
+          }
+        },
+        "iforest": {
+          "pr_auc": 0.9101,
+          "auc": 0.9609,
+          "P95": {
+            "f1": 0.807,
+            "precision": 0.7188,
+            "recall": 0.92,
+            "fpr": 0.1034,
+            "score": 0.8587
+          },
+          "P99": {
+            "f1": 0.88,
+            "precision": 0.88,
+            "recall": 0.88,
+            "fpr": 0.0345,
+            "score": 0.9193
+          }
+        },
+        "ocsvm": {
+          "pr_auc": 0.9352,
+          "auc": 0.9637,
+          "P95": {
+            "f1": 0.8421,
+            "precision": 0.75,
+            "recall": 0.96,
+            "fpr": 0.092,
+            "score": 0.8798
+          },
+          "P99": {
+            "f1": 0.902,
+            "precision": 0.8846,
+            "recall": 0.92,
+            "fpr": 0.0345,
+            "score": 0.9302
+          }
+        }
+      }
+    },
+    "fd002": {
+      "dataset": "fd002",
+      "ds_name": "C-MAPSS FD002 (engines=260)",
+      "W": 30,
+      "split": "engine_disjoint_65_35",
+      "n_train": 711,
+      "n_val": 125,
+      "n_test": 560,
+      "test_anomaly_ratio": 0.2393,
+      "methods": {
+        "mad_resid": {
+          "pr_auc": 0.2577,
+          "auc": 0.3676,
+          "P95": {
+            "f1": 0.1695,
+            "precision": 0.3488,
+            "recall": 0.1119,
+            "fpr": 0.0657,
+            "score": 0.4156
+          },
+          "P99": {
+            "f1": 0.1481,
+            "precision": 0.4286,
+            "recall": 0.0896,
+            "fpr": 0.0376,
+            "score": 0.4329
+          }
+        },
+        "lof": {
+          "pr_auc": 0.2491,
+          "auc": 0.5021,
+          "P95": {
+            "f1": 0.0843,
+            "precision": 0.2188,
+            "recall": 0.0522,
+            "fpr": 0.0587,
+            "score": 0.3991
+          },
+          "P99": {
+            "f1": 0.0274,
+            "precision": 0.1667,
+            "recall": 0.0149,
+            "fpr": 0.0235,
+            "score": 0.3844
+          }
+        },
+        "pca_recon": {
+          "pr_auc": 0.2569,
+          "auc": 0.5349,
+          "P95": {
+            "f1": 0.0544,
+            "precision": 0.3077,
+            "recall": 0.0299,
+            "fpr": 0.0211,
+            "score": 0.4266
+          },
+          "P99": {
+            "f1": 0.0552,
+            "precision": 0.3636,
+            "recall": 0.0299,
+            "fpr": 0.0164,
+            "score": 0.4388
+          }
+        },
+        "iforest": {
+          "pr_auc": 0.2623,
+          "auc": 0.5391,
+          "P95": {
+            "f1": 0.15,
+            "precision": 0.2273,
+            "recall": 0.1119,
+            "fpr": 0.1197,
+            "score": 0.4118
+          },
+          "P99": {
+            "f1": 0.0671,
+            "precision": 0.3333,
+            "recall": 0.0373,
+            "fpr": 0.0235,
+            "score": 0.4357
+          }
+        },
+        "ocsvm": {
+          "pr_auc": 0.2425,
+          "auc": 0.5015,
+          "P95": {
+            "f1": 0.0805,
+            "precision": 0.175,
+            "recall": 0.0522,
+            "fpr": 0.0775,
+            "score": 0.3844
+          },
+          "P99": {
+            "f1": 0.0143,
+            "precision": 0.1667,
+            "recall": 0.0075,
+            "fpr": 0.0117,
+            "score": 0.3826
+          }
+        }
+      }
+    },
+    "fd003": {
+      "dataset": "fd003",
+      "ds_name": "C-MAPSS FD003 (engines=100)",
+      "W": 60,
+      "split": "engine_disjoint_65_35",
+      "n_train": 163,
+      "n_val": 28,
+      "n_test": 117,
+      "test_anomaly_ratio": 0.1624,
+      "methods": {
+        "mad_resid": {
+          "pr_auc": 0.5187,
+          "auc": 0.9211,
+          "P95": {
+            "f1": 0.3226,
+            "precision": 0.4167,
+            "recall": 0.2632,
+            "fpr": 0.0714,
+            "score": 0.6215
+          },
+          "P99": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0204,
+            "score": 0.4839
+          }
+        },
+        "lof": {
+          "pr_auc": 0.8945,
+          "auc": 0.9753,
+          "P95": {
+            "f1": 0.7442,
+            "precision": 0.6667,
+            "recall": 0.8421,
+            "fpr": 0.0816,
+            "score": 0.8398
+          },
+          "P99": {
+            "f1": 0.7895,
+            "precision": 0.7895,
+            "recall": 0.7895,
+            "fpr": 0.0408,
+            "score": 0.8816
+          }
+        },
+        "pca_recon": {
+          "pr_auc": 0.5216,
+          "auc": 0.9221,
+          "P95": {
+            "f1": 0.1481,
+            "precision": 0.25,
+            "recall": 0.1053,
+            "fpr": 0.0612,
+            "score": 0.5561
+          },
+          "P99": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.051,
+            "score": 0.4785
+          }
+        },
+        "iforest": {
+          "pr_auc": 0.8806,
+          "auc": 0.9705,
+          "P95": {
+            "f1": 0.6545,
+            "precision": 0.5,
+            "recall": 0.9474,
+            "fpr": 0.1837,
+            "score": 0.7644
+          },
+          "P99": {
+            "f1": 0.7619,
+            "precision": 0.6957,
+            "recall": 0.8421,
+            "fpr": 0.0714,
+            "score": 0.8474
+          }
+        },
+        "ocsvm": {
+          "pr_auc": 0.8772,
+          "auc": 0.971,
+          "P95": {
+            "f1": 0.7234,
+            "precision": 0.6071,
+            "recall": 0.8947,
+            "fpr": 0.1122,
+            "score": 0.8133
+          },
+          "P99": {
+            "f1": 0.7317,
+            "precision": 0.6818,
+            "recall": 0.7895,
+            "fpr": 0.0714,
+            "score": 0.8381
+          }
+        }
+      }
+    },
+    "fd004": {
+      "dataset": "fd004",
+      "ds_name": "C-MAPSS FD004 (engines=249)",
+      "W": 30,
+      "split": "engine_disjoint_65_35",
+      "n_train": 783,
+      "n_val": 138,
+      "n_test": 680,
+      "test_anomaly_ratio": 0.2471,
+      "methods": {
+        "mad_resid": {
+          "pr_auc": 0.1816,
+          "auc": 0.2184,
+          "P95": {
+            "f1": 0.09,
+            "precision": 0.2812,
+            "recall": 0.0536,
+            "fpr": 0.0449,
+            "score": 0.3453
+          },
+          "P99": {
+            "f1": 0.0335,
+            "precision": 0.2727,
+            "recall": 0.0179,
+            "fpr": 0.0156,
+            "score": 0.3381
+          }
+        },
+        "lof": {
+          "pr_auc": 0.2704,
+          "auc": 0.5298,
+          "P95": {
+            "f1": 0.0333,
+            "precision": 0.25,
+            "recall": 0.0179,
+            "fpr": 0.0176,
+            "score": 0.4132
+          },
+          "P99": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.002,
+            "score": 0.3596
+          }
+        },
+        "pca_recon": {
+          "pr_auc": 0.2823,
+          "auc": 0.5682,
+          "P95": {
+            "f1": 0.0606,
+            "precision": 0.2,
+            "recall": 0.0357,
+            "fpr": 0.0469,
+            "score": 0.4128
+          },
+          "P99": {
+            "f1": 0.0114,
+            "precision": 0.125,
+            "recall": 0.006,
+            "fpr": 0.0137,
+            "score": 0.3946
+          }
+        },
+        "iforest": {
+          "pr_auc": 0.2909,
+          "auc": 0.5678,
+          "P95": {
+            "f1": 0.0737,
+            "precision": 0.3182,
+            "recall": 0.0417,
+            "fpr": 0.0293,
+            "score": 0.4443
+          },
+          "P99": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "score": 0.3717
+          }
+        },
+        "ocsvm": {
+          "pr_auc": 0.27,
+          "auc": 0.532,
+          "P95": {
+            "f1": 0.0541,
+            "precision": 0.2941,
+            "recall": 0.0298,
+            "fpr": 0.0234,
+            "score": 0.4254
+          },
+          "P99": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.002,
+            "score": 0.36
+          }
+        }
+      }
+    },
+    "skab": {
+      "dataset": "skab",
+      "ds_name": "SKAB valve1 (files=16, real labels)",
+      "W": 90,
+      "split": "file_disjoint_75_25",
+      "n_train": 73,
+      "n_val": 12,
+      "n_test": 48,
+      "test_anomaly_ratio": 0.4167,
+      "methods": {
+        "mad_resid": {
+          "pr_auc": 0.4542,
+          "auc": 0.492,
+          "P95": {
+            "f1": 0.2308,
+            "precision": 0.5,
+            "recall": 0.15,
+            "fpr": 0.1071,
+            "score": 0.514
+          },
+          "P99": {
+            "f1": 0.2308,
+            "precision": 0.5,
+            "recall": 0.15,
+            "fpr": 0.1071,
+            "score": 0.514
+          }
+        },
+        "lof": {
+          "pr_auc": 0.9438,
+          "auc": 0.9268,
+          "P95": {
+            "f1": 0.766,
+            "precision": 0.6667,
+            "recall": 0.9,
+            "fpr": 0.3214,
+            "score": 0.7964
+          },
+          "P99": {
+            "f1": 0.766,
+            "precision": 0.6667,
+            "recall": 0.9,
+            "fpr": 0.3214,
+            "score": 0.7964
+          }
+        },
+        "pca_recon": {
+          "pr_auc": 0.9449,
+          "auc": 0.9357,
+          "P95": {
+            "f1": 0.717,
+            "precision": 0.5758,
+            "recall": 0.95,
+            "fpr": 0.5,
+            "score": 0.7347
+          },
+          "P99": {
+            "f1": 0.717,
+            "precision": 0.5758,
+            "recall": 0.95,
+            "fpr": 0.5,
+            "score": 0.7347
+          }
+        },
+        "iforest": {
+          "pr_auc": 0.9182,
+          "auc": 0.9125,
+          "P95": {
+            "f1": 0.8,
+            "precision": 0.8,
+            "recall": 0.8,
+            "fpr": 0.1429,
+            "score": 0.8576
+          },
+          "P99": {
+            "f1": 0.8205,
+            "precision": 0.8421,
+            "recall": 0.8,
+            "fpr": 0.1071,
+            "score": 0.8772
+          }
+        },
+        "ocsvm": {
+          "pr_auc": 0.9477,
+          "auc": 0.9339,
+          "P95": {
+            "f1": 0.7755,
+            "precision": 0.6552,
+            "recall": 0.95,
+            "fpr": 0.3571,
+            "score": 0.791
+          },
+          "P99": {
+            "f1": 0.8444,
+            "precision": 0.76,
+            "recall": 0.95,
+            "fpr": 0.2143,
+            "score": 0.8544
+          }
+        }
+      }
+    },
+    "uci525_noco": {
+      "dataset": "uci525_noco",
+      "ds_name": "UCI525 no-CO (CO>P95 label, files=5)",
+      "W": 60,
+      "split": "temporal_across_files_60_15_25",
+      "n_train": 186,
+      "n_val": 61,
+      "n_test": 153,
+      "test_anomaly_ratio": 0.5686,
+      "methods": {
+        "mad_resid": {
+          "pr_auc": 0.751,
+          "auc": 0.6758,
+          "P95": {
+            "f1": 0.3019,
+            "precision": 0.8421,
+            "recall": 0.1839,
+            "fpr": 0.0455,
+            "score": 0.7051
+          },
+          "P99": {
+            "f1": 0.0667,
+            "precision": 1.0,
+            "recall": 0.0345,
+            "fpr": 0.0,
+            "score": 0.6987
+          }
+        },
+        "lof": {
+          "pr_auc": 0.8399,
+          "auc": 0.7715,
+          "P95": {
+            "f1": 0.7101,
+            "precision": 0.7317,
+            "recall": 0.6897,
+            "fpr": 0.3333,
+            "score": 0.744
+          },
+          "P99": {
+            "f1": 0.5909,
+            "precision": 0.8667,
+            "recall": 0.4483,
+            "fpr": 0.0909,
+            "score": 0.7956
+          }
+        },
+        "pca_recon": {
+          "pr_auc": 0.9008,
+          "auc": 0.8671,
+          "P95": {
+            "f1": 0.7879,
+            "precision": 0.8333,
+            "recall": 0.7471,
+            "fpr": 0.197,
+            "score": 0.8384
+          },
+          "P99": {
+            "f1": 0.7613,
+            "precision": 0.8676,
+            "recall": 0.6782,
+            "fpr": 0.1364,
+            "score": 0.8521
+          }
+        },
+        "iforest": {
+          "pr_auc": 0.7924,
+          "auc": 0.7537,
+          "P95": {
+            "f1": 0.702,
+            "precision": 0.8281,
+            "recall": 0.6092,
+            "fpr": 0.1667,
+            "score": 0.7819
+          },
+          "P99": {
+            "f1": 0.3929,
+            "precision": 0.88,
+            "recall": 0.2529,
+            "fpr": 0.0455,
+            "score": 0.7547
+          }
+        },
+        "ocsvm": {
+          "pr_auc": 0.8629,
+          "auc": 0.8027,
+          "P95": {
+            "f1": 0.7619,
+            "precision": 0.7901,
+            "recall": 0.7356,
+            "fpr": 0.2576,
+            "score": 0.792
+          },
+          "P99": {
+            "f1": 0.5246,
+            "precision": 0.9143,
+            "recall": 0.3678,
+            "fpr": 0.0455,
+            "score": 0.8118
+          }
+        }
+      }
+    },
+    "zenodo_t1": {
+      "dataset": "zenodo_t1",
+      "ds_name": "Zenodo Gas Turbine#01 (drift framing, 1569 rows)",
+      "W": 30,
+      "split": "temporal_55_10_35",
+      "n_train": 28,
+      "n_val": 5,
+      "n_test": 19,
+      "test_anomaly_ratio": 0.7895,
+      "methods": {
+        "mad_resid": {
+          "pr_auc": 0.6971,
+          "auc": 0.2333,
+          "P95": {
+            "f1": 0.3,
+            "precision": 0.6,
+            "recall": 0.2,
+            "fpr": 0.5,
+            "score": 0.4661
+          },
+          "P99": {
+            "f1": 0.3,
+            "precision": 0.6,
+            "recall": 0.2,
+            "fpr": 0.5,
+            "score": 0.4661
+          }
+        },
+        "lof": {
+          "pr_auc": 0.7674,
+          "auc": 0.5167,
+          "P95": {
+            "f1": 0.8485,
+            "precision": 0.7778,
+            "recall": 0.9333,
+            "fpr": 1.0,
+            "score": 0.5821
+          },
+          "P99": {
+            "f1": 0.8485,
+            "precision": 0.7778,
+            "recall": 0.9333,
+            "fpr": 1.0,
+            "score": 0.5821
+          }
+        },
+        "pca_recon": {
+          "pr_auc": 0.7636,
+          "auc": 0.5333,
+          "P95": {
+            "f1": 0.9091,
+            "precision": 0.8333,
+            "recall": 1.0,
+            "fpr": 0.75,
+            "score": 0.6579
+          },
+          "P99": {
+            "f1": 0.9091,
+            "precision": 0.8333,
+            "recall": 1.0,
+            "fpr": 0.75,
+            "score": 0.6579
+          }
+        },
+        "iforest": {
+          "pr_auc": 0.8172,
+          "auc": 0.45,
+          "P95": {
+            "f1": 0.5,
+            "precision": 0.6667,
+            "recall": 0.4,
+            "fpr": 0.75,
+            "score": 0.5368
+          },
+          "P99": {
+            "f1": 0.5,
+            "precision": 0.6667,
+            "recall": 0.4,
+            "fpr": 0.75,
+            "score": 0.5368
+          }
+        },
+        "ocsvm": {
+          "pr_auc": 0.7703,
+          "auc": 0.5333,
+          "P95": {
+            "f1": 0.9091,
+            "precision": 0.8333,
+            "recall": 1.0,
+            "fpr": 0.75,
+            "score": 0.6592
+          },
+          "P99": {
+            "f1": 0.9091,
+            "precision": 0.8333,
+            "recall": 1.0,
+            "fpr": 0.75,
+            "score": 0.6592
+          }
+        }
+      }
+    },
+    "zenodo_t2": {
+      "dataset": "zenodo_t2",
+      "ds_name": "Zenodo Gas Turbine#02 (drift framing, 1707 rows)",
+      "W": 15,
+      "split": "temporal_55_10_35",
+      "n_train": 62,
+      "n_val": 11,
+      "n_test": 40,
+      "test_anomaly_ratio": 0.825,
+      "methods": {
+        "mad_resid": {
+          "pr_auc": 0.6992,
+          "auc": 0.0866,
+          "P95": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "score": 0.3572
+          },
+          "P99": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "score": 0.3572
+          }
+        },
+        "lof": {
+          "pr_auc": 0.6642,
+          "auc": 0.0952,
+          "P95": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "score": 0.3519
+          },
+          "P99": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "score": 0.3519
+          }
+        },
+        "pca_recon": {
+          "pr_auc": 0.976,
+          "auc": 0.8918,
+          "P95": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "score": 0.5736
+          },
+          "P99": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "score": 0.5736
+          }
+        },
+        "iforest": {
+          "pr_auc": 0.6501,
+          "auc": 0.0346,
+          "P95": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.5714,
+            "score": 0.2227
+          },
+          "P99": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.5714,
+            "score": 0.2227
+          }
+        },
+        "ocsvm": {
+          "pr_auc": 0.6749,
+          "auc": 0.1342,
+          "P95": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "score": 0.3618
+          },
+          "P99": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "score": 0.3618
+          }
+        }
+      }
+    },
+    "zenodo_t3": {
+      "dataset": "zenodo_t3",
+      "ds_name": "Zenodo Gas Turbine#03 (drift framing, 1441 rows)",
+      "W": 15,
+      "split": "temporal_55_10_35",
+      "n_train": 52,
+      "n_val": 10,
+      "n_test": 34,
+      "test_anomaly_ratio": 0.8529,
+      "methods": {
+        "mad_resid": {
+          "pr_auc": 0.8532,
+          "auc": 0.4207,
+          "P95": {
+            "f1": 0.5116,
+            "precision": 0.7857,
+            "recall": 0.3793,
+            "fpr": 0.6,
+            "score": 0.5943
+          },
+          "P99": {
+            "f1": 0.5116,
+            "precision": 0.7857,
+            "recall": 0.3793,
+            "fpr": 0.6,
+            "score": 0.5943
+          }
+        },
+        "lof": {
+          "pr_auc": 0.9935,
+          "auc": 0.9586,
+          "P95": {
+            "f1": 0.9259,
+            "precision": 1.0,
+            "recall": 0.8621,
+            "fpr": 0.0,
+            "score": 0.9756
+          },
+          "P99": {
+            "f1": 0.9057,
+            "precision": 1.0,
+            "recall": 0.8276,
+            "fpr": 0.0,
+            "score": 0.9716
+          }
+        },
+        "pca_recon": {
+          "pr_auc": 1.0,
+          "auc": 1.0,
+          "P95": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "score": 1.0
+          },
+          "P99": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "fpr": 0.0,
+            "score": 1.0
+          }
+        },
+        "iforest": {
+          "pr_auc": 0.9513,
+          "auc": 0.7517,
+          "P95": {
+            "f1": 0.6364,
+            "precision": 0.9333,
+            "recall": 0.4828,
+            "fpr": 0.2,
+            "score": 0.8145
+          },
+          "P99": {
+            "f1": 0.6047,
+            "precision": 0.9286,
+            "recall": 0.4483,
+            "fpr": 0.2,
+            "score": 0.8072
+          }
+        },
+        "ocsvm": {
+          "pr_auc": 0.9966,
+          "auc": 0.9793,
+          "P95": {
+            "f1": 0.9643,
+            "precision": 1.0,
+            "recall": 0.931,
+            "fpr": 0.0,
+            "score": 0.988
+          },
+          "P99": {
+            "f1": 0.9455,
+            "precision": 1.0,
+            "recall": 0.8966,
+            "fpr": 0.0,
+            "score": 0.9843
+          }
+        }
+      }
+    },
+    "hai_2204": {
+      "dataset": "hai_2204",
+      "ds_name": "HAI 22.04",
+      "W": 30,
+      "split": "hai_official_train_test",
+      "n_train": 28458,
+      "n_val": 5022,
+      "n_test": 10112,
+      "test_anomaly_ratio": 0.0362,
+      "methods": {
+        "mad_resid": {
+          "pr_auc": 0.0375,
+          "auc": 0.525,
+          "P95": {
+            "f1": 0.0751,
+            "precision": 0.0397,
+            "recall": 0.6885,
+            "fpr": 0.6248,
+            "score": 0.2105
+          },
+          "P99": {
+            "f1": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0,
+            "score": 0.3125
+          }
+        },
+        "lof": {
+          "pr_auc": 0.1714,
+          "auc": 0.6098,
+          "P95": {
+            "f1": 0.2463,
+            "precision": 0.2415,
+            "recall": 0.2514,
+            "fpr": 0.0297,
+            "score": 0.4479
+          },
+          "P99": {
+            "f1": 0.3022,
+            "precision": 0.4765,
+            "recall": 0.2213,
+            "fpr": 0.0091,
+            "score": 0.5102
+          }
+        },
+        "pca_recon": {
+          "pr_auc": 0.2191,
+          "auc": 0.6504,
+          "P95": {
+            "f1": 0.197,
+            "precision": 0.1447,
+            "recall": 0.3087,
+            "fpr": 0.0685,
+            "score": 0.4285
+          },
+          "P99": {
+            "f1": 0.3396,
+            "precision": 0.5353,
+            "recall": 0.2486,
+            "fpr": 0.0081,
+            "score": 0.5473
+          }
+        },
+        "iforest": {
+          "pr_auc": 0.0442,
+          "auc": 0.5551,
+          "P95": {
+            "f1": 0.0852,
+            "precision": 0.0483,
+            "recall": 0.3607,
+            "fpr": 0.2667,
+            "score": 0.2932
+          },
+          "P99": {
+            "f1": 0.0488,
+            "precision": 0.0442,
+            "recall": 0.0546,
+            "fpr": 0.0444,
+            "score": 0.3296
+          }
+        },
+        "ocsvm": {
+          "pr_auc": 0.0882,
+          "auc": 0.6273,
+          "P95": {
+            "f1": 0.1275,
+            "precision": 0.0851,
+            "recall": 0.2541,
+            "fpr": 0.1026,
+            "score": 0.3651
+          },
+          "P99": {
+            "f1": 0.1154,
+            "precision": 0.1345,
+            "recall": 0.1011,
+            "fpr": 0.0244,
+            "score": 0.3882
+          }
+        }
+      }
+    }
+  }
+}

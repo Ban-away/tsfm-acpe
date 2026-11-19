@@ -1,0 +1,345 @@
+{
+  "experiment": "F0-b GasPath four-arm comparison + temperature contrast (v4 frozen-encoder E1/E2)",
+  "test_set": {
+    "n_test_windows": 360,
+    "n_files": 10,
+    "W": 3000,
+    "noise": "Noise0"
+  },
+  "arms": {
+    "E1_film": {
+      "n_seeds": 5,
+      "unified_mean": 0.6055,
+      "unified_std": 0.0012,
+      "auc_mean": 0.5067,
+      "auc_std": 0.0023,
+      "flight_auc_mean": 0.4375,
+      "per_seed": {
+        "42": {
+          "unified": 0.6053,
+          "auc": 0.5032,
+          "flight_auc": 0.4375
+        },
+        "123": {
+          "unified": 0.6063,
+          "auc": 0.5081,
+          "flight_auc": 0.4375
+        },
+        "456": {
+          "unified": 0.6034,
+          "auc": 0.5055,
+          "flight_auc": 0.4375
+        },
+        "789": {
+          "unified": 0.6067,
+          "auc": 0.51,
+          "flight_auc": 0.4375
+        },
+        "2024": {
+          "unified": 0.606,
+          "auc": 0.5069,
+          "flight_auc": 0.4375
+        }
+      },
+      "per_file": [
+        {
+          "file": "TestFanFaultRandTemp1.txt",
+          "label": 1,
+          "temp_c": -9.1,
+          "mean_score": 0.2091,
+          "n_windows": 36
+        },
+        {
+          "file": "TestFanFaultRandTemp2.txt",
+          "label": 1,
+          "temp_c": 11.9,
+          "mean_score": 0.1962,
+          "n_windows": 36
+        },
+        {
+          "file": "TestHPCFaultRandTemp1.txt",
+          "label": 1,
+          "temp_c": -6.1,
+          "mean_score": 0.2198,
+          "n_windows": 36
+        },
+        {
+          "file": "TestHPCFaultRandTemp2.txt",
+          "label": 1,
+          "temp_c": 22.9,
+          "mean_score": 0.1962,
+          "n_windows": 36
+        },
+        {
+          "file": "TestHPTFaultRandTemp1.txt",
+          "label": 1,
+          "temp_c": 20.9,
+          "mean_score": 0.2177,
+          "n_windows": 36
+        },
+        {
+          "file": "TestHPTFaultRandTemp2.txt",
+          "label": 1,
+          "temp_c": 18.9,
+          "mean_score": 0.2187,
+          "n_windows": 36
+        },
+        {
+          "file": "TestLPTFaultRandTemp1.txt",
+          "label": 1,
+          "temp_c": -14.1,
+          "mean_score": 0.2013,
+          "n_windows": 36
+        },
+        {
+          "file": "TestLPTFaultRandTemp2.txt",
+          "label": 1,
+          "temp_c": 14.9,
+          "mean_score": 0.1856,
+          "n_windows": 36
+        },
+        {
+          "file": "TestNonFaultRandTemp1.txt",
+          "label": 0,
+          "temp_c": 8.9,
+          "mean_score": 0.2039,
+          "n_windows": 36
+        },
+        {
+          "file": "TestNonFaultRandTemp2.txt",
+          "label": 0,
+          "temp_c": -15.1,
+          "mean_score": 0.2146,
+          "n_windows": 36
+        }
+      ],
+      "protocol_note": "v4: 编码器冻结+特征缓存(v3全量微调W=3000在24GB OOM, 实测BS=2单窗带梯度编码23.5GB); 仅训练重构头(VAE+FiLM), EP=60, BS=64, 评估取mu; 温度标定 col5开尔文→摄氏(线性回归自校准R2=1.000)"
+    },
+    "E2_nofcond": {
+      "n_seeds": 5,
+      "unified_mean": 0.6074,
+      "unified_std": 0.0005,
+      "auc_mean": 0.5116,
+      "auc_std": 0.0005,
+      "flight_auc_mean": 0.4375,
+      "per_seed": {
+        "42": {
+          "unified": 0.607,
+          "auc": 0.512,
+          "flight_auc": 0.4375
+        },
+        "123": {
+          "unified": 0.608,
+          "auc": 0.5116,
+          "flight_auc": 0.4375
+        },
+        "456": {
+          "unified": 0.6068,
+          "auc": 0.5109,
+          "flight_auc": 0.4375
+        },
+        "789": {
+          "unified": 0.6077,
+          "auc": 0.5123,
+          "flight_auc": 0.4375
+        },
+        "2024": {
+          "unified": 0.6077,
+          "auc": 0.5111,
+          "flight_auc": 0.4375
+        }
+      },
+      "per_file": [
+        {
+          "file": "TestFanFaultRandTemp1.txt",
+          "label": 1,
+          "temp_c": -9.1,
+          "mean_score": 0.1957,
+          "n_windows": 36
+        },
+        {
+          "file": "TestFanFaultRandTemp2.txt",
+          "label": 1,
+          "temp_c": 11.9,
+          "mean_score": 0.1876,
+          "n_windows": 36
+        },
+        {
+          "file": "TestHPCFaultRandTemp1.txt",
+          "label": 1,
+          "temp_c": -6.1,
+          "mean_score": 0.2076,
+          "n_windows": 36
+        },
+        {
+          "file": "TestHPCFaultRandTemp2.txt",
+          "label": 1,
+          "temp_c": 22.9,
+          "mean_score": 0.1874,
+          "n_windows": 36
+        },
+        {
+          "file": "TestHPTFaultRandTemp1.txt",
+          "label": 1,
+          "temp_c": 20.9,
+          "mean_score": 0.2091,
+          "n_windows": 36
+        },
+        {
+          "file": "TestHPTFaultRandTemp2.txt",
+          "label": 1,
+          "temp_c": 18.9,
+          "mean_score": 0.2104,
+          "n_windows": 36
+        },
+        {
+          "file": "TestLPTFaultRandTemp1.txt",
+          "label": 1,
+          "temp_c": -14.1,
+          "mean_score": 0.1877,
+          "n_windows": 36
+        },
+        {
+          "file": "TestLPTFaultRandTemp2.txt",
+          "label": 1,
+          "temp_c": 14.9,
+          "mean_score": 0.1774,
+          "n_windows": 36
+        },
+        {
+          "file": "TestNonFaultRandTemp1.txt",
+          "label": 0,
+          "temp_c": 8.9,
+          "mean_score": 0.1951,
+          "n_windows": 36
+        },
+        {
+          "file": "TestNonFaultRandTemp2.txt",
+          "label": 0,
+          "temp_c": -15.1,
+          "mean_score": 0.2007,
+          "n_windows": 36
+        }
+      ],
+      "protocol_note": "v4: 编码器冻结+特征缓存(v3全量微调W=3000在24GB OOM, 实测BS=2单窗带梯度编码23.5GB); 仅训练重构头(VAE+FiLM), EP=60, BS=64, 评估取mu; 温度标定 col5开尔文→摄氏(线性回归自校准R2=1.000)"
+    },
+    "E3_residual": {
+      "deterministic_single": true,
+      "unified": 0.9396,
+      "auc": 0.9583,
+      "flight_auc": 1.0,
+      "file_scores": {
+        "TestFanFaultRandTemp1.txt": 161.0166,
+        "TestFanFaultRandTemp2.txt": 147.2328,
+        "TestHPCFaultRandTemp1.txt": 190.2471,
+        "TestHPCFaultRandTemp2.txt": 181.2231,
+        "TestHPTFaultRandTemp1.txt": 307.7866,
+        "TestHPTFaultRandTemp2.txt": 307.9511,
+        "TestLPTFaultRandTemp1.txt": 141.1281,
+        "TestLPTFaultRandTemp2.txt": 124.8969,
+        "TestNonFaultRandTemp1.txt": 23.3824,
+        "TestNonFaultRandTemp2.txt": 23.5627
+      }
+    },
+    "E4_mahal": {
+      "deterministic_single": true,
+      "unified": 0.6642,
+      "auc": 0.5384,
+      "flight_auc": 0.75,
+      "file_scores": {
+        "TestFanFaultRandTemp1.txt": 7.7662,
+        "TestFanFaultRandTemp2.txt": 8.0741,
+        "TestHPCFaultRandTemp1.txt": 7.735,
+        "TestHPCFaultRandTemp2.txt": 8.3642,
+        "TestHPTFaultRandTemp1.txt": 8.514,
+        "TestHPTFaultRandTemp2.txt": 8.4397,
+        "TestLPTFaultRandTemp1.txt": 8.7962,
+        "TestLPTFaultRandTemp2.txt": 9.8384,
+        "TestNonFaultRandTemp1.txt": 8.0094,
+        "TestNonFaultRandTemp2.txt": 7.9272
+      }
+    }
+  },
+  "E1_vs_E2_paired_ttest": {
+    "E1_vs_E2_unified": {
+      "delta_mean": -0.0019,
+      "t": -4.765,
+      "p": 0.00887
+    },
+    "E1_vs_E2_auc": {
+      "delta_mean": -0.0048,
+      "t": -4.359,
+      "p": 0.01207
+    }
+  },
+  "temperature_contrast": {
+    "file_temps_c": {
+      "TestFanFaultRandTemp1.txt": -9.1,
+      "TestFanFaultRandTemp2.txt": 11.9,
+      "TestHPCFaultRandTemp1.txt": -6.1,
+      "TestHPCFaultRandTemp2.txt": 22.9,
+      "TestHPTFaultRandTemp1.txt": 20.9,
+      "TestHPTFaultRandTemp2.txt": 18.9,
+      "TestLPTFaultRandTemp1.txt": -14.1,
+      "TestLPTFaultRandTemp2.txt": 14.9,
+      "TestNonFaultRandTemp1.txt": 8.9,
+      "TestNonFaultRandTemp2.txt": -15.1
+    },
+    "temp_scale_note": "标定后摄氏=col5×1.0000-288.10(R2=1.0000), 与E1/E2 per_file.temp_c同口径; v1版曾用col5-273.15(偏+14.95, 分桶不变因单调平移)",
+    "E1_film": {
+      "flight_auc_by_temp_bucket": {
+        "low": {
+          "n_files": 3,
+          "auc": 0.0
+        },
+        "mid": {
+          "n_files": 4,
+          "auc": 0.3333
+        }
+      },
+      "note": "seed42"
+    },
+    "E2_nofcond": {
+      "flight_auc_by_temp_bucket": {
+        "low": {
+          "n_files": 3,
+          "auc": 0.0
+        },
+        "mid": {
+          "n_files": 4,
+          "auc": 0.3333
+        }
+      },
+      "note": "seed42"
+    },
+    "E3_residual": {
+      "flight_auc_by_temp_bucket": {
+        "low": {
+          "n_files": 3,
+          "auc": 1.0
+        },
+        "mid": {
+          "n_files": 4,
+          "auc": 1.0
+        }
+      }
+    },
+    "E4_mahal": {
+      "flight_auc_by_temp_bucket": {
+        "low": {
+          "n_files": 3,
+          "auc": 0.5
+        },
+        "mid": {
+          "n_files": 4,
+          "auc": 0.6667
+        }
+      }
+    },
+    "bucket_q": {
+      "q1": -6.1,
+      "q2": 14.9
+    }
+  },
+  "conclusion": "四臂统一分: E1(FiLM)=0.6055±0.0012, E2(无FiLM)=0.6074±0.0005, E3(机载残差)=0.9396, E4(Mahalanobis)=0.6642；E1-E2 Δ=-0.0019 (配对t=-4.765, p=0.00887)；FiLM无增益(方向为负), 与DS02侧δ≈0结论一致性需讨论；测试温度范围见file_temps_c(与训练温度范围的外推程度决定温度对照的解释力)"
+}

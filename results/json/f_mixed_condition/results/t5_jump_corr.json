@@ -1,0 +1,788 @@
+{
+  "experiment": "T5: FD00x工况跳变率↔逐机组AUC秩相关",
+  "protocol": "cond_key_round=(0,2,0); 跳变率=相邻循环格变化/(n-1); AUC=f2c G1 5种子",
+  "results": {
+    "fd002": {
+      "n_test_units": 91,
+      "n_fail_units": 16,
+      "spearman_jump_vs_auc": {
+        "mean_rho": -0.0453,
+        "per_seed_rho": [
+          -0.1056,
+          0.0218,
+          -0.0757,
+          -0.0155,
+          -0.0514
+        ],
+        "per_seed_p": [
+          0.3193,
+          0.8378,
+          0.4757,
+          0.8837,
+          0.6283
+        ],
+        "direction_consistent": false
+      },
+      "spearman_length_vs_auc": {
+        "rho": 0.2109,
+        "p": 0.0447
+      },
+      "fail_units_jump_rate_mean": 0.822,
+      "ok_units_jump_rate_mean": 0.8271,
+      "verdict": "机组异质性无法用工况跳变率解释→归因机组级随机效应, 限制节如实陈述",
+      "per_unit": [
+        {
+          "unit": 170,
+          "auc": 0.75,
+          "jump_rate": 0.8315,
+          "n_cycles": 179
+        },
+        {
+          "unit": 171,
+          "auc": 0.5833,
+          "jump_rate": 0.8482,
+          "n_cycles": 258
+        },
+        {
+          "unit": 172,
+          "auc": 0.75,
+          "jump_rate": 0.8439,
+          "n_cycles": 174
+        },
+        {
+          "unit": 173,
+          "auc": 0.75,
+          "jump_rate": 0.8867,
+          "n_cycles": 151
+        },
+        {
+          "unit": 174,
+          "auc": 0.8,
+          "jump_rate": 0.8281,
+          "n_cycles": 193
+        },
+        {
+          "unit": 175,
+          "auc": 0.8,
+          "jump_rate": 0.7662,
+          "n_cycles": 202
+        },
+        {
+          "unit": 176,
+          "auc": 0.75,
+          "jump_rate": 0.816,
+          "n_cycles": 164
+        },
+        {
+          "unit": 177,
+          "auc": 0.5,
+          "jump_rate": 0.8556,
+          "n_cycles": 181
+        },
+        {
+          "unit": 178,
+          "auc": 0.6667,
+          "jump_rate": 0.8707,
+          "n_cycles": 148
+        },
+        {
+          "unit": 179,
+          "auc": 0.75,
+          "jump_rate": 0.8556,
+          "n_cycles": 181
+        },
+        {
+          "unit": 180,
+          "auc": 0.8571,
+          "jump_rate": 0.8041,
+          "n_cycles": 297
+        },
+        {
+          "unit": 181,
+          "auc": 0.5,
+          "jump_rate": 0.8346,
+          "n_cycles": 255
+        },
+        {
+          "unit": 182,
+          "auc": -0.2,
+          "jump_rate": 0.7889,
+          "n_cycles": 200
+        },
+        {
+          "unit": 183,
+          "auc": 0.2,
+          "jump_rate": 0.8204,
+          "n_cycles": 207
+        },
+        {
+          "unit": 184,
+          "auc": 0.75,
+          "jump_rate": 0.8235,
+          "n_cycles": 171
+        },
+        {
+          "unit": 185,
+          "auc": 0.75,
+          "jump_rate": 0.8261,
+          "n_cycles": 162
+        },
+        {
+          "unit": 186,
+          "auc": 0.8,
+          "jump_rate": 0.8653,
+          "n_cycles": 194
+        },
+        {
+          "unit": 187,
+          "auc": -0.25,
+          "jump_rate": 0.8204,
+          "n_cycles": 168
+        },
+        {
+          "unit": 188,
+          "auc": 0.6667,
+          "jump_rate": 0.7959,
+          "n_cycles": 148
+        },
+        {
+          "unit": 189,
+          "auc": 0.6,
+          "jump_rate": 0.8269,
+          "n_cycles": 209
+        },
+        {
+          "unit": 190,
+          "auc": 0.6667,
+          "jump_rate": 0.8203,
+          "n_cycles": 257
+        },
+        {
+          "unit": 191,
+          "auc": 0.6,
+          "jump_rate": 0.8578,
+          "n_cycles": 219
+        },
+        {
+          "unit": 192,
+          "auc": 0.6667,
+          "jump_rate": 0.8636,
+          "n_cycles": 133
+        },
+        {
+          "unit": 193,
+          "auc": 0.25,
+          "jump_rate": 0.883,
+          "n_cycles": 172
+        },
+        {
+          "unit": 194,
+          "auc": 0.6667,
+          "jump_rate": 0.8707,
+          "n_cycles": 148
+        },
+        {
+          "unit": 195,
+          "auc": 0.75,
+          "jump_rate": 0.7937,
+          "n_cycles": 190
+        },
+        {
+          "unit": 196,
+          "auc": 0.5,
+          "jump_rate": 0.8235,
+          "n_cycles": 239
+        },
+        {
+          "unit": 197,
+          "auc": 0.75,
+          "jump_rate": 0.7582,
+          "n_cycles": 154
+        },
+        {
+          "unit": 198,
+          "auc": 0.2,
+          "jump_rate": 0.8284,
+          "n_cycles": 205
+        },
+        {
+          "unit": 199,
+          "auc": 0.4,
+          "jump_rate": 0.8349,
+          "n_cycles": 219
+        },
+        {
+          "unit": 200,
+          "auc": 0.3,
+          "jump_rate": 0.7965,
+          "n_cycles": 227
+        },
+        {
+          "unit": 201,
+          "auc": 0.75,
+          "jump_rate": 0.8,
+          "n_cycles": 191
+        },
+        {
+          "unit": 202,
+          "auc": 0.8,
+          "jump_rate": 0.8724,
+          "n_cycles": 197
+        },
+        {
+          "unit": 203,
+          "auc": 0.8333,
+          "jump_rate": 0.7948,
+          "n_cycles": 269
+        },
+        {
+          "unit": 204,
+          "auc": 0.8333,
+          "jump_rate": 0.8602,
+          "n_cycles": 237
+        },
+        {
+          "unit": 205,
+          "auc": 0.6,
+          "jump_rate": 0.8223,
+          "n_cycles": 198
+        },
+        {
+          "unit": 206,
+          "auc": 0.6,
+          "jump_rate": 0.8273,
+          "n_cycles": 221
+        },
+        {
+          "unit": 207,
+          "auc": 0.375,
+          "jump_rate": 0.8525,
+          "n_cycles": 184
+        },
+        {
+          "unit": 208,
+          "auc": 0.75,
+          "jump_rate": 0.8188,
+          "n_cycles": 150
+        },
+        {
+          "unit": 209,
+          "auc": 0.8,
+          "jump_rate": 0.86,
+          "n_cycles": 201
+        },
+        {
+          "unit": 210,
+          "auc": 0.625,
+          "jump_rate": 0.8251,
+          "n_cycles": 184
+        },
+        {
+          "unit": 211,
+          "auc": 0.8,
+          "jump_rate": 0.8404,
+          "n_cycles": 214
+        },
+        {
+          "unit": 212,
+          "auc": 0.6667,
+          "jump_rate": 0.8176,
+          "n_cycles": 149
+        },
+        {
+          "unit": 213,
+          "auc": 0.8,
+          "jump_rate": 0.8103,
+          "n_cycles": 196
+        },
+        {
+          "unit": 214,
+          "auc": 0.6667,
+          "jump_rate": 0.8483,
+          "n_cycles": 146
+        },
+        {
+          "unit": 215,
+          "auc": 0.6,
+          "jump_rate": 0.8667,
+          "n_cycles": 226
+        },
+        {
+          "unit": 216,
+          "auc": 0.4,
+          "jump_rate": 0.7939,
+          "n_cycles": 229
+        },
+        {
+          "unit": 217,
+          "auc": 0.0,
+          "jump_rate": 0.913,
+          "n_cycles": 162
+        },
+        {
+          "unit": 218,
+          "auc": 0.8333,
+          "jump_rate": 0.7966,
+          "n_cycles": 237
+        },
+        {
+          "unit": 219,
+          "auc": 0.75,
+          "jump_rate": 0.7935,
+          "n_cycles": 156
+        },
+        {
+          "unit": 220,
+          "auc": 0.8,
+          "jump_rate": 0.7725,
+          "n_cycles": 234
+        },
+        {
+          "unit": 221,
+          "auc": 0.75,
+          "jump_rate": 0.8362,
+          "n_cycles": 178
+        },
+        {
+          "unit": 222,
+          "auc": 0.8,
+          "jump_rate": 0.8247,
+          "n_cycles": 195
+        },
+        {
+          "unit": 223,
+          "auc": 0.8,
+          "jump_rate": 0.8157,
+          "n_cycles": 218
+        },
+        {
+          "unit": 224,
+          "auc": 0.5,
+          "jump_rate": 0.8497,
+          "n_cycles": 174
+        },
+        {
+          "unit": 225,
+          "auc": 0.75,
+          "jump_rate": 0.8452,
+          "n_cycles": 156
+        },
+        {
+          "unit": 226,
+          "auc": 0.5,
+          "jump_rate": 0.7401,
+          "n_cycles": 178
+        },
+        {
+          "unit": 227,
+          "auc": 0.625,
+          "jump_rate": 0.8634,
+          "n_cycles": 184
+        },
+        {
+          "unit": 228,
+          "auc": 0.8333,
+          "jump_rate": 0.8276,
+          "n_cycles": 262
+        },
+        {
+          "unit": 229,
+          "auc": 0.75,
+          "jump_rate": 0.8514,
+          "n_cycles": 176
+        }
+      ]
+    },
+    "fd004": {
+      "n_test_units": 88,
+      "n_fail_units": 9,
+      "spearman_jump_vs_auc": {
+        "mean_rho": -0.1,
+        "per_seed_rho": [
+          -0.1247,
+          -0.0801,
+          -0.01,
+          -0.1371,
+          -0.148
+        ],
+        "per_seed_p": [
+          0.2468,
+          0.4583,
+          0.926,
+          0.2027,
+          0.1688
+        ],
+        "direction_consistent": true
+      },
+      "spearman_length_vs_auc": {
+        "rho": 0.2115,
+        "p": 0.0479
+      },
+      "fail_units_jump_rate_mean": 0.8218,
+      "ok_units_jump_rate_mean": 0.826,
+      "verdict": "机组异质性无法用工况跳变率解释→归因机组级随机效应, 限制节如实陈述",
+      "per_unit": [
+        {
+          "unit": 162,
+          "auc": 0.2857,
+          "jump_rate": 0.8205,
+          "n_cycles": 313
+        },
+        {
+          "unit": 163,
+          "auc": 0.8571,
+          "jump_rate": 0.8204,
+          "n_cycles": 285
+        },
+        {
+          "unit": 164,
+          "auc": 0.8889,
+          "jump_rate": 0.8417,
+          "n_cycles": 380
+        },
+        {
+          "unit": 165,
+          "auc": 0.5833,
+          "jump_rate": 0.8346,
+          "n_cycles": 255
+        },
+        {
+          "unit": 166,
+          "auc": 0.6667,
+          "jump_rate": 0.847,
+          "n_cycles": 269
+        },
+        {
+          "unit": 167,
+          "auc": 0.5,
+          "jump_rate": 0.8626,
+          "n_cycles": 263
+        },
+        {
+          "unit": 168,
+          "auc": 0.8,
+          "jump_rate": 0.8103,
+          "n_cycles": 196
+        },
+        {
+          "unit": 169,
+          "auc": 0.7,
+          "jump_rate": 0.8186,
+          "n_cycles": 227
+        },
+        {
+          "unit": 170,
+          "auc": 0.75,
+          "jump_rate": 0.7937,
+          "n_cycles": 161
+        },
+        {
+          "unit": 171,
+          "auc": 0.8056,
+          "jump_rate": 0.8342,
+          "n_cycles": 399
+        },
+        {
+          "unit": 172,
+          "auc": 0.5556,
+          "jump_rate": 0.8419,
+          "n_cycles": 273
+        },
+        {
+          "unit": 173,
+          "auc": 0.8636,
+          "jump_rate": 0.8531,
+          "n_cycles": 457
+        },
+        {
+          "unit": 174,
+          "auc": 0.6296,
+          "jump_rate": 0.813,
+          "n_cycles": 370
+        },
+        {
+          "unit": 175,
+          "auc": 0.75,
+          "jump_rate": 0.8323,
+          "n_cycles": 156
+        },
+        {
+          "unit": 176,
+          "auc": 0.75,
+          "jump_rate": 0.7989,
+          "n_cycles": 180
+        },
+        {
+          "unit": 177,
+          "auc": 0.8333,
+          "jump_rate": 0.8382,
+          "n_cycles": 242
+        },
+        {
+          "unit": 178,
+          "auc": 0.75,
+          "jump_rate": 0.7929,
+          "n_cycles": 170
+        },
+        {
+          "unit": 179,
+          "auc": 0.45,
+          "jump_rate": 0.8479,
+          "n_cycles": 435
+        },
+        {
+          "unit": 180,
+          "auc": 0.8333,
+          "jump_rate": 0.8222,
+          "n_cycles": 344
+        },
+        {
+          "unit": 181,
+          "auc": 0.6667,
+          "jump_rate": 0.7895,
+          "n_cycles": 134
+        },
+        {
+          "unit": 182,
+          "auc": 0.6,
+          "jump_rate": 0.8186,
+          "n_cycles": 205
+        },
+        {
+          "unit": 183,
+          "auc": 0.75,
+          "jump_rate": 0.7884,
+          "n_cycles": 190
+        },
+        {
+          "unit": 184,
+          "auc": 0.8148,
+          "jump_rate": 0.828,
+          "n_cycles": 379
+        },
+        {
+          "unit": 185,
+          "auc": 0.6667,
+          "jump_rate": 0.8062,
+          "n_cycles": 259
+        },
+        {
+          "unit": 186,
+          "auc": 0.75,
+          "jump_rate": 0.8395,
+          "n_cycles": 163
+        },
+        {
+          "unit": 187,
+          "auc": 0.5,
+          "jump_rate": 0.8529,
+          "n_cycles": 273
+        },
+        {
+          "unit": 188,
+          "auc": 0.8333,
+          "jump_rate": 0.8458,
+          "n_cycles": 254
+        },
+        {
+          "unit": 189,
+          "auc": 0.8333,
+          "jump_rate": 0.8235,
+          "n_cycles": 239
+        },
+        {
+          "unit": 190,
+          "auc": 0.0,
+          "jump_rate": 0.8237,
+          "n_cycles": 381
+        },
+        {
+          "unit": 191,
+          "auc": 0.7857,
+          "jump_rate": 0.8514,
+          "n_cycles": 297
+        },
+        {
+          "unit": 192,
+          "auc": 0.625,
+          "jump_rate": 0.7937,
+          "n_cycles": 190
+        },
+        {
+          "unit": 193,
+          "auc": 0.8,
+          "jump_rate": 0.8418,
+          "n_cycles": 197
+        },
+        {
+          "unit": 194,
+          "auc": 0.6667,
+          "jump_rate": 0.8681,
+          "n_cycles": 145
+        },
+        {
+          "unit": 195,
+          "auc": 0.5,
+          "jump_rate": 0.8354,
+          "n_cycles": 159
+        },
+        {
+          "unit": 196,
+          "auc": 0.75,
+          "jump_rate": 0.8035,
+          "n_cycles": 174
+        },
+        {
+          "unit": 197,
+          "auc": 0.75,
+          "jump_rate": 0.858,
+          "n_cycles": 170
+        },
+        {
+          "unit": 198,
+          "auc": 0.75,
+          "jump_rate": 0.773,
+          "n_cycles": 164
+        },
+        {
+          "unit": 199,
+          "auc": 0.5,
+          "jump_rate": 0.8514,
+          "n_cycles": 176
+        },
+        {
+          "unit": 200,
+          "auc": 0.7,
+          "jump_rate": 0.8259,
+          "n_cycles": 225
+        },
+        {
+          "unit": 201,
+          "auc": 0.7778,
+          "jump_rate": 0.8117,
+          "n_cycles": 378
+        },
+        {
+          "unit": 202,
+          "auc": 0.3333,
+          "jump_rate": 0.8292,
+          "n_cycles": 241
+        },
+        {
+          "unit": 203,
+          "auc": 0.875,
+          "jump_rate": 0.808,
+          "n_cycles": 324
+        },
+        {
+          "unit": 204,
+          "auc": 0.8,
+          "jump_rate": 0.8333,
+          "n_cycles": 211
+        },
+        {
+          "unit": 205,
+          "auc": 0.8333,
+          "jump_rate": 0.7925,
+          "n_cycles": 242
+        },
+        {
+          "unit": 206,
+          "auc": 0.5833,
+          "jump_rate": 0.8397,
+          "n_cycles": 263
+        },
+        {
+          "unit": 207,
+          "auc": 0.8889,
+          "jump_rate": 0.828,
+          "n_cycles": 379
+        },
+        {
+          "unit": 208,
+          "auc": 0.8571,
+          "jump_rate": 0.8062,
+          "n_cycles": 290
+        },
+        {
+          "unit": 209,
+          "auc": 0.75,
+          "jump_rate": 0.8187,
+          "n_cycles": 161
+        },
+        {
+          "unit": 210,
+          "auc": 0.75,
+          "jump_rate": 0.8012,
+          "n_cycles": 167
+        },
+        {
+          "unit": 211,
+          "auc": 0.6667,
+          "jump_rate": 0.8483,
+          "n_cycles": 146
+        },
+        {
+          "unit": 212,
+          "auc": 0.8,
+          "jump_rate": 0.8333,
+          "n_cycles": 229
+        },
+        {
+          "unit": 213,
+          "auc": 0.8,
+          "jump_rate": 0.8724,
+          "n_cycles": 197
+        },
+        {
+          "unit": 214,
+          "auc": 0.6667,
+          "jump_rate": 0.8661,
+          "n_cycles": 128
+        },
+        {
+          "unit": 215,
+          "auc": 0.8125,
+          "jump_rate": 0.825,
+          "n_cycles": 361
+        },
+        {
+          "unit": 216,
+          "auc": 0.8333,
+          "jump_rate": 0.8066,
+          "n_cycles": 244
+        },
+        {
+          "unit": 217,
+          "auc": 0.8,
+          "jump_rate": 0.809,
+          "n_cycles": 200
+        },
+        {
+          "unit": 218,
+          "auc": 0.6667,
+          "jump_rate": 0.8383,
+          "n_cycles": 236
+        },
+        {
+          "unit": 219,
+          "auc": 0.25,
+          "jump_rate": 0.8042,
+          "n_cycles": 190
+        },
+        {
+          "unit": 220,
+          "auc": 0.8,
+          "jump_rate": 0.8159,
+          "n_cycles": 202
+        },
+        {
+          "unit": 221,
+          "auc": 0.7778,
+          "jump_rate": 0.8168,
+          "n_cycles": 274
+        }
+      ]
+    }
+  }
+}

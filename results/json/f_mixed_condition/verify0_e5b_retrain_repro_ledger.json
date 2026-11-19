@@ -1,0 +1,106 @@
+{
+  "purpose": "E5b(MetroPT-3) ck 重训产物身份预注册：同实例 or 新独立重复",
+  "generated_by": "verify0_e5b_retrain_repro_ledger.py (zero-GPU)",
+  "trigger": "2026-11-18 14:35 logs_results 清空致 m1/m2 x seed123/456 四个 ck 丢失，q41 同 seed 重训",
+  "tolerances": {
+    "theta_rel": 0.1,
+    "p99_pure_rel": 0.1,
+    "inject_mean_abs": 0.05
+  },
+  "decision_rules": {
+    "SAME_INSTANCE": "三项全部落在容差内 -> 重训 ck 可继承归档 JSON 的 theta 基座，逐窗分数 npz 允许与归档 JSON 配对",
+    "NEW_INSTANCE": "任一项超容差 -> 重训 ck 视为新独立重复(seed 记 123r/456r)，theta 必须由新 ck 自身 val 纯窗重算，逐窗分数禁止与归档 JSON 配对"
+  },
+  "expected_from_archive": {
+    "m1_s123": {
+      "theta": 51.1847,
+      "p99_pure": 95.1854,
+      "theta_over_p99": 0.5377,
+      "inject_mean": 0.905,
+      "tolerance_abs": {
+        "theta": 5.1185,
+        "p99_pure": 9.5185,
+        "inject_mean": 0.05
+      }
+    },
+    "m1_s456": {
+      "theta": 56.37,
+      "p99_pure": 105.125,
+      "theta_over_p99": 0.5362,
+      "inject_mean": 0.8271,
+      "tolerance_abs": {
+        "theta": 5.637,
+        "p99_pure": 10.5125,
+        "inject_mean": 0.05
+      }
+    },
+    "m2_s123": {
+      "theta": 67.5853,
+      "p99_pure": 22.8255,
+      "theta_over_p99": 2.961,
+      "inject_mean": 0.4729,
+      "tolerance_abs": {
+        "theta": 6.7585,
+        "p99_pure": 2.2826,
+        "inject_mean": 0.05
+      }
+    },
+    "m2_s456": {
+      "theta": 44.4168,
+      "p99_pure": 31.3379,
+      "theta_over_p99": 1.4173,
+      "inject_mean": 0.8929,
+      "tolerance_abs": {
+        "theta": 4.4417,
+        "p99_pure": 3.1338,
+        "inject_mean": 0.05
+      }
+    }
+  },
+  "theta_basis": {
+    "n_runs": 9,
+    "ratios": {
+      "m0_s42": 1.4703,
+      "m0_s123": 1.5076,
+      "m0_s456": 1.4784,
+      "m1_s42": 0.6071,
+      "m1_s123": 0.5377,
+      "m1_s456": 0.5362,
+      "m2_s42": 4.7922,
+      "m2_s123": 2.961,
+      "m2_s456": 1.4173
+    },
+    "dispersion_max_over_min": 8.937,
+    "m2_within_arm_dispersion": 3.381,
+    "note": "离散度 = theta/p99_pure 的最大最小比；>3x 判 theta 基座不可比，是该数据集不得跨臂比较的判据（E5b 已判 THETA_DOMINATED）"
+  },
+  "inject_column": {
+    "m0": {
+      "n": 3,
+      "mean": 0.5138,
+      "sd_ddof0": 0.0496,
+      "se": 0.0287,
+      "n5_expected_se_if_same_sd": 0.0222
+    },
+    "m1": {
+      "n": 3,
+      "mean": 0.8212,
+      "sd_ddof0": 0.071,
+      "se": 0.041,
+      "n5_expected_se_if_same_sd": 0.0317
+    },
+    "m2": {
+      "n": 3,
+      "mean": 0.7452,
+      "sd_ddof0": 0.1928,
+      "se": 0.1113,
+      "n5_expected_se_if_same_sd": 0.0862
+    }
+  },
+  "post_retrain_actions": [
+    "对 4 个重训 ck 各跑一次纯前向取逐窗分数（约 300 s/臂，需 GPU）",
+    "先只比对 theta / p99_pure / inject_mean 三项 -> 判 SAME_INSTANCE 或 NEW_INSTANCE",
+    "判 NEW_INSTANCE 时：新 ck 自行重算 theta，作为 seed 123r/456r 追加，m1/m2 由 n=3 升 n=5",
+    "无论何分支：禁止把新 npz 的逐窗分数与归档 JSON 的 theta 拼在同一次裁决里"
+  ]
+}
