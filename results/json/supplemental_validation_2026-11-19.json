@@ -1,0 +1,107 @@
+{
+  "uci_mgt_model_comparison": [
+    {
+      "model": "arx",
+      "auc_median": 0.8782644521002412,
+      "pr_auc_median": 0.7675288168053708,
+      "fpr_max": 0.0176257128045619,
+      "recall_median": 0.404826139088729,
+      "normal_rmse_mean": 368.9962227223929
+    },
+    {
+      "model": "kalman",
+      "auc_median": 0.7838141324396313,
+      "pr_auc_median": 0.4831049541952832,
+      "fpr_max": 0.6565578019699326,
+      "recall_median": 0.1270983213429256,
+      "normal_rmse_mean": 1287.1805997455178
+    },
+    {
+      "model": "narx",
+      "auc_median": 0.80723094669141,
+      "pr_auc_median": 0.5405855112124328,
+      "fpr_max": 0.8869880767236911,
+      "recall_median": 0.442846034214619,
+      "normal_rmse_mean": 578535.3274208752
+    }
+  ],
+  "independent_dynamic_injection": [
+    {
+      "target": "Real power",
+      "auc_median": 0.962784040078726,
+      "pr_auc_median": 0.9055184908356732,
+      "fpr_max": 0.0144927536231884,
+      "recall_median": 0.2246376811594203
+    },
+    {
+      "target": "Turbine Exhaust temperature T7 (Average)",
+      "auc_median": 0.8542136339237789,
+      "pr_auc_median": 0.5985725509963878,
+      "fpr_max": 0.0144927536231884,
+      "recall_median": 0.0797101449275362
+    },
+    {
+      "target": "Turbine temperature T5 #1",
+      "auc_median": 0.8728484523170514,
+      "pr_auc_median": 0.6891546170632722,
+      "fpr_max": 0.0144927536231884,
+      "recall_median": 0.1521739130434782
+    }
+  ],
+  "fdi_ds03": {
+    "auc": 0.7722533207533234,
+    "pr_auc": 0.8580526293328226,
+    "fpr": 0.009871320289088666,
+    "recall": 0.02615111609227608,
+    "top1": 0.6014756701223498,
+    "top3": 0.7289623610721958,
+    "top3_coverage": 0.7289623610721958
+  },
+  "fdi_ds04": {
+    "auc": 0.8763260268478865,
+    "pr_auc": 0.9293803970570336,
+    "fpr": 0.012136850152905198,
+    "recall": 0.08618376928236084,
+    "top1": 0.8215124077800134,
+    "top3": 0.9167505030181087,
+    "top3_coverage": 0.692271685669573
+  },
+  "aero_engineB": {
+    "window": {
+      "auc": 0.9933,
+      "pr_auc": 0.9984,
+      "f1": 0.7114,
+      "precision": 1.0,
+      "fpr": 0.0,
+      "unified": 0.9406
+    },
+    "flight": {
+      "auc": 1.0,
+      "pr_auc": 1.0
+    }
+  },
+  "aero_engineB_noise3": {
+    "window": {
+      "auc": 0.8485,
+      "pr_auc": 0.9605,
+      "f1": 0.7414,
+      "precision": 0.9773,
+      "fpr": 0.0556,
+      "unified": 0.8944
+    },
+    "flight": {
+      "auc": 1.0,
+      "pr_auc": 1.0
+    }
+  },
+  "gt_other_trajectories": {
+    "mean_dynamic_gain": 0.3030565786190036,
+    "positive_file_fraction": 0.9333333333333333,
+    "note": "Dynamic gains vary by file and target; the 36% mean is not a universal effect."
+  },
+  "notes": [
+    "Independent and UCI-MGT injection results use synthetic anomalies on real normal data.",
+    "FDI obs-truth is a privileged reference upper bound, not a deployment input.",
+    "EngineA Noise3 is absent locally; Noise3 was evaluated on EngineB with EngineA training."
+  ]
+}

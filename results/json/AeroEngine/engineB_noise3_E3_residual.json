@@ -1,0 +1,88 @@
+{
+  "experiment": "GasPath E3_residual (Noise0, CPU)",
+  "arm": "E3_residual",
+  "window_level": {
+    "auc": 0.8485,
+    "pr_auc": 0.9605,
+    "f1": 0.7414,
+    "precision": 0.9773,
+    "fpr": 0.0556,
+    "unified": 0.8944
+  },
+  "flight_level": {
+    "auc": 1.0,
+    "pr_auc": 1.0
+  },
+  "condition_extrapolation": {
+    "train_temps": [
+      -15,
+      0,
+      30
+    ],
+    "test_temps_est": [
+      274.6,
+      275.7,
+      276.4,
+      277.2,
+      284.5,
+      289.0,
+      290.0,
+      306.7,
+      308.2
+    ],
+    "dM": {
+      "274.6": 14.41,
+      "275.7": 14.47,
+      "276.4": 14.51,
+      "277.2": 14.55,
+      "284.5": 14.94,
+      "289.0": 15.18,
+      "290.0": 15.23,
+      "306.7": 16.13,
+      "308.2": 16.21
+    },
+    "per_temp_auc": {
+      "308.0": 0.5718
+    },
+    "val_temp_auc": 0.9507
+  },
+  "pair_cols": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      19,
+      20
+    ],
+    [
+      23,
+      24
+    ],
+    [
+      25,
+      26
+    ]
+  ],
+  "threshold": 96.58405891480001,
+  "file_scores": {
+    "TestFanFaultRandTemp1.txt": 76.9935,
+    "TestFanFaultRandTemp2.txt": 196.2813,
+    "TestHPCFaultRandTemp1.txt": 227.1104,
+    "TestHPCFaultRandTemp2.txt": 133.384,
+    "TestHPTFaultRandTemp1.txt": 189.8566,
+    "TestHPTFaultRandTemp2.txt": 362.4169,
+    "TestLPTFaultRandTemp1.txt": 120.1975,
+    "TestLPTFaultRandTemp2.txt": 207.2589,
+    "TestNonFaultRandTemp1.txt": 46.4554,
+    "TestNonFaultRandTemp2.txt": 45.3345
+  }
+}

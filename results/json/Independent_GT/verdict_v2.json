@@ -1,0 +1,23 @@
+{
+  "dataset": "Independent_GasTurbine_5.68MW_2017H2",
+  "rows_after_running_filter": 2694,
+  "unsupervised_response_supported": {
+    "Real power": true,
+    "Turbine temperature T5 #1": true,
+    "Turbine Exhaust temperature T7 (Average)": true,
+    "Turbine vibration 1 X": false,
+    "Turbine vibration 1 Y": false,
+    "Generator DE bearing temperature": false
+  },
+  "test_r2": {
+    "Real power": 0.966672,
+    "Turbine temperature T5 #1": 0.913185,
+    "Turbine Exhaust temperature T7 (Average)": 0.767426,
+    "Turbine vibration 1 X": 0.071599,
+    "Turbine vibration 1 Y": 0.013102,
+    "Generator DE bearing temperature": -0.150725
+  },
+  "model_decision": "Use linear conditional response models only for power and temperature. Reject quadratic extrapolation and vibration prediction with this variable set.",
+  "deployment_caveat": "Hour_Time has no absolute date; use ordered relative-hour splits. No fault labels or complete start-stop validation is available.",
+  "next_action": "run_original_e3_noise3_and_engineB"
+}

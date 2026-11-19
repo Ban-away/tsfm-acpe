@@ -1,0 +1,503 @@
+{
+  "uci_mgt": [
+    {
+      "mode": "deployment",
+      "window": 0.1,
+      "auc_median": 0.8782644521002412,
+      "pr_auc_median": 0.7675288168053708,
+      "fpr_max": 0.15437649880095924,
+      "recall_median": 0.49055755395683454,
+      "delay_median": 376.5
+    },
+    {
+      "mode": "deployment",
+      "window": 0.2,
+      "auc_median": 0.8782644521002412,
+      "pr_auc_median": 0.7675288168053708,
+      "fpr_max": 0.01762571280456195,
+      "recall_median": 0.404826139088729,
+      "delay_median": 426.0
+    },
+    {
+      "mode": "deployment",
+      "window": 0.3,
+      "auc_median": 0.8782644521002412,
+      "pr_auc_median": 0.7675288168053708,
+      "fpr_max": 0.025401762571280455,
+      "recall_median": 0.4091726618705036,
+      "delay_median": 422.0
+    },
+    {
+      "mode": "inductive",
+      "window": NaN,
+      "auc_median": 0.8782644521002412,
+      "pr_auc_median": 0.7675288168053708,
+      "fpr_max": 0.40197841726618705,
+      "recall_median": 0.5858812949640289,
+      "delay_median": 264.0
+    }
+  ],
+  "fdi_ds03": {
+    "suite": "DS03",
+    "overall": {
+      "auc": 0.7722533207533234,
+      "pr_auc": 0.8580526293328226,
+      "fpr": 0.009871320289088666,
+      "recall": 0.02615111609227608,
+      "top1": 0.6014756701223498,
+      "top3": 0.7289623610721958,
+      "top3_coverage": 0.7289623610721958
+    },
+    "family_macro": {
+      "auc": 0.7713229349698995,
+      "pr_auc": 0.8405192178844381,
+      "fpr": 0.009716980212509758,
+      "recall": 0.02552446728116094,
+      "top1": 0.602637341742798,
+      "top3": 0.730320923069586,
+      "top3_coverage": 0.730320923069586
+    },
+    "delay_median": null,
+    "n_engines_with_delay": 0,
+    "theta": 22.70341006025585,
+    "workpoints": [
+      {
+        "quantile": 0.95,
+        "theta": 8.191527434921975,
+        "fpr": 0.046536224219989424,
+        "recall": 0.36854394321471934,
+        "delay_median": null,
+        "n_engines_with_delay": 0
+      },
+      {
+        "quantile": 0.97,
+        "theta": 12.58285057514521,
+        "fpr": 0.02908514013749339,
+        "recall": 0.2242458204912674,
+        "delay_median": null,
+        "n_engines_with_delay": 0
+      },
+      {
+        "quantile": 0.99,
+        "theta": 22.70341006025585,
+        "fpr": 0.009871320289088666,
+        "recall": 0.02615111609227608,
+        "delay_median": null,
+        "n_engines_with_delay": 0
+      }
+    ],
+    "note": "Bootstrap by engine, 300 replicates. Direct truth is an oracle/reference baseline, not a deployment guarantee."
+  },
+  "fdi_ds04": {
+    "suite": "DS04",
+    "overall": {
+      "auc": 0.8763260268478865,
+      "pr_auc": 0.9293803970570336,
+      "fpr": 0.012136850152905198,
+      "recall": 0.08618376928236084,
+      "top1": 0.8215124077800134,
+      "top3": 0.9167505030181087,
+      "top3_coverage": 0.692271685669573
+    },
+    "family_macro": {
+      "auc": 0.876496281257946,
+      "pr_auc": 0.9192560142628954,
+      "fpr": 0.011851898325650093,
+      "recall": 0.08776274292148017,
+      "top1": 0.8222971821492224,
+      "top3": 0.9177615531525656,
+      "top3_coverage": 0.6875938997525515
+    },
+    "delay_median": null,
+    "n_engines_with_delay": 0,
+    "theta": 22.997468511524517,
+    "workpoints": [
+      {
+        "quantile": 0.95,
+        "theta": 6.541535848543947,
+        "fpr": 0.05753058103975535,
+        "recall": 0.642479879275654,
+        "delay_median": 2.0,
+        "n_engines_with_delay": 1
+      },
+      {
+        "quantile": 0.97,
+        "theta": 10.198976115078773,
+        "fpr": 0.03927752293577982,
+        "recall": 0.45669852448021464,
+        "delay_median": null,
+        "n_engines_with_delay": 0
+      },
+      {
+        "quantile": 0.99,
+        "theta": 22.997468511524517,
+        "fpr": 0.012136850152905198,
+        "recall": 0.08618376928236084,
+        "delay_median": null,
+        "n_engines_with_delay": 0
+      }
+    ],
+    "note": "Bootstrap by engine, 300 replicates. Direct truth is an oracle/reference baseline, not a deployment guarantee."
+  },
+  "aero_noise0": {
+    "experiment": "GasPath E3_residual (Noise0, CPU)",
+    "arm": "E3_residual",
+    "window_level": {
+      "auc": 0.9583,
+      "pr_auc": 0.9891,
+      "f1": 0.7505,
+      "precision": 1.0,
+      "fpr": 0.0,
+      "unified": 0.9396
+    },
+    "flight_level": {
+      "auc": 1.0,
+      "pr_auc": 1.0
+    },
+    "condition_extrapolation": {
+      "train_temps": [
+        -15,
+        0,
+        30
+      ],
+      "test_temps_est": [
+        273.0,
+        274.0,
+        279.0,
+        282.0,
+        297.0,
+        300.0,
+        303.0,
+        307.0,
+        309.0,
+        311.0
+      ],
+      "dM": {
+        "273.0": 14.33,
+        "274.0": 14.38,
+        "279.0": 14.65,
+        "282.0": 14.81,
+        "297.0": 15.61,
+        "300.0": 15.77,
+        "303.0": 15.93,
+        "307.0": 16.14,
+        "309.0": 16.25,
+        "311.0": 16.36
+      },
+      "per_temp_auc": {},
+      "val_temp_auc": 0.9507
+    },
+    "pair_cols": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        25,
+        26
+      ]
+    ],
+    "threshold": 96.58405891480001,
+    "file_scores": {
+      "TestFanFaultRandTemp1.txt": 161.0166,
+      "TestFanFaultRandTemp2.txt": 147.2328,
+      "TestHPCFaultRandTemp1.txt": 190.2471,
+      "TestHPCFaultRandTemp2.txt": 181.2231,
+      "TestHPTFaultRandTemp1.txt": 307.7866,
+      "TestHPTFaultRandTemp2.txt": 307.9511,
+      "TestLPTFaultRandTemp1.txt": 141.1281,
+      "TestLPTFaultRandTemp2.txt": 124.8969,
+      "TestNonFaultRandTemp1.txt": 23.3824,
+      "TestNonFaultRandTemp2.txt": 23.5627
+    }
+  },
+  "aero_noise2": {
+    "experiment": "GasPath E3_residual (Noise2, CPU)",
+    "arm": "E3_residual",
+    "window_level": {
+      "auc": 0.7508,
+      "pr_auc": 0.907,
+      "f1": 0.5172,
+      "precision": 0.8898,
+      "fpr": 0.1806,
+      "unified": 0.7769
+    },
+    "flight_level": {
+      "auc": 0.9375,
+      "pr_auc": 0.9861
+    },
+    "condition_extrapolation": {
+      "train_temps": [
+        -15,
+        0,
+        30
+      ],
+      "test_temps_est": [
+        273.1,
+        279.9,
+        281.9,
+        291.5,
+        294.1,
+        298.0,
+        306.1,
+        307.3,
+        309.4,
+        312.7
+      ],
+      "dM": {
+        "273.1": 14.33,
+        "279.9": 14.69,
+        "281.9": 14.8,
+        "291.5": 15.31,
+        "294.1": 15.45,
+        "298.0": 15.66,
+        "306.1": 16.09,
+        "307.3": 16.16,
+        "309.4": 16.27,
+        "312.7": 16.45
+      },
+      "per_temp_auc": {},
+      "val_temp_auc": 0.8202
+    },
+    "pair_cols": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        25,
+        26
+      ]
+    ],
+    "threshold": 184.13937294119438,
+    "file_scores": {
+      "TestFanFaultRandTemp1.txt": 171.6482,
+      "TestFanFaultRandTemp2.txt": 234.1638,
+      "TestHPCFaultRandTemp1.txt": 95.2846,
+      "TestHPCFaultRandTemp2.txt": 213.1395,
+      "TestHPTFaultRandTemp1.txt": 278.2536,
+      "TestHPTFaultRandTemp2.txt": 395.9973,
+      "TestLPTFaultRandTemp1.txt": 153.6303,
+      "TestLPTFaultRandTemp2.txt": 202.3811,
+      "TestNonFaultRandTemp1.txt": 137.2531,
+      "TestNonFaultRandTemp2.txt": 61.0267
+    }
+  },
+  "gt_dynamic": {
+    "by_history_target": [
+      {
+        "history": 15,
+        "target": "Fnet",
+        "gain_no_driver_mean": 0.061575121218450546,
+        "gain_shuffled_mean": 0.06169965831620028,
+        "positive_trajectories": 3,
+        "n_trajectories": 3,
+        "supported": true
+      },
+      {
+        "history": 15,
+        "target": "N1",
+        "gain_no_driver_mean": -0.07955686766485874,
+        "gain_shuffled_mean": -0.07941506216246423,
+        "positive_trajectories": 1,
+        "n_trajectories": 3,
+        "supported": false
+      },
+      {
+        "history": 15,
+        "target": "N2",
+        "gain_no_driver_mean": -0.11575192198308104,
+        "gain_shuffled_mean": -0.11560971488313392,
+        "positive_trajectories": 1,
+        "n_trajectories": 3,
+        "supported": false
+      },
+      {
+        "history": 15,
+        "target": "T45",
+        "gain_no_driver_mean": 0.1167145238457467,
+        "gain_shuffled_mean": 0.11705780245742858,
+        "positive_trajectories": 3,
+        "n_trajectories": 3,
+        "supported": true
+      },
+      {
+        "history": 15,
+        "target": "Wf",
+        "gain_no_driver_mean": -0.02629235111697581,
+        "gain_shuffled_mean": -0.026102099810796513,
+        "positive_trajectories": 2,
+        "n_trajectories": 3,
+        "supported": false
+      },
+      {
+        "history": 30,
+        "target": "Fnet",
+        "gain_no_driver_mean": 0.04957996069160638,
+        "gain_shuffled_mean": 0.04976073180150864,
+        "positive_trajectories": 3,
+        "n_trajectories": 3,
+        "supported": true
+      },
+      {
+        "history": 30,
+        "target": "N1",
+        "gain_no_driver_mean": -0.11130922070317317,
+        "gain_shuffled_mean": -0.11099035865057656,
+        "positive_trajectories": 1,
+        "n_trajectories": 3,
+        "supported": false
+      },
+      {
+        "history": 30,
+        "target": "N2",
+        "gain_no_driver_mean": -0.1459671620405433,
+        "gain_shuffled_mean": -0.1456753300998902,
+        "positive_trajectories": 1,
+        "n_trajectories": 3,
+        "supported": false
+      },
+      {
+        "history": 30,
+        "target": "T45",
+        "gain_no_driver_mean": 0.106375506324712,
+        "gain_shuffled_mean": 0.10667486404786113,
+        "positive_trajectories": 3,
+        "n_trajectories": 3,
+        "supported": true
+      },
+      {
+        "history": 30,
+        "target": "Wf",
+        "gain_no_driver_mean": -0.03681703606713305,
+        "gain_shuffled_mean": -0.036546647118888075,
+        "positive_trajectories": 2,
+        "n_trajectories": 3,
+        "supported": false
+      },
+      {
+        "history": 60,
+        "target": "Fnet",
+        "gain_no_driver_mean": 0.05691367483283357,
+        "gain_shuffled_mean": 0.057200744073177955,
+        "positive_trajectories": 3,
+        "n_trajectories": 3,
+        "supported": true
+      },
+      {
+        "history": 60,
+        "target": "N1",
+        "gain_no_driver_mean": 0.03858494019317815,
+        "gain_shuffled_mean": 0.03893629421144795,
+        "positive_trajectories": 2,
+        "n_trajectories": 3,
+        "supported": true
+      },
+      {
+        "history": 60,
+        "target": "N2",
+        "gain_no_driver_mean": -0.08693713417581732,
+        "gain_shuffled_mean": -0.08652881415090936,
+        "positive_trajectories": 0,
+        "n_trajectories": 3,
+        "supported": false
+      },
+      {
+        "history": 60,
+        "target": "T45",
+        "gain_no_driver_mean": 0.09516357973376821,
+        "gain_shuffled_mean": 0.09557569027068898,
+        "positive_trajectories": 3,
+        "n_trajectories": 3,
+        "supported": true
+      },
+      {
+        "history": 60,
+        "target": "Wf",
+        "gain_no_driver_mean": 0.04255573421459561,
+        "gain_shuffled_mean": 0.042991694731937834,
+        "positive_trajectories": 3,
+        "n_trajectories": 3,
+        "supported": true
+      },
+      {
+        "history": 120,
+        "target": "Fnet",
+        "gain_no_driver_mean": 0.03791038735895621,
+        "gain_shuffled_mean": 0.03815289487882878,
+        "positive_trajectories": 3,
+        "n_trajectories": 3,
+        "supported": true
+      },
+      {
+        "history": 120,
+        "target": "N1",
+        "gain_no_driver_mean": 0.03538939313746462,
+        "gain_shuffled_mean": 0.03585203602580356,
+        "positive_trajectories": 2,
+        "n_trajectories": 3,
+        "supported": true
+      },
+      {
+        "history": 120,
+        "target": "N2",
+        "gain_no_driver_mean": -0.07705948335861723,
+        "gain_shuffled_mean": -0.07648383943871913,
+        "positive_trajectories": 1,
+        "n_trajectories": 3,
+        "supported": false
+      },
+      {
+        "history": 120,
+        "target": "T45",
+        "gain_no_driver_mean": 0.05223803815860025,
+        "gain_shuffled_mean": 0.05274144334189738,
+        "positive_trajectories": 1,
+        "n_trajectories": 3,
+        "supported": false
+      },
+      {
+        "history": 120,
+        "target": "Wf",
+        "gain_no_driver_mean": 0.0012648429245317727,
+        "gain_shuffled_mean": 0.0019330329323836344,
+        "positive_trajectories": 1,
+        "n_trajectories": 3,
+        "supported": false
+      }
+    ],
+    "note": "Three trajectories only. Per-trajectory mean/std/min/max are reported; no large-sample confidence claim."
+  }
+}
