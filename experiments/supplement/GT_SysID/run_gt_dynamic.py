@@ -10,7 +10,7 @@ from sklearn.preprocessing import StandardScaler
 
 ROOT = Path(os.getenv("GT_ROOT", "/root/autodl-tmp/data/GT-SysID"))
 OUT = Path(os.getenv("GT_OUT", "/root/autodl-tmp/logs_results/GT_dynamic"))
-FILES = ["687200104111158_out.mat", "687200104111637_out.mat", "687200104120604_out.mat"]
+FILES = os.getenv("GT_FILES", "687200104111158_out.mat,687200104111637_out.mat,687200104120604_out.mat").split(",")
 DRIVERS = ["PLA", "Mach", "Alt", "Pamb", "Tamb", "VBV", "VAFN"]
 TARGETS = ["N1", "N2", "T45", "Wf", "Fnet"]
 HISTORY = [int(x) for x in os.getenv("GT_HISTORY", "1,5,15,30,60").split(",")]

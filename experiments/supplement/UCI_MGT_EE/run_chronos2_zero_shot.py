@@ -91,12 +91,12 @@ def main():
     summary = frame.groupby("mode").agg(
         rmse_mean=("rmse", "mean"), mae_mean=("mae", "mean"),
         r2_mean=("r2", "mean"), coverage_90=("coverage_90", "mean"),
-        interval_width_90=("interval_width_90", "mean"),
+        interval_width_95=("interval_width_95", "mean"),
     ).reset_index()
     summary.to_csv(OUT / "metrics_summary.csv", index=False)
-    conditional = frame[frame.mode == "conditional"].rmse.mean()
-    target_only = frame[frame.mode == "target_only"].rmse.mean()
-    shuffled = frame[frame.mode == "shuffled"].rmse.mean()
+    conditional = frame[frame["mode"] == "conditional"].rmse.mean()
+    target_only = frame[frame["mode"] == "target_only"].rmse.mean()
+    shuffled = frame[frame["mode"] == "shuffled"].rmse.mean()
     verdict = {
         "conditional_rmse": conditional,
         "target_only_rmse": target_only,
