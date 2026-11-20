@@ -2,7 +2,7 @@ from pathlib import Path
 import json
 import pandas as pd
 
-ROOT = Path(r"D:\d\weixw\Documents\deepseek-harness\default-workspace\gt_dynamic_all")
+ROOT = Path(r"D:\weixw\Documents\deepseek-harness\default-workspace\gt_dynamic_all")
 frame = pd.read_csv(ROOT / "metrics_by_target_trajectory.csv")
 pivot = frame.pivot_table(index=["test_file", "target"], columns="model", values="nrmse", aggfunc="mean").reset_index()
 pivot["gain_no_driver"] = 1 - pivot["dynamic"] / pivot["no_driver"]

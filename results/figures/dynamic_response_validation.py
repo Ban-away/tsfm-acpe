@@ -17,7 +17,7 @@ ind_summary = pd.read_csv(WORK / "independent_dynamic/metrics_summary.csv")
 formal = json.loads((RESULTS / "核心正式实验结果汇总_2026-11-19.json").read_text(encoding="utf-8"))
 aero_b = json.loads((WORK / "aero_results/aero_f0b_E3_residual.json").read_text(encoding="utf-8"))
 aero_n3 = json.loads((WORK / "aero_results_noise3/aero_f0b_E3_residual.json").read_text(encoding="utf-8"))
-gt = json.loads(Path(r"D:\d\weixw\Documents\deepseek-harness\default-workspace\gt_dynamic_all\verdict.json").read_text(encoding="utf-8"))
+gt = json.loads(Path(r"D:\weixw\Documents\deepseek-harness\default-workspace\gt_dynamic_all\verdict.json").read_text(encoding="utf-8"))
 
 summary = {
     "uci_mgt_model_comparison": mgt_summary.to_dict(orient="records"),
