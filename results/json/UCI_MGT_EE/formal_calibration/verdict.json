@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "auc_median_min": 0.8,
+    "clean_fpr_max": 0.05
+  },
+  "by_mode_window": [
+    {
+      "mode": "deployment",
+      "window": 0.1,
+      "auc_median": 0.8782644521002412,
+      "fpr_max": 0.15437649880095924,
+      "passed": false
+    },
+    {
+      "mode": "deployment",
+      "window": 0.2,
+      "auc_median": 0.8782644521002412,
+      "fpr_max": 0.01762571280456195,
+      "passed": true
+    },
+    {
+      "mode": "deployment",
+      "window": 0.3,
+      "auc_median": 0.8782644521002412,
+      "fpr_max": 0.025401762571280455,
+      "passed": true
+    },
+    {
+      "mode": "inductive",
+      "window": NaN,
+      "auc_median": 0.8782644521002412,
+      "fpr_max": 0.40197841726618705,
+      "passed": false
+    }
+  ],
+  "next_action": "fdi_formal_stratified_evaluation"
+}

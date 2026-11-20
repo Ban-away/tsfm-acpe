@@ -1,0 +1,185 @@
+{
+  "by_history_target": [
+    {
+      "history": 15,
+      "target": "Fnet",
+      "gain_no_driver_mean": 0.061575121218450546,
+      "gain_shuffled_mean": 0.06169965831620028,
+      "positive_trajectories": 3,
+      "n_trajectories": 3,
+      "supported": true
+    },
+    {
+      "history": 15,
+      "target": "N1",
+      "gain_no_driver_mean": -0.07955686766485874,
+      "gain_shuffled_mean": -0.07941506216246423,
+      "positive_trajectories": 1,
+      "n_trajectories": 3,
+      "supported": false
+    },
+    {
+      "history": 15,
+      "target": "N2",
+      "gain_no_driver_mean": -0.11575192198308104,
+      "gain_shuffled_mean": -0.11560971488313392,
+      "positive_trajectories": 1,
+      "n_trajectories": 3,
+      "supported": false
+    },
+    {
+      "history": 15,
+      "target": "T45",
+      "gain_no_driver_mean": 0.1167145238457467,
+      "gain_shuffled_mean": 0.11705780245742858,
+      "positive_trajectories": 3,
+      "n_trajectories": 3,
+      "supported": true
+    },
+    {
+      "history": 15,
+      "target": "Wf",
+      "gain_no_driver_mean": -0.02629235111697581,
+      "gain_shuffled_mean": -0.026102099810796513,
+      "positive_trajectories": 2,
+      "n_trajectories": 3,
+      "supported": false
+    },
+    {
+      "history": 30,
+      "target": "Fnet",
+      "gain_no_driver_mean": 0.04957996069160638,
+      "gain_shuffled_mean": 0.04976073180150864,
+      "positive_trajectories": 3,
+      "n_trajectories": 3,
+      "supported": true
+    },
+    {
+      "history": 30,
+      "target": "N1",
+      "gain_no_driver_mean": -0.11130922070317317,
+      "gain_shuffled_mean": -0.11099035865057656,
+      "positive_trajectories": 1,
+      "n_trajectories": 3,
+      "supported": false
+    },
+    {
+      "history": 30,
+      "target": "N2",
+      "gain_no_driver_mean": -0.1459671620405433,
+      "gain_shuffled_mean": -0.1456753300998902,
+      "positive_trajectories": 1,
+      "n_trajectories": 3,
+      "supported": false
+    },
+    {
+      "history": 30,
+      "target": "T45",
+      "gain_no_driver_mean": 0.106375506324712,
+      "gain_shuffled_mean": 0.10667486404786113,
+      "positive_trajectories": 3,
+      "n_trajectories": 3,
+      "supported": true
+    },
+    {
+      "history": 30,
+      "target": "Wf",
+      "gain_no_driver_mean": -0.03681703606713305,
+      "gain_shuffled_mean": -0.036546647118888075,
+      "positive_trajectories": 2,
+      "n_trajectories": 3,
+      "supported": false
+    },
+    {
+      "history": 60,
+      "target": "Fnet",
+      "gain_no_driver_mean": 0.05691367483283357,
+      "gain_shuffled_mean": 0.057200744073177955,
+      "positive_trajectories": 3,
+      "n_trajectories": 3,
+      "supported": true
+    },
+    {
+      "history": 60,
+      "target": "N1",
+      "gain_no_driver_mean": 0.03858494019317815,
+      "gain_shuffled_mean": 0.03893629421144795,
+      "positive_trajectories": 2,
+      "n_trajectories": 3,
+      "supported": true
+    },
+    {
+      "history": 60,
+      "target": "N2",
+      "gain_no_driver_mean": -0.08693713417581732,
+      "gain_shuffled_mean": -0.08652881415090936,
+      "positive_trajectories": 0,
+      "n_trajectories": 3,
+      "supported": false
+    },
+    {
+      "history": 60,
+      "target": "T45",
+      "gain_no_driver_mean": 0.09516357973376821,
+      "gain_shuffled_mean": 0.09557569027068898,
+      "positive_trajectories": 3,
+      "n_trajectories": 3,
+      "supported": true
+    },
+    {
+      "history": 60,
+      "target": "Wf",
+      "gain_no_driver_mean": 0.04255573421459561,
+      "gain_shuffled_mean": 0.042991694731937834,
+      "positive_trajectories": 3,
+      "n_trajectories": 3,
+      "supported": true
+    },
+    {
+      "history": 120,
+      "target": "Fnet",
+      "gain_no_driver_mean": 0.03791038735895621,
+      "gain_shuffled_mean": 0.03815289487882878,
+      "positive_trajectories": 3,
+      "n_trajectories": 3,
+      "supported": true
+    },
+    {
+      "history": 120,
+      "target": "N1",
+      "gain_no_driver_mean": 0.03538939313746462,
+      "gain_shuffled_mean": 0.03585203602580356,
+      "positive_trajectories": 2,
+      "n_trajectories": 3,
+      "supported": true
+    },
+    {
+      "history": 120,
+      "target": "N2",
+      "gain_no_driver_mean": -0.07705948335861723,
+      "gain_shuffled_mean": -0.07648383943871913,
+      "positive_trajectories": 1,
+      "n_trajectories": 3,
+      "supported": false
+    },
+    {
+      "history": 120,
+      "target": "T45",
+      "gain_no_driver_mean": 0.05223803815860025,
+      "gain_shuffled_mean": 0.05274144334189738,
+      "positive_trajectories": 1,
+      "n_trajectories": 3,
+      "supported": false
+    },
+    {
+      "history": 120,
+      "target": "Wf",
+      "gain_no_driver_mean": 0.0012648429245317727,
+      "gain_shuffled_mean": 0.0019330329323836344,
+      "positive_trajectories": 1,
+      "n_trajectories": 3,
+      "supported": false
+    }
+  ],
+  "note": "Three trajectories only. Per-trajectory mean/std/min/max are reported; no large-sample confidence claim."
+}

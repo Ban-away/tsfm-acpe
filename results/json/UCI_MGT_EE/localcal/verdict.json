@@ -1,0 +1,7 @@
+{
+  "median_anomaly_auc": 0.8782644521002412,
+  "median_anomaly_pr_auc": 0.7675288168053708,
+  "clean_fpr_max": 0.01762571280456195,
+  "next_action": "extend_to_aero_and_fdi",
+  "caveat": "Per-sequence normal calibration on early normal history; controlled relation anomalies only."
+}

@@ -1,0 +1,51 @@
+{
+  "suite": "DS04",
+  "overall": {
+    "auc": 0.8763260268478865,
+    "pr_auc": 0.9293803970570336,
+    "fpr": 0.012136850152905198,
+    "recall": 0.08618376928236084,
+    "top1": 0.8215124077800134,
+    "top3": 0.9167505030181087,
+    "top3_coverage": 0.692271685669573
+  },
+  "family_macro": {
+    "auc": 0.876496281257946,
+    "pr_auc": 0.9192560142628954,
+    "fpr": 0.011851898325650093,
+    "recall": 0.08776274292148017,
+    "top1": 0.8222971821492224,
+    "top3": 0.9177615531525656,
+    "top3_coverage": 0.6875938997525515
+  },
+  "delay_median": null,
+  "n_engines_with_delay": 0,
+  "theta": 22.997468511524517,
+  "workpoints": [
+    {
+      "quantile": 0.95,
+      "theta": 6.541535848543947,
+      "fpr": 0.05753058103975535,
+      "recall": 0.642479879275654,
+      "delay_median": 2.0,
+      "n_engines_with_delay": 1
+    },
+    {
+      "quantile": 0.97,
+      "theta": 10.198976115078773,
+      "fpr": 0.03927752293577982,
+      "recall": 0.45669852448021464,
+      "delay_median": null,
+      "n_engines_with_delay": 0
+    },
+    {
+      "quantile": 0.99,
+      "theta": 22.997468511524517,
+      "fpr": 0.012136850152905198,
+      "recall": 0.08618376928236084,
+      "delay_median": null,
+      "n_engines_with_delay": 0
+    }
+  ],
+  "note": "Bootstrap by engine, 300 replicates. Direct truth is an oracle/reference baseline, not a deployment guarantee."
+}
