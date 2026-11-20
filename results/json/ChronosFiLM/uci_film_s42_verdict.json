@@ -1,0 +1,16 @@
+{
+  "dataset": "uci",
+  "arm": "film",
+  "seed": 42,
+  "epochs": 30,
+  "stride": 5,
+  "target": "el_power",
+  "drivers": [
+    "input_voltage"
+  ],
+  "auc_median": 0.5447216961413202,
+  "pr_auc_median": 0.37925944503172665,
+  "fpr_max": 0.23820632452047694,
+  "recall_median": 0.02922661870503597,
+  "protocol": "Full encoder fine-tuning + variational response head + optional FiLM, anchored free-run, per-sequence local calibration"
+}

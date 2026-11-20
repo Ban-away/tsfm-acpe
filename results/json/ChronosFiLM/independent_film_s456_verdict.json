@@ -1,0 +1,19 @@
+{
+  "dataset": "independent",
+  "arm": "film",
+  "seed": 456,
+  "epochs": 30,
+  "stride": 1,
+  "target": "Real power",
+  "drivers": [
+    "Compressor inlet air temp. (T1)",
+    "Gas fuel flow",
+    "Gas fuel pressure 1",
+    "Frequency"
+  ],
+  "auc_median": 0.9717743887678528,
+  "pr_auc_median": 0.8820399397163233,
+  "fpr_max": 0.00980392156862745,
+  "recall_median": 0.12745098039215685,
+  "protocol": "Full encoder fine-tuning + variational response head + optional FiLM, anchored free-run, per-sequence local calibration"
+}
