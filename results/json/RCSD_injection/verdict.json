@@ -1,0 +1,6 @@
+{
+  "median_anomaly_auc": 0.8770955935216289,
+  "median_anomaly_pr_auc": 0.8485372762419938,
+  "clean_fpr_max": 0.08027410670582477,
+  "caveat": "Ridge contemporaneous conditional response; per-target normal validation calibration; controlled synthetic anomalies only, not real faults."
+}
