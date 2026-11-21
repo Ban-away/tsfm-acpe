@@ -1,0 +1,15 @@
+{
+  "n_train_normal": 60,
+  "n_test_normal": 40,
+  "theta_p99": 0.25,
+  "fpr_normal": 4.4392367783757765e-05,
+  "normal_mean_score": 0.011504632577222276,
+  "transient_auc_vs_normal": 0.7872770363820886,
+  "transient_tpr": 0.2020896367139514,
+  "transient_mean_score": 0.20333852151518186,
+  "transient_n_instances": 55,
+  "steady_auc_vs_normal": 0.5850291190466194,
+  "steady_tpr": 0.0958755459908994,
+  "steady_mean_score": 0.07681487830900122,
+  "steady_n_instances": 53
+}
