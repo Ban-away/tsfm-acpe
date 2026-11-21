@@ -1,0 +1,24 @@
+{
+  "experiment": "restoreIN_matched_budget_C0",
+  "date": "2026-11-21",
+  "purpose": "匹配预算完整框架下保留InstanceNorm vs 恒等归一化的单一对照，补强水平盲区机理",
+  "config": {"W": 60, "STR": 60, "EP": 300, "BS": 64, "LATENT": 64, "BETA": 0.001, "rule": "max_P99"},
+  "seeds": [42, 123, 456, 789, 2024],
+  "restoreIN": {
+    "comp5_mean": 0.6484, "comp5_std": 0.0122,
+    "auc_late_mean": 0.8627, "auc_late_std": 0.0062,
+    "comp5_formula": "v3: (auc_late+auc_full+f1+acc+(1-fpr))/5",
+    "per_seed_auc_late": {"42": 0.8704, "123": 0.8523, "456": 0.8602, "789": 0.8670, "2024": 0.8636}
+  },
+  "identity_norm": {
+    "comp5_mean": 0.8823, "comp5_std": 0.0208,
+    "auc_late_mean": 0.9831, "auc_late_std": 0.0032,
+    "source": "e3_D_film_seed*.json (comp5按v3口径重算)"
+  },
+  "paired_comparison": {
+    "d_auc_late_mean": 0.1204, "d_auc_late_std": 0.0034, "t": 71.709, "p": "<0.00001",
+    "d_comp5_mean": 0.2339, "d_comp5_std": 0.0252, "t_comp5": 18.533, "p_comp5": 0.00005
+  },
+  "conclusion": "匹配预算完整框架下保留InstanceNorm使晚段AUC由0.983降至0.863(配对差0.120,p<0.00001,5种子方向一致),显著退化但仍可用;近随机0.5属冻结/直接使用路径。",
+  "note": "restoreIN归档缺pr_auc,comp5为v3口径;论文引用仅用AUC_late(与口径无关)。"
+}
