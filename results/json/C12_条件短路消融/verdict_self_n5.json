@@ -1,0 +1,19 @@
+{
+  "experiment": "C12_self_seeds_n5",
+  "date": "2026-11-21",
+  "purpose": "self臂补种到n=5，正式检验自重构(self)与D臂等价性，并完整呈现self/next/next_ps架构对照",
+  "config": {"W": 60, "STR": 60, "EP": 300, "BS": 64, "LATENT": 64, "BETA": 0.001, "rule": "max_P99", "composite_formula": "v3: (auc_late+auc_full+f1+acc+(1-fpr))/5"},
+  "seeds": [42, 123, 456, 789, 2024],
+  "results": {
+    "self":    {"comp5_mean": 0.8768, "comp5_std": 0.0236, "auc_late_mean": 0.9812, "auc_late_std": 0.0033, "fpr_mean": 0.0759, "fpr_std": 0.0129},
+    "next":    {"comp5_mean": 0.8815, "comp5_std": 0.0204, "auc_late_mean": 0.9818, "auc_late_std": 0.0036, "fpr_mean": 0.0808, "fpr_std": 0.0105},
+    "next_ps": {"comp5_mean": 0.8850, "comp5_std": 0.0065, "auc_late_mean": 0.9878, "auc_late_std": 0.0002, "fpr_mean": 0.2281, "fpr_std": 0.0283},
+    "D_arm":   {"comp5_mean": 0.8823, "comp5_std": 0.0208, "auc_late_mean": 0.9831, "auc_late_std": 0.0032, "fpr_mean": 0.0998, "fpr_std": 0.0246}
+  },
+  "paired_D_vs_self": {
+    "d_comp5_mean": 0.0055, "d_comp5_std": 0.0052, "t_comp5": 2.339, "p_comp5": 0.07946,
+    "d_auc_late_mean": 0.0019, "d_auc_late_std": 0.0012, "t_auc_late": 3.687, "p_auc_late": 0.02107
+  },
+  "conclusion": "self与D臂等价(综合分配对p=0.079不显著;AUC_late差0.002虽p=0.021但量级可忽略)。预测目标next/next_ps综合分未超重构式;next_ps的AUC_late略高(0.988)但FPR升至0.228(self的3倍),检测质量未改善。重构目标更适合渐变退化检测(低误报)。",
+  "note": "C12归档缺pr_auc,comp5为v3口径(与主结果paper5不同);论文对照以AUC_late与FPR为主指标(口径无关)。gain_ratio判据失效(C12日志§3.1),不作短路被打破的证据。"
+}
