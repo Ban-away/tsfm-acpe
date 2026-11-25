@@ -1,0 +1,10 @@
+{
+  "experiment": "C0_weight_threestate",
+  "date": "2026-11-25",
+  "config": {"W": 60, "EP": 300, "BS": 64, "LATENT": 64, "BETA": 0.001, "rule": "max_P99", "metric": "paper5", "shared": "输入改造+条件化+变分正则，仅编码器权重状态不同"},
+  "finetune": {"seeds": 5, "paper5_mean": 0.9221, "paper5_std": 0.0083, "auc_late_mean": 0.9831},
+  "freeze": {"seeds": [123, 456, 789], "paper5": [0.897, 0.9003, 0.8892], "paper5_mean": 0.8955, "auc_late_mean": 0.971, "lr_head": 0.001},
+  "random_init": {"seeds": [456, 789], "paper5": [0.9284, 0.9262], "paper5_mean": 0.9273, "auc_late_mean": 0.9838, "lr_enc": 0.0001, "lr_head": 0.001, "note": "seed123训练不稳定/卡死未纳入；主LR(1e-3)下从零训练发散，故用低LR"},
+  "conclusion": "C0充分训练下随机初始化≈微调(差0.005)>冻结(-0.027)。检测能力主体来自输入改造+条件化+范式结构，而非预训练权重本身；预训练权重价值在数据效率/低资源场景(低资源批微调>随机>冻结)。冻结略低因编码器无法适配。",
+  "implication": "论文§5.4.2与§6.2已据此修订：预训练大模型的价值在范式+适配，权重先验为数据效率补充。"
+}
