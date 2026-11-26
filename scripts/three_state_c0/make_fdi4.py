@@ -1,0 +1,5 @@
+s = open("/root/autodl-tmp/scripts/p0_fdi.py", encoding="utf-8").read()
+n = s.count("for u in TEST")
+s = s.replace("for u in TEST", "for u in test_data")
+open("/root/autodl-tmp/scripts/p0_fdi.py","w",encoding="utf-8").write(s)
+print("ok replaced", n, "TEST refs; remaining:", s.count("in TEST"))

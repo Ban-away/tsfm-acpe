@@ -100,7 +100,7 @@ def load_data_split_fdi(W, STR, val_ratio=0.2):
     val_tensors = [(torch.tensor(((x-mx)/sx).T,dtype=torch.float32), torch.tensor((w-mw)/sw,dtype=torch.float32)) for x,w in val_windows]
     test_data = {}
     for eid,X,Wm,ts in _test_eng:
-        wt = np.array([t for t in window_ends(X.shape[0],W,1,STR) if t>=W])
+        wt = np.array(window_ends(X.shape[0],W,1,STR))
         test_data[eid] = {"X":X,"Wm":Wm,"cyc":np.arange(len(X)),"t_s":ts,
             "y":(wt+1)>=ts,"yl":(wt+1)>=(ts+0.5*(len(X)-ts)),"ye":((wt+1)>=ts)&((wt+1)<(ts+0.5*(len(X)-ts))),"wt":wt}
     return train_tensors, val_tensors, mx, sx, mw, sw, test_data
@@ -298,7 +298,7 @@ val_sq = np.concatenate(val_sq_list)
 
 # 测试集
 test_sq_dict = {}; all_y = []; all_yl = []; all_ye = []
-for u in TEST:
+for u in test_data:
     td = test_data[u]; X, Wm, cyc = td["X"], td["Wm"], td["cyc"]; wt = td["wt"]
     sc_list = []
     for bi in range(0, len(wt), 32):
@@ -321,8 +321,8 @@ best_composite = -1; best_combo = ""; best_metrics = {}; all_score_results = {}
 best_composite_5 = -1; best_combo_5 = ""; best_metrics_5 = {}
 for sname, sfn in score_types.items():
     val_scores = sfn(val_sq)
-    test_scores = {u: sfn(test_sq_dict[u]) for u in TEST}
-    all_s = np.concatenate([test_scores[u] for u in TEST])
+    test_scores = {u: sfn(test_sq_dict[u]) for u in test_data}
+    all_s = np.concatenate([test_scores[u] for u in test_data])
     auc_l = roc_auc_score(all_yl, all_s) if len(np.unique(all_yl)) > 1 else 0
     auc_f = roc_auc_score(all_y, all_s) if len(np.unique(all_y)) > 1 else 0
     _ehm = all_ye | (~all_y)
@@ -347,7 +347,7 @@ for sname, sfn in score_types.items():
         if sname == "max" and composite_5 > best_composite_5:
             best_composite_5 = composite_5; best_combo_5 = combo; best_metrics_5 = m.copy()
 
-_max_s = np.concatenate([score_types["max"](test_sq_dict[u]) for u in TEST])
+_max_s = np.concatenate([score_types["max"](test_sq_dict[u]) for u in test_data])
 np.savez(RESULTS_FILE.replace(".json", ".npz"), scores=_max_s, y=all_y, ye=all_ye, yl=all_yl)
 del pipe, head; torch.cuda.empty_cache()
 
