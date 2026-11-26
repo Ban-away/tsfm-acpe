@@ -226,6 +226,7 @@ opt = torch.optim.AdamW([{"params": pipe.model.parameters(), "lr": LR_ENC},
 sch = torch.optim.lr_scheduler.CosineAnnealingLR(opt, T_max=EP)
 
 # 训练
+_inf_count = 0
 t0 = time.time()
 for ep in range(EP):
     perm = np.random.permutation(len(train_tensors))
@@ -256,6 +257,14 @@ for ep in range(EP):
             torch.nn.utils.clip_grad_norm_(pipe.model.parameters(), GRAD_CLIP)
             opt.step()
     sch.step()
+    if not torch.isfinite(loss):
+        _inf_count += 1
+        if _inf_count >= 5:
+            log(f"DIVERGED at ep {ep+1}: loss={loss.item()}")
+            open(os.path.join(OUT_DIR, f"e2v2_{args.init}_{args.train_ds}_to_{args.test_ds}_seed{args.seed}.diverged"), "w").write(f"ep={ep+1} loss={loss.item()}")
+            sys.exit(3)
+    else:
+        _inf_count = 0
     torch.cuda.empty_cache()
     if (ep+1) % 50 == 0:
         log(f"  Ep {ep+1}: loss={loss.item():.4f} ({time.time()-t0:.0f}s)")
