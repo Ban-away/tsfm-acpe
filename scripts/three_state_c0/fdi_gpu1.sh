@@ -5,8 +5,8 @@ export PYTHONPATH=/root/autodl-tmp/code/src
 PY=/root/miniconda3/bin/python
 FD=/root/autodl-tmp/scripts/p0_fdi.py
 LOG=/root/autodl-tmp/logs_results/fdi_gpu1.log
-echo "[fd0] armed $(date), waiting 方案A done (GPU1 parallel)" >> "$Q"
-while ! (grep -q '\[ncm0\] DONE' "$Q" && grep -q '\[ncm1\] DONE' "$Q"); do sleep 60; done
+echo "[fd0] armed $(date), waiting ncm1 (GPU1 free) parallel with DS04" >> "$Q"
+while ! grep -q '\[ncm1\] DONE' "$Q"; do sleep 60; done
 echo "[fd0] start FDI-DS04 A/D x5 (sensor-fault side) $(date)" >> "$Q"
 for s in 42 123 456 789 2024; do
   echo "[fd0] FDI_A_s$s start $(date)" >> "$Q"
