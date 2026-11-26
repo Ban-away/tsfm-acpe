@@ -90,13 +90,12 @@ class UnifiedHead(nn.Module):
 def load_data_split_fdi(W, STR, val_ratio=0.2):
     allX = np.concatenate([e[1] for e in _train_eng]); allW = np.concatenate([e[2] for e in _train_eng])
     mx = allX.mean(0); sx = allX.std(0)+1e-6; mw = allW.mean(0); sw = allW.std(0)+1e-6
-    train_windows_all=[]; val_windows=[]
+    _all_wins=[]
     for eid,X,Wm,ts in _train_eng:
         wt = window_ends(X.shape[0],W,1,STR)
-        uw = [(X[t-W+1:t+1], Wm[t-W+1:t+1].mean(0)) for t in wt if t+1<ts]
-        if not uw: continue
-        n_val = max(1,int(len(uw)*val_ratio))
-        val_windows.extend(uw[:n_val]); train_windows_all.extend(uw[n_val:])
+        _all_wins.extend([(X[t-W+1:t+1], Wm[t-W+1:t+1].mean(0)) for t in wt if t+1<ts])
+    n_val = max(1,int(len(_all_wins)*val_ratio))
+    val_windows = _all_wins[:n_val]; train_windows_all = _all_wins[n_val:]
     train_tensors = [(torch.tensor(((x-mx)/sx).T,dtype=torch.float32), torch.tensor((w-mw)/sw,dtype=torch.float32)) for x,w in train_windows_all]
     val_tensors = [(torch.tensor(((x-mx)/sx).T,dtype=torch.float32), torch.tensor((w-mw)/sw,dtype=torch.float32)) for x,w in val_windows]
     test_data = {}
@@ -148,7 +147,6 @@ def _engines(path):
 _train_eng = _engines(f"{FDI_DIR}/train.parquet")
 _test_eng = _engines(f"{FDI_DIR}/test.parquet")
 log(f"FDI-DS04: train engines {len(_train_eng)}, test engines {len(_test_eng)}, N_CH={N_CH}, N_W={N_W}")
-log(f"C-MAPSS dynamic split: tu={len(tu)} units, train_windows~{_cum}, TEST={TEST}")
 EXP_NAME = f"{args.exp}_c0"
 log(f"N-CMAPSS DS02: N_CH={N_CH}, N_W={N_W}, exp={args.exp}")
 
