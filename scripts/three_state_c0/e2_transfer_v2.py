@@ -305,12 +305,13 @@ for sname, sfn in score_types.items():
     all_s = np.nan_to_num(np.concatenate([test_scores[u] for u in test_data]), nan=0.0, posinf=1e10, neginf=0.0)
     auc_l = roc_auc_score(all_yl, all_s) if len(np.unique(all_yl)) > 1 else 0
     auc_f = roc_auc_score(all_y, all_s) if len(np.unique(all_y)) > 1 else 0
-    auc_e = roc_auc_score(all_ye, all_s) if len(np.unique(all_ye)) > 1 else 0
+    _ehm = all_ye | (~all_y)
+    auc_e = roc_auc_score(all_ye[_ehm], all_s[_ehm]) if len(np.unique(all_ye[_ehm])) > 1 else 0
     for pv in threshold_pcts:
         thr = np.percentile(val_scores, pv)
         m = compute_all_metrics(all_s, all_y, all_yl, thr)
         m["auc_late"] = float(auc_l); m["auc_full"] = float(auc_f)
-        m["auc_early"] = float(auc_e); m["pr_auc_early"] = float(average_precision_score(all_ye, all_s)) if len(np.unique(all_ye))>1 else 0.0
+        m["auc_early"] = float(auc_e); m["pr_auc_early"] = float(average_precision_score(all_ye[_ehm], all_s[_ehm])) if len(np.unique(all_ye[_ehm]))>1 else 0.0
         m["pr_auc"] = float(average_precision_score(all_yl, all_s)) if len(np.unique(all_yl))>1 else 0.0
         m["pr_auc_full"] = float(average_precision_score(all_y, all_s)) if len(np.unique(all_y))>1 else 0.0
         m["paper5"] = float((m["f1"]+m["pr_auc"]+m["auc_late"]+m["prec"]+(1-m["fpr"]))/5)

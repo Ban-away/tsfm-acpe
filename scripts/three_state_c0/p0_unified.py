@@ -319,12 +319,13 @@ for sname, sfn in score_types.items():
     all_s = np.concatenate([test_scores[u] for u in TEST])
     auc_l = roc_auc_score(all_yl, all_s) if len(np.unique(all_yl)) > 1 else 0
     auc_f = roc_auc_score(all_y, all_s) if len(np.unique(all_y)) > 1 else 0
-    auc_e = roc_auc_score(all_ye, all_s) if len(np.unique(all_ye)) > 1 else 0
+    _ehm = all_ye | (~all_y)
+    auc_e = roc_auc_score(all_ye[_ehm], all_s[_ehm]) if len(np.unique(all_ye[_ehm])) > 1 else 0
     for pv in threshold_pcts:
         thr = np.percentile(val_scores, pv)
         m = compute_all_metrics(all_s, all_y, all_yl, thr)
         m["auc_late"] = float(auc_l); m["auc_full"] = float(auc_f)
-        m["auc_early"] = float(auc_e); m["pr_auc_early"] = float(average_precision_score(all_ye, all_s)) if len(np.unique(all_ye))>1 else 0.0
+        m["auc_early"] = float(auc_e); m["pr_auc_early"] = float(average_precision_score(all_ye[_ehm], all_s[_ehm])) if len(np.unique(all_ye[_ehm]))>1 else 0.0
         m["pr_auc"] = float(average_precision_score(all_yl, all_s)) if len(np.unique(all_yl))>1 else 0.0
         m["pr_auc_full"] = float(average_precision_score(all_y, all_s)) if len(np.unique(all_y))>1 else 0.0
         m["score"] = sname; m["threshold"] = f"P{pv}"; m["threshold_source"] = "validation_set"
@@ -340,6 +341,8 @@ for sname, sfn in score_types.items():
         if sname == "max" and composite_5 > best_composite_5:
             best_composite_5 = composite_5; best_combo_5 = combo; best_metrics_5 = m.copy()
 
+_max_s = np.concatenate([score_types["max"](test_sq_dict[u]) for u in TEST])
+np.savez(RESULTS_FILE.replace(".json", ".npz"), scores=_max_s, y=all_y, ye=all_ye, yl=all_yl)
 del pipe, head; torch.cuda.empty_cache()
 
 # 保存结果
