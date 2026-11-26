@@ -16,12 +16,12 @@ for ds in ["DS04", "DS07"]:
         for arm, extra in [("A", ["--no-film"]), ("D", [])]:
             tag = f"ncm_{ds}_{arm}_s{s}"
             if not os.path.exists(f"{RES}/p0_unified_{tag}.json"):
-                tasks.append((NCM, ["--dataset", ds, "--exp", "finetune", "--seed", str(s), "--tag", tag] + extra, tag))
+                tasks.append((NCM, ["--dataset", ds, "--exp", "finetune", "--seed", str(s), "--tag", tag, "--head-clip"] + extra, tag))
 for s in [42, 123, 456, 789, 2024]:
     for arm, extra in [("A", ["--no-film"]), ("D", [])]:
         tag = f"fdDS04_{arm}_s{s}"
         if not os.path.exists(f"{RES}/p0_unified_{tag}.json"):
-            tasks.append((FD, ["--exp", "finetune", "--seed", str(s), "--tag", tag] + extra, tag))
+            tasks.append((FD, ["--exp", "finetune", "--seed", str(s), "--tag", tag, "--head-clip"] + extra, tag))
 
 gpu_pool = queue.Queue()
 for g in range(NGPU):
