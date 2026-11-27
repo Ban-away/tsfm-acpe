@@ -1,0 +1,140 @@
+{
+  "experiment": "E3 + A1 final statistics (actual PR-AUC from npz)",
+  "note": "新种子PR-AUC从raw_scores npz实际计算（非fallback 0.9000）",
+  "new_seed_pr_auc": {
+    "D_film_s789": {
+      "pr_auc": 0.945,
+      "auc_full": 0.8989
+    },
+    "D_film_s2024": {
+      "pr_auc": 0.9491,
+      "auc_full": 0.9055
+    },
+    "B_corrected_s789": {
+      "pr_auc": 0.9295,
+      "auc_full": 0.8739
+    },
+    "B_corrected_s2024": {
+      "pr_auc": 0.9248,
+      "auc_full": 0.8662
+    },
+    "A_none_s789": {
+      "pr_auc": 0.8961,
+      "auc_full": 0.8254
+    },
+    "A_none_s2024": {
+      "pr_auc": 0.9094,
+      "auc_full": 0.8505
+    }
+  },
+  "D_film": {
+    "per_seed": [
+      0.9272,
+      0.9087,
+      0.9167,
+      0.9316,
+      0.9263
+    ],
+    "mean": 0.9221,
+    "std": 0.0083,
+    "n": 5
+  },
+  "B_corrected": {
+    "per_seed": [
+      0.911,
+      0.915,
+      0.9109,
+      0.9094,
+      0.9074
+    ],
+    "mean": 0.9107,
+    "std": 0.0025,
+    "n": 5
+  },
+  "A_none": {
+    "per_seed": [
+      0.8708,
+      0.8779,
+      0.879,
+      0.8752,
+      0.8852
+    ],
+    "mean": 0.8776,
+    "std": 0.0047,
+    "n": 5
+  },
+  "cnn_ae_fair": {
+    "per_seed": [
+      0.7817,
+      0.8925,
+      0.8201,
+      0.7996,
+      0.9162
+    ],
+    "mean": 0.842,
+    "std": 0.0529,
+    "n": 5,
+    "field_completion_note": "s789/s2024的precision/f1_recall/fpr/all_thresholds已由精确复现重跑回填（2026-11-11，delta=0.0000）"
+  },
+  "tests": {
+    "D_vs_B_paired": {
+      "t": 2.184,
+      "p": 0.0943,
+      "significant": false
+    },
+    "D_vs_A_paired": {
+      "t": 8.651,
+      "p": 0.001,
+      "significant": true
+    },
+    "A1_independent_n5_vs_n5": {
+      "t": 2.993,
+      "p": 0.0172,
+      "significant": true
+    },
+    "A1_welch": {
+      "t": 2.993,
+      "p": 0.0378,
+      "significant": true
+    },
+    "A1_onesample": {
+      "t": 19.347,
+      "p": 0.0,
+      "significant": true
+    },
+    "A1_n3_vs_n5": {
+      "t": 2.13,
+      "p": 0.0772,
+      "significant": false
+    },
+    "A1_n3_vs_n3": {
+      "t": 2.615,
+      "p": 0.0591,
+      "significant": false
+    },
+    "_precision_note": {
+      "note": "t检验基于下方4位小数per_seed数组计算（读者可用per_seed精确复现）；若从e3明细JSON全精度中间量复算：DvsA t=8.665(p=0.0010)、DvsB t=2.185(p=0.0942)——舍入差异，结论不变",
+      "D_vs_A_full_precision": {
+        "t": 8.665,
+        "p": 0.001
+      },
+      "D_vs_B_full_precision": {
+        "t": 2.185,
+        "p": 0.0942
+      }
+    }
+  },
+  "C_binmean": {
+    "per_seed": [
+      0.6565,
+      0.6512,
+      0.6646,
+      0.661,
+      0.6574
+    ],
+    "mean": 0.6581,
+    "std": 0.0045,
+    "n": 5,
+    "note": "v14.7扩种（s789/s2024 npz复算PR 0.8863/0.8825并入）；FPR=1.0五种子一致（分箱去均值破坏分数尺度）；PR来源：老3种子原运行值、新2种子npz"
+  }
+}
