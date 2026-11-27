@@ -28,6 +28,7 @@ parser.add_argument("--lr-head", type=float, default=5e-3)
 parser.add_argument("--head-clip", action="store_true")
 parser.add_argument("--dataset", type=str, default="DS02")
 parser.add_argument("--no-film", action="store_true")
+parser.add_argument("--c-dim", type=int, default=4)
 args = parser.parse_args()
 if not args.tag:
     args.tag = f"{args.exp}_s{args.seed}"
@@ -90,7 +91,7 @@ class UnifiedHead(nn.Module):
 def load_data_split_ncmapss(W, STR, val_ratio=0.2):
     all_X=[];all_W=[];train_windows_all=[];val_windows=[]
     for u in tu:
-        ud=adapter.load_unit(u);X,Wm,cyc=ud["X"],ud["W"],ud["cyc"]
+        ud=adapter.load_unit(u);X,Wm,cyc=ud["X"],ud["W"][:,:N_W],ud["cyc"]
         all_X.append(X);all_W.append(Wm)
         wt=window_ends(X.shape[0],W,1,STR)
         unit_windows=[]
@@ -108,7 +109,7 @@ def load_data_split_ncmapss(W, STR, val_ratio=0.2):
                  torch.tensor((ww-mw)/sw,dtype=torch.float32)) for xw,ww in val_windows]
     test_data={}
     for u in TEST:
-        ud=adapter.load_unit(u);X,Wm,cyc=ud["X"],ud["W"],ud["cyc"]
+        ud=adapter.load_unit(u);X,Wm,cyc=ud["X"],ud["W"][:,:N_W],ud["cyc"]
         wt=np.array([t for t in window_ends(X.shape[0],W,1,STR) if t>=W])
         lab=label_row(labels_df,u);t_s=int(lab.t_s_row)-ud["first_row"]
         test_data[u]={"X":X,"Wm":Wm,"cyc":cyc,"t_s":t_s,
@@ -143,7 +144,7 @@ DS_PATHS = {"DS02":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS02-006.h5
 DS_PATH = DS_PATHS[args.dataset]
 cfg_data = load_config(None, {"data.kind":"ncmapss","data.path":DS_PATH,"data.dataset":args.dataset})
 adapter = get_adapter(cfg_data)
-N_CH = len(adapter.var_names()[0]); N_W = 4
+N_CH = len(adapter.var_names()[0]); N_W = args.c_dim
 labels_df, _ = build_or_load(adapter, "/root/autodl-tmp/pilot/repo/runs/cache")
 if args.dataset == "DS02":
     tu = [2,5,10,16,18]; TEST = [11,14,15,20]
