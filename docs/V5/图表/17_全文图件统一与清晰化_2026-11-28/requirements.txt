@@ -1,6 +1,0 @@
-matplotlib
-numpy
-pandas
-h5py
-PyMuPDF
-Pillow
