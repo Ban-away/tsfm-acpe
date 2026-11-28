@@ -1,0 +1,427 @@
+[
+  {
+    "label": "fig:engine-stations",
+    "file": "figures/fig-engine-stations.png",
+    "width_cm": 9.0,
+    "caption": "N-CMAPSS 数据集所依托的双转子涡扇发动机结构与主要测点位置（据文献~\\cite{ariaschao2021}绘制）",
+    "raster": true
+  },
+  {
+    "label": "fig:sensor-channels",
+    "file": "figures/fig-sensor-channels.pdf",
+    "width_cm": 16.0,
+    "caption": "N-CMAPSS 数据集十四通道的物理类型构成（四类通道均为布置在气路与转子上的物理测点，不含由测点换算得到的派生量）",
+    "native_mm": [
+      151.89,
+      52.32
+    ],
+    "scale": 1.0534,
+    "span_count": 16,
+    "effective_min": 7.58,
+    "effective_p10": 7.58,
+    "effective_median": 8.01,
+    "effective_max": 9.69,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "温度                         T24 · T30 · T48 · T50           压气机与涡轮各出口总温 4 路\n\n压力                  P2 · P15 · P21 · P24 · Ps30 · P40 · P50       沿气路逐级静压，反映通流能力与流阻 7 路\n\n转速                              Nf · Nc              风扇与核心机转速，刻画运行点 2 路\n\n流量                           Wf               燃油供给量，反映负荷需求 1 路"
+  },
+  {
+    "label": "fig:nc-redundancy",
+    "file": "figures/fig-nc-redundancy.pdf",
+    "width_cm": 16.0,
+    "caption": "通道与工况变量的相关性及通道间的共线结构（其中 (a) 为各通道与高度、马赫数、油门角、进口总温的 Pearson 相关系数；(b) 为通道两两相关系数的下三角矩阵，红框标出 $r\\geq 0.999$ 的三对共线通道（P15/P21、Ps30/P40、T30/Nc），上三角留空仅为避免重复；色标自 $-0.45$ 至 $1.0$，按实际取值截断）",
+    "native_mm": [
+      177.24,
+      95.77
+    ],
+    "scale": 0.9027,
+    "span_count": 114,
+    "effective_min": 6.86,
+    "effective_p10": 6.86,
+    "effective_median": 6.86,
+    "effective_max": 9.66,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "     (a) 通道与四个工况量               (b) 通道两两相关（红框 = r ≥ 0.999）\n                                                                                                                         1.0\n T24  -0.64   -0.50  +0.26  +0.68        T24\n T30  -0.21   -0.11  +0.69  +0.25        T30\n                                                                                                                         0.8\n T48  +0.01  +0.09  +0.83  +0.03        T48\n T50  -0.52   -0.44  +0.41  +0.54        T50\n                                                                                                                         0.6\n P15  -0.95   -0.86   -0.30  +0.96        P15\n  P2  -0.99   -0.92   -0.54  +0.99         P2                                                                                                                         0.4 r\n P21  -0.95   -0.86   -0.30  +0.96        P21\n P24  -0.89   -0.78   -0.13  +0.90        P24                                                                                                                         0.2    Pearson\nPs30  -0.63   -0.52  +0.28  +0.65        Ps30\n P40  -0.63   -0.53  +0.28  +0.66        P40                                                                        0.0\n P50  -0.98   -0.92   -0.39  +0.96        P50\n  Nf  +0.39  +0.45  +0.98   -0.35         Nf                                                                          -0.2\n Nc  -0.18   -0.08  +0.71  +0.22        Nc\n Wf  -0.49   -0.38  +0.44  +0.51        Wf                                                                          -0.4\n         alt  Mach  TRA   T2                   T24   T30   T48   T50   P15  P2   P21   P24   Ps30   P40   P50  Nf  Nc  Wf\n                                                      红"
+  },
+  {
+    "label": "fig:nc-conditioning",
+    "file": "figures/fig-nc-conditioning.pdf",
+    "width_cm": 16.0,
+    "caption": "传感信号中工况与退化的量级对比（其中 (a) 为以高度、马赫数、油门角、进口总温对每个通道作最小二乘回归的 $R^{2}$，横轴自 0.965 起，仅为分辨 0.97 与 0.999 的差异；(b) 为固定巡航窗口内寿命早期与末期样本的均值差，除以该通道全域跨度；(c) 为同一窗口内 T50 的样本级分布，早期取 $RUL\\geq 80$、末期取 $RUL\\leq 20$，两组样本量分别为 4344 与 11642）",
+    "native_mm": [
+      180.1,
+      105.19
+    ],
+    "scale": 0.8884,
+    "span_count": 72,
+    "effective_min": 6.93,
+    "effective_p10": 6.93,
+    "effective_median": 6.93,
+    "effective_max": 9.51,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "          (a) 线性工况模型对 14 个传感器的解释力        (b) 退化偏移相对工况跨度的大小\n     T24                                               0.999                               2.17%\n     T30                                            0.997                0.57%\n     Nc                                        0.994             0.05%\n      P2                                       0.993                           1.20%\n     P21                                      0.993                             1.28%\n     P15                                      0.993                             1.28%\n     T48                                      0.992                                               2.99%\n     P24                                    0.991                               1.35%\n      Nf                                    0.991                        0.63%\n     P50                                    0.990                           0.90%\n     T50                               0.987                                                          3.43%\n     P40                        0.982                                   0.68%\n     Ps30                        0.981                                   0.72%\n     Wf             0.973                                                   1.21%\n           0.97      0.98      0.99      1.00      0       1       2       3       4\n         由工况解释的方差占比            退化偏移 ÷ 通道全域跨度\n          (c) 窗口内 T50 分布：统计上整体右移，但两组自身都宽于位移\n\n                                   Δ = 22.6 K（+2.14%）      寿命早期 RUL ≥ 80（4344 点）\n                                           寿命末期 RUL ≤ 20（11642 点）   0.04\n概率密度 0.02\n\n   0.00\n           1040       1050       1060       1070       1080       1090       1100\n         压气机出口温度 T50 / R（同一巡航工况：alt 29–31 kft、Mach 0.68–0.72）\n                                       每"
+  },
+  {
+    "label": "fig:degradation-chain",
+    "file": "figures/fig-degradation-chain.pdf",
+    "width_cm": 16.0,
+    "caption": "燃机典型退化形式的传导路径与通道响应",
+    "native_mm": [
+      164.59,
+      82.04
+    ],
+    "scale": 0.9721,
+    "span_count": 36,
+    "effective_min": 6.26,
+    "effective_p10": 8.14,
+    "effective_median": 8.94,
+    "effective_max": 9.72,
+    "fonts": [
+      "DejaVuSans",
+      "DejaVuSans-Oblique",
+      "MicrosoftYaHei"
+    ],
+    "text": " 部件退化形式          物理后果          传感通道响应\n\n 压气机流道积垢         通流能力下降         温度类通道抬升\n  与叶片侵蚀          压气机效率降低        （排气温度 T50）\n\n 燃烧室喷嘴结焦         燃烧组织破坏         温度与流量偏移\n 与火焰筒烧蚀          燃烧效率下降          （T50、燃油流量）\n\n 透平叶片蠕变          气动效率下降         温度与功率变化\n热疲劳与高温腐蚀         承压能力降低           （T50、电功率）\n\n 轴承与齿轮箱          机械激励增强         振动类通道抬升\n 交变载荷磨损          摩擦损耗上升         气路参数响应滞后"
+  },
+  {
+    "label": "fig:nc-envelope",
+    "file": "figures/fig-nc-envelope.pdf",
+    "width_cm": 16.0,
+    "caption": "DS01 子集的飞行剖面与机组规模（其中 (a) 为六台机组全量样本按 25 行抽 1 行得到 196266 点的飞行包线，格内为样本数，色标取对数；(b) 为机组 \\#2 第 3 循环的完整航段，全长 13229 秒；(c) 为高度分布按 1 kft 分箱；(d) 为六台机组的循环数与样本量）",
+    "native_mm": [
+      215.09,
+      102.53
+    ],
+    "scale": 0.7439,
+    "span_count": 78,
+    "effective_min": 4.37,
+    "effective_p10": 6.03,
+    "effective_median": 7.74,
+    "effective_max": 7.96,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "            (a) 六台机组的飞行包线（196 266 点）样本数（log）       (b) 一个循环内的工况记录（机组#2 第 3 循环，13229 秒）\n\n                                            高度 alt / kft\n      30                                                   103    30    马赫数 Mach                      0.75    kft                                                         kft                                                                  Mach\n /\n      20                                                   102 /                                                   20                                    0.50    alt                                                                alt\n\n                                                             101   高度 10                                           高度 10                                    0.25                                                                                                                                                                                                  飞行马赫数                                         爬升       巡航／下降\n       0                                                   100     0                                    0.00\n         0.0        0.2        0.4        0.6                  0        5000      10000\n           飞行马赫数 Mach                航段内时刻 / s（1 Hz）\n            (c) 高度分布（1 kft 分箱）                                (d) 六台机组的寿命与样本量（共 4.9 M 样本）\n                                                 #6                        94 循环 ｜ 0.84 M 样本\n                                                 #5                       89 循环 ｜ 1.28 M 样本   10000\n样本数                                               #4#3                        95100循环循环｜ 0.41｜ 0.89M 样本M 样本    5000\n                                                 #2                   75 循环 ｜ 1.05 M 样本\n                                                 #1                         100 循环 ｜ 0.43 M 样本\n       0\n        0         10        20        30             0         50        100\n             高度 alt / kft                  寿命长度 / 循环数\n\n   据             实读  的机组         剩余 命  包         本 每  点  的    点的六边形分     格"
+  },
+  {
+    "label": "fig:nc-degradation",
+    "file": "figures/fig-nc-degradation.pdf",
+    "width_cm": 16.0,
+    "caption": "退化轨迹与故障注入（其中 (a) 为六台机组的剩余寿命随绝对循环数递减的轨迹，括号内为各机组寿命循环数；(b) 为 DS01 与 DS02 首台机组被改写的健康参数轨迹；(c) 为十个健康参数在两个子集的峰值幅度（$\\times10^{3}$），空格表示该子集未改写此通道；(d) 为六台机组高压涡轮效率修正量随循环的增长，空心点为首次达到峰值 35\\% 的位置，该比例是给出可比起点的经验设定）",
+    "native_mm": [
+      203.17,
+      97.27
+    ],
+    "scale": 0.7875,
+    "span_count": 83,
+    "effective_min": 6.14,
+    "effective_p10": 6.14,
+    "effective_median": 6.38,
+    "effective_max": 8.43,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "         (a) 六台机组的退化轨迹            (b) 被改写的退化通道（首台机组）(c) 峰值幅度 ×10³（— 为未改写）\n                                   0.00                                       fan_eff    —      —                 #1（100 循环）\n   100          #2（75 循环）                                                  fan_flowLPC_eff    ——      ——\n                 #3（100 循环）                                             LPC_flow    —      —\n                #4（95 循环）                                               HPC_eff    —      —\n                                   -0.01       s01 · HPT_eff            HPC_flow    —      —                #5（89 循环）    80                                             s02 · HPT_eff              HPT_eff      19           19                #6（94 循环）\n                                              —           23循环                                                                           健康参数修正量             s02s02 ·· LPT_effLPT_flow           HPT_flowLPT_eff    —      —\n/                                -0.02                                LPT_flow    —           18\n    60                           0        50       100              s01          s02\nRUL                      循环数 cycle\n                                            (d) 六台机组的退化起点（颜色同 (a)；空心点 = |修正量| 首次达峰值的 35%）\n    40                                        ×10³剩余寿命\n\n    20                         10                                                               效率修正|\n\n     0                                                  |HPT  0\n      0       50      100        0        20       40       60       80       100\n      循环数 cycle                   循环数 cycle\n\n  据            的     康         剩余 命  按机组        的机组编   官方的"
+  },
+  {
+    "label": "fig:framework-arch",
+    "file": "figures/fig-framework-arch.pdf",
+    "width_cm": 13.5,
+    "caption": "Chronos-FRD 检测框架总体架构",
+    "native_mm": [
+      112.86,
+      105.83
+    ],
+    "scale": 1.1962,
+    "span_count": 68,
+    "effective_min": 7.41,
+    "effective_p10": 7.89,
+    "effective_median": 8.37,
+    "effective_max": 11.96,
+    "fonts": [
+      "CambriaMath",
+      "MicrosoftYaHei",
+      "MicrosoftYaHei-Bold",
+      "STIXTwoMath-Regular",
+      "Times-Roman",
+      "Tinos",
+      "Type3 (8 0 R)"
+    ],
+    "text": "    告警                                                             z′ = z⊙(1+γ)+δ\n             重构窗口 X̂（示意）                                       z′\n  阈值判定\n    τ = P99, k = 3\n               解码器                   FiLM  线性层\n\n                                                                                                        γ, δ\n 重构误差打分                                                    z′\n                                                                                      z\n   s=max_i(mean_t s)\n                                                                     ε ~ N(0, I)\n            变分瓶颈 + 工况调制\n                               采样      工况 c\n\n     |X − X̂|²                                       h\n                            均值 μ      log σ²(c) 打分与判定                           Chronos 编码器\n  训练目标       预训练初始化 · 全解冻微调\nL = MAE + 10⁻³·KL\n 仅健康段 · 端到端                                          h 通道表征\n                                                   patch 嵌入\n              全局统计标准化             (b) 瓶颈与调制                  编码器内恒等归一化\n\n\n\n            原始输入窗口 X（示意）\n                            (a) 检测框架总览\n patch 嵌入   通道表征 h   隐变量 z / z′    重构误差   工况/训练支路   信号示意"
+  },
+  {
+    "label": "fig:seed-stability",
+    "file": "figures/fig-seed-stability.pdf",
+    "width_cm": 13.5,
+    "caption": "五个随机种子的综合得分（横轴为运行序号，点线为均值 0.9221，阴影带为 $\\pm$1 标准差 0.0083；纵轴自 0.897 起以显示种子间波动，绝对差异见数值标注）",
+    "native_mm": [
+      127.78,
+      48.43
+    ],
+    "scale": 1.0565,
+    "span_count": 19,
+    "effective_min": 8.66,
+    "effective_p10": 8.66,
+    "effective_median": 8.77,
+    "effective_max": 9.51,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "    0.94                                               0.9316\n            0.9272                                         0.9263    0.93                                                       +1σ\n\n                                        均值\n    0.92综合得分                                                           −1σ\n    0.91                             0.9167\n                        0.9087\n    0.90\n\n       种子 1    种子 2    种子 3    种子 4    种子 5"
+  },
+  {
+    "label": "fig:film-structure",
+    "file": "figures/fig-film-structure.pdf",
+    "width_cm": 13.5,
+    "caption": "工况条件化调制的双支路结构与数据流向（本文主实验取 $d_c=4$）",
+    "native_mm": [
+      128.0,
+      46.0
+    ],
+    "scale": 1.0547,
+    "span_count": 45,
+    "effective_min": 4.96,
+    "effective_p10": 6.5,
+    "effective_median": 9.81,
+    "effective_max": 10.76,
+    "fonts": [
+      "Cmsy10",
+      "DejaVuSans",
+      "DejaVuSans-Oblique",
+      "MicrosoftYaHei",
+      "STIXGeneral-Italic"
+    ],
+    "text": "编码表征     变分采样          FiLM 调制      解码重构̂\n   h            z = μ + σ ⊙ε         z0 = z ⊙(1 + γ) + δ       X\n\n\n\n   工况向量            线性映射\n       c ∈ℝdc                γ = Wγc + bγ, δ = Wδc + bδ"
+  },
+  {
+    "label": "fig:training",
+    "file": "figures/fig-training.pdf",
+    "width_cm": 16.0,
+    "caption": "训练轮数与学习率预热对综合得分的作用（纵轴数值用于组内趋势比较）",
+    "native_mm": [
+      172.6,
+      63.68
+    ],
+    "scale": 0.927,
+    "span_count": 31,
+    "effective_min": 7.42,
+    "effective_p10": 7.42,
+    "effective_median": 7.69,
+    "effective_max": 8.34,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "                           (a) 训练轮数的作用                                          (b) 学习率预热的作用\n\n    0.92                                                        0.92\n         0.901                               0.898                   无预热 0.901\n    0.90                                                        0.90\n\n    0.88                                                        0.88\n\n    0.86                                                        0.86                                                                                                                0.846综合得分                                                                               综合得分\n                                                     0.833           0.834    0.84                                                        0.84\n\n    0.82                                                        0.82\n\n    0.80                                                        0.80\n        300                400                500           10                                   50\n             训练轮数                       预热轮数"
+  },
+  {
+    "label": "fig:threshold-joint",
+    "file": "figures/fig-threshold-joint.pdf",
+    "width_cm": 16.0,
+    "caption": "阈值百分位与窗口分数聚合方式的联合敏感性（完整配置，seed 42；四种聚合方式各为一条线，横轴为健康验证集分数所取的分位，圆圈标出各线在该指标下的最优点）。综合得分按五项等权计算，两个 AUC 分量不随阈值变化，曲线起伏来自 $F_1$、精确率与误报率",
+    "native_mm": [
+      173.49,
+      105.69
+    ],
+    "scale": 0.9222,
+    "span_count": 54,
+    "effective_min": 6.13,
+    "effective_p10": 7.47,
+    "effective_median": 7.65,
+    "effective_max": 8.76,
+    "fonts": [
+      "DejaVuSans",
+      "DejaVuSans-Oblique",
+      "MicrosoftYaHei"
+    ],
+    "text": "        取窗口内最大值      取前三个最大值均值      取后半段均值      取窗口内均值\n\n  综合得分 ↑                                         F1 ↑\n0.90\n                                                              0.88\n0.85\n\n                                                              0.86\n0.80\n\n                                                              0.84\n     P85           P90     P93   P95   P97   P99        P85           P90     P93   P95   P97   P99\n         健康验证集阈值百分位                  健康验证集阈值百分位\n\n  误报率 FPR ↓                    准确率 ↑\n\n 0.6                                                          0.84\n\n                                                              0.82\n 0.4\n                                                              0.80\n\n 0.2                                                          0.78\n\n     P85           P90     P93   P95   P97   P99        P85           P90     P93   P95   P97   P99\n         健康验证集阈值百分位                  健康验证集阈值百分位"
+  },
+  {
+    "label": "fig:threshold-tradeoff",
+    "file": "figures/fig-threshold-tradeoff.pdf",
+    "width_cm": 13.5,
+    "caption": "阈值分位对检测指标的影响及召回—误报权衡",
+    "native_mm": [
+      135.0,
+      64.0
+    ],
+    "scale": 1.0,
+    "span_count": 44,
+    "effective_min": 5.74,
+    "effective_p10": 7.4,
+    "effective_median": 8.3,
+    "effective_max": 9.5,
+    "fonts": [
+      "DejaVuSans",
+      "DejaVuSans-Oblique",
+      "MicrosoftYaHei"
+    ],
+    "text": "         (a) 阈值分位—指标曲线                   (b) 召回率—误报率\n    1.0                                           1.0                                  99\n\n                                                  0.9    0.8                                                                                   95\n                                                  0.8               %\n\n                                  /    0.6                                                P99\n                                                  0.7                                  90指标值                                           召回率    0.4                                           0.6                                                          阈值分位\n        召回率                                                              85                                                  0.5    0.2        F1\n        误报率             P99         0.4            等 F1 线\n    0.0                                                                            80\n       80     85     90     95    100        0.0      0.2      0.4      0.6\n         阈值分位 / %               误报率"
+  },
+  {
+    "label": "fig:c12-arch",
+    "file": "figures/fig-c12-arch.pdf",
+    "width_cm": 13.5,
+    "caption": "重构目标与预测目标的架构对照（C0 配置，5 个随机种子，均值$\\pm$标准差）",
+    "native_mm": [
+      135.0,
+      55.0
+    ],
+    "scale": 1.0,
+    "span_count": 26,
+    "effective_min": 8.0,
+    "effective_p10": 8.0,
+    "effective_median": 8.3,
+    "effective_max": 9.5,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "         (a) AUC(late)                            (b) 正常误报率\n\n     self                        0.9812                         0.0759\n\n   next                         0.9818                       0.0808\n\nnext_ps                               0.9878                                       0.2281\n\n  D臂                           0.9831                          0.0998\n\n        0.975     0.980     0.985     0.990     0.00   0.05   0.10   0.15   0.20   0.25\n                     AUC(late)              正常误报率"
+  },
+  {
+    "label": "fig:film-gain",
+    "file": "figures/fig-film-gain.pdf",
+    "width_cm": 13.5,
+    "caption": "工况条件化增益（D$-$A）的跨数据集对照（配对均值$\\pm$标准差）",
+    "native_mm": [
+      135.0,
+      55.0
+    ],
+    "scale": 1.0,
+    "span_count": 14,
+    "effective_min": 8.3,
+    "effective_p10": 8.3,
+    "effective_median": 8.3,
+    "effective_max": 9.0,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "N-CMAPSS DS02                                                          +0.0445\n\nN-CMAPSS DS04                                                          +0.0642\n\nN-CMAPSS DS07                                                          +0.0666\n\n      FDI-DS04                                                          +0.0159\n\n\n                0.00           0.02           0.04           0.06           0.08\n                     综合得分增益（D−A）"
+  },
+  {
+    "label": "fig:dynamic-response-validation",
+    "file": "figures/fig-dynamic-response-validation.pdf",
+    "width_cm": 13.5,
+    "caption": "动态响应与受控关系异常验证。（a）UCI-MGT 的完整控制—功率轨迹；（b）Independent 的功率与温度响应；（c）UCI-MGT 上 ARX、NARX 与简化状态空间模型的受控异常 AUC；（d）Independent 真实正常数据上的合成异常 AUC。",
+    "native_mm": [
+      135.0,
+      112.0
+    ],
+    "scale": 1.0,
+    "span_count": 58,
+    "effective_min": 7.5,
+    "effective_p10": 8.2,
+    "effective_median": 8.3,
+    "effective_max": 9.5,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "         (a) UCI-MGT   电功率 / W                (b) Independent：功率与温度\n                                  3500    10                                  功率     温度 T5 #1\n                                            2\n                                  3000\nV  8\n/                                         0                                  2500\n\n     6                                           -2                                  2000   标准化值 输入电压\n     4                            1500      -4\n                                  1000      -6\n              1        2        3              0      1000     2000\n         时间 / h                 样本序号\n\n         (c) UCI-MGT：模型对照                     (d) Independent：异常对照\n                                                      0.963    1.0                                             1.0\n          0.878                                                  0.873     0.854\n                    0.807     0.784\n    0.8                                             0.8\nAUC 0.6                                         AUC 0.6\n中位 0.4                           中位 0.4\n\n    0.2                                             0.2\n\n    0.0                                             0.0\n        ARX    NARX  状态空间         功率     T5 #1      T7"
+  },
+  {
+    "label": "fig:chronos-film-ablation",
+    "file": "figures/fig-chronos-film-ablation.pdf",
+    "width_cm": 16.0,
+    "caption": "Chronos-FiLM 消融与校准对照。（a）UCI-MGT 与 Independent 上 FiLM、无 FiLM 和 ARX 的中位 AUC；（b）三种模型的最高正常误报率；（c）UCI-MGT 归纳校准与不同序列内部署校准窗口下的最高正常误报率。Independent 结果为 42、123、456 三组种子的汇总",
+    "native_mm": [
+      161.98,
+      61.42
+    ],
+    "scale": 0.9878,
+    "span_count": 54,
+    "effective_min": 7.21,
+    "effective_p10": 7.21,
+    "effective_median": 8.2,
+    "effective_max": 9.38,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "                                  Chronos-FiLM    无 FiLM      ARX\n\n         (a) FiLM 消融的中位 AUC           (b) 最高正常误报率                    (c) UCI-MGT 标定敏感性\n                                 0.963      30                                            40.20                         0.961                                                                      25.49    1.0                                                                   40\n             %                          %                  0.878                                   25   23.82                             0.835             /                          /\n    0.8                                   20                              30\n          0.545AUC 0.6      0.543                                   15      12.29                                                                   20                                                                                                    15.44中位 0.4                              10\n                                                                   10    0.2                                                                            最高正常误报率  5                                                                            最高正常误报率\n                                                             1.76    1.96    1.45                              1.76    2.54\n    0.0                               0                               0\n        UCI-MGT   Independent          UCI-MGT   Independent      归纳式 部署  部署  部署\n                                                                                                             0.1     0.2     0.3"
+  },
+  {
+    "label": "fig:fdi-aero-gt-supplement",
+    "file": "figures/fig-fdi-aero-gt-supplement.pdf",
+    "width_cm": 16.0,
+    "caption": "配对一致性、噪声鲁棒性与动态增益汇总。（a）FDI DS03/DS04 的 obs--truth 配对 AUC 与 Top-1/Top-3 定位准确率（特权参考上界）；（b）AeroEngine 原 E3 配对残差的窗口级与航班级 AUC 随噪声及跨个体的变化；（c）GT-SysID 其余 30 条轨迹分目标的动态历史平均 NRMSE 增益（相对无驱动输入）",
+    "native_mm": [
+      162.5,
+      63.92
+    ],
+    "scale": 0.9846,
+    "span_count": 59,
+    "effective_min": 6.79,
+    "effective_p10": 6.79,
+    "effective_median": 8.17,
+    "effective_max": 9.35,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "         (a) FDI 观测—真值配对              (b) AeroEngine 残差鲁棒性         (c) GT-SysID 动态历史增益\n                                            1.2          AUC     Top-1     Top-3        窗口 AUC   飞行级 AUC      0.4\n                                                                       1.000                                                        1.000                                                                                                         0.344                                                                    0.993     1.000    1.0                                                                                                               0.329                                 0.917        1.0  0.958                                                               0.938                         0.876                                                                                              0.311 0.308\n                             0.822                                         0.849          0.772                                                                     0.3    0.8          0.729                      0.8         0.751            增益\n              0.601                                                                                                  0.223\n    0.6                                AUC 0.6                                    0.2指标值                                                                                                                             NRMSE\n    0.4                                     0.4                     平均                                                                                   0.1\n    0.2                                     0.2\n\n    0.0                                     0.0                                    0.0\n          DS03       DS04         噪声 0 噪声 2 B 机组B 机组            Fnet N1  N2  T45  Wf\n                                     噪声 3"
+  },
+  {
+    "label": "fig:3w-transition",
+    "file": "figures/fig-3w-transition.pdf",
+    "width_cm": 13.5,
+    "caption": "3W 跨领域过渡态对照（正常包络带基线，非燃机）。（a）按真实相位分层的包络偏离 AUC：过渡态 0.787 高于稳态 0.585；（b）超包络通道比例均值：过渡态高于正常与稳态",
+    "native_mm": [
+      130.14,
+      44.96
+    ],
+    "scale": 1.0374,
+    "span_count": 26,
+    "effective_min": 8.09,
+    "effective_p10": 8.38,
+    "effective_median": 8.61,
+    "effective_max": 9.85,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "         (a) 包络偏离检测 AUC                        (b) 平均异常评分\n    1.0                                           0.25\n              0.787                                         0.203\n    0.8                                           0.20\n                           0.585\n    0.6                                           0.15          随机水平\n    0.4                                           0.10                     0.077AUC（相对正常） 0.2                                           0.05\n                                   正常均值    0.0                                                                                                                                                     超包络通道比例（均值） 0.00\n      过渡态故障  稳态故障            过渡态故障  稳态故障"
+  },
+  {
+    "label": "fig:sensor-onset",
+    "file": "figures/fig-sensor-onset.pdf",
+    "width_cm": 16.0,
+    "caption": "u20 机组十四通道重构误差的演化与偏离起始次序（共 12801 个窗口，按寿命均分为 40 段；左：每段取该通道逐窗均方根误差的中位数，按各通道极差归一，白点为达到极差 50\\% 的时刻；右：按偏离起始寿命排序，赭色表示寿命 50\\% 之前即偏离、蓝灰表示此后才偏离）",
+    "native_mm": [
+      169.03,
+      87.96
+    ],
+    "scale": 0.9466,
+    "span_count": 65,
+    "effective_min": 7.38,
+    "effective_p10": 7.38,
+    "effective_median": 8.14,
+    "effective_max": 9.28,
+    "fonts": [
+      "MicrosoftYaHei"
+    ],
+    "text": "          (a) 逐通道重构误差（按通道极差归一）                               (b) 偏离起始排序\n    T24                                                         T24    14%\n    P21                                                        P21    14%\n     P2                                                         P2    14%\n    P15                                                        P15    14%\n    Nc                                                    Nc               64%\n     Nf                                                           Nf               66%\n    T48                                                         T48                    86%\n    T50                                                         T50                    86%\n                                                                                89%传感器通道  Wf                                                  Wf\n   Ps30                                                           Ps30                     91%\n    P40                                                        P40                     91%\n    T30                                                         T30                     94%\n    P24                                                        P24                     94%\n    P50                                                        P50                     94%\n       0        20        40        60        80       100       0    25    50    75   100\n              归一化寿命 / %             达到通道极差 50% 的时刻 / 寿命 %\n\n\n              0.0      0.2      0.4      0.6      0.8      1.0\n         相对该通道 最小值→峰值 的归一化误差"
+  },
+  {
+    "label": "fig:n01-evidence",
+    "file": "figures/fig-n01-evidence.pdf",
+    "width_cm": 16.0,
+    "caption": "四台测试机组的分数轨迹与两种阈值口径（纵轴为逐窗分数的对数，细线为逐窗值、粗线为 121 窗滚动中位数；灰点线为验证集标定的全局 $P_{99}$ 阈值，赭虚线为各机组前 5\\% 健康窗自标定的 $P_{99}$，竖实线为退化起点，空心圆为连续 3 窗首告警时点；u14 的自标定阈值为 0.7999，全程未触发）",
+    "native_mm": [
+      177.8,
+      167.64
+    ],
+    "scale": 0.8999,
+    "span_count": 70,
+    "effective_min": 5.54,
+    "effective_p10": 7.74,
+    "effective_median": 7.74,
+    "effective_max": 8.37,
+    "fonts": [
+      "DejaVuSans",
+      "DejaVuSans-Oblique",
+      "MicrosoftYaHei"
+    ],
+    "text": "    0 u11　退化起点 30.2%\n                     滞后 9.9 h\n分数    -2\nlog10\n    -4\n\n\n      0                20                40                60                80               100\n    0 u14　退化起点 45.0%\n分数    -2\nlog10\n    -4                                       自标定阈值 0.7999，全程未触发\n\n      0                20                40                60                80               100\n    0 u15　退化起点 32.4%\n                        滞后 10.3 h\n分数    -2\nlog10\n    -4\n\n      0                20                40                60                80               100\n    0 u20　退化起点 24.4%\n           提前 20.2 h\n分数 -2\nlog10    -4\n\n\n      0                20                40                60                80               100\n                        归一化寿命 / %\n\n       健康段    晚期段     全局 P99 阈值（验证集 427 窗）       连续 3 窗首告警\n       退化段    退化起点    机组内自标定阈值（前 5% 健康窗 P99）"
+  }
+]
