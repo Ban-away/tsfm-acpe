@@ -1,0 +1,19 @@
+FDI-DS04: train engines 464, test engines 176, N_CH=14, N_W=4
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+训练窗:224 验证窗:55
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  76%|███████▌  | 129/170 [00:00<00:00, 1255.33it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1193.11it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+  Ep 50: loss=566.8766 (77s)
+  Ep 100: loss=319.7212 (153s)
+  Ep 150: loss=272.3283 (230s)
+  Ep 200: loss=253.9211 (306s)
+  Ep 250: loss=228.3668 (383s)
+  Ep 300: loss=227.3024 (459s)
+开始评测...
+
+=> finetune_c0:
+   8指标: max_P85(val) 综合=0.5302 F1=0.3892 FPR=0.1383 AUC_l=0.6559 AUC_f=0.5866 acc=0.3580
+   5指标: max_P85(val) 综合=0.5703 F1=0.3892 FPR=0.1383 AUC_l=0.6559
+   TP=108 FP=13 FN=326 TN=81 n_pos=434 n_neg=94 (463s)
+DONE

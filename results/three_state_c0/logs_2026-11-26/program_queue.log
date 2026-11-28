@@ -1,0 +1,384 @@
+[gpu1] master armed Wed Nov 25 22:44:07 CST 2026, waiting phase0 random to clear
+[gpu0] master armed Wed Nov 25 22:44:07 CST 2026, waiting phase0 freeze+smoke to clear
+[gpu0] phase0 clear Wed Nov 25 23:06:07 CST 2026; start phase1
+[gpu0] ts_fz_s42 start Wed Nov 25 23:06:07 CST 2026
+[gpu1] phase0 clear Wed Nov 25 23:24:08 CST 2026; start phase1
+[gpu1] ts_rd_s42 start Wed Nov 25 23:24:08 CST 2026
+[gpu1] ts_rd_s42 exit=3 Wed Nov 25 23:24:36 CST 2026
+[gpu1] ts_rd_s123 start Wed Nov 25 23:24:36 CST 2026
+[gpu1] ts_rd_s123 exit=3 Wed Nov 25 23:25:06 CST 2026
+[gpu1] ts_rd_s456 start Wed Nov 25 23:25:06 CST 2026
+[gpu0] ts_fz_s42 exit=143 Wed Nov 25 23:25:31 CST 2026
+[gpu0] ts_fz_s123 start Wed Nov 25 23:25:31 CST 2026
+[gpu1] ts_rd_s456 exit=3 Wed Nov 25 23:25:34 CST 2026
+[gpu1] ts_rd_s789 start Wed Nov 25 23:25:34 CST 2026
+[gpu1] ts_rd_s789 exit=3 Wed Nov 25 23:26:04 CST 2026
+[gpu1] ts_rd_s2024 start Wed Nov 25 23:26:04 CST 2026
+[gpu1] ts_rd_s2024 exit=3 Wed Nov 25 23:26:31 CST 2026
+[gpu1] ea_rd_w300_s42 start Wed Nov 25 23:26:31 CST 2026
+[gpu0] master v2 (standard C0, no head-clip) armed Wed Nov 25 23:26:51 CST 2026
+[gpu1] master v2 (standard C0, no head-clip) armed Wed Nov 25 23:26:51 CST 2026
+[gpu0] ts_fz_s42 start Wed Nov 25 23:26:51 CST 2026
+[gpu1] ts_rd_s42 start Wed Nov 25 23:26:51 CST 2026
+[gpu0] ts_fz_s42 exit=3 Wed Nov 25 23:27:20 CST 2026
+[gpu0] ts_fz_s123 start Wed Nov 25 23:27:20 CST 2026
+[gpu0] master v2 (standard C0, no head-clip) armed Wed Nov 25 23:28:37 CST 2026
+[gpu0] ts_fz_s42 start Wed Nov 25 23:28:37 CST 2026
+[gpu0] master v4 (consistent C0 no-head-clip, reuse history) armed Wed Nov 25 23:40:46 CST 2026
+[gpu0] ts_fz_s2024 start Wed Nov 25 23:40:46 CST 2026
+[gpu0] ts_fz_s2024 exit=0 Thu Nov 26 00:03:24 CST 2026
+[gpu0] ts_fz_s123 start Thu Nov 26 00:03:24 CST 2026
+[gpu0] ts_fz_s123 exit=3 Thu Nov 26 00:07:08 CST 2026
+[gpu0] ea_fz_w300_s42 start Thu Nov 26 00:07:08 CST 2026
+[gpu0] ea_fz_w300_s42 exit=0 Thu Nov 26 00:12:16 CST 2026
+[gpu0] ea_fz_w300_s123 start Thu Nov 26 00:12:16 CST 2026
+[gpu0] ea_fz_w300_s123 exit=0 Thu Nov 26 00:17:24 CST 2026
+[gpu0] ea_fz_w300_s456 start Thu Nov 26 00:17:24 CST 2026
+[gpu0] ea_fz_w300_s456 exit=0 Thu Nov 26 00:22:33 CST 2026
+[gpu0] ea_fz_w600_s42 start Thu Nov 26 00:22:33 CST 2026
+[gpu1] ts_rd_s42 exit=0 Thu Nov 26 00:27:38 CST 2026
+[gpu1] ts_rd_s123 start Thu Nov 26 00:27:38 CST 2026
+[gpu1] ts_rd_s123 exit=3 Thu Nov 26 00:28:06 CST 2026
+[gpu1] ts_rd_s456 start Thu Nov 26 00:28:06 CST 2026
+[gpu0] ea_fz_w600_s42 exit=0 Thu Nov 26 00:31:23 CST 2026
+[gpu0] ea_fz_w600_s123 start Thu Nov 26 00:31:23 CST 2026
+[gpu0] ea_fz_w600_s123 exit=0 Thu Nov 26 00:40:16 CST 2026
+[gpu0] ea_fz_w600_s456 start Thu Nov 26 00:40:16 CST 2026
+[gpu0] ea_fz_w600_s456 exit=0 Thu Nov 26 00:49:07 CST 2026
+[gpu0] ea_ft_w300_s42 start Thu Nov 26 00:49:07 CST 2026
+[gpu0] ea_ft_w300_s42 exit=0 Thu Nov 26 01:00:54 CST 2026
+[gpu0] ea_ft_w300_s123 start Thu Nov 26 01:00:54 CST 2026
+[gpu0] ea_ft_w300_s123 exit=0 Thu Nov 26 01:12:43 CST 2026
+[gpu0] ea_ft_w300_s456 start Thu Nov 26 01:12:43 CST 2026
+[gpu0] ea_ft_w300_s456 exit=3 Thu Nov 26 01:13:01 CST 2026
+[gpu0] ea_ft_w600_s42 start Thu Nov 26 01:13:01 CST 2026
+[gpu1] ts_rd_s456 exit=0 Thu Nov 26 01:28:57 CST 2026
+[gpu1] ts_rd_s789 start Thu Nov 26 01:28:57 CST 2026
+[gpu0] ea_ft_w600_s42 exit=0 Thu Nov 26 01:35:16 CST 2026
+[gpu0] ea_ft_w600_s123 start Thu Nov 26 01:35:16 CST 2026
+[gpu0] ea_ft_w600_s123 exit=0 Thu Nov 26 01:57:22 CST 2026
+[gpu0] ea_ft_w600_s456 start Thu Nov 26 01:57:22 CST 2026
+[gpu0] ea_ft_w600_s456 exit=0 Thu Nov 26 02:19:28 CST 2026
+[gpu0] eb_ft_lr1e-3_s42 start Thu Nov 26 02:19:28 CST 2026
+[gpu1] ts_rd_s789 exit=0 Thu Nov 26 02:29:43 CST 2026
+[gpu1] ts_rd_s2024 start Thu Nov 26 02:29:43 CST 2026
+[gpu1] ts_rd_s2024 exit=3 Thu Nov 26 02:30:12 CST 2026
+[gpu1] ea_rd_w300_s42 start Thu Nov 26 02:30:12 CST 2026
+[gpu1] ea_rd_w300_s42 exit=3 Thu Nov 26 02:30:30 CST 2026
+[gpu1] ea_rd_w300_s123 start Thu Nov 26 02:30:30 CST 2026
+[gpu1] ea_rd_w300_s123 exit=3 Thu Nov 26 02:30:51 CST 2026
+[gpu1] ea_rd_w300_s456 start Thu Nov 26 02:30:51 CST 2026
+[gpu0] eb_ft_lr1e-3_s42 exit=0 Thu Nov 26 02:40:38 CST 2026
+[gpu0] eb_ft_lr1e-3_s123 start Thu Nov 26 02:40:38 CST 2026
+[gpu1] ea_rd_w300_s456 exit=0 Thu Nov 26 02:42:37 CST 2026
+[gpu1] ea_rd_w600_s42 start Thu Nov 26 02:42:37 CST 2026
+[gpu0] eb_ft_lr1e-3_s123 exit=0 Thu Nov 26 03:01:47 CST 2026
+[gpu0] eb_ft_lr1e-3_s456 start Thu Nov 26 03:01:47 CST 2026
+[gpu1] ea_rd_w600_s42 exit=0 Thu Nov 26 03:04:51 CST 2026
+[gpu1] ea_rd_w600_s123 start Thu Nov 26 03:04:51 CST 2026
+[gpu1] ea_rd_w600_s123 exit=3 Thu Nov 26 03:05:11 CST 2026
+[gpu1] ea_rd_w600_s456 start Thu Nov 26 03:05:11 CST 2026
+[gpu0] eb_ft_lr1e-3_s456 exit=0 Thu Nov 26 03:22:56 CST 2026
+[gpu0] eb_ft_lr5e-4_s42 start Thu Nov 26 03:22:56 CST 2026
+[gpu1] ea_rd_w600_s456 exit=0 Thu Nov 26 03:27:23 CST 2026
+[gpu1] eb_rd_lr1e-3_s42 start Thu Nov 26 03:27:23 CST 2026
+[gpu0] eb_ft_lr5e-4_s42 exit=0 Thu Nov 26 03:44:06 CST 2026
+[gpu0] eb_ft_lr5e-4_s123 start Thu Nov 26 03:44:06 CST 2026
+[gpu1] eb_rd_lr1e-3_s42 exit=0 Thu Nov 26 03:48:37 CST 2026
+[gpu1] eb_rd_lr1e-3_s123 start Thu Nov 26 03:48:37 CST 2026
+[gpu1] eb_rd_lr1e-3_s123 exit=3 Thu Nov 26 03:49:05 CST 2026
+[gpu1] eb_rd_lr1e-3_s456 start Thu Nov 26 03:49:05 CST 2026
+[gpu0] eb_ft_lr5e-4_s123 exit=0 Thu Nov 26 04:05:15 CST 2026
+[gpu0] eb_ft_lr5e-4_s456 start Thu Nov 26 04:05:15 CST 2026
+[gpu1] eb_rd_lr1e-3_s456 exit=0 Thu Nov 26 04:10:18 CST 2026
+[gpu1] eb_rd_lr5e-4_s42 start Thu Nov 26 04:10:18 CST 2026
+[gpu0] eb_ft_lr5e-4_s456 exit=0 Thu Nov 26 04:26:25 CST 2026
+[gpu0] eb_ft_lr1e-4_s42 start Thu Nov 26 04:26:25 CST 2026
+[gpu1] eb_rd_lr5e-4_s42 exit=0 Thu Nov 26 04:31:33 CST 2026
+[gpu1] eb_rd_lr5e-4_s123 start Thu Nov 26 04:31:33 CST 2026
+[gpu1] eb_rd_lr5e-4_s123 exit=3 Thu Nov 26 04:32:01 CST 2026
+[gpu1] eb_rd_lr5e-4_s456 start Thu Nov 26 04:32:01 CST 2026
+[gpu1] eb_rd_lr5e-4_s456 exit=3 Thu Nov 26 04:32:29 CST 2026
+[gpu1] eb_rd_lr1e-4_s42 start Thu Nov 26 04:32:29 CST 2026
+[gpu0] eb_ft_lr1e-4_s42 exit=0 Thu Nov 26 04:47:36 CST 2026
+[gpu0] eb_ft_lr1e-4_s123 start Thu Nov 26 04:47:36 CST 2026
+[gpu1] eb_rd_lr1e-4_s42 exit=0 Thu Nov 26 04:53:45 CST 2026
+[gpu1] eb_rd_lr1e-4_s123 start Thu Nov 26 04:53:45 CST 2026
+[gpu0] eb_ft_lr1e-4_s123 exit=0 Thu Nov 26 05:08:48 CST 2026
+[gpu0] eb_ft_lr1e-4_s456 start Thu Nov 26 05:08:48 CST 2026
+[gpu1] eb_rd_lr1e-4_s123 exit=0 Thu Nov 26 05:15:03 CST 2026
+[gpu1] eb_rd_lr1e-4_s456 start Thu Nov 26 05:15:03 CST 2026
+[gpu0] eb_ft_lr1e-4_s456 exit=0 Thu Nov 26 05:30:00 CST 2026
+[gpu0] ALL PHASES DONE Thu Nov 26 05:30:00 CST 2026
+[gpu1] eb_rd_lr1e-4_s456 exit=0 Thu Nov 26 05:36:21 CST 2026
+[gpu1] ALL PHASES DONE Thu Nov 26 05:36:21 CST 2026
+[corr1] start Thu Nov 26 08:15:55 CST 2026 (full PR-AUC alignment)
+[corr0] start Thu Nov 26 08:15:55 CST 2026 (full PR-AUC alignment)
+[corr1] corr_rd_s42 start Thu Nov 26 08:15:55 CST 2026
+[corr0] verify_ft_s42 start Thu Nov 26 08:15:55 CST 2026
+[corr0] verify_ft_s42 exit=0 Thu Nov 26 09:16:22 CST 2026
+[corr0] corr_fz_s42 start Thu Nov 26 09:16:22 CST 2026
+[corr1] corr_rd_s42 exit=0 Thu Nov 26 09:16:48 CST 2026
+[corr1] corr_rd_s456 start Thu Nov 26 09:16:48 CST 2026
+[corr0] corr_fz_s42 exit=3 Thu Nov 26 09:16:51 CST 2026
+[corr0] corr_fz_s456 start Thu Nov 26 09:16:51 CST 2026
+[corr0] corr_fz_s456 exit=0 Thu Nov 26 09:39:22 CST 2026
+[corr0] corr_fz_s789 start Thu Nov 26 09:39:22 CST 2026
+[corr0] corr_fz_s789 exit=0 Thu Nov 26 10:01:54 CST 2026
+[corr0] corr_fz_s2024 start Thu Nov 26 10:01:54 CST 2026
+[corr1] corr_rd_s456 exit=0 Thu Nov 26 10:17:31 CST 2026
+[corr1] corr_rd_s789 start Thu Nov 26 10:17:31 CST 2026
+[corr0] corr_fz_s2024 exit=0 Thu Nov 26 10:24:27 CST 2026
+[corr0] DONE Thu Nov 26 10:24:27 CST 2026
+[ea5-0] start Thu Nov 26 10:44:18 CST 2026 (E-A n=5, full PR-AUC + auc_early)
+[ea5-0] ea5_ft_w300_s42 start Thu Nov 26 10:44:18 CST 2026
+[ea5-1] armed Thu Nov 26 10:44:18 CST 2026, waiting corr_rd to finish
+[ec1] armed Thu Nov 26 10:46:55 CST 2026, waiting ea5-1 DONE
+[ec0] armed Thu Nov 26 10:46:55 CST 2026, waiting ea5-0 DONE
+[ea5-0] ea5_ft_w300_s42 exit=0 Thu Nov 26 10:56:07 CST 2026
+[ea5-0] ea5_ft_w300_s123 start Thu Nov 26 10:56:07 CST 2026
+[ea5-0] ea5_ft_w300_s123 exit=0 Thu Nov 26 11:07:57 CST 2026
+[ea5-0] ea5_ft_w300_s456 start Thu Nov 26 11:07:57 CST 2026
+[ea5-0] ea5_ft_w300_s456 exit=3 Thu Nov 26 11:08:17 CST 2026
+[ea5-0] ea5_ft_w300_s789 start Thu Nov 26 11:08:17 CST 2026
+[corr1] corr_rd_s789 exit=0 Thu Nov 26 11:18:12 CST 2026
+[corr1] DONE Thu Nov 26 11:18:12 CST 2026
+[ea5-1] start Thu Nov 26 11:18:19 CST 2026 (E-A random n=5)
+[ea5-1] ea5_rd_w300_s42 start Thu Nov 26 11:18:19 CST 2026
+[ea5-1] ea5_rd_w300_s42 exit=3 Thu Nov 26 11:18:38 CST 2026
+[ea5-1] ea5_rd_w300_s123 start Thu Nov 26 11:18:38 CST 2026
+[ea5-1] ea5_rd_w300_s123 exit=3 Thu Nov 26 11:19:00 CST 2026
+[ea5-1] ea5_rd_w300_s456 start Thu Nov 26 11:19:00 CST 2026
+[ea5-0] ea5_ft_w300_s789 exit=0 Thu Nov 26 11:20:07 CST 2026
+[ea5-0] ea5_ft_w300_s2024 start Thu Nov 26 11:20:07 CST 2026
+[ea5-1] ea5_rd_w300_s456 exit=0 Thu Nov 26 11:30:49 CST 2026
+[ea5-1] ea5_rd_w300_s789 start Thu Nov 26 11:30:49 CST 2026
+[ea5-1] ea5_rd_w300_s789 exit=3 Thu Nov 26 11:31:10 CST 2026
+[ea5-1] ea5_rd_w300_s2024 start Thu Nov 26 11:31:10 CST 2026
+[ea5-1] ea5_rd_w300_s2024 exit=3 Thu Nov 26 11:31:31 CST 2026
+[ea5-1] ea5_rd_w600_s42 start Thu Nov 26 11:31:31 CST 2026
+[ea5-0] ea5_ft_w300_s2024 exit=0 Thu Nov 26 11:31:57 CST 2026
+[ea5-0] ea5_ft_w600_s42 start Thu Nov 26 11:31:57 CST 2026
+[ea5-1] armed Thu Nov 26 11:49:49 CST 2026, waiting corr_rd to finish
+[ea5-0] start Thu Nov 26 11:49:49 CST 2026 (E-A n=5, full PR-AUC + auc_early)
+[ea5-0] ea5_ft_w300_s42 start Thu Nov 26 11:49:49 CST 2026
+[ea5-1] start Thu Nov 26 11:49:49 CST 2026 (E-A random n=5)
+[ea5-1] ea5_rd_w300_s42 start Thu Nov 26 11:49:49 CST 2026
+[ea5-1] ea5_rd_w300_s42 exit=3 Thu Nov 26 11:50:09 CST 2026
+[ea5-1] ea5_rd_w300_s123 start Thu Nov 26 11:50:09 CST 2026
+[ea5-1] ea5_rd_w300_s123 exit=3 Thu Nov 26 11:50:31 CST 2026
+[ea5-1] ea5_rd_w300_s456 start Thu Nov 26 11:50:31 CST 2026
+[ea5-0] ea5_ft_w300_s42 exit=0 Thu Nov 26 12:01:40 CST 2026
+[ea5-0] ea5_ft_w300_s123 start Thu Nov 26 12:01:40 CST 2026
+[ea5-1] ea5_rd_w300_s456 exit=0 Thu Nov 26 12:02:19 CST 2026
+[ea5-1] ea5_rd_w300_s789 start Thu Nov 26 12:02:19 CST 2026
+[ea5-1] ea5_rd_w300_s789 exit=3 Thu Nov 26 12:02:39 CST 2026
+[ea5-1] ea5_rd_w300_s2024 start Thu Nov 26 12:02:39 CST 2026
+[ea5-1] ea5_rd_w300_s2024 exit=3 Thu Nov 26 12:02:59 CST 2026
+[ea5-1] ea5_rd_w600_s42 start Thu Nov 26 12:02:59 CST 2026
+[ea5-0] ea5_ft_w300_s123 exit=0 Thu Nov 26 12:13:30 CST 2026
+[ea5-0] ea5_ft_w300_s456 start Thu Nov 26 12:13:30 CST 2026
+[ea5-0] ea5_ft_w300_s456 exit=3 Thu Nov 26 12:13:50 CST 2026
+[ea5-0] ea5_ft_w300_s789 start Thu Nov 26 12:13:50 CST 2026
+[ea5-1] ea5_rd_w600_s42 exit=0 Thu Nov 26 12:25:13 CST 2026
+[ea5-1] ea5_rd_w600_s123 start Thu Nov 26 12:25:13 CST 2026
+[ea5-1] ea5_rd_w600_s123 exit=3 Thu Nov 26 12:25:34 CST 2026
+[ea5-1] ea5_rd_w600_s456 start Thu Nov 26 12:25:34 CST 2026
+[ea5-0] ea5_ft_w300_s789 exit=0 Thu Nov 26 12:25:39 CST 2026
+[ea5-0] ea5_ft_w300_s2024 start Thu Nov 26 12:25:39 CST 2026
+[ea5-0] ea5_ft_w300_s2024 exit=0 Thu Nov 26 12:37:27 CST 2026
+[ea5-0] ea5_ft_w600_s42 start Thu Nov 26 12:37:27 CST 2026
+[ea5-1] ea5_rd_w600_s456 exit=0 Thu Nov 26 12:47:48 CST 2026
+[ea5-1] ea5_rd_w600_s789 start Thu Nov 26 12:47:48 CST 2026
+[ea5-1] ea5_rd_w600_s789 exit=3 Thu Nov 26 12:48:09 CST 2026
+[ea5-1] ea5_rd_w600_s2024 start Thu Nov 26 12:48:09 CST 2026
+[ea5-1] ea5_rd_w600_s2024 exit=3 Thu Nov 26 12:48:29 CST 2026
+[ea5-1] DONE Thu Nov 26 12:48:29 CST 2026
+[ec1] start E-C random Thu Nov 26 12:48:55 CST 2026
+[ec1] random_DS01_s42 start Thu Nov 26 12:48:55 CST 2026
+[ea5-0] ea5_ft_w600_s42 exit=0 Thu Nov 26 12:59:42 CST 2026
+[ea5-0] ea5_ft_w600_s123 start Thu Nov 26 12:59:42 CST 2026
+[ec1] armed Thu Nov 26 13:13:52 CST 2026, waiting ea5-1 DONE
+[ec1] start E-C random Thu Nov 26 13:13:52 CST 2026
+[ec1] random_DS01_s42 start Thu Nov 26 13:13:52 CST 2026
+[ec1] random_DS01_s42 exit=3 Thu Nov 26 13:18:43 CST 2026
+[ec1] random_DS01_s123 start Thu Nov 26 13:18:43 CST 2026
+[ea5-0] ea5_ft_w600_s123 exit=0 Thu Nov 26 13:21:55 CST 2026
+[ea5-0] ea5_ft_w600_s456 start Thu Nov 26 13:21:55 CST 2026
+[ea5-0] ea5_ft_w600_s456 exit=0 Thu Nov 26 13:44:08 CST 2026
+[ea5-0] ea5_ft_w600_s789 start Thu Nov 26 13:44:08 CST 2026
+[ea5-0] ea5_ft_w600_s789 exit=0 Thu Nov 26 14:06:22 CST 2026
+[ea5-0] ea5_ft_w600_s2024 start Thu Nov 26 14:06:22 CST 2026
+[ea5-0] ea5_ft_w600_s2024 exit=0 Thu Nov 26 14:28:36 CST 2026
+[ea5-0] ea5_fz_w300_s42 start Thu Nov 26 14:28:36 CST 2026
+[ea5-0] ea5_fz_w300_s42 exit=0 Thu Nov 26 14:33:45 CST 2026
+[ea5-0] ea5_fz_w300_s123 start Thu Nov 26 14:33:45 CST 2026
+[ea5-0] ea5_fz_w300_s123 exit=0 Thu Nov 26 14:38:54 CST 2026
+[ea5-0] ea5_fz_w300_s456 start Thu Nov 26 14:38:54 CST 2026
+[ec1] random_DS01_s123 exit=0 Thu Nov 26 14:41:49 CST 2026
+[ec1] random_DS01_s456 start Thu Nov 26 14:41:49 CST 2026
+[ea5-0] ea5_fz_w300_s456 exit=0 Thu Nov 26 14:44:04 CST 2026
+[ea5-0] ea5_fz_w300_s789 start Thu Nov 26 14:44:04 CST 2026
+[ea5-0] ea5_fz_w300_s789 exit=0 Thu Nov 26 14:49:12 CST 2026
+[ea5-0] ea5_fz_w300_s2024 start Thu Nov 26 14:49:12 CST 2026
+[ea5-0] ea5_fz_w300_s2024 exit=0 Thu Nov 26 14:54:22 CST 2026
+[ea5-0] ea5_fz_w600_s42 start Thu Nov 26 14:54:22 CST 2026
+[ea5-0] ea5_fz_w600_s42 exit=0 Thu Nov 26 15:03:16 CST 2026
+[ea5-0] ea5_fz_w600_s123 start Thu Nov 26 15:03:16 CST 2026
+[ea5-0] ea5_fz_w600_s123 exit=0 Thu Nov 26 15:12:10 CST 2026
+[ea5-0] ea5_fz_w600_s456 start Thu Nov 26 15:12:10 CST 2026
+[ea5-0] ea5_fz_w600_s456 exit=0 Thu Nov 26 15:21:02 CST 2026
+[ea5-0] ea5_fz_w600_s789 start Thu Nov 26 15:21:02 CST 2026
+[ea5-0] ea5_fz_w600_s789 exit=0 Thu Nov 26 15:29:53 CST 2026
+[ea5-0] ea5_fz_w600_s2024 start Thu Nov 26 15:29:53 CST 2026
+[ea5-0] ea5_fz_w600_s2024 exit=0 Thu Nov 26 15:38:45 CST 2026
+[ea5-0] DONE Thu Nov 26 15:38:45 CST 2026
+[ec0] start E-C pretrained Thu Nov 26 15:38:56 CST 2026
+[ec0] pretrained_DS01_s42 start Thu Nov 26 15:38:56 CST 2026
+[ec1] random_DS01_s456 exit=0 Thu Nov 26 16:05:48 CST 2026
+[ec1] random_DS03_s42 start Thu Nov 26 16:05:48 CST 2026
+[ec0] pretrained_DS01_s42 exit=0 Thu Nov 26 17:02:17 CST 2026
+[ec0] pretrained_DS01_s123 start Thu Nov 26 17:02:17 CST 2026
+[ec1] random_DS03_s42 exit=0 Thu Nov 26 18:06:31 CST 2026
+[ec1] random_DS03_s123 start Thu Nov 26 18:06:31 CST 2026
+[ec0] pretrained_DS01_s123 exit=0 Thu Nov 26 18:23:46 CST 2026
+[ec0] pretrained_DS01_s456 start Thu Nov 26 18:23:46 CST 2026
+[ec0] pretrained_DS01_s456 exit=0 Thu Nov 26 19:46:06 CST 2026
+[ec0] pretrained_DS03_s42 start Thu Nov 26 19:46:06 CST 2026
+[ec0v2] start DS03 s42/s123 Thu Nov 26 19:48:47 CST 2026
+[ec1b] armed Thu Nov 26 19:48:47 CST 2026, waiting ec1 DONE
+[ec0] pretrained_DS03_s42 start Thu Nov 26 19:48:47 CST 2026
+[ec1] random_DS03_s123 exit=0 Thu Nov 26 20:02:53 CST 2026
+[ec1] random_DS03_s456 start Thu Nov 26 20:02:53 CST 2026
+[ncm1] armed Thu Nov 26 21:44:39 CST 2026, waiting E-C done
+[ncm0] armed Thu Nov 26 21:44:39 CST 2026, waiting E-C done
+[ec0] pretrained_DS03_s42 exit=0 Thu Nov 26 21:46:48 CST 2026
+[ec0] pretrained_DS03_s123 start Thu Nov 26 21:46:48 CST 2026
+[ec1] random_DS03_s456 exit=0 Thu Nov 26 22:02:34 CST 2026
+[ec1] DONE Thu Nov 26 22:02:34 CST 2026
+[ec1b] pretrained_DS03_s456 start Thu Nov 26 22:02:47 CST 2026
+[cm0] armed Thu Nov 26 22:18:11 CST 2026, waiting 方案A done
+[sk1] armed Thu Nov 26 22:20:05 CST 2026, waiting 方案A done
+[fd0] armed Thu Nov 26 22:21:29 CST 2026, waiting C-MAPSS done
+[fd0] armed Thu Nov 26 22:51:09 CST 2026, waiting 方案A done (GPU1 parallel)
+[fd0] armed Thu Nov 26 23:40:21 CST 2026, waiting ncm1 (GPU1 free) parallel with DS04
+[ec0] pretrained_DS03_s123 exit=0 Thu Nov 26 23:52:19 CST 2026
+[ec0] DONE Thu Nov 26 23:52:19 CST 2026
+[ec1b] pretrained_DS03_s456 exit=0 Fri Nov 27 00:04:59 CST 2026
+[ec1b] DONE Fri Nov 27 00:04:59 CST 2026
+[ncm0] start DS04 A/D x5 Fri Nov 27 00:05:39 CST 2026
+[ncm1] start DS07 A/D x5 Fri Nov 27 00:05:39 CST 2026
+[ncm1] DS07_A_s42 start Fri Nov 27 00:05:39 CST 2026
+[ncm0] DS04_A_s42 start Fri Nov 27 00:05:39 CST 2026
+[resume3] NGPU=3 pending=30
+[resume3] ncm_DS04_A_s42 start gpu0
+[resume3] ncm_DS04_A_s123 start gpu2
+[resume3] ncm_DS04_D_s42 start gpu1
+[resume3] ncm_DS04_D_s42 exit=3
+[resume3] ncm_DS04_D_s123 start gpu0
+[resume3] ncm_DS04_D_s123 exit=1
+[resume3] ncm_DS04_A_s456 start gpu1
+[resume3] NGPU=3 pending=30 (gpu-pool v2)
+[resume3] ncm_DS04_A_s42 start gpu0
+[resume3] ncm_DS04_D_s42 start gpu1
+[resume3] ncm_DS04_A_s123 start gpu2
+[resume3] ncm_DS04_D_s42 exit=3
+[resume3] ncm_DS04_D_s123 start gpu1
+[resume3] NGPU=3 pending=30 (gpu-pool v2)
+[resume3] ncm_DS04_A_s42 start gpu0
+[resume3] ncm_DS04_D_s42 start gpu1
+[resume3] ncm_DS04_A_s123 start gpu2
+[resume3] ncm_DS04_A_s123 exit=0
+[resume3] ncm_DS04_D_s123 start gpu2
+[resume3] ncm_DS04_D_s42 exit=0
+[resume3] ncm_DS04_A_s456 start gpu1
+[resume3] ncm_DS04_A_s42 exit=0
+[resume3] ncm_DS04_D_s456 start gpu0
+[resume3] ncm_DS04_D_s123 exit=0
+[resume3] ncm_DS04_A_s789 start gpu2
+[resume3] ncm_DS04_A_s456 exit=0
+[resume3] ncm_DS04_D_s789 start gpu1
+[resume3] ncm_DS04_D_s456 exit=0
+[resume3] ncm_DS04_A_s2024 start gpu0
+[resume3] ncm_DS04_A_s789 exit=0
+[resume3] ncm_DS04_D_s2024 start gpu2
+[resume3] ncm_DS04_D_s789 exit=0
+[resume3] ncm_DS07_A_s42 start gpu1
+[resume3] ncm_DS04_A_s2024 exit=0
+[resume3] ncm_DS07_D_s42 start gpu0
+[resume3] ncm_DS07_A_s42 exit=0
+[resume3] ncm_DS07_A_s123 start gpu1
+[resume3] ncm_DS07_D_s42 exit=0
+[resume3] ncm_DS07_D_s123 start gpu0
+[resume3] ncm_DS04_D_s2024 exit=0
+[resume3] ncm_DS07_A_s456 start gpu2
+[resume3] ncm_DS07_A_s123 exit=0
+[resume3] ncm_DS07_D_s456 start gpu1
+[resume3] ncm_DS07_D_s123 exit=0
+[resume3] ncm_DS07_A_s789 start gpu0
+[resume3] ncm_DS07_A_s456 exit=0
+[resume3] ncm_DS07_D_s789 start gpu2
+[resume3] ncm_DS07_D_s456 exit=3
+[resume3] ncm_DS07_A_s2024 start gpu1
+[resume3] ncm_DS07_A_s789 exit=0
+[resume3] ncm_DS07_D_s2024 start gpu0
+[resume3] ncm_DS07_D_s789 exit=0
+[resume3] fdDS04_A_s42 start gpu2
+[resume3] fdDS04_A_s42 exit=0
+[resume3] fdDS04_D_s42 start gpu2
+[resume3] ncm_DS07_A_s2024 exit=0
+[resume3] fdDS04_A_s123 start gpu1
+[resume3] fdDS04_D_s42 exit=0
+[resume3] fdDS04_D_s123 start gpu2
+[resume3] fdDS04_A_s123 exit=0
+[resume3] fdDS04_A_s456 start gpu1
+[resume3] fdDS04_D_s123 exit=0
+[resume3] fdDS04_D_s456 start gpu2
+[resume3] fdDS04_A_s456 exit=0
+[resume3] fdDS04_A_s789 start gpu1
+[resume3] fdDS04_D_s456 exit=0
+[resume3] fdDS04_D_s789 start gpu2
+[resume3] fdDS04_A_s789 exit=0
+[resume3] fdDS04_A_s2024 start gpu1
+[resume3] fdDS04_D_s789 exit=0
+[resume3] fdDS04_D_s2024 start gpu2
+[resume3] fdDS04_A_s2024 exit=0
+[resume3] ncm_DS07_D_s2024 exit=0
+[resume3] fdDS04_D_s2024 exit=0
+[resume3] ALL DONE
+[d5] start pending=6
+[d5] cdim_DS02_D1_s42 start gpu0
+[d5] cdim_DS02_D1_s123 start gpu1
+[d5] cdim_DS02_D1_s456 start gpu2
+[d5] cdim_DS02_D1_s123 exit=0
+[d5] cdim_DS02_D2_s42 start gpu1
+[d5] cdim_DS02_D1_s456 exit=0
+[d5] cdim_DS02_D2_s123 start gpu2
+[d5] cdim_DS02_D1_s42 exit=0
+[d5] cdim_DS02_D2_s456 start gpu0
+[d5] cdim_DS02_D2_s456 exit=3
+[d5] cdim_DS02_D2_s42 exit=0
+[d5] cdim_DS02_D2_s123 exit=0
+[d5] ALL DONE
+[supp] start pending=10
+[supp] nv_DS02_s42 start gpu0
+[supp] nv_DS02_s123 start gpu1
+[supp] nv_DS02_s123 exit=0
+[supp] nv_DS02_s456 start gpu1
+[supp] nv_DS02_s42 exit=0
+[supp] nv_DS02_s789 start gpu0
+[supp] nv_DS02_s456 exit=0
+[supp] nv_DS02_s2024 start gpu1
+[supp] nv_DS02_s789 exit=0
+[supp] cc_DS02_s42 start gpu0
+[supp] nv_DS02_s2024 exit=0
+[supp] cc_DS02_s123 start gpu1
+[supp] cc_DS02_s42 exit=0
+[supp] cc_DS02_s456 start gpu0
+[supp] cc_DS02_s123 exit=0
+[supp] cc_DS02_s789 start gpu1
+[supp] cc_DS02_s456 exit=0
+[supp] cc_DS02_s2024 start gpu0
+[supp] cc_DS02_s789 exit=0
+[supp] cc_DS02_s2024 exit=0
+[supp] ALL DONE

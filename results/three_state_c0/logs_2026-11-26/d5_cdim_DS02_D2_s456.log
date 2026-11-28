@@ -1,0 +1,6 @@
+N-CMAPSS DS02: N_CH=14, N_W=2, exp=finetune
+训练窗:1715 验证窗:427
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  82%|████████▏ | 139/170 [00:00<00:00, 1386.25it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1327.61it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+DIVERGED at ep 37: loss=nan

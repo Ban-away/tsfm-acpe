@@ -1,0 +1,18 @@
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+训练窗:1600 验证窗:398
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  76%|███████▋  | 130/170 [00:00<00:00, 1269.31it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1243.70it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+  Ep 50: loss=37.9709 (559s)
+  Ep 100: loss=43.3459 (1118s)
+  Ep 150: loss=35.0583 (1676s)
+  Ep 200: loss=22.9091 (2235s)
+  Ep 250: loss=11.9296 (2794s)
+  Ep 300: loss=7.7581 (3352s)
+开始评测...
+
+=> finetune_c0:
+   8指标: max_P90(val) 综合=0.8658 F1=0.8826 FPR=0.2672 AUC_l=0.9721 AUC_f=0.8738 acc=0.8315
+   5指标: max_P93(val) 综合=0.8627 F1=0.8446 FPR=0.1686 AUC_l=0.9721
+   TP=30281 FP=3459 FN=4599 TN=9485 n_pos=34880 n_neg=12944 (3457s)
+DONE
