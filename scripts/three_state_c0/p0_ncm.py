@@ -29,6 +29,8 @@ parser.add_argument("--head-clip", action="store_true")
 parser.add_argument("--dataset", type=str, default="DS02")
 parser.add_argument("--no-film", action="store_true")
 parser.add_argument("--c-dim", type=int, default=4)
+parser.add_argument("--no-vae", action="store_true")
+parser.add_argument("--concat", action="store_true")
 args = parser.parse_args()
 if not args.tag:
     args.tag = f"{args.exp}_s{args.seed}"
@@ -63,11 +65,13 @@ class IdentityNorm(nn.Module):
 # UnifiedHead（与主线完全一致）
 # ============================================================
 class UnifiedHead(nn.Module):
-    def __init__(self, ns, dm, win, lat, cond_dim, drop, use_film=True):
+    def __init__(self, ns, dm, win, lat, cond_dim, drop, use_film=True, use_vae=True, concat=False):
         super().__init__()
         enc_dim = ns * dm
-        self.to_mu = nn.Linear(enc_dim, lat)
-        self.to_logvar = nn.Linear(enc_dim, lat)
+        self.use_vae = use_vae; self.concat = concat
+        in_dim = enc_dim + (cond_dim if concat else 0)
+        self.to_mu = nn.Linear(in_dim, lat)
+        self.to_logvar = nn.Linear(in_dim, lat)
         self.film = nn.Linear(cond_dim, lat * 2)
         self.use_film = use_film
         self.from_latent = nn.Linear(lat, enc_dim)
@@ -77,8 +81,13 @@ class UnifiedHead(nn.Module):
         B = h.shape[0] // self.ns
         pooled = h[:, :-2, :].mean(dim=1).reshape(B, self.ns, self.dm)
         flat = pooled.reshape(B, -1)
+        if self.concat:
+            flat = torch.cat([flat, cond], dim=-1)
         mu = self.to_mu(flat); lv = self.to_logvar(flat)
-        z = mu + torch.exp(0.5 * lv) * torch.randn_like(lv)
+        if self.use_vae:
+            z = mu + torch.exp(0.5 * lv) * torch.randn_like(lv)
+        else:
+            z = mu; lv = torch.zeros_like(lv)
         if self.use_film:
             g, b = self.film(cond).chunk(2, dim=-1)
             z = z * (1 + g) + b
@@ -226,7 +235,7 @@ N_S_actual, _, D_M = h0.shape
 log(f"encode成功: N_S={N_S_actual}, D_M={D_M}")
 
 # 构建Head
-head = UnifiedHead(N_S_actual, D_M, W, LATENT, N_W, DROP, use_film=(not args.no_film)).cuda()
+head = UnifiedHead(N_S_actual, D_M, W, LATENT, N_W, DROP, use_film=(not args.no_film), use_vae=(not args.no_vae), concat=args.concat).cuda()
 
 # 优化器
 if args.exp == "freeze":
@@ -358,7 +367,7 @@ del pipe, head; torch.cuda.empty_cache()
 result = {"exp": args.exp, "config": {"W":W,"STR":STR,"EP":EP,"BS":BS,"LATENT":LATENT,
           "BETA":BETA,"WD":WD,"LR_ENC":LR_ENC_ACTUAL,"LR_HEAD":LR_HEAD,
           "GRAD_CLIP":GRAD_CLIP,"LOSS_TYPE":LOSS_TYPE,"DROP":DROP,"seed":args.seed,
-          "train_windows":len(train_tensors),"head_clip":bool(args.head_clip),"dataset":args.dataset,"use_film":(not args.no_film)},
+          "train_windows":len(train_tensors),"head_clip":bool(args.head_clip),"dataset":args.dataset,"use_film":(not args.no_film),"no_vae":args.no_vae,"concat":args.concat},
           "final_loss": float(loss.item()),
           "best_score": best_combo, "best_composite": float(best_composite),
           "best_metrics": best_metrics,
