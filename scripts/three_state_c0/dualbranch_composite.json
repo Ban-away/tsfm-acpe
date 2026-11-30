@@ -1,0 +1,75 @@
+{
+  "SKAB_k1_渐变单独": {
+    "prec": 0.9661,
+    "rec": 0.3081,
+    "f1": 0.4672,
+    "fpr": 0.0125,
+    "paper5_full": 0.7456,
+    "auc_late": 0.5232,
+    "pr_auc_full": 0.7841
+  },
+  "SKAB_k1_双分支": {
+    "prec": 0.9672,
+    "rec": 0.3189,
+    "f1": 0.4797,
+    "fpr": 0.0125,
+    "paper5_full": 0.7483,
+    "auc_late": 0.5232,
+    "pr_auc_full": 0.7841
+  },
+  "SKAB_k3_渐变单独": {
+    "prec": 1.0,
+    "rec": 0.1568,
+    "f1": 0.271,
+    "fpr": 0.0,
+    "paper5_full": 0.7157,
+    "auc_late": 0.5232,
+    "pr_auc_full": 0.7841
+  },
+  "SKAB_k3_双分支": {
+    "prec": 1.0,
+    "rec": 0.2973,
+    "f1": 0.4583,
+    "fpr": 0.0,
+    "paper5_full": 0.7531,
+    "auc_late": 0.5232,
+    "pr_auc_full": 0.7841
+  },
+  "FDI_k1_渐变单独": {
+    "prec": 0.9844,
+    "rec": 0.1452,
+    "f1": 0.253,
+    "fpr": 0.0106,
+    "paper5_full": 0.7466,
+    "auc_late": 0.6224,
+    "pr_auc_full": 0.884
+  },
+  "FDI_k1_双分支": {
+    "prec": 0.9605,
+    "rec": 0.1682,
+    "f1": 0.2863,
+    "fpr": 0.0319,
+    "paper5_full": 0.7443,
+    "auc_late": 0.6224,
+    "pr_auc_full": 0.884
+  },
+  "FDI_k3_渐变单独": {
+    "prec": 0,
+    "rec": 0.0,
+    "f1": 0,
+    "fpr": 0.0,
+    "paper5_full": 0.5013,
+    "auc_late": 0.6224,
+    "pr_auc_full": 0.884
+  },
+  "FDI_k3_双分支": {
+    "prec": 0.9444,
+    "rec": 0.1175,
+    "f1": 0.209,
+    "fpr": 0.0319,
+    "paper5_full": 0.7256,
+    "auc_late": 0.6224,
+    "pr_auc_full": 0.884
+  }
+}
+[exit code: 0]
