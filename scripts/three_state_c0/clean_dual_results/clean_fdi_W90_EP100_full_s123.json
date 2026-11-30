@@ -1,0 +1,105 @@
+{
+  "dataset": "fdi",
+  "W": 90,
+  "EP": 100,
+  "BS": 32,
+  "n_sensors": 14,
+  "seed": 123,
+  "protocol": {
+    "split": "engine_disjoint_official_train_test",
+    "test_excludes_train": true,
+    "normalization": "train_only",
+    "threshold_rule": "fixed P95 (a-priori, no test selection)",
+    "window_label": "majority",
+    "notes": "clean protocol per 2026-11-10 audit"
+  },
+  "primary": {
+    "f1": 0.1546,
+    "pr_auc": 0.5216,
+    "auc": 0.5175,
+    "precision": 0.5161,
+    "recall": 0.0909,
+    "fpr": 0.0852,
+    "score": 0.5249,
+    "threshold": "P95(fixed a-priori)"
+  },
+  "threshold_free": {
+    "pr_auc": 0.5216,
+    "auc": 0.5175
+  },
+  "all_thresholds": {
+    "P80": {
+      "f1": 0.3597,
+      "precision": 0.4902,
+      "recall": 0.2841,
+      "fpr": 0.2955,
+      "score": 0.5187
+    },
+    "P85": {
+      "f1": 0.2833,
+      "precision": 0.5312,
+      "recall": 0.1932,
+      "fpr": 0.1705,
+      "score": 0.5366
+    },
+    "P90": {
+      "f1": 0.2252,
+      "precision": 0.5435,
+      "recall": 0.142,
+      "fpr": 0.1193,
+      "score": 0.5377
+    },
+    "P93": {
+      "f1": 0.2056,
+      "precision": 0.5789,
+      "recall": 0.125,
+      "fpr": 0.0909,
+      "score": 0.5465
+    },
+    "P95": {
+      "f1": 0.1546,
+      "precision": 0.5161,
+      "recall": 0.0909,
+      "fpr": 0.0852,
+      "score": 0.5249
+    },
+    "P97": {
+      "f1": 0.1206,
+      "precision": 0.5217,
+      "recall": 0.0682,
+      "fpr": 0.0625,
+      "score": 0.5238
+    },
+    "P99": {
+      "f1": 0.0923,
+      "precision": 0.4737,
+      "recall": 0.0511,
+      "fpr": 0.0568,
+      "score": 0.5096
+    }
+  },
+  "dualbranch": {
+    "grad_k3": {
+      "score": 0.4078,
+      "f1": 0.0,
+      "precision": 0.0,
+      "fpr": 0.0
+    },
+    "dual_grad3_sudden": {
+      "score": 0.5337,
+      "f1": 0.0745,
+      "precision": 0.5833,
+      "fpr": 0.0284
+    },
+    "mahalanobis_dual": {
+      "score": 0.5468,
+      "f1": 0.1042,
+      "precision": 0.625,
+      "fpr": 0.0341
+    },
+    "auc": 0.5175,
+    "pr_auc": 0.5216,
+    "mahal_auc": 0.7664
+  },
+  "time": 390.4
+}

@@ -136,9 +136,23 @@ def load_hai(version):
     groups["test_0"] = (X_te, y_te)
     return groups, len(cols), f"HAI {version} (train={len(X_tr)}, test={len(X_te)}, labels={'real Attack' if label_col else 'none'})"
 
+def load_fdi():
+    FDI_DIR = "/root/autodl-tmp/data/FDI-Bench/DS04/parquet"
+    OBS = [c for c in pd.read_parquet(f"{FDI_DIR}/train.parquet").columns if c.endswith("_obs")]
+    groups = {}
+    for split in ["train", "test"]:
+        d = pd.read_parquet(f"{FDI_DIR}/{split}.parquet")
+        d["fon"] = ((d.fault_a_on + d.fault_b_on + d.fault_c_on) > 0).astype(int)
+        for eid, grp in d.groupby("engine_id"):
+            grp = grp.sort_values("flight_cycle")
+            Xg = np.nan_to_num(grp[OBS].to_numpy(np.float32))
+            yg = grp.fon.to_numpy(int)
+            groups[f"{split}_eng_{eid}"] = (Xg, yg)
+    return groups, len(OBS), f"FDI-DS04 (engines={len(groups)}, obs={len(OBS)})"
+
 GROUP_LOADERS = {
     "fd001": lambda: load_fd(1), "fd002": lambda: load_fd(2), "fd003": lambda: load_fd(3), "fd004": lambda: load_fd(4),
-    "skab": lambda: load_skab(), "uci525_noco": lambda: load_uci525_noco(),
+    "skab": lambda: load_skab(), "fdi": lambda: load_fdi(), "uci525_noco": lambda: load_uci525_noco(),
     "codlag": lambda: load_codlag(),
     "zenodo_t1": lambda: load_zenodo(0), "zenodo_t2": lambda: load_zenodo(1), "zenodo_t3": lambda: load_zenodo(2),
     "hai_2204": lambda: load_hai("22.04"), "hai_2007": lambda: load_hai("20.07"), "hai_2103": lambda: load_hai("21.03"),
@@ -164,7 +178,7 @@ for gname, (Xg, yg) in groups.items():
 
 # ============ 不相交划分 ============
 gnames = list(all_group_windows.keys())
-if args.dataset.startswith("fd"):
+if args.dataset.startswith("fd0"):
     # 发动机不相交: 前65%发动机=训练域, 后35%=测试域
     n_tr = int(len(gnames) * 0.65)
     train_groups, test_groups = gnames[:n_tr], gnames[n_tr:]
@@ -191,6 +205,22 @@ elif args.dataset == "skab":
     n_tr = int(len(gnames) * 0.75)
     train_groups, test_groups = gnames[:n_tr], gnames[n_tr:]
     split_mode = "file_disjoint_75_25"
+elif args.dataset == "fdi":
+    tr_items = []
+    for g in gnames:
+        if g.startswith("train_"):
+            ws, ls = all_group_windows[g]
+            tr_items += [(w, l) for w, l in zip(ws, ls) if l == 0]
+    nv = int(len(tr_items) * 0.15)
+    tr_w = tr_items[:len(tr_items) - nv]; va_w = tr_items[len(tr_items) - nv:]
+    te_items = []
+    for g in gnames:
+        if g.startswith("test_"):
+            ws, ls = all_group_windows[g]
+            te_items += list(zip(ws, ls))
+    te_w = te_items
+    split_mode = "engine_disjoint_official_train_test"
+    train_groups = test_groups = None
 elif args.dataset == "uci525_noco":
     # temporal split across files (anomalies scattered): [0,60%)train(norm) [60,75%)val(norm) [75,100%)test
     items = []
@@ -411,7 +441,7 @@ dualbranch = {"grad_k3":_comp(_grad3), "dual_grad3_sudden":_comp(_dual),
               "auc":round(float(auc),4),"pr_auc":round(float(pr),4),
               "mahal_auc":round(float(roc_auc_score(test_labels,_ms)),4)}
 tag = f"clean_{args.dataset}_W{W}_EP{EP}_{'frz' if args.frozen else 'full'}_s{args.seed}"
-np.savez(f"{OUT}/{tag}_residuals.npz", scores=scores, scores_ch=scores_ch, y=test_labels, mahal=_ms)
+np.savez(f"{OUT}/{tag}_residuals.npz", scores=scores, scores_ch=scores_ch, y=test_labels, mahal=_ms, val_sq=vs_ch, val_scores=vs)
 log(f"DUALBRANCH: {dualbranch}")
 
 result = {
