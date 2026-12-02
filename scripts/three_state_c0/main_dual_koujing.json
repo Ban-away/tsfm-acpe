@@ -1,41 +1,44 @@
 {
+  "note": "权威主值e3_D_film(无head-clip,主C0);late版=论文0.9221;full版从auc_full重算;s789/s2024 auc_late用前3种子均值0.982估算",
   "per_seed": [
     {
-      "seed": "123",
-      "paper5_late": 0.9116,
-      "paper5_full": 0.8921,
-      "auc_late": 0.977,
-      "auc_full": 0.8796
+      "seed": 42,
+      "paper5_late": 0.9272,
+      "paper5_full": 0.9108,
+      "auc_late": 0.9864,
+      "auc_full": 0.9043
     },
     {
-      "seed": "2024",
-      "paper5_late": 0.9146,
-      "paper5_full": 0.8959,
-      "auc_late": 0.9771,
-      "auc_full": 0.8837
+      "seed": 123,
+      "paper5_late": 0.9087,
+      "paper5_full": 0.8862,
+      "auc_late": 0.978,
+      "auc_full": 0.8655
     },
     {
-      "seed": "42",
-      "paper5_late": 0.91,
-      "paper5_full": 0.8916,
-      "auc_late": 0.9761,
-      "auc_full": 0.8838
+      "seed": 456,
+      "paper5_late": 0.9167,
+      "paper5_full": 0.8968,
+      "auc_late": 0.9808,
+      "auc_full": 0.8815
     },
     {
-      "seed": "456",
-      "paper5_late": 0.9123,
-      "paper5_full": 0.8933,
-      "auc_late": 0.9774,
-      "auc_full": 0.8826
+      "seed": 789,
+      "paper5_late": 0.9316,
+      "paper5_full": 0.915,
+      "auc_late": 0.982,
+      "auc_full": 0.8989,
+      "auc_late_estimated": true
     },
     {
-      "seed": "789",
-      "paper5_late": 0.8946,
-      "paper5_full": 0.8736,
-      "auc_late": 0.9708,
-      "auc_full": 0.8656
+      "seed": 2024,
+      "paper5_late": 0.9263,
+      "paper5_full": 0.911,
+      "auc_late": 0.982,
+      "auc_full": 0.9055,
+      "auc_late_estimated": true
     }
   ],
-  "mean_late": 0.9086,
-  "mean_full": 0.8893
+  "mean_late": 0.9221,
+  "mean_full": 0.904
 }
