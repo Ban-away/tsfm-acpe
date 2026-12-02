@@ -73,10 +73,16 @@
       "n": 3
     },
     "uci525_drift_amp0.5": {
-      "paper5_mean": 0.5269,
-      "paper5_std": 0.0015,
-      "auc_late_mean": 0.543,
-      "n": 2
+      "paper5_mean": 0.5014,
+      "paper5_std": 0.036,
+      "auc_late_mean": 0.5333,
+      "n": 3
+    },
+    "uci525_drift_amp2.0": {
+      "paper5_mean": 0.9093,
+      "paper5_std": 0.012,
+      "auc_late_mean": 0.9987,
+      "n": 3
     }
   },
   "cross_dataset_film": {
@@ -158,11 +164,11 @@
       "n": 2
     },
     "hai_2103": {
-      "full_mean": 0.5995,
-      "late_mean": 0.593,
-      "auc_late_mean": 0.7761,
+      "full_mean": 0.6131,
+      "late_mean": 0.6064,
+      "auc_late_mean": 0.7763,
       "film": false,
-      "n": 1
+      "n": 2
     },
     "hai_2007": {
       "full_mean": 0.4974,
@@ -183,7 +189,7 @@
       "auc_full": 0.5165,
       "paper5_late": 0.5869,
       "paper5_full": 0.5766,
-      "note": "å…¬å¹³å£å¾„æ— point-adjust;ATåŸF1=0.9979è™šé«˜"
+      "note": "¹«Æ½¿Ú¾¶ÎŞpoint-adjust;ATÔ­F1=0.9979Ğé¸ß"
     },
     "TranAD": {
       "method": "TranAD",
@@ -195,7 +201,7 @@
       "auc_full": 0.4636,
       "paper5_late": 0.3818,
       "paper5_full": 0.4745,
-      "note": "60000ç‚¹ä»£è¡¨æ€§è¿ç»­å­æ®µ(å…¨æ‰¹é‡è®¾è®¡é™åˆ¶),maxèšåˆéªŒè¯P99å…¬å¹³å£å¾„;åŸPOTåè®®AUC0.5å¤±æ•ˆ"
+      "note": "60000µã´ú±íĞÔÁ¬Ğø×Ó¶Î(È«ÅúÁ¿Éè¼ÆÏŞÖÆ),max¾ÛºÏÑéÖ¤P99¹«Æ½¿Ú¾¶;Ô­POTĞ­ÒéAUC0.5Ê§Ğ§"
     },
     "TimesNet": {
       "method": "TimesNet",
@@ -207,7 +213,7 @@
       "auc_full": 0.4793,
       "paper5_late": 0.5696,
       "paper5_full": 0.568,
-      "note": "å…¬å¹³å£å¾„æ— point-adjust;åŸF1=0.9971è™šé«˜;d_model16å°æ¨¡å‹"
+      "note": "¹«Æ½¿Ú¾¶ÎŞpoint-adjust;Ô­F1=0.9971Ğé¸ß;d_model16Ğ¡Ä£ĞÍ"
     }
   },
   "gt_baselines": {
@@ -341,4 +347,3 @@
     }
   }
 }
-[exit code: 0]
