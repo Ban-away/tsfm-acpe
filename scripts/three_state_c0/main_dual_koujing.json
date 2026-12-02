@@ -1,0 +1,41 @@
+{
+  "per_seed": [
+    {
+      "seed": "123",
+      "paper5_late": 0.9116,
+      "paper5_full": 0.8921,
+      "auc_late": 0.977,
+      "auc_full": 0.8796
+    },
+    {
+      "seed": "2024",
+      "paper5_late": 0.9146,
+      "paper5_full": 0.8959,
+      "auc_late": 0.9771,
+      "auc_full": 0.8837
+    },
+    {
+      "seed": "42",
+      "paper5_late": 0.91,
+      "paper5_full": 0.8916,
+      "auc_late": 0.9761,
+      "auc_full": 0.8838
+    },
+    {
+      "seed": "456",
+      "paper5_late": 0.9123,
+      "paper5_full": 0.8933,
+      "auc_late": 0.9774,
+      "auc_full": 0.8826
+    },
+    {
+      "seed": "789",
+      "paper5_late": 0.8946,
+      "paper5_full": 0.8736,
+      "auc_late": 0.9708,
+      "auc_full": 0.8656
+    }
+  ],
+  "mean_late": 0.9086,
+  "mean_full": 0.8893
+}
