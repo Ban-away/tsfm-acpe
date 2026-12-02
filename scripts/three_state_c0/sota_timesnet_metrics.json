@@ -1,0 +1,13 @@
+{
+  "method": "TimesNet",
+  "n_windows": 33698,
+  "f1": 0.0225,
+  "prec": 0.6626,
+  "fpr": 0.0138,
+  "auc_late": 0.487,
+  "auc_full": 0.4793,
+  "paper5_late": 0.5696,
+  "paper5_full": 0.568,
+  "note": "\u516c\u5e73\u53e3\u5f84\u65e0point-adjust;\u539fF1=0.9971\u865a\u9ad8;d_model16\u5c0f\u6a21\u578b"
+}
+[exit code: 0]
