@@ -1,0 +1,74 @@
+{
+ "g2_det_s42": {
+  "checks": {
+   "vae_mode_correct": true,
+   "kl_weight_strict_zero": true,
+   "head_clip_false": true,
+   "film_full_640": true,
+   "main_protocol": true,
+   "posterior_recorded": true,
+   "kl_curve_recorded_finite": true,
+   "loss_finite_decreasing": true,
+   "no_divergence": true,
+   "npz_shapes_keys": true,
+   "ckpt_log_exist": true,
+   "threshold_recorded": true,
+   "train_seconds_reasonable": true,
+   "primary_metric_present": true,
+   "logvar_head_present": true
+  },
+  "all_ok": true,
+  "train_seconds": 3571.057384252548,
+  "final_loss": 5.4359540939331055,
+  "paper5_full": 0.9285288212954024,
+  "auc_late": 0.9838426390536764,
+  "thr_p99": 0.001711709308438003,
+  "posterior": {
+   "mu_mean": -0.47738826274871826,
+   "mu_std": 2.733484983444214,
+   "logvar_mean": 0.0007181224063970149,
+   "logvar_std": 0.17899112403392792,
+   "post_sigma_mean": 1.0043925046920776,
+   "kl_final_val": 246.91648864746094
+  },
+  "kl_curve_last10_mean": 282.6125793457031,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "1faa7d81e07c05dd06d72d9b2f073421f92c645e"
+ },
+ "g2_sampnokl_s42": {
+  "checks": {
+   "vae_mode_correct": true,
+   "kl_weight_strict_zero": true,
+   "head_clip_false": true,
+   "film_full_640": true,
+   "main_protocol": true,
+   "posterior_recorded": true,
+   "kl_curve_recorded_finite": true,
+   "loss_finite_decreasing": true,
+   "no_divergence": true,
+   "npz_shapes_keys": true,
+   "ckpt_log_exist": true,
+   "threshold_recorded": true,
+   "train_seconds_reasonable": true,
+   "primary_metric_present": true,
+   "logvar_head_present": true
+  },
+  "all_ok": true,
+  "train_seconds": 3551.2712848186493,
+  "final_loss": 4.603000164031982,
+  "paper5_full": 0.9338132423767863,
+  "auc_late": 0.9861899633465668,
+  "thr_p99": 0.0013844474451616406,
+  "posterior": {
+   "mu_mean": -0.13062871992588043,
+   "mu_std": 1.5481144189834595,
+   "logvar_mean": -13.510355949401855,
+   "logvar_std": 3.0155580043792725,
+   "post_sigma_mean": 0.0022189177107065916,
+   "kl_final_val": 477.5707702636719
+  },
+  "kl_curve_last10_mean": 461.9977142333984,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "1faa7d81e07c05dd06d72d9b2f073421f92c645e"
+ }
+}

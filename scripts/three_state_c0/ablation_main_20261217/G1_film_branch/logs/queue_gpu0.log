@@ -1,0 +1,13 @@
+[g1_scale_s42] start 2026-12-17 12:30:55
+[g1_scale_s42] exit=0 2026-12-17 13:32:03
+[gpu0 scale] ALL_DONE 2026-12-17 13:32:03
+[g1_scale_s123] start 2026-12-17 13:33:45
+[g1_scale_s123] exit=0 2026-12-17 14:35:13
+[g1_scale_s456] start 2026-12-17 14:35:13
+[g1_scale_s456] exit=0 2026-12-17 15:36:32
+[g1_scale_s789] start 2026-12-17 15:36:32
+[g1_scale_s789] exit=0 2026-12-17 16:37:46
+[g1_scale_s2024] start 2026-12-17 16:37:46
+[g1_scale_s2024] exit=0 2026-12-17 17:38:55
+[gpu0 scale] ALL_DONE 2026-12-17 17:38:55
+[g1_no_s456] skip: already terminal 2026-12-17 17:38:55

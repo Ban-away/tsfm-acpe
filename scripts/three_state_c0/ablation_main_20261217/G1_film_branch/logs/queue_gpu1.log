@@ -1,0 +1,15 @@
+[g1_shift_s42] start 2026-12-17 12:30:55
+[g1_shift_s42] exit=3 2026-12-17 12:45:38
+[gpu1 shift] ALL_DONE 2026-12-17 12:45:38
+[g1_shift_s123] start 2026-12-17 12:56:25
+[g1_shift_s123] exit=0 2026-12-17 13:57:32
+[g1_shift_s456] start 2026-12-17 13:57:32
+[g1_shift_s456] exit=0 2026-12-17 14:58:29
+[g1_shift_s789] start 2026-12-17 14:58:29
+[g1_shift_s789] exit=0 2026-12-17 15:59:18
+[g1_shift_s2024] start 2026-12-17 15:59:18
+[g1_shift_s2024] exit=0 2026-12-17 17:00:10
+[gpu1 shift] ALL_DONE 2026-12-17 17:00:10
+[g1_no_s456] start 2026-12-17 17:24:59 (noFiLM BS64 补跑, 替换BS8归档入F1aux)
+[g1_no_s456] exit=3 2026-12-17 17:31:57
+[gpu1 no456] ALL_DONE 2026-12-17 17:31:57
