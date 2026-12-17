@@ -1,0 +1,20 @@
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+训练窗:1715 验证窗:427
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  87%|████████▋ | 148/170 [00:00<00:00, 1471.47it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1442.86it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=deterministic kl_weight=0.0 input_norm=global
+  Ep 50: loss=31.7618 (597s)
+  Ep 100: loss=30.3495 (1194s)
+  Ep 150: loss=14.4666 (1791s)
+  Ep 200: loss=11.1153 (2388s)
+  Ep 250: loss=10.8749 (2985s)
+  Ep 300: loss=6.2344 (3583s)
+开始评测...
+新协议输出完成: /root/autodl-tmp/code/runs/ablation_main_20261217/G2_strict_vae (thr_P99=0.006564)
+
+=> finetune_c0:
+   8指标: max_P97(val) 综合=0.8708 F1=0.8751 FPR=0.1944 AUC_l=0.9793 AUC_f=0.8805 acc=0.8310
+   5指标: max_P97(val) 综合=0.8743 F1=0.8751 FPR=0.1944 AUC_l=0.9793
+   TP=19948 FP=1942 FN=3753 TN=8049 n_pos=23701 n_neg=9991 (3657s)
+DONE
