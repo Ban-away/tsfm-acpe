@@ -1,0 +1,167 @@
+{
+ "g3_perwin_s42": {
+  "checks": {
+   "input_norm_perwindow": true,
+   "identity_norm_internal": true,
+   "head_clip_false": true,
+   "film_full_640": true,
+   "main_protocol": true,
+   "loss_finite_decreasing": true,
+   "no_divergence": true,
+   "kl_curve_finite": true,
+   "npz_shapes_keys": true,
+   "ckpt_log_exist": true,
+   "threshold_recorded": true,
+   "train_seconds_reasonable": true,
+   "primary_metric_present": true
+  },
+  "all_ok": true,
+  "train_seconds": 3575.6168179512024,
+  "final_loss": 90.82734680175781,
+  "paper5_full": 0.6038495377190514,
+  "auc_late": 0.516191954053554,
+  "thr_p99": 0.7716940641403198,
+  "posterior": {
+   "mu_mean": -0.10603742301464081,
+   "mu_std": 1.3564189672470093,
+   "logvar_mean": -10.118704795837402,
+   "logvar_std": 0.9172149896621704,
+   "post_sigma_mean": 0.006935532670468092,
+   "kl_final_val": 351.0360107421875
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "10b4744437e8f74a4b6a95c0730aec5379312cdb"
+ },
+ "g3_perwin_s123": {
+  "checks": {
+   "input_norm_perwindow": true,
+   "identity_norm_internal": true,
+   "head_clip_false": true,
+   "film_full_640": true,
+   "main_protocol": true,
+   "loss_finite_decreasing": true,
+   "no_divergence": true,
+   "kl_curve_finite": true,
+   "npz_shapes_keys": true,
+   "ckpt_log_exist": true,
+   "threshold_recorded": true,
+   "train_seconds_reasonable": true,
+   "primary_metric_present": true
+  },
+  "all_ok": true,
+  "train_seconds": 3551.628031015396,
+  "final_loss": 82.49382781982422,
+  "paper5_full": 0.6045407464864925,
+  "auc_late": 0.5157753899141373,
+  "thr_p99": 0.6059017181396484,
+  "posterior": {
+   "mu_mean": 0.23128144443035126,
+   "mu_std": 1.689212679862976,
+   "logvar_mean": -10.020156860351562,
+   "logvar_std": 0.7892101407051086,
+   "post_sigma_mean": 0.007184443064033985,
+   "kl_final_val": 381.668701171875
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "10b4744437e8f74a4b6a95c0730aec5379312cdb"
+ },
+ "g3_perwin_s456": {
+  "checks": {
+   "input_norm_perwindow": true,
+   "identity_norm_internal": true,
+   "head_clip_false": true,
+   "film_full_640": true,
+   "main_protocol": true,
+   "loss_finite_decreasing": true,
+   "no_divergence": true,
+   "kl_curve_finite": true,
+   "npz_shapes_keys": true,
+   "ckpt_log_exist": true,
+   "threshold_recorded": true,
+   "train_seconds_reasonable": true,
+   "primary_metric_present": true
+  },
+  "all_ok": true,
+  "train_seconds": 3578.7125623226166,
+  "final_loss": 96.6808090209961,
+  "paper5_full": 0.6047288289448777,
+  "auc_late": 0.5171743148489143,
+  "thr_p99": 0.6160928606987,
+  "posterior": {
+   "mu_mean": 0.0747326910495758,
+   "mu_std": 1.263184666633606,
+   "logvar_mean": -10.23652458190918,
+   "logvar_std": 0.747918963432312,
+   "post_sigma_mean": 0.006419215351343155,
+   "kl_final_val": 346.80938720703125
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "10b4744437e8f74a4b6a95c0730aec5379312cdb"
+ },
+ "g3_perwin_s789": {
+  "checks": {
+   "input_norm_perwindow": true,
+   "identity_norm_internal": true,
+   "head_clip_false": true,
+   "film_full_640": true,
+   "main_protocol": true,
+   "loss_finite_decreasing": true,
+   "no_divergence": true,
+   "kl_curve_finite": true,
+   "npz_shapes_keys": true,
+   "ckpt_log_exist": true,
+   "threshold_recorded": true,
+   "train_seconds_reasonable": true,
+   "primary_metric_present": true
+  },
+  "all_ok": true,
+  "train_seconds": 3555.2588143348694,
+  "final_loss": 114.82722473144531,
+  "paper5_full": 0.6007155265301247,
+  "auc_late": 0.51283244139278,
+  "thr_p99": 0.8490570187568665,
+  "posterior": {
+   "mu_mean": 0.0470670722424984,
+   "mu_std": 1.2964659929275513,
+   "logvar_mean": -10.14667797088623,
+   "logvar_std": 0.7043316960334778,
+   "post_sigma_mean": 0.00655859149992466,
+   "kl_final_val": 346.55242919921875
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "10b4744437e8f74a4b6a95c0730aec5379312cdb"
+ },
+ "g3_perwin_s2024": {
+  "checks": {
+   "input_norm_perwindow": true,
+   "identity_norm_internal": true,
+   "head_clip_false": true,
+   "film_full_640": true,
+   "main_protocol": true,
+   "loss_finite_decreasing": true,
+   "no_divergence": true,
+   "kl_curve_finite": true,
+   "npz_shapes_keys": true,
+   "ckpt_log_exist": true,
+   "threshold_recorded": true,
+   "train_seconds_reasonable": true,
+   "primary_metric_present": true
+  },
+  "all_ok": true,
+  "train_seconds": 3564.3301515579224,
+  "final_loss": 92.15457916259766,
+  "paper5_full": 0.6039434477853913,
+  "auc_late": 0.5166420198826454,
+  "thr_p99": 0.7108467221260071,
+  "posterior": {
+   "mu_mean": -0.07901947945356369,
+   "mu_std": 1.7035990953445435,
+   "logvar_mean": -9.899640083312988,
+   "logvar_std": 0.9148678779602051,
+   "post_sigma_mean": 0.007820782251656055,
+   "kl_final_val": 377.8626708984375
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "commit": "10b4744437e8f74a4b6a95c0730aec5379312cdb"
+ }
+}

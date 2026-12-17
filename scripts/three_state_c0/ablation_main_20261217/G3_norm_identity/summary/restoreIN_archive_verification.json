@@ -1,0 +1,96 @@
+{
+ "per_seed": [
+  {
+   "seed": 42,
+   "file": "ablation_unified_v3_gpu1.json",
+   "config_matches_main": true,
+   "enable_in(实例归一化保留)": true,
+   "use_film": true,
+   "use_vae": true,
+   "auc_late_max": 0.870366230782054,
+   "auc_full_max": 0.7117670259167599,
+   "score_type": "max",
+   "threshold": "P99",
+   "has_pr_auc": false,
+   "final_loss": 19.115337371826172,
+   "npz_exists": false
+  },
+  {
+   "seed": 123,
+   "file": "ablation_unified_v3_gpurIN_s123.json",
+   "config_matches_main": true,
+   "enable_in(实例归一化保留)": true,
+   "use_film": true,
+   "use_vae": true,
+   "auc_late_max": 0.8523222956737009,
+   "auc_full_max": 0.6931372765677709,
+   "score_type": "max",
+   "threshold": "P99",
+   "has_pr_auc": false,
+   "final_loss": 38.98265075683594,
+   "npz_exists": false
+  },
+  {
+   "seed": 456,
+   "file": "ablation_unified_v3_gpurIN_s456.json",
+   "config_matches_main": true,
+   "enable_in(实例归一化保留)": true,
+   "use_film": true,
+   "use_vae": true,
+   "auc_late_max": 0.8602477044195237,
+   "auc_full_max": 0.7053658321602138,
+   "score_type": "max",
+   "threshold": "P99",
+   "has_pr_auc": false,
+   "final_loss": 8.318119049072266,
+   "npz_exists": false
+  },
+  {
+   "seed": 789,
+   "file": "ablation_unified_v3_gpurIN_s789.json",
+   "config_matches_main": true,
+   "enable_in(实例归一化保留)": true,
+   "use_film": true,
+   "use_vae": true,
+   "auc_late_max": 0.8670362037806929,
+   "auc_full_max": 0.7082581783205746,
+   "score_type": "max",
+   "threshold": "P99",
+   "has_pr_auc": false,
+   "final_loss": 8.968279838562012,
+   "npz_exists": false
+  },
+  {
+   "seed": 2024,
+   "file": "ablation_unified_v3_gpurIN_s2024.json",
+   "config_matches_main": true,
+   "enable_in(实例归一化保留)": true,
+   "use_film": true,
+   "use_vae": true,
+   "auc_late_max": 0.8635990652535994,
+   "auc_full_max": 0.7044152276604236,
+   "score_type": "max",
+   "threshold": "P99",
+   "has_pr_auc": false,
+   "final_loss": 32.596923828125,
+   "npz_exists": false
+  }
+ ],
+ "auc_late_mean": 0.8627142999819142,
+ "auc_late_std_sample_ddof1": 0.006929854872440237,
+ "auc_late_std_pop_ddof0": 0.006198250627593801,
+ "taskbook_value": "0.8627±0.0062",
+ "mean_matches_0.8627": true,
+ "std_matches_0.0062_ddof0": true,
+ "std_note": "任务书±0.0062为总体std(ddof=0)口径；样本std(ddof=1)=0.0069。新汇总统一用样本std并标注。",
+ "pr_auc_available": false,
+ "raw_npz_available": false,
+ "conclusion": "核验通过：5种子晚段AUC(max)均值0.8627与任务书0.8627一致，±0.0062为ddof=0口径；配置与主协议一致(EP300/W60/STR60/BS64)。 归档缺PR-AUC且无raw npz，无法复算PR-AUC；主比较仅用晚段AUC（与任务书§5.2一致）。",
+ "id_arm_candidates": {
+  "42": {
+   "file": "ablation_unified_v3_gpu0.json",
+   "exp": "full",
+   "auc_late_max": 0.9864032862200118
+  }
+ }
+}
