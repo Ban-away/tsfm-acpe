@@ -100,8 +100,8 @@ class CNN_AE(nn.Module):
         self.enc = nn.Sequential(nn.Conv1d(n_ch, 32, 3, padding=1), nn.ReLU(), nn.Conv1d(32, 16, 3, padding=1), nn.ReLU())
         self.dec = nn.Sequential(nn.Conv1d(16, 32, 3, padding=1), nn.ReLU(), nn.Conv1d(32, n_ch, 3, padding=1))
     def forward(self, x):
-        x = x.permute(0, 2, 1)
-        return self.dec(self.enc(x)).permute(0, 2, 1)
+        # x: (B, C, W)（本脚本窗口布局为通道优先，与clean_runner_film一致）
+        return self.dec(self.enc(x))
 
 torch.manual_seed(args.seed); np.random.seed(args.seed)
 model = CNN_AE(N_S).cuda()

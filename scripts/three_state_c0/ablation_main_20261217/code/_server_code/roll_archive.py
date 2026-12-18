@@ -1,0 +1,132 @@
+# -*- coding: utf-8 -*-
+"""t8 滚动中间归档：每15min把G6/G5新终态run归档本地，校验后删服务器ckpt释放磁盘。
+轻量件(config/log/npz/per_seed)保留服务器；ckpt归档本地后服务器删除。
+用法: python roll_archive.py [小时数=20]"""
+import os, sys, json, time, paramiko
+
+HOST, PORT, USER = "connect.nmb2.seetacloud.com", 37689, "root"
+ROOT = "/root/autodl-tmp/code/runs/ablation_main_20261217"
+LOCAL = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+MANIFEST = os.path.join(LOCAL, "_roll_archive_manifest.json")
+HOURS = float(sys.argv[1]) if len(sys.argv) > 1 else 20.0
+GROUPS = {"G6_unseen_conditions": "g6_", "G5_cross_dataset": ""}
+
+def conn():
+    for i in range(5):
+        try:
+            c = paramiko.SSHClient()
+            c.set_missing_host_key_policy(paramiko.AutoAddPolicy())
+            c.connect(HOST, port=PORT, username=USER, password=os.environ["SSHPASS"],
+                      timeout=30, allow_agent=False, look_for_keys=False)
+            return c
+        except Exception as e:
+            if i == 4: raise
+            time.sleep(30)
+
+def load_manifest():
+    if os.path.exists(MANIFEST):
+        return json.load(open(MANIFEST, encoding="utf-8"))
+    return {}
+
+def save_manifest(m):
+    json.dump(m, open(MANIFEST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+def remote_run(c, cmd):
+    _, o, e = c.exec_command(cmd, timeout=120)
+    return o.read().decode("utf-8", "replace")
+
+t_end = time.time() + HOURS * 3600
+cycle = 0
+while time.time() < t_end:
+    cycle += 1
+    try:
+        c = conn(); sftp = c.open_sftp()
+        m = load_manifest()
+        newly = []
+        for grp, pref in GROUPS.items():
+            rdir = f"{ROOT}/{grp}"
+            listing = remote_run(c, f"ls {rdir}/per_seed/ 2>/dev/null")
+            tags = set()
+            for fn in listing.split():
+                if fn.endswith(".FAILED.json"):
+                    tags.add(fn[:-len(".FAILED.json")])
+                elif fn.endswith(".json"):
+                    tags.add(fn[:-len(".json")])
+            for tag in sorted(tags):
+                key = f"{grp}/{tag}"
+                if key in m and m[key].get("complete"):
+                    continue
+                failed = False
+                try:
+                    sftp.stat(f"{rdir}/per_seed/{tag}.FAILED.json"); failed = True
+                except FileNotFoundError:
+                    pass
+                files = []
+                if failed:
+                    files = [("per_seed", f"{tag}.FAILED.json"), ("logs", f"{tag}.log")]
+                else:
+                    files = [("per_seed", f"{tag}.json"), ("configs", f"{tag}.json"),
+                             ("logs", f"{tag}.log"), ("raw_scores", f"{tag}.npz"),
+                             ("checkpoints", f"{tag}.head.pt")]
+                ok = True
+                for sub, fn in files:
+                    rp = f"{rdir}/{sub}/{fn}"
+                    lp = os.path.join(LOCAL, grp, sub, fn)
+                    try:
+                        rs = sftp.stat(rp).st_size
+                    except FileNotFoundError:
+                        if sub == "checkpoints":
+                            continue   # ckpt可能已被前轮删除
+                        ok = False; break
+                    os.makedirs(os.path.dirname(lp), exist_ok=True)
+                    if os.path.exists(lp) and os.path.getsize(lp) == rs:
+                        continue
+                    sftp.get(rp, lp)
+                    if os.path.getsize(lp) != rs:
+                        ok = False; break
+                if not ok:
+                    print(f"[{cycle}] INCOMPLETE {key}, retry next cycle", flush=True)
+                    continue
+                # ckpt 归档成功后删服务器大文件（G6）
+                ck_deleted = m.get(key, {}).get("ckpt_deleted", False)
+                if not failed and grp == "G6_unseen_conditions" and not ck_deleted:
+                    rp = f"{rdir}/checkpoints/{tag}.head.pt"
+                    lp = os.path.join(LOCAL, grp, "checkpoints", f"{tag}.head.pt")
+                    if os.path.exists(lp):
+                        try:
+                            sftp.remove(rp); ck_deleted = True
+                        except FileNotFoundError:
+                            ck_deleted = True
+                m[key] = {"complete": True, "failed_run": failed, "ckpt_deleted": ck_deleted,
+                          "archived_at": time.strftime("%F %T")}
+                newly.append(key)
+                save_manifest(m)
+        # 附带轻量汇总件
+        for grp in GROUPS:
+            for sub in ["summary", "logs"]:
+                rsub = f"{ROOT}/{grp}/{sub}"
+                for fn in remote_run(c, f"ls {rsub} 2>/dev/null").split():
+                    if not (fn.endswith(".json") or fn.endswith(".log") or fn.endswith(".md")):
+                        continue
+                    rp = f"{rsub}/{fn}"; lp = os.path.join(LOCAL, grp, sub, fn)
+                    try:
+                        rs = sftp.stat(rp).st_size
+                    except FileNotFoundError:
+                        continue
+                    if os.path.exists(lp) and os.path.getsize(lp) == rs:
+                        continue
+                    os.makedirs(os.path.dirname(lp), exist_ok=True)
+                    sftp.get(rp, lp)
+        df = remote_run(c, "df -h /root/autodl-tmp | tail -1")
+        n_done = sum(1 for v in m.values() if v.get("complete"))
+        print(f"[{cycle}] {time.strftime('%H:%M:%S')} archived_total={n_done} newly={newly} disk={df.strip()}", flush=True)
+        sftp.close(); c.close()
+        # G6 40run + G5 4run 全归档且ckpt清理完 → 提前结束
+        g6n = sum(1 for k, v in m.items() if k.startswith("G6") and v.get("complete"))
+        if g6n >= 40:
+            print("ALL_G6_ARCHIVED", flush=True)
+            break
+    except Exception as e:
+        print(f"[{cycle}] cycle error: {e}", flush=True)
+    time.sleep(900)
+print("ROLL_ARCHIVE_EXIT", flush=True)
