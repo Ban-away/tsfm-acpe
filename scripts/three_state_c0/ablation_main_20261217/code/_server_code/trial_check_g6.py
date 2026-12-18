@@ -5,6 +5,21 @@ import numpy as np
 
 OUT = "/root/autodl-tmp/code/runs/ablation_main_20261217/G6_unseen_conditions"
 SPEC = json.load(open("/root/autodl-tmp/logs_results/g6_condition_audit/g6_splits.json"))
+# 滚动归档感知：服务器ckpt可能已归档本地后删除 → 查manifest/归档标记
+MANIFEST = f"{OUT}/archive_manifest.json"
+_manifest = json.load(open(MANIFEST)) if os.path.exists(MANIFEST) else {}
+
+def ckpt_archived_ok(tag, ckpt_path):
+    try:
+        if os.path.getsize(ckpt_path) > 1e6:
+            return True
+    except FileNotFoundError:
+        pass
+    key = f"G6_unseen_conditions/{tag}"
+    if _manifest.get(key, {}).get("complete"):
+        return True
+    return os.path.exists(f"{OUT}/checkpoints/{tag}.ckpt_archived")
+
 TAGS = sys.argv[1:]
 assert TAGS, "need tags"
 ARM_MAP = {"nofilm": ("full", False), "scale": ("scale", True), "shift": ("shift", True), "full": ("full", True)}
@@ -39,7 +54,7 @@ for tag in TAGS:
         "npz_shapes": z["scores"].shape == (33692,) and z["val_scores"].shape == (n_val,),
         "threshold_recorded": ps["threshold_p99_value"] > 0,
         "train_seconds_reasonable": 300 < ps["train_seconds"] < 7200,
-        "ckpt_log_exist": os.path.getsize(ps["checkpoint_path"]) > 1e6 and os.path.getsize(f"{OUT}/logs/{tag}.log") > 0,
+        "ckpt_log_exist": ckpt_archived_ok(tag, ps["checkpoint_path"]) and os.path.getsize(f"{OUT}/logs/{tag}.log") > 0,
     }
     report[tag] = {"checks": checks, "all_ok": all(checks.values()),
                    "region_paper5_full": ps["primary_metrics"]["paper5_full"],
@@ -49,4 +64,6 @@ for tag in TAGS:
     print(tag, "ALL_OK" if all(checks.values()) else "FAIL",
           json.dumps({k: v for k, v in checks.items() if not v}))
 json.dump(report, open(f"{OUT}/summary/trial_check_g6.json", "w"), ensure_ascii=False, indent=1)
-print("TRIAL_CHECK_G6_DONE", "PASS" if all(r["all_ok"] for r in report.values()) else "FAIL")
+_allok = all(r["all_ok"] for r in report.values())
+print("TRIAL_CHECK_G6_DONE", "PASS" if _allok else "FAIL")
+sys.exit(0 if _allok else 1)

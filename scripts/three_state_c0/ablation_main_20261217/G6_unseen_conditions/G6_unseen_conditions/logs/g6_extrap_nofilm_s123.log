@@ -9,3 +9,14 @@ head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_
   Ep 100: loss=42.1752 (1022s)
   Ep 150: loss=34.3796 (1533s)
   Ep 200: loss=21.7192 (2044s)
+  Ep 250: loss=13.4685 (2557s)
+  Ep 300: loss=9.5964 (3067s)
+开始评测...
+G6区域评测完成: region_n=2051 max_P99_paper5_full=0.8884
+新协议输出完成: /root/autodl-tmp/code/runs/ablation_main_20261217/G6_unseen_conditions (thr_P99=0.004118)
+
+=> finetune_c0:
+   8指标: top3_P90(val) 综合=0.8338 F1=0.8402 FPR=0.2351 AUC_l=0.9578 AUC_f=0.8391 acc=0.7869
+   5指标: max_P95(val) 综合=0.8383 F1=0.8149 FPR=0.1831 AUC_l=0.9621
+   TP=18870 FP=2349 FN=4831 TN=7642 n_pos=23701 n_neg=9991 (3140s)
+DONE

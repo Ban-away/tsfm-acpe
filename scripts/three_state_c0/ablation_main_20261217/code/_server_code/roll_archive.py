@@ -67,7 +67,7 @@ while time.time() < t_end:
                 else:
                     files = [("per_seed", f"{tag}.json"), ("configs", f"{tag}.json"),
                              ("logs", f"{tag}.log"), ("raw_scores", f"{tag}.npz"),
-                             ("checkpoints", f"{tag}.head.pt")]
+                             ("checkpoints", f"{tag}.head.pt"), ("checkpoints", f"{tag}.encoder.pt")]
                 ok = True
                 for sub, fn in files:
                     rp = f"{rdir}/{sub}/{fn}"
@@ -87,16 +87,29 @@ while time.time() < t_end:
                 if not ok:
                     print(f"[{cycle}] INCOMPLETE {key}, retry next cycle", flush=True)
                     continue
-                # ckpt 归档成功后删服务器大文件（G6）
+                # ckpt 归档成功后删服务器大文件（G6；head+encoder）
                 ck_deleted = m.get(key, {}).get("ckpt_deleted", False)
                 if not failed and grp == "G6_unseen_conditions" and not ck_deleted:
-                    rp = f"{rdir}/checkpoints/{tag}.head.pt"
-                    lp = os.path.join(LOCAL, grp, "checkpoints", f"{tag}.head.pt")
-                    if os.path.exists(lp):
+                    all_gone = True
+                    for ckfn in [f"{tag}.head.pt", f"{tag}.encoder.pt"]:
+                        rp = f"{rdir}/checkpoints/{ckfn}"
+                        lp = os.path.join(LOCAL, grp, "checkpoints", ckfn)
                         try:
-                            sftp.remove(rp); ck_deleted = True
+                            sftp.stat(rp)
                         except FileNotFoundError:
-                            ck_deleted = True
+                            continue   # 服务器无此件（head-only旧run或已删）
+                        if os.path.exists(lp) and os.path.getsize(lp) > 0:
+                            sftp.remove(rp)
+                        else:
+                            all_gone = False
+                    ck_deleted = all_gone
+                    if ck_deleted:
+                        # 服务器归档标记：供trial_check_g6归档感知校验
+                        try:
+                            with sftp.open(f"{rdir}/checkpoints/{tag}.ckpt_archived", "w") as fh:
+                                fh.write(time.strftime("%F %T"))
+                        except Exception:
+                            pass
                 m[key] = {"complete": True, "failed_run": failed, "ckpt_deleted": ck_deleted,
                           "archived_at": time.strftime("%F %T")}
                 newly.append(key)
@@ -118,6 +131,11 @@ while time.time() < t_end:
                     os.makedirs(os.path.dirname(lp), exist_ok=True)
                     sftp.get(rp, lp)
         df = remote_run(c, "df -h /root/autodl-tmp | tail -1")
+        # 同步manifest到服务器（供trial_check_g6归档感知）
+        try:
+            sftp.put(MANIFEST, f"{ROOT}/G6_unseen_conditions/archive_manifest.json")
+        except Exception as e:
+            print(f"manifest sync warn: {e}", flush=True)
         n_done = sum(1 for v in m.values() if v.get("complete"))
         print(f"[{cycle}] {time.strftime('%H:%M:%S')} archived_total={n_done} newly={newly} disk={df.strip()}", flush=True)
         sftp.close(); c.close()

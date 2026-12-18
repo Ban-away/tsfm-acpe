@@ -592,6 +592,8 @@ if args.out_dir:
                 "gpu": torch.cuda.get_device_name(0), "python": sys.version.split()[0],
                 "start_time": T_START, "end_time": datetime.datetime.now().isoformat(timespec="seconds"),
                 "train_seconds": TRAIN_SECONDS,
+                "inference_samples": 1,
+                "inference_note": "评测为单次重参数化采样(full VAE legacy)；阈值仅来自健康验证P99，测试ROC工作点不反用于部署阈值；统计以种子/机组为单位",
                 "norm_note": "perwindow臂:逐窗统计量不恢复,评分在逐窗标准化空间;工况向量仍用训练集全局统计量" if args.input_norm == "perwindow" else "global:训练集全局统计量+IdentityNorm"}
     with open(f"{od}/configs/{run}.json", "w") as f:
         json.dump(cfg_full, f, indent=2, default=str)
@@ -627,6 +629,7 @@ if args.out_dir:
                 "threshold_p99_value": thr99, "converged": True,
                 "train_seconds": TRAIN_SECONDS, "final_loss": float(loss.item()),
                 "eval_seconds": EVAL_SECONDS, "mod_position": POS, "extra_param_count": EXTRA_PARAMS,
+                "inference_samples": 1,
                 "loss_curve": loss_curve, "kl_curve": kl_curve,
                 "posterior_val": POSTERIOR, "film_response_val": FILM_RESPONSE,
                 "film_param_count": FILM_PARAMS, "head_param_count": HEAD_PARAMS,

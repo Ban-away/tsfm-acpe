@@ -1,0 +1,23 @@
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+G6 INTERP: train=1628 val=405 region_test=1344 (固定划分断言全过)
+训练窗:1628 验证窗:405
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  86%|████████▋ | 147/170 [00:00<00:00, 1460.62it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1417.11it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2121724 film支路参数量=320 film_mode=shift vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=46.6787 (567s)
+  Ep 100: loss=51.7948 (1134s)
+  Ep 150: loss=17.2988 (1702s)
+  Ep 200: loss=12.4122 (2270s)
+  Ep 250: loss=10.1017 (2836s)
+  Ep 300: loss=12.9697 (3402s)
+开始评测...
+G6区域评测完成: region_n=1344 max_P99_paper5_full=0.9222
+警告: full编码器ckpt约477MB/run，注意磁盘
+新协议输出完成: /root/autodl-tmp/code/runs/ablation_main_20261217/G6_unseen_conditions (thr_P99=0.003755)
+
+=> finetune_c0:
+   8指标: max_P90(val) 综合=0.8678 F1=0.8776 FPR=0.2424 AUC_l=0.9777 AUC_f=0.8806 acc=0.8309
+   5指标: max_P93(val) 综合=0.8782 F1=0.8574 FPR=0.1389 AUC_l=0.9777
+   TP=20426 FP=2422 FN=3275 TN=7569 n_pos=23701 n_neg=9991 (3477s)
+DONE

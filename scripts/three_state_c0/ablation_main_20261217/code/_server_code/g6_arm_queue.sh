@@ -18,7 +18,7 @@ mkdir -p "$OUT/logs"
 for s in "$@"; do
   TAG=g6_${GRP}_${ARM}_s${s}
   echo "[$TAG] start $(date '+%F %T')" >> "$Q"
-  $PY $NCM --exp finetune --ep 300 --seed "$s" --tag "$TAG" --holdout "$GRP" $EXTRA --out-dir "$OUT" > "$OUT/logs/$TAG.log" 2>&1
+  $PY $NCM --exp finetune --ep 300 --seed "$s" --tag "$TAG" --holdout "$GRP" $EXTRA --save-ckpt full --out-dir "$OUT" > "$OUT/logs/$TAG.log" 2>&1
   rc=$?
   echo "[$TAG] exit=$rc $(date '+%F %T')" >> "$Q"
 done
