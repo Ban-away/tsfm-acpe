@@ -1,0 +1,151 @@
+{
+ "cross_file_run": "windows[28:34] gt_2014.csv->gt_2015.csv",
+ "late_diff_windows": 2,
+ "note": "UCI525为同一连续序列按年分文件；拼接中点法1段跨文件边界。逐文件晚段为合规替代口径，差异≤0.01量级。",
+ "sensitivity": [
+  {
+   "kind": "cpu_baseline",
+   "method": "iforest",
+   "seed": 123,
+   "auc_late_concat": 0.5990003844675125,
+   "auc_late_per_file": 0.6005382545174932,
+   "diff": 0.0015378700499807385
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "knn",
+   "seed": 123,
+   "auc_late_concat": 0.6676278354479047,
+   "auc_late_per_file": 0.6582083813917724,
+   "diff": -0.009419454056132315
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "lof",
+   "seed": 123,
+   "auc_late_concat": 0.5148019992310651,
+   "auc_late_per_file": 0.5111495578623606,
+   "diff": -0.003652441368704462
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "ocsvm",
+   "seed": 123,
+   "auc_late_concat": 0.6434063821607074,
+   "auc_late_per_file": 0.6403306420607459,
+   "diff": -0.003075740099961588
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "pca",
+   "seed": 123,
+   "auc_late_concat": 0.6964628988850442,
+   "auc_late_per_file": 0.6972318339100346,
+   "diff": 0.0007689350249904248
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "iforest",
+   "seed": 42,
+   "auc_late_concat": 0.5813148788927336,
+   "auc_late_per_file": 0.5849673202614379,
+   "diff": 0.003652441368704351
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "knn",
+   "seed": 42,
+   "auc_late_concat": 0.6676278354479047,
+   "auc_late_per_file": 0.6582083813917724,
+   "diff": -0.009419454056132315
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "lof",
+   "seed": 42,
+   "auc_late_concat": 0.5148019992310651,
+   "auc_late_per_file": 0.5111495578623606,
+   "diff": -0.003652441368704462
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "ocsvm",
+   "seed": 42,
+   "auc_late_concat": 0.6434063821607074,
+   "auc_late_per_file": 0.6403306420607459,
+   "diff": -0.003075740099961588
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "pca",
+   "seed": 42,
+   "auc_late_concat": 0.6964628988850442,
+   "auc_late_per_file": 0.6972318339100346,
+   "diff": 0.0007689350249904248
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "iforest",
+   "seed": 456,
+   "auc_late_concat": 0.5816993464052287,
+   "auc_late_per_file": 0.5840061514801999,
+   "diff": 0.0023068050749711633
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "knn",
+   "seed": 456,
+   "auc_late_concat": 0.6676278354479047,
+   "auc_late_per_file": 0.6582083813917724,
+   "diff": -0.009419454056132315
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "lof",
+   "seed": 456,
+   "auc_late_concat": 0.5148019992310651,
+   "auc_late_per_file": 0.5111495578623606,
+   "diff": -0.003652441368704462
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "ocsvm",
+   "seed": 456,
+   "auc_late_concat": 0.6434063821607074,
+   "auc_late_per_file": 0.6403306420607459,
+   "diff": -0.003075740099961588
+  },
+  {
+   "kind": "cpu_baseline",
+   "method": "pca",
+   "seed": 456,
+   "auc_late_concat": 0.6964628988850442,
+   "auc_late_per_file": 0.6972318339100346,
+   "diff": 0.0007689350249904248
+  },
+  {
+   "kind": "film",
+   "method": "full_film",
+   "seed": 42,
+   "auc_late_concat": 0.6916570549788543,
+   "auc_late_per_file": 0.682237600922722,
+   "diff": -0.009419454056132315
+  },
+  {
+   "kind": "film",
+   "method": "full_film",
+   "seed": 123,
+   "auc_late_concat": 0.7124183006535948,
+   "auc_late_per_file": 0.7029988465974626,
+   "diff": -0.009419454056132204
+  },
+  {
+   "kind": "film",
+   "method": "full_film",
+   "seed": 456,
+   "auc_late_concat": 0.7156862745098038,
+   "auc_late_per_file": 0.7066512879661668,
+   "diff": -0.009034986543636991
+  }
+ ]
+}

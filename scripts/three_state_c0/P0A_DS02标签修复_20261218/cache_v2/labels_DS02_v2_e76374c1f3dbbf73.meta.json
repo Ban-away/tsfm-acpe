@@ -1,0 +1,31 @@
+{
+ "key_components": {
+  "file_sha256": "47971a68b239ecb756833218a95d68ded6eb7e63ee84e86671c8b188de1ca765",
+  "dataset": "DS02",
+  "splits": {
+   "train": [
+    2,
+    5,
+    10,
+    16,
+    18
+   ],
+   "calib": [],
+   "hold": [],
+   "test": [
+    11,
+    14,
+    15,
+    20
+   ]
+  },
+  "window_len": 60,
+  "stride": 60,
+  "label_version": "v2_hsrow_20261218",
+  "code_version": "88ce1871283b+srcf98135e0"
+ },
+ "cache_file": "labels_DS02_v2_e76374c1f3dbbf73.csv",
+ "source_path": "D:\\Development\\paper\\data\\main\\N-CMAPSS\\data_set\\N-CMAPSS_DS02-006.h5",
+ "n_units": 9,
+ "created": "2026-12-18T22:19:48"
+}

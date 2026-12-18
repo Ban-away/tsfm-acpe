@@ -1,0 +1,47 @@
+{
+ "task": "UCI525高排放代理（不输入CO/NOX）",
+ "files": [
+  "gt_2011.csv",
+  "gt_2012.csv",
+  "gt_2013.csv",
+  "gt_2014.csv",
+  "gt_2015.csv"
+ ],
+ "n_rows": 36733,
+ "n_windows": 612,
+ "W": 60,
+ "STR": 60,
+ "split": "temporal_60_15_25（窗级）",
+ "window_label": "any（窗内任一点CO>阈值）",
+ "sensors_excluded": [
+  "CO",
+  "NOX",
+  "AT",
+  "AP",
+  "AH（工况）"
+ ],
+ "original": {
+  "co_threshold": 6.137440000000006,
+  "threshold_basis": "全序列P95（含未来，在线监测口径泄漏）",
+  "test_pos": 627,
+  "train_val_test_pos": [
+   186,
+   61,
+   153,
+   87
+  ]
+ },
+ "frozen": {
+  "co_threshold": 6.193294999999997,
+  "threshold_basis": "历史期（前60%窗覆盖行0:22020）P95，冻结后评估后续时段",
+  "hist_rows": 22020,
+  "i1_windows": 367,
+  "train_val_test_pos": [
+   189,
+   62,
+   153,
+   87
+  ]
+ },
+ "note": "冻结版训练/验证健康窗按冻结标签重选；FiLM既有分数仅重评分（训练健康窗定义差异注明，严格冻结协议FiLM需重训）；受控漂移实验另列"
+}

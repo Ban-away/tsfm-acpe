@@ -1,0 +1,1281 @@
+{
+ "G1_full": {
+  "kl_weight": 0.001,
+  "film_param_count": 80,
+  "film_out_features": 16,
+  "to_mu_in_features": 48,
+  "recon_out_channels": 3,
+  "params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "G1_scale": {
+  "kl_weight": 0.001,
+  "film_param_count": 40,
+  "film_out_features": 8,
+  "to_mu_in_features": 48,
+  "recon_out_channels": 3,
+  "params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "G1_shift": {
+  "kl_weight": 0.001,
+  "film_param_count": 40,
+  "film_out_features": 8,
+  "to_mu_in_features": 48,
+  "recon_out_channels": 3,
+  "params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "G1_no_film": {
+  "kl_weight": 0.001,
+  "film_param_count": 80,
+  "film_out_features": 16,
+  "to_mu_in_features": 48,
+  "recon_out_channels": 3,
+  "params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": false,
+    "grad_nonzero": false,
+    "shape": [
+     16,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": false,
+    "grad_nonzero": false,
+    "shape": [
+     16
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "G2_legacy_full": {
+  "kl_weight": 0.001,
+  "film_param_count": 80,
+  "film_out_features": 16,
+  "to_mu_in_features": 48,
+  "recon_out_channels": 3,
+  "params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "G2_deterministic": {
+  "kl_weight": 0.0,
+  "film_param_count": 80,
+  "film_out_features": 16,
+  "to_mu_in_features": 48,
+  "recon_out_channels": 3,
+  "params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": false,
+    "grad_nonzero": false,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": false,
+    "grad_nonzero": false,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "G2_sample_nokl": {
+  "kl_weight": 0.0,
+  "film_param_count": 80,
+  "film_out_features": 16,
+  "to_mu_in_features": 48,
+  "recon_out_channels": 3,
+  "params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "G2_legacy_novae": {
+  "kl_weight": 0.001,
+  "film_param_count": 80,
+  "film_out_features": 16,
+  "to_mu_in_features": 48,
+  "recon_out_channels": 3,
+  "params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": false,
+    "grad_nonzero": false,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": false,
+    "grad_nonzero": false,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "head_concat": {
+  "kl_weight": 0.001,
+  "film_param_count": 80,
+  "film_out_features": 16,
+  "to_mu_in_features": 52,
+  "recon_out_channels": 3,
+  "params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     52
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     52
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "G4_latent": {
+  "kl_weight": 0.001,
+  "film_param_count": 80,
+  "film_out_features": 16,
+  "to_mu_in_features": 48,
+  "recon_out_channels": 3,
+  "params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     16
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "G4_input_concat": {
+  "kl_weight": 0.001,
+  "film_param_count": 80,
+  "film_out_features": 16,
+  "to_mu_in_features": 48,
+  "recon_out_channels": 3,
+  "params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": false,
+    "grad_nonzero": false,
+    "shape": [
+     16,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": false,
+    "grad_nonzero": false,
+    "shape": [
+     16
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "G4_repr_film": {
+  "kl_weight": 0.001,
+  "head_film_used": false,
+  "rep_film_params": {
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     32,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     32
+    ]
+   }
+  },
+  "head_params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": false,
+    "grad_nonzero": false,
+    "shape": [
+     16,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": false,
+    "grad_nonzero": false,
+    "shape": [
+     16
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "G4_output_residual": {
+  "kl_weight": 0.001,
+  "head_film_used": false,
+  "out_res_params": {
+   "res.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     36,
+     4
+    ]
+   },
+   "res.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     36
+    ]
+   }
+  },
+  "head_params": {
+   "to_mu.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_mu.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "to_logvar.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8,
+     48
+    ]
+   },
+   "to_logvar.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     8
+    ]
+   },
+   "film.weight": {
+    "requires_grad": true,
+    "grad_present": false,
+    "grad_nonzero": false,
+    "shape": [
+     16,
+     4
+    ]
+   },
+   "film.bias": {
+    "requires_grad": true,
+    "grad_present": false,
+    "grad_nonzero": false,
+    "shape": [
+     16
+    ]
+   },
+   "from_latent.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48,
+     8
+    ]
+   },
+   "from_latent.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     48
+    ]
+   },
+   "recon.weight": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12,
+     16
+    ]
+   },
+   "recon.bias": {
+    "requires_grad": true,
+    "grad_present": true,
+    "grad_nonzero": true,
+    "shape": [
+     12
+    ]
+   }
+  }
+ },
+ "formula_check_scale_deterministic": true,
+ "checks": {
+  "scale_film_grad": true,
+  "scale_single_branch_64": true,
+  "shift_film_grad": true,
+  "full_film_grad": true,
+  "full_two_branch_128": true,
+  "no_film_film_no_grad": true,
+  "det_logvar_no_grad": true,
+  "det_mu_grad": true,
+  "det_kl_weight_0": true,
+  "sampnokl_logvar_grad": true,
+  "sampnokl_kl_weight_0": true,
+  "legacy_novae_logvar_no_grad": true,
+  "legacy_full_logvar_grad": true,
+  "head_concat_mu_in_dim_plus4": true,
+  "input_concat_18ch_recon14": true,
+  "input_concat_latent_film_no_grad": true,
+  "repr_film_grad": true,
+  "repr_head_film_no_grad": true,
+  "resid_grad": true,
+  "resid_head_film_no_grad": true,
+  "formula_scale": true
+ },
+ "all_pass": true
+}

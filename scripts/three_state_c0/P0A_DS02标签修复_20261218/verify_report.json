@@ -1,0 +1,50 @@
+{
+ "h5_sha256": "47971a68b239ecb756833218a95d68ded6eb7e63ee84e86671c8b188de1ca765",
+ "h5_sha256_match": true,
+ "official_check": {
+  "applicable": true,
+  "n_checked": 9,
+  "all_match": true,
+  "mismatch": []
+ },
+ "per_unit_mapping_ok": true,
+ "n_rows_mine": 35834,
+ "n_rows_ref": 35834,
+ "column_unit_identical": true,
+ "column_wt_identical": true,
+ "column_split_identical": true,
+ "column_cycle_identical": true,
+ "column_crossing_identical": true,
+ "column_old_identical": true,
+ "column_old_late_identical": true,
+ "column_y_identical": true,
+ "column_late_identical": true,
+ "column_last_hs_identical": true,
+ "cond_columns_allclose": true,
+ "row_order_identical": true,
+ "counts": {
+  "train": 1715,
+  "val": 427,
+  "test": 33692,
+  "test_y_sum": 23257,
+  "test_late_sum": 11629,
+  "old_y_sum": 23701,
+  "old_late_sum": 11851
+ },
+ "per_unit_test_windows": {
+  "11": 11057,
+  "14": 2611,
+  "15": 7223,
+  "20": 12801
+ },
+ "relabel_total": 444,
+ "relabel_per_unit": {
+  "11": 210,
+  "14": 28,
+  "15": 114,
+  "20": 92
+ },
+ "train_val_zero_change": true,
+ "g6_region_counts_match_review": true,
+ "all_pass": true
+}

@@ -1,0 +1,10 @@
+﻿unit,split,n_rows,old_t_s_row_local(前一循环首行),new_t_s_row_local(首个hs0行),new_t_s_row_global,true_onset_cycle,old_row_shift,windows,val,relabel_windows,all_healthy,degraded_at_start,state_rollback,within_cycle_flip,onset_at_cycle_boundary
+2,dev,853142,177856,188863,188863,17,11007,371,74,0,False,False,False,False,True
+5,dev,1033420,174978,188550,1041692,17,13572,441,88,0,False,False,False,False,True
+10,dev,952711,174722,188050,2074612,17,13328,357,71,0,False,False,False,False,True
+16,dev,765295,181111,194619,3033892,16,13508,458,91,0,False,False,False,False,True
+18,dev,890719,183458,193289,3797857,17,9831,515,103,0,False,False,False,False,True
+20,dev,768160,187854,193354,4688641,17,5500,12801,0,92,False,False,False,False,True
+11,test,663495,200744,213306,213306,19,12562,11057,0,210,False,False,False,False,True
+14,test,156778,70562,72268,735763,36,1706,2611,0,28,False,False,False,False,True
+15,test,433470,140652,147539,967812,24,6887,7223,0,114,False,False,False,False,True

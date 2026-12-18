@@ -1,0 +1,416 @@
+{
+ "generated": "2026-12-18T22:20:16",
+ "label_version": "v2_hsrow_20261218",
+ "h5_sha256": "47971a68b239ecb756833218a95d68ded6eb7e63ee84e86671c8b188de1ca765",
+ "h5_sha256_match_review": true,
+ "old_cache_snapshot": {
+  "/root/autodl-tmp/code/runs/cache": [
+   {
+    "file": "/root/autodl-tmp/code/runs/cache/labels_DS01.csv",
+    "md5": "2574db83d2334e2e1d79efe02492b909",
+    "mtime": "2026-11-07",
+    "rows": 10,
+    "columns": [
+     "unit",
+     "split",
+     "t_s_cycle",
+     "t_s_official",
+     "t_s_row",
+     "eol_cycle",
+     "eol_row",
+     "t_thr_cycle",
+     "n_rows",
+     "deg_cols"
+    ],
+    "DS02_t_s_row": {
+     "1": 152907,
+     "2": 677949,
+     "3": 1691271,
+     "4": 2536393,
+     "5": 3031564,
+     "6": 4285619,
+     "7": 152273,
+     "8": 595945,
+     "9": 1347321,
+     "10": 1781506
+    }
+   },
+   {
+    "file": "/root/autodl-tmp/code/runs/cache/labels_DS02.csv",
+    "md5": "14abf2dd807a7b9cf8fed429afc06fdd",
+    "mtime": "2026-11-07",
+    "rows": 9,
+    "columns": [
+     "unit",
+     "split",
+     "t_s_cycle",
+     "t_s_official",
+     "t_s_row",
+     "eol_cycle",
+     "eol_row",
+     "t_thr_cycle",
+     "n_rows",
+     "deg_cols"
+    ],
+    "DS02_t_s_row": {
+     "2": 177856,
+     "5": 1028120,
+     "10": 2061284,
+     "16": 3020384,
+     "18": 3788026,
+     "20": 4683141,
+     "11": 200744,
+     "14": 734057,
+     "15": 960925
+    }
+   },
+   {
+    "file": "/root/autodl-tmp/code/runs/cache/labels_DS03.csv",
+    "md5": "ee61ceffc595d3b4bde5d5ee95af21cc",
+    "mtime": "2026-11-07",
+    "rows": 15,
+    "columns": [
+     "unit",
+     "split",
+     "t_s_cycle",
+     "t_s_official",
+     "t_s_row",
+     "eol_cycle",
+     "eol_row",
+     "t_thr_cycle",
+     "n_rows",
+     "deg_cols"
+    ],
+    "DS02_t_s_row": {
+     "1": 152557,
+     "2": 515541,
+     "3": 1158089,
+     "4": 1741926,
+     "5": 2230985,
+     "6": 2742354,
+     "7": 3646135,
+     "8": 4372240,
+     "9": 5362872,
+     "10": 236962,
+     "11": 1196681,
+     "12": 1927245,
+     "13": 2416113,
+     "14": 3442128,
+     "15": 3844691
+    }
+   },
+   {
+    "file": "/root/autodl-tmp/code/runs/cache/labels_DS04.csv",
+    "md5": "bd922682f7ed500fe507448297b18606",
+    "mtime": "2026-11-07",
+    "rows": 10,
+    "columns": [
+     "unit",
+     "split",
+     "t_s_cycle",
+     "t_s_official",
+     "t_s_row",
+     "eol_cycle",
+     "eol_row",
+     "t_thr_cycle",
+     "n_rows",
+     "deg_cols"
+    ],
+    "DS02_t_s_row": {
+     "1": 177838,
+     "2": 997319,
+     "3": 2039972,
+     "4": 2970533,
+     "5": 3970085,
+     "6": 5399637,
+     "7": 188419,
+     "8": 995968,
+     "9": 1858068,
+     "10": 2554458
+    }
+   },
+   {
+    "file": "/root/autodl-tmp/code/runs/cache/labels_DS05.csv",
+    "md5": "50bee02c22fa3fe59b8503771638e91c",
+    "mtime": "2026-11-07",
+    "rows": 10,
+    "columns": [
+     "unit",
+     "split",
+     "t_s_cycle",
+     "t_s_official",
+     "t_s_row",
+     "eol_cycle",
+     "eol_row",
+     "t_thr_cycle",
+     "n_rows",
+     "deg_cols"
+    ],
+    "DS02_t_s_row": {
+     "1": 205501,
+     "2": 986128,
+     "3": 2111143,
+     "4": 2639907,
+     "5": 3078658,
+     "6": 3605268,
+     "7": 198545,
+     "8": 891076,
+     "9": 1403200,
+     "10": 2352376
+    }
+   },
+   {
+    "file": "/root/autodl-tmp/code/runs/cache/labels_DS06.csv",
+    "md5": "47baaf4cc346f7cd06e1ea50fce1d63d",
+    "mtime": "2026-11-07",
+    "rows": 10,
+    "columns": [
+     "unit",
+     "split",
+     "t_s_cycle",
+     "t_s_official",
+     "t_s_row",
+     "eol_cycle",
+     "eol_row",
+     "t_thr_cycle",
+     "n_rows",
+     "deg_cols"
+    ],
+    "DS02_t_s_row": {
+     "1": 194400,
+     "2": 941252,
+     "3": 2049483,
+     "4": 2578795,
+     "5": 2963938,
+     "6": 3487488,
+     "7": 183467,
+     "8": 836665,
+     "9": 1334086,
+     "10": 2293184
+    }
+   },
+   {
+    "file": "/root/autodl-tmp/code/runs/cache/labels_DS07.csv",
+    "md5": "60fc1891c8b45dbe21765de4651900a1",
+    "mtime": "2026-11-07",
+    "rows": 10,
+    "columns": [
+     "unit",
+     "split",
+     "t_s_cycle",
+     "t_s_official",
+     "t_s_row",
+     "eol_cycle",
+     "eol_row",
+     "t_thr_cycle",
+     "n_rows",
+     "deg_cols"
+    ],
+    "DS02_t_s_row": {
+     "1": 205501,
+     "2": 870046,
+     "3": 2067887,
+     "4": 2703885,
+     "5": 3054368,
+     "6": 3524401,
+     "7": 198545,
+     "8": 834806,
+     "9": 1306136,
+     "10": 2636979
+    }
+   },
+   {
+    "file": "/root/autodl-tmp/code/runs/cache/labels_DS08a.csv",
+    "md5": "f51d959d0dd18eb8d8c14e886899b243",
+    "mtime": "2026-11-07",
+    "rows": 15,
+    "columns": [
+     "unit",
+     "split",
+     "t_s_cycle",
+     "t_s_official",
+     "t_s_row",
+     "eol_cycle",
+     "eol_row",
+     "t_thr_cycle",
+     "n_rows",
+     "deg_cols"
+    ],
+    "DS02_t_s_row": {
+     "1": 130016,
+     "2": 515015,
+     "3": 1184214,
+     "4": 1593399,
+     "5": 2170852,
+     "6": 2694018,
+     "7": 3484977,
+     "8": 4095214,
+     "9": 4606562,
+     "10": 128315,
+     "11": 515652,
+     "12": 1112896,
+     "13": 1943918,
+     "14": 2788548,
+     "15": 3524209
+    }
+   },
+   {
+    "file": "/root/autodl-tmp/code/runs/cache/labels_DS08c.csv",
+    "md5": "59432f1187a9e01680a88c369da89466",
+    "mtime": "2026-11-07",
+    "rows": 10,
+    "columns": [
+     "unit",
+     "split",
+     "t_s_cycle",
+     "t_s_official",
+     "t_s_row",
+     "eol_cycle",
+     "eol_row",
+     "t_thr_cycle",
+     "n_rows",
+     "deg_cols"
+    ],
+    "DS02_t_s_row": {
+     "1": 221216,
+     "2": 1004850,
+     "3": 1764700,
+     "4": 2542479,
+     "5": 3246030,
+     "6": 3946531,
+     "7": 175585,
+     "8": 734038,
+     "9": 1282983,
+     "10": 1815568
+    }
+   }
+  ],
+  "/root/autodl-tmp/pilot/repo/runs/cache": [
+   {
+    "file": "/root/autodl-tmp/pilot/repo/runs/cache/labels_DS02.csv",
+    "md5": "14abf2dd807a7b9cf8fed429afc06fdd",
+    "mtime": "2026-11-25",
+    "rows": 9,
+    "columns": [
+     "unit",
+     "split",
+     "t_s_cycle",
+     "t_s_official",
+     "t_s_row",
+     "eol_cycle",
+     "eol_row",
+     "t_thr_cycle",
+     "n_rows",
+     "deg_cols"
+    ],
+    "DS02_t_s_row": {
+     "2": 177856,
+     "5": 1028120,
+     "10": 2061284,
+     "16": 3020384,
+     "18": 3788026,
+     "20": 4683141,
+     "11": 200744,
+     "14": 734057,
+     "15": 960925
+    }
+   },
+   {
+    "file": "/root/autodl-tmp/pilot/repo/runs/cache/labels_DS04.csv",
+    "md5": "bd922682f7ed500fe507448297b18606",
+    "mtime": "2026-11-26",
+    "rows": 10,
+    "columns": [
+     "unit",
+     "split",
+     "t_s_cycle",
+     "t_s_official",
+     "t_s_row",
+     "eol_cycle",
+     "eol_row",
+     "t_thr_cycle",
+     "n_rows",
+     "deg_cols"
+    ],
+    "DS02_t_s_row": {
+     "1": 177838,
+     "2": 997319,
+     "3": 2039972,
+     "4": 2970533,
+     "5": 3970085,
+     "6": 5399637,
+     "7": 188419,
+     "8": 995968,
+     "9": 1858068,
+     "10": 2554458
+    }
+   },
+   {
+    "file": "/root/autodl-tmp/pilot/repo/runs/cache/labels_DS07.csv",
+    "md5": "60fc1891c8b45dbe21765de4651900a1",
+    "mtime": "2026-11-27",
+    "rows": 10,
+    "columns": [
+     "unit",
+     "split",
+     "t_s_cycle",
+     "t_s_official",
+     "t_s_row",
+     "eol_cycle",
+     "eol_row",
+     "t_thr_cycle",
+     "n_rows",
+     "deg_cols"
+    ],
+    "DS02_t_s_row": {
+     "1": 205501,
+     "2": 870046,
+     "3": 2067887,
+     "4": 2703885,
+     "5": 3054368,
+     "6": 3524401,
+     "7": 198545,
+     "8": 834806,
+     "9": 1306136,
+     "10": 2636979
+    }
+   }
+  ]
+ },
+ "counts": {
+  "train": 1715,
+  "val": 427,
+  "test": 33692,
+  "y": 23257,
+  "late": 11629,
+  "old_y": 23701,
+  "old_late": 11851
+ },
+ "per_unit_test_windows": {
+  "11": 11057,
+  "14": 2611,
+  "15": 7223,
+  "20": 12801
+ },
+ "acceptance": {
+  "train_1715": true,
+  "val_427": true,
+  "test_33692": true,
+  "y_23257": true,
+  "late_11629": true,
+  "per_unit": true,
+  "relabel_444": true,
+  "old_y_23701": true,
+  "old_late_11851": true
+ },
+ "uploaded_v2_cache_match": true,
+ "uploaded_v2_file": "labels_DS02_v2_e76374c1f3dbbf73.csv",
+ "n_cache_reader_files": 151,
+ "readers_by_dir": {
+  "code/runs/cache": 117,
+  "pilot/repo/runs/cache": 34
+ },
+ "old_cache_readonly_set": true,
+ "old_cache_content_unchanged": true,
+ "old_cache_files_protected": 12
+}

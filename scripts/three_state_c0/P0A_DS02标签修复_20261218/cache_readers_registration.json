@@ -1,0 +1,1059 @@
+[
+ {
+  "file": "/root/autodl-tmp/code/experiments/ablation/ablation.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/ablation/ablation_chronos_final.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/ablation/ablation_experiment.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/ablation/ablation_itrans_final.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/ablation/ablation_multi_seed.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/ablation/ablation_multiseed.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/ablation/ablation_unified_v2.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/ablation/supplement_norecon.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/analysis/ae_probe.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/analysis/analyze_regime.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/analysis/cond_strat.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/analysis/rcn_probe.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/analysis/recon_probe.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/analysis/regime_analysis_correct.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/analysis/regime_aware_experiment.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/analysis/sq_analysis_eval.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baseline/baseline_dl.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baseline/baseline_dl_tune.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baseline/baseline_traditional.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baseline/baseline_tune.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baseline/baseline_tune_v2.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baseline/density_baselines.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baseline/unified_comparison.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/baseline_dl.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/baseline_dl_tune.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/baseline_traditional.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/baseline_tune.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/baseline_tune_v2.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/baselines_multiround.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/baselines_optimized.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/density_baselines.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/fix_baseline.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/lstm_baselines.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/svm_multithr.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/svm_multithr_v2.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/traditional_baselines.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/baselines/unified_comparison.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/core/alarm_plot.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/core/b0g_delay.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/core/fix_delays.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/core/fix_delays_v2.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/core/p0_3_encoder.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/core/p0_gap_experiment.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/cross_dataset/cross_dataset.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/cross_dataset/cross_dataset_full.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/main/chronos_universal_val.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/main/tsfm_moirai_experiment.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/main/tsfm_moment_experiment.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/main/tsfm_timesfm_experiment.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/p0_gap/p0_gap_experiment.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/supplement/E2_\u8de8\u5931\u6548\u6a21\u5f0f\u8fc1\u79fb/e2_transfer.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/supplement/E3_\u5de5\u51b5\u5904\u7406\u56db\u81c2/e3_four_arm.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/supplement/E3_\u5de5\u51b5\u5904\u7406\u56db\u81c2/ts3_learning_curve.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/supplement/c12_shortcut_break.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/supplement/verify0_c12_condmask.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/supplement/verify0_condnorm_ds02_fixed_b42.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tsfm/tsfm_moirai_experiment.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tsfm/tsfm_moment_experiment.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tsfm/tsfm_timesfm_experiment.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/beta_scan.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_5seeds_final.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_ae.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_b0f_combo.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_b0f_val.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_b0j_strategy.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_combo.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_config_explore.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_finetune.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_finetune_batch2.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_finetune_supp.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_tune_instance.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_universal_val.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_vae.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_vae_cond.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/chronos_vae_v2.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/comprehensive_optimize.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/ep_optimize.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/further_optimize.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/latent_scan.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/scheme_hyperopt.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/stability_5seeds.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/tuning/warmup_experiment.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/b0g_delay.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/comprehensive_optimize.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/cusum_validity.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/detection_metrics.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/detection_minimal.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/dl_comparison.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/ds02_cusum_fairness.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/dual_attn.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/ep_optimize.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/fix_dbscan.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/formal_supplement.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/foundation.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/full_validation.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/further_optimize.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/gpu1_urgent.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/holdout_u20.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/hybrid_minimal.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/hybrid_stage1.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/hybrid_thorough.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/itrans_ae.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/itrans_cond.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/itrans_only.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/mlp_ae.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/mlp_itrans_only.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/novae_sq_eval.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/ours_correct.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/ours_optimize.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/recon_ft.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/recon_ft_v3.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/recon_ft_v4.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/recon_v5.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/scheme_hyperopt.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/stability_5seeds.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/supplement_norecon.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/supplement_validation.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/svm_metrics.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/svm_metrics_pca.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/temporal_attention_eval.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/vae_iTrans.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/w_comparison.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/experiments/utils/warmup_experiment.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/scripts/three_state_c0/e2_transfer_v2.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/scripts/three_state_c0/make_cmapss.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/scripts/three_state_c0/p0_ncm.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/code/scripts/three_state_c0/p0_unified.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/10_train/c11_confound_inject.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/10_train/c12_shortcut_break.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/20_analyze/c7_sensitivity_map.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/20_analyze/check_labels.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/20_analyze/e4_cond_shift.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/20_analyze/t2_probe_ds02.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/20_analyze/t3_transition_curve.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/20_analyze/verify0_c12_condmask.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/20_analyze/verify0_c3_inject_probe.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/20_analyze/verify0_condnorm_ds02.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/20_analyze/verify0_condnorm_ds02_ckpt.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/20_analyze/verify0_condnorm_ds02_fixed.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/20_analyze/verify0_condnorm_ds02_fixed_b42.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/e2_transfer_v2.py",
+  "cache_paths": [
+   "/root/autodl-tmp/code/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/make_cmapss.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/p0_gap_c0fix.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/p0_gap_freeze_lowLR.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/p0_gap_random_c0.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/p0_gap_random_lowLR.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/p0_ncm.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/p0_unified.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/prep_sota_data.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/raw_overlay.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache"
+  ],
+  "uses_build_or_load": true
+ },
+ {
+  "file": "/root/autodl-tmp/scripts/raw_overlay2.py",
+  "cache_paths": [
+   "/root/autodl-tmp/pilot/repo/runs/cache/labels_DS02.csv"
+  ],
+  "uses_build_or_load": false
+ }
+]
