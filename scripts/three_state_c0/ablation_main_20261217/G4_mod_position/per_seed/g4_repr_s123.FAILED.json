@@ -1,0 +1,44 @@
+{
+  "arm": "g4_repr_s123",
+  "seed": 123,
+  "converged": false,
+  "status": "diverged",
+  "diverged_epoch": 5,
+  "final_loss": NaN,
+  "loss_curve": [
+    1108.6143798828125,
+    1071.14794921875,
+    977.6163330078125,
+    589.4710083007812,
+    NaN
+  ],
+  "kl_curve": [
+    3590.7353515625,
+    3151.121826171875,
+    2676.48291015625,
+    2633.149658203125,
+    NaN
+  ],
+  "args": {
+    "gpu": "0",
+    "tag": "g4_repr_s123",
+    "seed": 123,
+    "exp": "finetune",
+    "ep": 300,
+    "train_windows": 0,
+    "lr_enc": 0.001,
+    "lr_head": 0.005,
+    "head_clip": false,
+    "dataset": "DS02",
+    "no_film": false,
+    "c_dim": 4,
+    "no_vae": false,
+    "concat": false,
+    "film_mode": "full",
+    "vae_mode": "legacy",
+    "input_norm": "global",
+    "out_dir": "/root/autodl-tmp/code/runs/ablation_main_20261217/G4_mod_position",
+    "save_ckpt": "head",
+    "mod_position": "repr-film"
+  }
+}

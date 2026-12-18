@@ -17,7 +17,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import datetime
 from ablation_lib import (IdentityNorm, UnifiedHead, kl_divergence,
                           effective_kl_weight, standardize_window,
-                          FILM_MODES, VAE_MODES, INPUT_NORMS)
+                          FILM_MODES, VAE_MODES, INPUT_NORMS, MOD_POSITIONS,
+                          RepFiLM, OutputResidual, concat_condition_channels)
 T_START = datetime.datetime.now().isoformat(timespec="seconds")
 
 def log(m): print(m, flush=True)
@@ -42,6 +43,8 @@ parser.add_argument("--vae-mode", type=str, default="legacy", choices=list(VAE_M
 parser.add_argument("--input-norm", type=str, default="global", choices=list(INPUT_NORMS))
 parser.add_argument("--out-dir", type=str, default="")
 parser.add_argument("--save-ckpt", type=str, default="head", choices=["none", "head", "full"])
+parser.add_argument("--mod-position", type=str, default="latent", choices=list(MOD_POSITIONS))
+parser.add_argument("--holdout", type=str, default="none", choices=["none", "interp", "extrap"])
 args = parser.parse_args()
 if args.no_film and args.film_mode != "full":
     parser.error("--no-film 不能与 --film-mode scale/shift 组合")
@@ -49,6 +52,15 @@ if args.no_vae and args.vae_mode != "legacy":
     parser.error("--no-vae(legacy口径) 不能与 --vae-mode 组合；严格臂请用 --vae-mode deterministic/sample_nokl")
 if args.vae_mode in ("deterministic", "sample_nokl") and args.head_clip:
     parser.error("严格VAE臂要求 head_clip=false，不得加 --head-clip（消除历史混杂）")
+if args.mod_position != "latent":
+    if args.no_film or args.film_mode != "full" or args.concat or args.no_vae or args.vae_mode != "legacy":
+        parser.error("G4位置臂要求full VAE+默认FiLM配置(位置臂内部关闭latent FiLM)；不得组合 --no-film/--film-mode/--concat/--no-vae/--vae-mode")
+    if args.head_clip:
+        parser.error("G4位置臂要求 head_clip=false（对齐主配置）")
+    if args.input_norm != "global":
+        parser.error("G4位置臂固定全局输入标准化（单因素=调制位置）")
+if args.holdout != "none" and args.dataset != "DS02":
+    parser.error("--holdout 仅支持 DS02（G6 固定划分）")
 if not args.tag:
     args.tag = f"{args.exp}_s{args.seed}"
 
@@ -60,6 +72,24 @@ MODEL = "/root/autodl-tmp/models/amazon/chronos-2"
 W=60; STR=60; EP=args.ep; BS=64; LATENT=64; BETA=0.001
 WD=0.001; LR_ENC=args.lr_enc; LR_HEAD=args.lr_head; GRAD_CLIP=1.0; LOSS_TYPE="mae"; DROP=0.2
 KL_WEIGHT = effective_kl_weight(args.vae_mode, BETA)
+POS = args.mod_position
+INPUT_CONCAT = (POS == "input-concat")
+USE_LATENT_FILM = (POS == "latent") and (not args.no_film)
+
+# ===== G6 未见工况固定划分（g6_splits.json，训练前固定，不得重新拟合）=====
+HOLDOUT = args.holdout
+G6_SPEC = G6_GROUP = G6_REG = None
+if HOLDOUT != "none":
+    G6_SPEC = json.load(open("/root/autodl-tmp/logs_results/g6_condition_audit/g6_splits.json"))
+    G6_GROUP = "INTERP" if HOLDOUT == "interp" else "EXTRAP"
+    G6_REG = G6_SPEC["groups"][G6_GROUP]["region"]
+
+def in_region(alt, mach):
+    if HOLDOUT == "interp":
+        return (alt >= G6_REG["alt_lo"]) & (alt < G6_REG["alt_hi"]) & (mach >= G6_REG["mach_lo"]) & (mach < G6_REG["mach_hi"])
+    if HOLDOUT == "extrap":
+        return alt >= G6_REG["alt_lo"]
+    return np.zeros(np.shape(alt), dtype=bool)
 
 from tsfm_acpe.config import load_config
 from tsfm_acpe.data import get_adapter
@@ -85,16 +115,32 @@ def load_data_split_ncmapss(W, STR, val_ratio=0.2):
         unit_windows=[]
         for t in wt:
             if t+1<len(cyc) and cyc[t+1]<3:
-                unit_windows.append((X[t-W+1:t+1],Wm[t-W+1:t+1].mean(0)))
+                ww=Wm[t-W+1:t+1].mean(0)
+                if HOLDOUT!="none" and bool(in_region(ww[0],ww[1])):
+                    continue   # 留出区域健康窗剔除（固定划分）
+                unit_windows.append((X[t-W+1:t+1],ww))
         n_val=max(1,int(len(unit_windows)*val_ratio))
         val_windows.extend(unit_windows[:n_val])
         train_windows_all.extend(unit_windows[n_val:])
-    ax=np.concatenate(all_X);mx=ax.mean(0);sx=ax.std(0)+1e-6
-    aw=np.concatenate(all_W);mw=aw.mean(0);sw=aw.std(0)+1e-6
-    train_tensors=[(torch.tensor(standardize_window(xw,args.input_norm,mx,sx).T,dtype=torch.float32),
-                    torch.tensor((ww-mw)/sw,dtype=torch.float32)) for xw,ww in train_windows_all]
-    val_tensors=[(torch.tensor(standardize_window(xw,args.input_norm,mx,sx).T,dtype=torch.float32),
-                 torch.tensor((ww-mw)/sw,dtype=torch.float32)) for xw,ww in val_windows]
+    if HOLDOUT!="none":
+        axl=[];awl=[];n_excl=0
+        for X,Wm in zip(all_X,all_W):
+            rm=in_region(Wm[:,0],Wm[:,1])   # 行级工况属留出区域的行剔除
+            n_excl+=int(rm.sum());axl.append(X[~rm]);awl.append(Wm[~rm])
+        ax=np.concatenate(axl);aw=np.concatenate(awl)
+        assert n_excl==G6_SPEC["normalization_row_counts"][G6_GROUP]["rows_excluded"], f"行剔除数不符: {n_excl}"
+    else:
+        ax=np.concatenate(all_X);aw=np.concatenate(all_W)
+    mx=ax.mean(0);sx=ax.std(0)+1e-6
+    mw=aw.mean(0);sw=aw.std(0)+1e-6
+    def _mk_ctx(xw, ww):
+        s = torch.tensor(standardize_window(xw,args.input_norm,mx,sx).T,dtype=torch.float32)
+        c = torch.tensor((ww-mw)/sw,dtype=torch.float32)
+        if INPUT_CONCAT:
+            s = concat_condition_channels(s, c, W)   # 14→18通道，工况窗内恒定
+        return s, c
+    train_tensors=[_mk_ctx(xw,ww) for xw,ww in train_windows_all]
+    val_tensors=[_mk_ctx(xw,ww) for xw,ww in val_windows]
     test_data={}
     for u in TEST:
         ud=adapter.load_unit(u);X,Wm,cyc=ud["X"],ud["W"][:,:N_W],ud["cyc"]
@@ -102,7 +148,10 @@ def load_data_split_ncmapss(W, STR, val_ratio=0.2):
         lab=label_row(labels_df,u);t_s=int(lab.t_s_row)-ud["first_row"]
         test_data[u]={"X":X,"Wm":Wm,"cyc":cyc,"t_s":t_s,
                       "y":(wt+1)>=t_s,"yl":(wt+1)>=(t_s+0.5*(len(X)-t_s)),"ye":((wt+1)>=t_s)&((wt+1)<(t_s+0.5*(len(X)-t_s))),"wt":wt}
-    return train_tensors, val_tensors, mx, sx, mw, sw, test_data
+        if HOLDOUT!="none":
+            test_data[u]["region"]=np.array([bool(in_region(Wm[t-W+1:t+1].mean(0)[0],Wm[t-W+1:t+1].mean(0)[1])) for t in wt])
+    extra_info={"raw_train_cond":np.array([ww for _,ww in train_windows_all+val_windows])}
+    return train_tensors, val_tensors, mx, sx, mw, sw, test_data, extra_info
 
 def compute_all_metrics(all_s, all_y, all_yl, thr):
     pred=all_s>thr
@@ -142,7 +191,15 @@ EXP_NAME = f"{args.exp}_c0"
 log(f"N-CMAPSS DS02: N_CH={N_CH}, N_W={N_W}, exp={args.exp}")
 
 # 加载数据
-train_tensors, val_tensors, mx, sx, mw, sw, test_data = load_data_split_ncmapss(W, STR)
+train_tensors, val_tensors, mx, sx, mw, sw, test_data, extra_info = load_data_split_ncmapss(W, STR)
+if HOLDOUT!="none":
+    _g6e=G6_SPEC["groups"][G6_GROUP]
+    assert len(train_tensors)+len(val_tensors)==_g6e["train_remaining"], "留出后窗数与固定划分不符"
+    assert len(val_tensors)==sum(v["n_val"] for v in _g6e["per_unit"].values()), "验证窗数与固定划分不符"
+    assert len(train_tensors)==sum(v["n_train"] for v in _g6e["per_unit"].values()), "训练窗数与固定划分不符"
+    _nreg=sum(int(test_data[u]["region"].sum()) for u in TEST)
+    assert _nreg==_g6e["test_region_total"], f"区域测试窗数不符: {_nreg}"
+    log(f"G6 {G6_GROUP}: train={len(train_tensors)} val={len(val_tensors)} region_test={_nreg} (固定划分断言全过)")
 if args.train_windows > 0 and args.train_windows < len(train_tensors):
     _idx = np.random.RandomState(args.seed).permutation(len(train_tensors))[:args.train_windows]
     train_tensors = [train_tensors[i] for i in _idx]
@@ -207,25 +264,35 @@ pipe.model.train() if args.exp not in ("freeze",) else None
 # 测试encode获取维度
 ud0 = adapter.load_unit(2)
 ctx0 = torch.tensor(standardize_window(ud0["X"][:W],args.input_norm,mx,sx).T, dtype=torch.float32).cuda()
-gid0 = torch.zeros(N_CH, dtype=torch.long).cuda()
+if INPUT_CONCAT:
+    c0 = torch.tensor((ud0["W"][:W,:N_W].mean(0)-mw)/sw, dtype=torch.float32).cuda()
+    ctx0 = concat_condition_channels(ctx0, c0, W)
+gid0 = torch.zeros(ctx0.shape[0], dtype=torch.long).cuda()
 with torch.enable_grad():
     h0 = pipe.model.encode(context=ctx0, group_ids=gid0)[0].last_hidden_state
 N_S_actual, _, D_M = h0.shape
 log(f"encode成功: N_S={N_S_actual}, D_M={D_M}")
 
 # 构建Head
-head = UnifiedHead(N_S_actual, D_M, W, LATENT, N_W, DROP, use_film=(not args.no_film), use_vae=(not args.no_vae), concat=args.concat, film_mode=args.film_mode, vae_mode=args.vae_mode).cuda()
+head = UnifiedHead(N_S_actual, D_M, W, LATENT, N_W, DROP, use_film=USE_LATENT_FILM, use_vae=(not args.no_vae), concat=args.concat, film_mode=args.film_mode, vae_mode=args.vae_mode, ns_out=(N_CH if INPUT_CONCAT else None)).cuda()
 FILM_PARAMS = head.film_param_count()
 HEAD_PARAMS = sum(p.numel() for p in head.parameters())
-log(f"head参数量={HEAD_PARAMS} film支路参数量={FILM_PARAMS} film_mode={args.film_mode} vae_mode={args.vae_mode} kl_weight={KL_WEIGHT} input_norm={args.input_norm}")
+# G4 位置模块（latent 臂为 None，legacy 路径不变）
+rep_film = RepFiLM(N_W, D_M).cuda() if POS == "repr-film" else None
+out_res = OutputResidual(N_W, N_S_actual, W).cuda() if POS == "output-residual" else None
+EXTRA_PARAMS = (rep_film.param_count() if rep_film is not None else 0) + (out_res.param_count() if out_res is not None else 0)
+log(f"head参数量={HEAD_PARAMS} film支路参数量={FILM_PARAMS} film_mode={args.film_mode} vae_mode={args.vae_mode} kl_weight={KL_WEIGHT} input_norm={args.input_norm} mod_position={POS} extra_params={EXTRA_PARAMS}")
 
 # 优化器
+head_params = list(head.parameters())
+if rep_film is not None: head_params += list(rep_film.parameters())
+if out_res is not None: head_params += list(out_res.parameters())
 if args.exp == "freeze":
     # 只优化head
-    opt = torch.optim.AdamW(head.parameters(), lr=LR_HEAD, weight_decay=WD)
+    opt = torch.optim.AdamW(head_params, lr=LR_HEAD, weight_decay=WD)
 else:
     opt = torch.optim.AdamW([{"params": pipe.model.parameters(), "lr": LR_ENC_ACTUAL},
-                             {"params": head.parameters(), "lr": LR_HEAD}], weight_decay=WD)
+                             {"params": head_params, "lr": LR_HEAD}], weight_decay=WD)
 sch = torch.optim.lr_scheduler.CosineAnnealingLR(opt, T_max=EP)
 
 # ============================================================
@@ -238,21 +305,26 @@ for ep in range(EP):
     if args.exp not in ("freeze",):
         pipe.model.train()
     head.train()
+    if rep_film is not None: rep_film.train()
+    if out_res is not None: out_res.train()
     for bi in range(0, len(perm), BS):
         idx = perm[bi:bi+BS]; B = len(idx)
         ctxs = torch.stack([train_tensors[i][0] for i in idx]).cuda()
         conds = torch.stack([train_tensors[i][1] for i in idx]).cuda()
+        tgt = ctxs[:, :N_CH, :] if INPUT_CONCAT else ctxs   # 重构目标始终为14传感通道
         context = ctxs.reshape(B*N_S_actual, W)
         gid = torch.repeat_interleave(torch.arange(B, device="cuda"), N_S_actual)
         with torch.enable_grad():
             h = pipe.model.encode(context=context, group_ids=gid)[0].last_hidden_state
+            if rep_film is not None: h = rep_film(h, conds, N_S_actual)
             xh, mu, lv = head(h, conds)
+            if out_res is not None: xh = out_res(xh, conds)
             if LOSS_TYPE == "mae":
-                r = nn.functional.l1_loss(xh, ctxs, reduction='none').sum(dim=(1,2)).mean()
+                r = nn.functional.l1_loss(xh, tgt, reduction='none').sum(dim=(1,2)).mean()
             elif LOSS_TYPE == "huber":
-                r = nn.functional.smooth_l1_loss(xh, ctxs, reduction='none').sum(dim=(1,2)).mean()
+                r = nn.functional.smooth_l1_loss(xh, tgt, reduction='none').sum(dim=(1,2)).mean()
             else:
-                r = nn.functional.mse_loss(xh, ctxs, reduction='none').sum(dim=(1,2)).mean()
+                r = nn.functional.mse_loss(xh, tgt, reduction='none').sum(dim=(1,2)).mean()
             kl = kl_divergence(mu, lv)
             if KL_WEIGHT > 0:
                 loss = r + KL_WEIGHT*kl
@@ -287,7 +359,10 @@ TRAIN_SECONDS = time.time() - t0
 # ============================================================
 pipe.model.eval()  # 所有实验评测时都用eval模式
 head.eval()
+if rep_film is not None: rep_film.eval()
+if out_res is not None: out_res.eval()
 log("开始评测...")
+t_eval0 = time.time()
 
 # 验证集
 val_sq_list = []
@@ -297,11 +372,14 @@ with torch.no_grad():
         idx = list(range(bi, min(bi+32, len(val_tensors)))); B = len(idx)
         ctxs = torch.stack([val_tensors[i][0] for i in idx]).cuda()
         conds = torch.stack([val_tensors[i][1] for i in idx]).cuda()
+        tgt = ctxs[:, :N_CH, :] if INPUT_CONCAT else ctxs
         context = ctxs.reshape(B*N_S_actual, W)
         gid = torch.repeat_interleave(torch.arange(B, device="cuda"), N_S_actual)
         h = pipe.model.encode(context=context, group_ids=gid)[0].last_hidden_state
+        if rep_film is not None: h = rep_film(h, conds, N_S_actual)
         xh, _mu, _lv = head(h, conds)
-        sq = (ctxs - xh)**2
+        if out_res is not None: xh = out_res(xh, conds)
+        sq = (tgt - xh)**2
         val_sq_list.append(sq.cpu().numpy())
         val_mu_list.append(_mu.cpu().numpy()); val_lv_list.append(_lv.cpu().numpy())
         val_cond_list.append(conds.cpu().numpy())
@@ -313,15 +391,28 @@ POSTERIOR = {"mu_mean": float(_val_mu.mean()), "mu_std": float(_val_mu.std()),
              "post_sigma_mean": float(np.exp(0.5*_val_lv).mean()),
              "kl_final_val": float(-0.5*(1+_val_lv-_val_mu**2-np.exp(_val_lv)).sum(axis=1).mean())}
 with torch.no_grad():
-    _fr = head.film(torch.tensor(_val_cond, dtype=torch.float32).cuda()).cpu().numpy()
-if args.film_mode == "full":
-    _g, _b = _fr[:, :LATENT], _fr[:, LATENT:]
-    FILM_RESPONSE = {"gamma_mean": float(_g.mean()), "gamma_std": float(_g.std()),
-                     "delta_mean": float(_b.mean()), "delta_std": float(_b.std())}
-elif args.film_mode == "scale":
-    FILM_RESPONSE = {"gamma_mean": float(_fr.mean()), "gamma_std": float(_fr.std())}
-else:
-    FILM_RESPONSE = {"delta_mean": float(_fr.mean()), "delta_std": float(_fr.std())}
+    _vc = torch.tensor(_val_cond, dtype=torch.float32).cuda()
+    if POS == "repr-film":
+        _fr = rep_film.film(_vc).cpu().numpy()
+        _g, _b = _fr[:, :D_M], _fr[:, D_M:]
+        FILM_RESPONSE = {"position": POS, "gamma_mean": float(_g.mean()), "gamma_std": float(_g.std()),
+                         "delta_mean": float(_b.mean()), "delta_std": float(_b.std())}
+    elif POS == "output-residual":
+        _r = out_res.res(_vc).cpu().numpy()
+        FILM_RESPONSE = {"position": POS, "res_mean": float(_r.mean()), "res_std": float(_r.std()),
+                         "note": "残差作用于标准化输出空间(非反标准化量测)"}
+    elif POS == "input-concat":
+        FILM_RESPONSE = {"position": POS, "note": "latent film未使用;工况经输入通道进入(14→18)"}
+    else:
+        _fr = head.film(_vc).cpu().numpy()
+        if args.film_mode == "full":
+            _g, _b = _fr[:, :LATENT], _fr[:, LATENT:]
+            FILM_RESPONSE = {"gamma_mean": float(_g.mean()), "gamma_std": float(_g.std()),
+                             "delta_mean": float(_b.mean()), "delta_std": float(_b.std())}
+        elif args.film_mode == "scale":
+            FILM_RESPONSE = {"gamma_mean": float(_fr.mean()), "gamma_std": float(_fr.std())}
+        else:
+            FILM_RESPONSE = {"delta_mean": float(_fr.mean()), "delta_std": float(_fr.std())}
 
 # 测试集
 test_sq_dict = {}; all_y = []; all_yl = []; all_ye = []
@@ -332,16 +423,22 @@ for u in TEST:
         wb = wt[bi:bi+32]; B = len(wb)
         ctxs = torch.stack([torch.tensor(standardize_window(X[t-W+1:t+1],args.input_norm,mx,sx).T, dtype=torch.float32) for t in wb]).cuda()
         conds = torch.stack([torch.tensor((Wm[t-W+1:t+1].mean(0)-mw)/sw, dtype=torch.float32) for t in wb]).cuda()
+        tgt = ctxs
+        if INPUT_CONCAT:
+            ctxs = torch.stack([concat_condition_channels(ctxs[i], conds[i], W) for i in range(B)])
         context = ctxs.reshape(B*N_S_actual, W)
         gid = torch.repeat_interleave(torch.arange(B, device="cuda"), N_S_actual)
         with torch.no_grad():
             h = pipe.model.encode(context=context, group_ids=gid)[0].last_hidden_state
+            if rep_film is not None: h = rep_film(h, conds, N_S_actual)
             xh, _, _ = head(h, conds)
-            sq = (ctxs - xh)**2
+            if out_res is not None: xh = out_res(xh, conds)
+            sq = (tgt - xh)**2
             sc_list.append(sq.cpu().numpy())
     test_sq_dict[u] = np.concatenate(sc_list)[:len(wt)]
     all_y.extend(td["y"]); all_yl.extend(td["yl"]); all_ye.extend(td["ye"])
 all_y = np.asarray(all_y, dtype=bool); all_yl = np.asarray(all_yl, dtype=bool); all_ye = np.asarray(all_ye, dtype=bool)
+EVAL_SECONDS = time.time() - t_eval0
 
 # 评分（与主线完全一致：4分数×6阈值=24组合）
 best_composite = -1; best_combo = ""; best_metrics = {}; all_score_results = {}
@@ -374,6 +471,59 @@ for sname, sfn in score_types.items():
         if sname == "max" and composite_5 > best_composite_5:
             best_composite_5 = composite_5; best_combo_5 = combo; best_metrics_5 = m.copy()
 
+# ===== G6 区域子集评测（主指标=留出区域测试窗子集）+ 逐机组breakdown + 调制探针网格 =====
+all_score_results_region = {}; per_unit_region = {}; PROBE_GRID = None
+if HOLDOUT != "none":
+    _reg_by_u = {u: test_data[u]["region"] for u in TEST}
+    _reg_mask = np.concatenate([_reg_by_u[u] for u in TEST])
+    for sname, sfn in score_types.items():
+        val_scores = sfn(val_sq)
+        _tsr = {u: sfn(test_sq_dict[u])[_reg_by_u[u]] for u in TEST}
+        all_s = np.concatenate([_tsr[u] for u in TEST])
+        y_r = all_y[_reg_mask]; yl_r = all_yl[_reg_mask]; ye_r = all_ye[_reg_mask]
+        auc_l = roc_auc_score(yl_r, all_s) if len(np.unique(yl_r)) > 1 else 0
+        auc_f = roc_auc_score(y_r, all_s) if len(np.unique(y_r)) > 1 else 0
+        _ehm = ye_r | (~y_r)
+        auc_e = roc_auc_score(ye_r[_ehm], all_s[_ehm]) if len(np.unique(ye_r[_ehm])) > 1 else 0
+        for pv in threshold_pcts:
+            thr = np.percentile(val_scores, pv)
+            m = compute_all_metrics(all_s, y_r, yl_r, thr)
+            m["auc_late"] = float(auc_l); m["auc_full"] = float(auc_f); m["auc_early"] = float(auc_e)
+            m["pr_auc_early"] = float(average_precision_score(ye_r[_ehm], all_s[_ehm])) if len(np.unique(ye_r[_ehm])) > 1 else 0.0
+            m["pr_auc"] = float(average_precision_score(yl_r, all_s)) if len(np.unique(yl_r)) > 1 else 0.0
+            m["pr_auc_full"] = float(average_precision_score(y_r, all_s)) if len(np.unique(y_r)) > 1 else 0.0
+            m["score"] = sname; m["threshold"] = f"P{pv}"; m["threshold_source"] = "validation_set"
+            m["paper5"] = float((m["f1"] + m["pr_auc"] + m["auc_late"] + m["prec"] + (1 - m["fpr"])) / 5)
+            m["paper5_full"] = float((m["f1"] + m["pr_auc_full"] + m["auc_late"] + m["prec"] + (1 - m["fpr"])) / 5)
+            all_score_results_region[f"{sname}_P{pv}"] = m
+    _thr99 = np.percentile(score_types["max"](val_sq), 99)
+    for u in TEST:
+        _su = score_types["max"](test_sq_dict[u]); _ru = _reg_by_u[u]
+        if int(_ru.sum()) == 0:
+            per_unit_region[u] = {"n": 0}; continue
+        _mu = compute_all_metrics(_su[_ru], test_data[u]["y"][_ru], test_data[u]["yl"][_ru], _thr99)
+        _mu["auc_late"] = float(roc_auc_score(test_data[u]["yl"][_ru], _su[_ru])) if len(np.unique(test_data[u]["yl"][_ru])) > 1 else 0.0
+        _mu["n"] = int(_ru.sum())
+        per_unit_region[u] = _mu
+    if USE_LATENT_FILM:
+        _rawc = extra_info["raw_train_cond"]
+        _tra_med = float(np.median(_rawc[:, 2])); _t2_med = float(np.median(_rawc[:, 3]))
+        PROBE_GRID = []
+        with torch.no_grad():
+            for _alt in np.arange(10000, 35001, 1000):
+                for _mach in np.arange(0.30, 0.7501, 0.05):
+                    _c = (np.array([_alt, _mach, _tra_med, _t2_med]) - mw) / sw
+                    _fr = head.film(torch.tensor(_c, dtype=torch.float32).unsqueeze(0).cuda()).cpu().numpy()[0]
+                    _cell = {"alt": float(_alt), "mach": round(float(_mach), 4)}
+                    if args.film_mode == "full":
+                        _cell["gamma_mean"] = float(_fr[:LATENT].mean()); _cell["delta_mean"] = float(_fr[LATENT:].mean())
+                    elif args.film_mode == "scale":
+                        _cell["gamma_mean"] = float(_fr.mean())
+                    else:
+                        _cell["delta_mean"] = float(_fr.mean())
+                    PROBE_GRID.append(_cell)
+    log(f"G6区域评测完成: region_n={int(_reg_mask.sum())} max_P99_paper5_full={all_score_results_region['max_P99']['paper5_full']:.4f}")
+
 _max_s = np.concatenate([score_types["max"](test_sq_dict[u]) for u in TEST])
 np.savez(RESULTS_FILE.replace(".json", ".npz"), scores=_max_s, y=all_y, ye=all_ye, yl=all_yl)
 
@@ -382,7 +532,8 @@ result = {"exp": args.exp, "config": {"W":W,"STR":STR,"EP":EP,"BS":BS,"LATENT":L
           "BETA":BETA,"WD":WD,"LR_ENC":LR_ENC_ACTUAL,"LR_HEAD":LR_HEAD,
           "GRAD_CLIP":GRAD_CLIP,"LOSS_TYPE":LOSS_TYPE,"DROP":DROP,"seed":args.seed,
           "train_windows":len(train_tensors),"head_clip":bool(args.head_clip),"dataset":args.dataset,"use_film":(not args.no_film),"no_vae":args.no_vae,"concat":args.concat,
-          "film_mode":args.film_mode,"vae_mode":args.vae_mode,"input_norm":args.input_norm,"kl_weight":KL_WEIGHT,"film_param_count":FILM_PARAMS},
+          "film_mode":args.film_mode,"vae_mode":args.vae_mode,"input_norm":args.input_norm,"kl_weight":KL_WEIGHT,"film_param_count":FILM_PARAMS,
+          "mod_position":POS,"extra_param_count":EXTRA_PARAMS,"holdout":HOLDOUT},
           "final_loss": float(loss.item()),
           "best_score": best_combo, "best_composite": float(best_composite),
           "best_metrics": best_metrics,
@@ -424,6 +575,16 @@ if args.out_dir:
                 "vae_mode": args.vae_mode, "input_norm": args.input_norm,
                 "film_param_count": FILM_PARAMS, "head_param_count": HEAD_PARAMS,
                 "N_CH": N_CH, "N_S": N_S_actual, "D_M": D_M, "c_dim": N_W,
+                "mod_position": POS, "extra_param_count": EXTRA_PARAMS,
+                "ns_in": N_S_actual, "ns_out": head.ns_out, "eval_seconds": EVAL_SECONDS,
+                "holdout": HOLDOUT,
+                "g6_group": G6_GROUP, "g6_sha256": G6_SPEC["sha256"] if G6_SPEC else None,
+                "g6_region": G6_REG,
+                "region_test_windows": int(sum(int(test_data[u]["region"].sum()) for u in TEST)) if HOLDOUT != "none" else None,
+                "position_note": {"latent": "隐空间FiLM(主配置)",
+                                   "input-concat": "工况拼接输入通道14→18,窗内恒定,通道无关接口;重构目标仍14传感通道",
+                                   "repr-film": "编码器输出表征逐通道FiLM(dm维),沿token/series广播",
+                                   "output-residual": "解码输出+工况残差R(c),作用于标准化输出空间"}[POS],
                 "train_units": tu, "test_units": TEST,
                 "train_windows": len(train_tensors), "val_windows": len(val_tensors),
                 "dataset": args.dataset, "data_path": DS_PATH, "model_path": MODEL,
@@ -438,7 +599,10 @@ if args.out_dir:
         torch.save({"head": head.state_dict(), "ns": N_S_actual, "dm": D_M, "win": W,
                     "lat": LATENT, "cond_dim": N_W, "film_mode": args.film_mode,
                     "vae_mode": args.vae_mode, "use_film": (not args.no_film),
-                    "concat": args.concat, "seed": args.seed, "commit": commit},
+                    "concat": args.concat, "seed": args.seed, "commit": commit,
+                    "mod_position": POS, "ns_out": head.ns_out,
+                    "rep_film": rep_film.state_dict() if rep_film is not None else None,
+                    "out_res": out_res.state_dict() if out_res is not None else None},
                    f"{od}/checkpoints/{run}.head.pt")
     if args.save_ckpt == "full":
         torch.save(pipe.model.state_dict(), f"{od}/checkpoints/{run}.encoder.pt")
@@ -451,11 +615,18 @@ if args.out_dir:
     np.savez_compressed(f"{od}/raw_scores/{run}.npz",
                         scores=_max_s, y=all_y, ye=all_ye, yl=all_yl, units=_units, wt=_wt,
                         sq_half=_sq_half.astype(np.float32),
-                        val_scores=val_max.astype(np.float32), val_sq_half=_val_sq_half.astype(np.float32))
+                        val_scores=val_max.astype(np.float32), val_sq_half=_val_sq_half.astype(np.float32),
+                        **({"region": np.concatenate([test_data[u]["region"] for u in TEST])} if HOLDOUT != "none" else {}))
+    _primary = all_score_results_region["max_P99"] if HOLDOUT != "none" else all_score_results["max_P99"]
     per_seed = {"arm": run, "seed": args.seed, "exp": args.exp,
-                "primary_combo": "max_P99", "primary_metrics": all_score_results["max_P99"],
+                "primary_combo": "max_P99", "primary_metrics": _primary,
+                "holdout": HOLDOUT, "g6_group": G6_GROUP,
+                "full_test_metrics": all_score_results["max_P99"] if HOLDOUT != "none" else None,
+                "per_unit_region": per_unit_region if HOLDOUT != "none" else None,
+                "probe_grid": PROBE_GRID,
                 "threshold_p99_value": thr99, "converged": True,
                 "train_seconds": TRAIN_SECONDS, "final_loss": float(loss.item()),
+                "eval_seconds": EVAL_SECONDS, "mod_position": POS, "extra_param_count": EXTRA_PARAMS,
                 "loss_curve": loss_curve, "kl_curve": kl_curve,
                 "posterior_val": POSTERIOR, "film_response_val": FILM_RESPONSE,
                 "film_param_count": FILM_PARAMS, "head_param_count": HEAD_PARAMS,

@@ -1,0 +1,13 @@
+[g4_concat_s42] start 2026-12-18 02:43:16
+[g4_concat_s42] exit=0 2026-12-18 04:03:59
+[gpu0 concat] ALL_DONE 2026-12-18 04:03:59
+[gate] concat s42 预检通过，排队其余 2026-12-18 04:04:48
+[g4_concat_s123] start 2026-12-18 04:04:48
+[g4_concat_s123] exit=0 2026-12-18 05:25:47
+[g4_concat_s456] start 2026-12-18 05:25:47
+[g4_concat_s456] exit=0 2026-12-18 06:46:44
+[g4_concat_s789] start 2026-12-18 06:46:44
+[g4_concat_s789] exit=0 2026-12-18 08:07:34
+[g4_concat_s2024] start 2026-12-18 08:07:34
+[g4_concat_s2024] exit=0 2026-12-18 09:28:13
+[gpu0 concat] ALL_DONE 2026-12-18 09:28:13
