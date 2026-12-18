@@ -1,0 +1,28 @@
+{
+ "g6_extrap_full_s42": {
+  "checks": {
+   "holdout_group": true,
+   "sha256_fixed": true,
+   "train_val_counts": true,
+   "region_test_count": true,
+   "npz_region_flag": true,
+   "primary_is_region": true,
+   "probe_grid": true,
+   "film_mode_arm": true,
+   "head_clip_false": true,
+   "main_protocol": true,
+   "loss_finite_decreasing": true,
+   "no_divergence": true,
+   "npz_shapes": true,
+   "threshold_recorded": true,
+   "train_seconds_reasonable": true,
+   "ckpt_log_exist": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.9474097360914575,
+  "region_auc_late": 0.9951374328632564,
+  "full_paper5_full": 0.9186871424268788,
+  "thr_p99": 0.004067251458764076,
+  "train_seconds": 3062.8504042625427
+ }
+}

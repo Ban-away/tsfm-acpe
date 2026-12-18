@@ -1,0 +1,10 @@
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+G6 INTERP: train=1628 val=405 region_test=1344 (固定划分断言全过)
+训练窗:1628 验证窗:405
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 2073.93it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=34.0666 (566s)
+  Ep 100: loss=56.1556 (1134s)
+  Ep 150: loss=29.6803 (1701s)

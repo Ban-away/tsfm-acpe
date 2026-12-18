@@ -1,0 +1,4 @@
+g6_interp_full_s42 ALL_OK {}
+TRIAL_CHECK_G6_DONE PASS
+g6_extrap_full_s42 ALL_OK {}
+TRIAL_CHECK_G6_DONE PASS

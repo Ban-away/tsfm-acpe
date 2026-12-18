@@ -1,0 +1,15 @@
+[g6_interp_full_s42] start 2026-12-18 09:32:24
+[g6_interp_full_s42] exit=0 2026-12-18 10:30:31
+[gpu0 interp full] ALL_DONE 2026-12-18 10:30:31
+[g6_interp_full_s123] start 2026-12-18 10:30:43
+[g6_interp_full_s123] exit=0 2026-12-18 11:28:48
+[g6_interp_full_s456] start 2026-12-18 11:28:48
+[g6_interp_full_s456] exit=0 2026-12-18 12:27:04
+[g6_interp_full_s789] start 2026-12-18 12:27:04
+[g6_interp_full_s789] exit=0 2026-12-18 13:25:19
+[g6_interp_full_s2024] start 2026-12-18 13:25:19
+[g6_interp_full_s2024] exit=0 2026-12-18 14:23:39
+[gpu0 interp full] ALL_DONE 2026-12-18 14:23:39
+[g6_interp_nofilm_s42] start 2026-12-18 14:23:39
+[g6_interp_nofilm_s42] exit=0 2026-12-18 15:21:55
+[g6_interp_nofilm_s123] start 2026-12-18 15:21:55

@@ -1,0 +1,14 @@
+[ncm_DS07_D_s456] start 2026-12-18 09:28:01 (DS07 D系列协议head_clip=True, 重跑发散s456)
+[ncm_DS07_D_s456] exit=3 2026-12-18 09:59:06
+[gpu1 ds07rerun] ALL_DONE 2026-12-18 09:59:06
+[chain] DS07 terminal 2026-12-18 10:00:43
+[g5_uci525_cnnae_s42] start 2026-12-18 10:00:43
+[g5_uci525_cnnae_s42] exit=1 2026-12-18 10:00:47
+[chain] CNN-AE s42 试跑不合格，停止排队 2026-12-18 10:00:47
+[g5_uci525_cnnae_s42] start 2026-12-18 15:52:03 (布局修复后)
+[g5_uci525_cnnae_s42] exit=0 2026-12-18 15:52:12
+[g5_uci525_cnnae_s123] start 2026-12-18 15:52:12 (布局修复后)
+[g5_uci525_cnnae_s123] exit=0 2026-12-18 15:52:21
+[g5_uci525_cnnae_s456] start 2026-12-18 15:52:21 (布局修复后)
+[g5_uci525_cnnae_s456] exit=0 2026-12-18 15:52:27
+[cnnae-retry] ALL_DONE 2026-12-18 15:52:27

@@ -1,0 +1,15 @@
+[g6_extrap_full_s42] start 2026-12-18 10:00:47
+[g6_extrap_full_s42] exit=0 2026-12-18 10:53:22
+[gpu1 extrap full] ALL_DONE 2026-12-18 10:53:22
+[g6_extrap_full_s123] start 2026-12-18 10:53:22
+[g6_extrap_full_s123] exit=0 2026-12-18 11:45:56
+[g6_extrap_full_s456] start 2026-12-18 11:45:56
+[g6_extrap_full_s456] exit=0 2026-12-18 12:38:22
+[g6_extrap_full_s789] start 2026-12-18 12:38:22
+[g6_extrap_full_s789] exit=0 2026-12-18 13:30:54
+[g6_extrap_full_s2024] start 2026-12-18 13:30:54
+[g6_extrap_full_s2024] exit=0 2026-12-18 14:23:29
+[gpu1 extrap full] ALL_DONE 2026-12-18 14:23:29
+[g6_extrap_nofilm_s42] start 2026-12-18 14:23:29
+[g6_extrap_nofilm_s42] exit=0 2026-12-18 15:16:05
+[g6_extrap_nofilm_s123] start 2026-12-18 15:16:05

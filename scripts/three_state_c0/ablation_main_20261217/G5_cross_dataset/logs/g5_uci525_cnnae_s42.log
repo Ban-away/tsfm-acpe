@@ -1,0 +1,9 @@
+UCI525 no-CO: n_feat=6 N_S=6 sensors=['AFDP', 'GTEP', 'TIT', 'TAT', 'TEY', 'CDP']
+Split temporal_60_15_25: train=186 val=61 test=153 anom=87
+交叉核对PASS: test窗数=153 标签与G5-CPU-v1一致
+Ep50 loss=0.0774 (1s)
+Ep100 loss=0.0543 (2s)
+Ep150 loss=0.0472 (3s)
+early stop @Ep200 (best val=0.1395)
+P99 full=0.8527 late=0.8153 F1=0.5000 AUC=0.8605 PR=0.9028 (ep=200, 4s)
+DONE
