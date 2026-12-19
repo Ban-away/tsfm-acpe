@@ -1,0 +1,198 @@
+{
+ "p1a_full_s42": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": null
+ },
+ "p1a_full_s123": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": null
+ },
+ "p1a_full_s456": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": null
+ },
+ "p1a_full_s789": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": null
+ },
+ "p1a_full_s2024": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": null
+ },
+ "p1a_no_s42": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": null
+ },
+ "p1a_no_s123": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": null
+ },
+ "p1a_no_s789": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": null
+ },
+ "p1a_no_s2024": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": null
+ },
+ "p1a_cnnae_s42": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": 0.9014341084228491
+ },
+ "p1a_cnnae_s123": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": 0.9114398464915524
+ },
+ "p1a_cnnae_s456": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": 0.89262599675573
+ },
+ "p1a_cnnae_s789": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": 0.8640490047453427
+ },
+ "p1a_cnnae_s2024": {
+  "checks": {
+   "strict_stats_102900": true,
+   "stats_hash_consistent": true,
+   "p1a_eval_present": true,
+   "threshold_recorded": true,
+   "converged": true,
+   "ckpt_full": true,
+   "arm_flag": true,
+   "inference_samples_1": true
+  },
+  "all_ok": true,
+  "composite5": 0.9076192741553726
+ }
+}

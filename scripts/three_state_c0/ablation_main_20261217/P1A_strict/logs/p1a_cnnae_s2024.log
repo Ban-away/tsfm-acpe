@@ -1,0 +1,8 @@
+strict-stats hash=f6461bb9f218612b
+Ep50 loss=0.0218 (3s)
+Ep100 loss=0.0140 (7s)
+Ep150 loss=0.0103 (10s)
+Ep200 loss=0.0080 (13s)
+early stop @Ep210 best_val=0.0077
+P1A CNN-AE s2024: composite5=0.9076192741553726 thr=0.003963 ep=210
+DONE

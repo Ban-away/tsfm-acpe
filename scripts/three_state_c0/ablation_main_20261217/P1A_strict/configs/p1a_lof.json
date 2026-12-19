@@ -1,0 +1,46 @@
+{
+  "arm": "lof",
+  "dataset": "DS02",
+  "seed": null,
+  "deterministic": true,
+  "strict_stats": {
+    "n_train_windows": 1715,
+    "n_sample_points": 102900,
+    "accum_dtype": "float64",
+    "std_definition": "population(ddof=0)+1e-6",
+    "sensor_reduce_axes": "(window,time)",
+    "cond_reduce_axes": "(window,)",
+    "channel_order": [
+      "T24",
+      "T30",
+      "T48",
+      "T50",
+      "P15",
+      "P2",
+      "P21",
+      "P24",
+      "Ps30",
+      "P40",
+      "P50",
+      "Nf",
+      "Nc",
+      "Wf"
+    ],
+    "cond_order": [
+      "alt",
+      "Mach",
+      "TRA",
+      "T2"
+    ],
+    "stats_sha256": "f6461bb9f218612b1fe433ab56168914b81ad881a4d46b434557e96cd93e053b",
+    "fit_after_split": true,
+    "same_transform_train_val_test": true
+  },
+  "label_version": "v2_hsrow_20261218",
+  "train_windows": 1715,
+  "val_windows": 427,
+  "test_windows": 33692,
+  "threshold_p99": 3.4302745893237554,
+  "percentile_method": "linear",
+  "config": "LOF n_neighbors=20 novelty on 840-dim; score=-score_samples"
+}

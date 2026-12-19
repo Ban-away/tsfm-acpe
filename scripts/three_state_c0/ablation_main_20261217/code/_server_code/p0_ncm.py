@@ -9,6 +9,7 @@ P0缺口实验：freeze + random_init + Petrobras，全部用C0协议。
   GPU2: petrobras    — Chronos-2+C0在Petrobras数据上训练
 """
 import torch, torch.nn as nn, numpy as np, sys, io, os, time, json, random, argparse
+import hashlib
 from sklearn.metrics import roc_auc_score, average_precision_score
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
@@ -45,6 +46,8 @@ parser.add_argument("--out-dir", type=str, default="")
 parser.add_argument("--save-ckpt", type=str, default="head", choices=["none", "head", "full"])
 parser.add_argument("--mod-position", type=str, default="latent", choices=list(MOD_POSITIONS))
 parser.add_argument("--holdout", type=str, default="none", choices=["none", "interp", "extrap"])
+parser.add_argument("--strict-stats", action="store_true")
+parser.add_argument("--p1a", action="store_true")
 args = parser.parse_args()
 if args.no_film and args.film_mode != "full":
     parser.error("--no-film 不能与 --film-mode scale/shift 组合")
@@ -61,6 +64,10 @@ if args.mod_position != "latent":
         parser.error("G4位置臂固定全局输入标准化（单因素=调制位置）")
 if args.holdout != "none" and args.dataset != "DS02":
     parser.error("--holdout 仅支持 DS02（G6 固定划分）")
+if args.strict_stats and (args.dataset != "DS02" or args.holdout != "none"):
+    parser.error("--strict-stats 仅 DS02 且无 holdout（P1-A 严格健康协议）")
+if args.p1a:
+    args.save_ckpt = "full"   # P1-A 强制全量权重(encoder+head)+标准化参数+阈值
 if not args.tag:
     args.tag = f"{args.exp}_s{args.seed}"
 
@@ -75,6 +82,7 @@ KL_WEIGHT = effective_kl_weight(args.vae_mode, BETA)
 POS = args.mod_position
 INPUT_CONCAT = (POS == "input-concat")
 USE_LATENT_FILM = (POS == "latent") and (not args.no_film)
+STRICT_STATS = args.strict_stats
 
 # ===== G6 未见工况固定划分（g6_splits.json，训练前固定，不得重新拟合）=====
 HOLDOUT = args.holdout
@@ -131,8 +139,25 @@ def load_data_split_ncmapss(W, STR, val_ratio=0.2):
         assert n_excl==G6_SPEC["normalization_row_counts"][G6_GROUP]["rows_excluded"], f"行剔除数不符: {n_excl}"
     else:
         ax=np.concatenate(all_X);aw=np.concatenate(all_W)
-    mx=ax.mean(0);sx=ax.std(0)+1e-6
-    mw=aw.mean(0);sw=aw.std(0)+1e-6
+    STATS_META = None
+    if STRICT_STATS:
+        # P1-A：先划分再拟合，仅1715训练窗的102900原始采样点，float64累加，总体std+1e-6
+        _tr = np.stack([xw for xw, _ in train_windows_all]).astype(np.float64)
+        _tc = np.stack([ww for _, ww in train_windows_all]).astype(np.float64)
+        mx = _tr.mean(axis=(0, 1)); sx = _tr.std(axis=(0, 1), ddof=0) + 1e-6
+        mw = _tc.mean(axis=0); sw = _tc.std(axis=0, ddof=0) + 1e-6
+        STATS_META = {"n_train_windows": int(len(train_windows_all)),
+                      "n_sample_points": int(_tr.shape[0] * _tr.shape[1]),
+                      "accum_dtype": "float64", "std_definition": "population(ddof=0)+1e-6",
+                      "sensor_reduce_axes": "(window,time)", "cond_reduce_axes": "(window,)",
+                      "channel_order": list(adapter.var_names()[0]),
+                      "cond_order": list(adapter.var_names()[1][:N_W]),
+                      "stats_sha256": hashlib.sha256(np.concatenate([mx, sx, mw, sw]).tobytes()).hexdigest(),
+                      "fit_after_split": True, "same_transform_train_val_test": True}
+        log(f"strict-stats: n_points={STATS_META['n_sample_points']} hash={STATS_META['stats_sha256'][:16]}")
+    else:
+        mx=ax.mean(0);sx=ax.std(0)+1e-6
+        mw=aw.mean(0);sw=aw.std(0)+1e-6
     def _mk_ctx(xw, ww):
         s = torch.tensor(standardize_window(xw,args.input_norm,mx,sx).T,dtype=torch.float32)
         c = torch.tensor((ww-mw)/sw,dtype=torch.float32)
@@ -150,7 +175,8 @@ def load_data_split_ncmapss(W, STR, val_ratio=0.2):
                       "y":(wt+1)>=t_s,"yl":(wt+1)>=(t_s+0.5*(len(X)-t_s)),"ye":((wt+1)>=t_s)&((wt+1)<(t_s+0.5*(len(X)-t_s))),"wt":wt}
         if HOLDOUT!="none":
             test_data[u]["region"]=np.array([bool(in_region(Wm[t-W+1:t+1].mean(0)[0],Wm[t-W+1:t+1].mean(0)[1])) for t in wt])
-    extra_info={"raw_train_cond":np.array([ww for _,ww in train_windows_all+val_windows])}
+    extra_info={"raw_train_cond":np.array([ww for _,ww in train_windows_all+val_windows]),
+                "stats_meta":STATS_META}
     return train_tensors, val_tensors, mx, sx, mw, sw, test_data, extra_info
 
 def compute_all_metrics(all_s, all_y, all_yl, thr):
@@ -182,7 +208,9 @@ DS_PATH = DS_PATHS[args.dataset]
 cfg_data = load_config(None, {"data.kind":"ncmapss","data.path":DS_PATH,"data.dataset":args.dataset})
 adapter = get_adapter(cfg_data)
 N_CH = len(adapter.var_names()[0]); N_W = args.c_dim
-labels_df, _ = build_or_load(adapter, "/root/autodl-tmp/pilot/repo/runs/cache")
+labels_df, _lbl_chk = build_or_load(adapter, "/root/autodl-tmp/code/runs/cache_v2_p0a",
+                                    dataset=args.dataset, window_len=W, stride=STR)
+log(f"labels v2 official_check: {_lbl_chk}")
 if args.dataset == "DS02":
     tu = [2,5,10,16,18]; TEST = [11,14,15,20]
 else:
@@ -211,6 +239,9 @@ N_S = N_CH
 # ============================================================
 torch.manual_seed(args.seed); np.random.seed(args.seed); random.seed(args.seed)
 torch.cuda.manual_seed_all(args.seed)
+RNG_STATE = {"torch": torch.get_rng_state().tolist(),
+             "numpy": np.random.get_state()[1].tolist(),
+             "python": list(random.getstate()[1])}
 
 pipe = Chronos2Pipeline.from_pretrained(MODEL, device_map="cuda")
 
@@ -527,6 +558,16 @@ if HOLDOUT != "none":
 _max_s = np.concatenate([score_types["max"](test_sq_dict[u]) for u in TEST])
 np.savez(RESULTS_FILE.replace(".json", ".npz"), scores=_max_s, y=all_y, ye=all_ye, yl=all_yl)
 
+# ===== P1-A 共同评价（总方案§3.4）=====
+P1A_EVAL = None
+if args.p1a:
+    import p1a_eval
+    _units_arr = np.concatenate([np.full(len(test_data[u]["wt"]), u) for u in TEST])
+    _val_max = score_types["max"](val_sq)
+    P1A_EVAL = p1a_eval.full_eval(_max_s, _val_max, all_y, all_yl, _units_arr)
+    log(f"P1A eval: composite5={P1A_EVAL['composite5']} thr={P1A_EVAL['threshold_p99']:.6f} "
+        f"det1%={P1A_EVAL['detection_1pct_fpr']['detection_rate']} det5%={P1A_EVAL['detection_5pct_fpr']['detection_rate']}")
+
 # 保存结果
 result = {"exp": args.exp, "config": {"W":W,"STR":STR,"EP":EP,"BS":BS,"LATENT":LATENT,
           "BETA":BETA,"WD":WD,"LR_ENC":LR_ENC_ACTUAL,"LR_HEAD":LR_HEAD,
@@ -580,6 +621,7 @@ if args.out_dir:
                 "holdout": HOLDOUT,
                 "g6_group": G6_GROUP, "g6_sha256": G6_SPEC["sha256"] if G6_SPEC else None,
                 "g6_region": G6_REG,
+                "strict_stats": extra_info.get("stats_meta"), "p1a": bool(args.p1a), "rng_state": RNG_STATE,
                 "region_test_windows": int(sum(int(test_data[u]["region"].sum()) for u in TEST)) if HOLDOUT != "none" else None,
                 "position_note": {"latent": "隐空间FiLM(主配置)",
                                    "input-concat": "工况拼接输入通道14→18,窗内恒定,通道无关接口;重构目标仍14传感通道",
@@ -603,6 +645,7 @@ if args.out_dir:
                     "vae_mode": args.vae_mode, "use_film": (not args.no_film),
                     "concat": args.concat, "seed": args.seed, "commit": commit,
                     "mod_position": POS, "ns_out": head.ns_out,
+                    "mx": mx, "sx": sx, "mw": mw, "sw": sw,
                     "rep_film": rep_film.state_dict() if rep_film is not None else None,
                     "out_res": out_res.state_dict() if out_res is not None else None},
                    f"{od}/checkpoints/{run}.head.pt")
@@ -630,6 +673,7 @@ if args.out_dir:
                 "train_seconds": TRAIN_SECONDS, "final_loss": float(loss.item()),
                 "eval_seconds": EVAL_SECONDS, "mod_position": POS, "extra_param_count": EXTRA_PARAMS,
                 "inference_samples": 1,
+                "p1a_eval": P1A_EVAL, "strict_stats": extra_info.get("stats_meta"),
                 "loss_curve": loss_curve, "kl_curve": kl_curve,
                 "posterior_val": POSTERIOR, "film_response_val": FILM_RESPONSE,
                 "film_param_count": FILM_PARAMS, "head_param_count": HEAD_PARAMS,
@@ -639,6 +683,9 @@ if args.out_dir:
                 "legacy_json": RESULTS_FILE}
     with open(f"{od}/per_seed/{run}.json", "w") as f:
         json.dump(per_seed, f, indent=2, default=str)
+    if P1A_EVAL is not None:
+        with open(f"{od}/per_seed/{run}.p1a_eval.json", "w") as f:
+            json.dump(P1A_EVAL, f, indent=2, default=str)
     log(f"新协议输出完成: {od} (thr_P99={thr99:.6f})")
 
 del pipe, head; torch.cuda.empty_cache()

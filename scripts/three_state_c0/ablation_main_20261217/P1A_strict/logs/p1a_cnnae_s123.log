@@ -1,0 +1,9 @@
+strict-stats hash=f6461bb9f218612b
+Ep50 loss=0.0163 (3s)
+Ep100 loss=0.0109 (7s)
+Ep150 loss=0.0085 (10s)
+Ep200 loss=0.0072 (13s)
+Ep250 loss=0.0064 (16s)
+Ep300 loss=0.0063 (20s)
+P1A CNN-AE s123: composite5=0.9114398464915524 thr=0.002637 ep=300
+DONE
