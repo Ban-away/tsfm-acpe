@@ -1,0 +1,37 @@
+{
+ "logic_validation_vs_review": [
+  {
+   "unit": 11,
+   "false_events_mine": 31,
+   "ref": 31,
+   "rate_mine": 57.16041794714198,
+   "rate_ref": 57.16041794714198,
+   "match": true
+  },
+  {
+   "unit": 14,
+   "false_events_mine": 28,
+   "ref": 28,
+   "rate_mine": 186.04651162790697,
+   "rate_ref": 186.04651162790697,
+   "match": true
+  },
+  {
+   "unit": 15,
+   "false_events_mine": 29,
+   "ref": 29,
+   "rate_mine": 80.66759388038943,
+   "rate_ref": 80.66759388038943,
+   "match": true
+  },
+  {
+   "unit": 20,
+   "false_events_mine": 33,
+   "ref": 33,
+   "rate_mine": 67.78500513522766,
+   "rate_ref": 67.78500513522766,
+   "match": true
+  }
+ ],
+ "all_match": true
+}

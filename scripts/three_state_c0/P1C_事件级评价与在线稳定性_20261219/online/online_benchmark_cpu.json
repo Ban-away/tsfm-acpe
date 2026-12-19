@@ -1,0 +1,82 @@
+{
+ "benchmark_main": {
+  "run": "main",
+  "device": "cpu",
+  "threads": 4,
+  "n_stream": 800,
+  "warmup": 50,
+  "latency_ms_median": 83.07318016886711,
+  "latency_ms_p95": 89.96472954750061,
+  "latency_ms_mean": 83.91182334224384,
+  "throughput_windows_per_s": 11.917271728459376,
+  "wall_s": 67.33729839324951,
+  "rss_start_mb": 1957.98828125,
+  "rss_end_mb": 1965.71484375,
+  "rss_peak_mb": 1965.71484375,
+  "lat_first100_mean_ms": 86.60754539072514,
+  "lat_last100_mean_ms": 83.79057914018631,
+  "anomalies": [],
+  "restarted": false,
+  "load_info": {
+   "missing": 0,
+   "unexpected": 0
+  },
+  "vram": "N/A(CPU)",
+  "restart_scores_identical_after_400": true
+ },
+ "benchmark_restart": {
+  "run": "restart",
+  "device": "cpu",
+  "threads": 4,
+  "n_stream": 800,
+  "warmup": 50,
+  "latency_ms_median": 83.59768614172935,
+  "latency_ms_p95": 86.37089282274246,
+  "latency_ms_mean": 84.25013306736946,
+  "throughput_windows_per_s": 11.869417454811185,
+  "wall_s": 67.94364070892334,
+  "rss_start_mb": 1965.71484375,
+  "rss_end_mb": 1981.5625,
+  "rss_peak_mb": 1981.5625,
+  "lat_first100_mean_ms": 83.71486268937588,
+  "lat_last100_mean_ms": 84.98068638145924,
+  "anomalies": [],
+  "restarted": true,
+  "load_info": {
+   "missing": 0,
+   "unexpected": 0
+  },
+  "vram": "N/A(CPU)"
+ },
+ "offline_comparison": {
+  "corr": 0.9999997353216963,
+  "mean_abs_diff": 2.2537419583841254e-05,
+  "max_abs_diff": 0.0013014227151870728,
+  "threshold_cross_agreement": 0.99875,
+  "rng_note": "离线=训练后RNG状态单次重参数采样(batch32)；流=重新播种seed42单次采样(batch1)；RNG消耗顺序不同，差异为采样噪声；inference_samples均=1，未以后验均值替代"
+ },
+ "drift": {
+  "protocol": {
+   "channel_idx": 0,
+   "channel": "T24",
+   "start_row": "wt[500]+1（窗501起全注入）",
+   "direction": "+",
+   "magnitude": "3*sx[0]（严格健康训练std）",
+   "shape": "step",
+   "duration": "至流末800窗",
+   "control": "同流无注入",
+   "registered": "运行前固定",
+   "start_row_value": 30120,
+   "magnitude_value": 50.61345291137695
+  },
+  "control_fa_total": 2,
+  "drift_fa_total": 2,
+  "control_fa_pre_injection_windows300_500": 1,
+  "drift_fa_pre_injection_windows300_500": 1,
+  "control_fa_post_injection_windows501_800": 1,
+  "drift_fa_post_injection_windows501_800": 1,
+  "drift_first_fa_confirm_window": 425,
+  "note": "u11前800窗全健康（onset≈3554窗），所有事件均为误报；漂移注入后FA增量=漂移致误报"
+ },
+ "device_note": "CPU基准（t16占用全部GPU）；GPU基准脚本p1c_online_benchmark_gpu.py交runner在GPU间隙执行，协议相同"
+}

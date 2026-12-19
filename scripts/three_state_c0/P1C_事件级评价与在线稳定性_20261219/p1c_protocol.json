@@ -1,0 +1,31 @@
+{
+ "registered": "2026-12-19（查看结果前固定）",
+ "k_confirm": 3,
+ "exceed": "score > thr（严格）",
+ "reset": "score <= thr",
+ "calibration_windows": 300,
+ "time_base": "约1Hz，每窗60点=1分钟，300窗=5运行小时",
+ "confirmed_healthy": "前300窗全y=0（回顾性确认）；onset<300→不可标定",
+ "eval_interval": "[300, n) 两模式相同后续区间",
+ "retrospective_ref": "寿命前5%窗（仅参照，不作主口径）",
+ "event_classes": {
+  "FA": "run_end<=onset",
+  "DET": "run_start>=onset且len>=3",
+  "CROSS": "run_start<onset<run_end（另列，不计FA/新检出）"
+ },
+ "missed": "无DET事件→漏检，右删失于流终止窗，delay=null（不记零）",
+ "fa_budget_per_100_healthy_hours": 1.0,
+ "fa_budget_scenario": "涡扇发动机健康监测：可容忍 nuisance 告警率≤1次/100健康运行小时（事先给定）",
+ "budget_oracle": "回顾性敏感性：用测试健康段反推满足预算的最低阈值（非可部署，上界参照）",
+ "stratified": {
+  "kmeans_k": 6,
+  "random_state": 0,
+  "n_init": 10,
+  "fit_data": "健康训练+验证窗工况（2142×4）",
+  "min_val_per_stratum": 30,
+  "fallback": "全局验证P99"
+ },
+ "percentile_method": "linear",
+ "arms": "full×5 / no×4(s456发散剔除) / cnnae×5 / 传统pca,knn,mad,lof,ols(确定性seed0)",
+ "gap_rule": "diff(wt)>60分段，不同机组/缺测/停机不串接"
+}

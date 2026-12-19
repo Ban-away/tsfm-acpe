@@ -1,0 +1,27 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 11028.08it/s]
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 6320.59it/s]
+{
+ "main": {
+  "latency_ms_median": 83.07318016886711,
+  "latency_ms_p95": 89.96472954750061,
+  "throughput_windows_per_s": 11.917271728459376,
+  "rss_peak_mb": 1965.71484375,
+  "lat_first100_mean_ms": 86.60754539072514,
+  "lat_last100_mean_ms": 83.79057914018631,
+  "restart_scores_identical_after_400": true
+ },
+ "offline": {
+  "corr": 0.9999997353216963,
+  "mean_abs_diff": 2.2537419583841254e-05,
+  "max_abs_diff": 0.0013014227151870728,
+  "threshold_cross_agreement": 0.99875,
+  "rng_note": "离线=训练后RNG状态单次重参数采样(batch32)；流=重新播种seed42单次采样(batch1)；RNG消耗顺序不同，差异为采样噪声；inference_samples均=1，未以后验均值替代"
+ },
+ "drift": {
+  "control_fa_total": 2,
+  "drift_fa_total": 2,
+  "drift_fa_post_injection_windows501_800": 1,
+  "control_fa_post_injection_windows501_800": 1
+ }
+}
+DONE
