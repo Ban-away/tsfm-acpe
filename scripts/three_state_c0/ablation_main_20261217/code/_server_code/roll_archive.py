@@ -9,7 +9,8 @@ ROOT = "/root/autodl-tmp/code/runs/ablation_main_20261217"
 LOCAL = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 MANIFEST = os.path.join(LOCAL, "_roll_archive_manifest.json")
 HOURS = float(sys.argv[1]) if len(sys.argv) > 1 else 20.0
-GROUPS = {"G6_unseen_conditions": "g6_", "G5_cross_dataset": ""}
+GROUPS = {"G6_unseen_conditions": "g6_", "G5_cross_dataset": "",
+          "T16_matched": "t16_", "P1A_strict": "p1a_", "P1B_entry": "p1b_"}
 
 def conn():
     for i in range(5):
@@ -89,7 +90,7 @@ while time.time() < t_end:
                     continue
                 # ckpt 归档成功后删服务器大文件（G6；head+encoder）
                 ck_deleted = m.get(key, {}).get("ckpt_deleted", False)
-                if not failed and grp == "G6_unseen_conditions" and not ck_deleted:
+                if not failed and grp in GROUPS and not ck_deleted:
                     all_gone = True
                     for ckfn in [f"{tag}.head.pt", f"{tag}.encoder.pt"]:
                         rp = f"{rdir}/checkpoints/{ckfn}"

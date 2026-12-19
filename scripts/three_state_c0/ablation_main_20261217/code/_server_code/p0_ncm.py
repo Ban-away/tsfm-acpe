@@ -48,6 +48,7 @@ parser.add_argument("--mod-position", type=str, default="latent", choices=list(M
 parser.add_argument("--holdout", type=str, default="none", choices=["none", "interp", "extrap"])
 parser.add_argument("--strict-stats", action="store_true")
 parser.add_argument("--p1a", action="store_true")
+parser.add_argument("--internal-in", action="store_true")
 args = parser.parse_args()
 if args.no_film and args.film_mode != "full":
     parser.error("--no-film 不能与 --film-mode scale/shift 组合")
@@ -83,6 +84,7 @@ POS = args.mod_position
 INPUT_CONCAT = (POS == "input-concat")
 USE_LATENT_FILM = (POS == "latent") and (not args.no_film)
 STRICT_STATS = args.strict_stats
+INTERNAL_IN = args.internal_in
 
 # ===== G6 未见工况固定划分（g6_splits.json，训练前固定，不得重新拟合）=====
 HOLDOUT = args.holdout
@@ -245,15 +247,18 @@ RNG_STATE = {"torch": torch.get_rng_state().tolist(),
 
 pipe = Chronos2Pipeline.from_pretrained(MODEL, device_map="cuda")
 
-# InstanceNorm移除（与主线完全一致）
-for nm, mod in list(pipe.model.named_modules()):
-    if isinstance(mod, InstanceNorm):
-        parts = nm.split('.')
-        parent = pipe.model
-        for p in parts[:-1]:
-            parent = getattr(parent, p)
-        setattr(parent, parts[-1], IdentityNorm())
-log("InstanceNorm已移除")
+# InstanceNorm移除（与主线完全一致）；--internal-in 保留编码器内部实例归一化（P1-B入口对照）
+if INTERNAL_IN:
+    log("InstanceNorm保留（--internal-in，P1-B入口归一化对照）")
+else:
+    for nm, mod in list(pipe.model.named_modules()):
+        if isinstance(mod, InstanceNorm):
+            parts = nm.split('.')
+            parent = pipe.model
+            for p in parts[:-1]:
+                parent = getattr(parent, p)
+            setattr(parent, parts[-1], IdentityNorm())
+    log("InstanceNorm已移除")
 
 # ===== 根据实验类型修改模型 =====
 if args.exp in ("freeze", "freeze_train"):
@@ -622,6 +627,7 @@ if args.out_dir:
                 "g6_group": G6_GROUP, "g6_sha256": G6_SPEC["sha256"] if G6_SPEC else None,
                 "g6_region": G6_REG,
                 "strict_stats": extra_info.get("stats_meta"), "p1a": bool(args.p1a), "rng_state": RNG_STATE,
+                "internal_in": INTERNAL_IN,
                 "region_test_windows": int(sum(int(test_data[u]["region"].sum()) for u in TEST)) if HOLDOUT != "none" else None,
                 "position_note": {"latent": "隐空间FiLM(主配置)",
                                    "input-concat": "工况拼接输入通道14→18,窗内恒定,通道无关接口;重构目标仍14传感通道",
@@ -674,6 +680,7 @@ if args.out_dir:
                 "eval_seconds": EVAL_SECONDS, "mod_position": POS, "extra_param_count": EXTRA_PARAMS,
                 "inference_samples": 1,
                 "p1a_eval": P1A_EVAL, "strict_stats": extra_info.get("stats_meta"),
+                "internal_in": INTERNAL_IN,
                 "loss_curve": loss_curve, "kl_curve": kl_curve,
                 "posterior_val": POSTERIOR, "film_response_val": FILM_RESPONSE,
                 "film_param_count": FILM_PARAMS, "head_param_count": HEAD_PARAMS,
