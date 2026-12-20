@@ -1,0 +1,51 @@
+{
+ "HPTLPT": {
+  "n_train": 1702,
+  "n_val": 424,
+  "no_cross_partition_move": true,
+  "val_into_orig_train": [],
+  "train_into_orig_val": [],
+  "special_keys": {
+   "u14_t103619": {
+    "orig": "val",
+    "now": "val"
+   },
+   "u18_t180059": {
+    "orig": "train",
+    "now": "train"
+   }
+  }
+ },
+ "HPT": {
+  "n_train": 1702,
+  "n_val": 422,
+  "no_cross_partition_move": true,
+  "val_into_orig_train": [],
+  "train_into_orig_val": [],
+  "special_keys": {}
+ },
+ "LPCHPC": {
+  "n_train": 1703,
+  "n_val": 424,
+  "no_cross_partition_move": true,
+  "val_into_orig_train": [],
+  "train_into_orig_val": [],
+  "special_keys": {}
+ },
+ "HPC": {
+  "n_train": 1706,
+  "n_val": 421,
+  "no_cross_partition_move": true,
+  "val_into_orig_train": [],
+  "train_into_orig_val": [],
+  "special_keys": {}
+ },
+ "ALL": {
+  "n_train": 1698,
+  "n_val": 425,
+  "no_cross_partition_move": true,
+  "val_into_orig_train": [],
+  "train_into_orig_val": [],
+  "special_keys": {}
+ }
+}
