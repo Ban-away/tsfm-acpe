@@ -22,7 +22,10 @@ pa.add_argument("--seed", type=int, required=True)
 pa.add_argument("--gpu", type=str, default="2")
 pa.add_argument("--out-dir", type=str, required=True)
 pa.add_argument("--tag", type=str, default="")
+pa.add_argument("--noncross-flight", action="store_true")
+pa.add_argument("--key-check-tag", type=str, default="nc_DS02_full_s42")
 args = pa.parse_args()
+NONCROSS = args.noncross_flight
 os.environ["CUDA_VISIBLE_DEVICES"] = args.gpu
 TAG = args.tag or f"p1a_cnnae_s{args.seed}"
 OD = args.out_dir
@@ -47,17 +50,25 @@ for u in tu:
     uw = []
     for t in wt:
         if t + 1 < len(cyc) and cyc[t + 1] < 3:
-            uw.append((X[t - W + 1:t + 1], Wm[t - W + 1:t + 1].mean(0)))
+            uw.append((t, X[t - W + 1:t + 1], Wm[t - W + 1:t + 1].mean(0)))
     nv = max(1, int(len(uw) * 0.2))
-    val_windows.extend(uw[:nv]); train_windows_all.extend(uw[nv:])
-assert (len(train_windows_all), len(val_windows)) == (1715, 427)
+    if NONCROSS:
+        def _nc_ok(t):
+            return cyc[t - W + 1] == cyc[t] and t + 1 < len(cyc) and cyc[t + 1] == cyc[t]
+        val_windows.extend((xw, ww) for (t, xw, ww) in uw[:nv] if _nc_ok(t))
+        train_windows_all.extend((xw, ww) for (t, xw, ww) in uw[nv:] if _nc_ok(t))
+    else:
+        val_windows.extend((xw, ww) for (t, xw, ww) in uw[:nv])
+        train_windows_all.extend((xw, ww) for (t, xw, ww) in uw[nv:])
+_exp_counts = (1710, 427) if NONCROSS else (1715, 427)
+assert (len(train_windows_all), len(val_windows)) == _exp_counts, (len(train_windows_all), len(val_windows), _exp_counts)
 
 # strict-stats：仅训练窗，float64，总体std+1e-6
 _tr = np.stack([xw for xw, _ in train_windows_all]).astype(np.float64)
 _tc = np.stack([ww for _, ww in train_windows_all]).astype(np.float64)
 mx = _tr.mean(axis=(0, 1)); sx = _tr.std(axis=(0, 1), ddof=0) + 1e-6
 mw = _tc.mean(axis=0); sw = _tc.std(axis=0, ddof=0) + 1e-6
-STATS_META = {"n_train_windows": 1715, "n_sample_points": int(_tr.shape[0] * _tr.shape[1]),
+STATS_META = {"n_train_windows": len(train_windows_all), "n_sample_points": int(_tr.shape[0] * _tr.shape[1]),
               "accum_dtype": "float64", "std_definition": "population(ddof=0)+1e-6",
               "sensor_reduce_axes": "(window,time)", "cond_reduce_axes": "(window,)",
               "channel_order": list(adapter.var_names()[0]), "cond_order": list(adapter.var_names()[1][:4]),
@@ -73,6 +84,9 @@ test_data = {}
 for u in TEST:
     ud = adapter.load_unit(u); X, Wm = ud["X"], ud["W"][:, :4]
     wt = np.array([t for t in window_ends(X.shape[0], W, 1, STR) if t >= W])
+    if NONCROSS:
+        cyc = ud["cyc"]
+        wt = np.array([t for t in wt if cyc[t - W + 1] == cyc[t] and t + 1 < len(cyc) and cyc[t + 1] == cyc[t]])
     lab = label_row(labels_df, u); t_s = int(lab.t_s_row) - ud["first_row"]
     test_data[u] = {"X": X, "wt": wt, "y": (wt + 1) >= t_s,
                     "yl": (wt + 1) >= (t_s + 0.5 * (len(X) - t_s))}
@@ -80,6 +94,30 @@ test_t = {u: torch.stack([norm(test_data[u]["X"][t - W + 1:t + 1]) for t in test
 all_y = np.concatenate([test_data[u]["y"] for u in TEST])
 all_yl = np.concatenate([test_data[u]["yl"] for u in TEST])
 units_arr = np.concatenate([np.full(len(test_data[u]["wt"]), u) for u in TEST])
+
+# 键一致性预检（与完整组键完全一致：train/val/test名单/窗数/通道/归一化哈希/版本,仅模型分支CNN-AE异）
+KEY_CHECK = None
+if NONCROSS and args.key_check_tag:
+    kcfgp = f"{OD}/configs/{args.key_check_tag}.json"
+    KEY_CHECK = {"key_check_tag": args.key_check_tag, "stats_sha256": STATS_META["stats_sha256"],
+                 "train_units": tu, "test_units": TEST, "train_windows": len(train_windows_all),
+                 "val_windows": len(val_windows), "test_windows": int(len(all_y)),
+                 "channel_order": STATS_META["channel_order"]}
+    if os.path.exists(kcfgp):
+        kc = json.load(open(kcfgp)); mism = []
+        if (kc.get("strict_stats") or {}).get("stats_sha256") != STATS_META["stats_sha256"]: mism.append("stats_sha256")
+        if kc.get("train_units") != tu: mism.append("train_units")
+        if kc.get("test_units") != TEST: mism.append("test_units")
+        if kc.get("train_windows") != len(train_windows_all): mism.append("train_windows")
+        if kc.get("val_windows") != len(val_windows): mism.append("val_windows")
+        if kc.get("test_windows") != int(len(all_y)): mism.append("test_windows")
+        KEY_CHECK["mismatch"] = mism
+        if mism:
+            log(f"KEY_CHECK_FAIL {mism}"); sys.exit(2)
+        log(f"KEY_CHECK_PASS vs {args.key_check_tag}")
+    else:
+        KEY_CHECK["note"] = "full组config尚未产出,记录键待full产出后核"
+        log("KEY_CHECK_PENDING full config absent")
 
 class CNN_AE(nn.Module):
     def __init__(self, n_ch=14):
@@ -154,7 +192,8 @@ cfg = {"arm": "CNN-AE", "dataset": "DS02", "seed": args.seed, "W": W, "STR": STR
        "architecture": "Conv1d 14->32->16 enc / 16->32->14 dec, k3 p1 ReLU (cnn_ae_fair)",
        "n_params": N_PARAMS, "early_stop_ep": stop_ep, "best_val_loss": best_vl,
        "strict_stats": STATS_META, "rng_state": RNG_STATE, "inference_samples": 1,
-       "train_windows": 1715, "val_windows": 427, "test_windows": int(len(all_y)),
+       "train_windows": len(train_windows_all), "val_windows": len(val_windows), "test_windows": int(len(all_y)),
+       "train_units": tu, "test_units": TEST, "noncross_flight": NONCROSS, "key_check": KEY_CHECK,
        "label_version": "v2_hsrow_20261218", "commit": commit, "torch": torch.__version__,
        "gpu": torch.cuda.get_device_name(0), "start_time": T_START, "train_seconds": TRAIN_SECONDS,
        "threshold_p99": EV["threshold_p99"], "percentile_method": "linear"}

@@ -1,0 +1,128 @@
+{
+ "tags": [
+  "t21_DS04_full_s42",
+  "t21_DS04_no_s42",
+  "t21_DS07_full_s42",
+  "t21_DS07_no_s42"
+ ],
+ "seed": 42,
+ "datasets": [
+  "DS04",
+  "DS07"
+ ],
+ "frozen_at": "2026-12-20 07:26:47",
+ "items": {
+  "t21_DS07_no_s42": {
+   "tag": "t21_DS07_no_s42",
+   "dataset": "DS07",
+   "arm": "no",
+   "seed": 42,
+   "config_hash": "b9f331b6165ce2ee791a215956a680753a84459a9d76af66c05bb6a8f7c46a70",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "test_units": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "partition_hash": "1acf512a7f8568744c812ca4929bbb5ab1018898c3f1f37eeb36a13f6652202e",
+   "stats_hash": "3b5ae5aa00e16717e671ad5bbe57730d05831381497561d02f0e5a503bd4ab8c",
+   "n_train_windows": 1600,
+   "n_val_windows": 398,
+   "n_windows": null,
+   "status": "converged",
+   "composite5": 0.8204064561150088
+  },
+  "t21_DS07_full_s42": {
+   "tag": "t21_DS07_full_s42",
+   "dataset": "DS07",
+   "arm": "full",
+   "seed": 42,
+   "config_hash": "c7f60818d9aae0a3645210e83eb081082f0ad99be2008a62c6066c49f1758ad4",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "test_units": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "partition_hash": "1acf512a7f8568744c812ca4929bbb5ab1018898c3f1f37eeb36a13f6652202e",
+   "stats_hash": "3b5ae5aa00e16717e671ad5bbe57730d05831381497561d02f0e5a503bd4ab8c",
+   "n_train_windows": 1600,
+   "n_val_windows": 398,
+   "n_windows": null,
+   "status": "converged",
+   "composite5": 0.9024251569503263
+  },
+  "t21_DS04_no_s42": {
+   "tag": "t21_DS04_no_s42",
+   "dataset": "DS04",
+   "arm": "no",
+   "seed": 42,
+   "config_hash": "0c9dd4e4ea63824812c9f982e08c8f5561364db8653035f20a1cae8c24c367e6",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "test_units": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "partition_hash": "1acf512a7f8568744c812ca4929bbb5ab1018898c3f1f37eeb36a13f6652202e",
+   "stats_hash": "f1b9e5a70130fdee21363f15774e72c87377d6c5709a9fafbc035f10bb92228d",
+   "n_train_windows": 2095,
+   "n_val_windows": 520,
+   "n_windows": null,
+   "status": "converged",
+   "composite5": 0.6993722841963466
+  },
+  "t21_DS04_full_s42": {
+   "tag": "t21_DS04_full_s42",
+   "dataset": "DS04",
+   "arm": "full",
+   "seed": 42,
+   "config_hash": "67c479b9a0c7b81c88dfa9df73a6308091d78a4367882ce077c531695431ff0f",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "test_units": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "partition_hash": "1acf512a7f8568744c812ca4929bbb5ab1018898c3f1f37eeb36a13f6652202e",
+   "stats_hash": "f1b9e5a70130fdee21363f15774e72c87377d6c5709a9fafbc035f10bb92228d",
+   "n_train_windows": 2095,
+   "n_val_windows": 520,
+   "n_windows": null,
+   "status": "converged",
+   "composite5": 0.7763304697699804
+  }
+ }
+}

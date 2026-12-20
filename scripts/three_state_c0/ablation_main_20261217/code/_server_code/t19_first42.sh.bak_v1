@@ -1,0 +1,20 @@
+#!/bin/bash
+# T19 首种子硬门控（Codex硬约束）：仅seed42，首轮完成写AWAITING_CODEX_RELEASE并停止。
+# 禁止自动启动其余种子123/456/789/2024；禁止自行放行；禁止超时放行。
+# 必须等Codex独立核查通过+明确放行消息，captain才在批准范围内reassign批量。
+S=/root/autodl-tmp/code/scripts/three_state_c0
+OUT=/root/autodl-tmp/code/runs/ablation_main_20261217/T19_AGTF30
+PY=/root/miniconda3/bin/python
+mkdir -p "$OUT/logs"
+export PYTHONPATH=/root/autodl-tmp/code/src
+if [ -f "$OUT/AWAITING_CODEX_RELEASE" ]; then
+  echo "已处于AWAITING_CODEX_RELEASE，拒绝启动任何种子（须Codex放行+captain reassign）" >> "$OUT/logs/gate.log"
+  exit 0
+fi
+# 首轮仅seed42（各子集full+no-mod+对照，runner待建；此处硬编码42，无其余种子循环）
+echo "[first42] start $(date '+%F %T')" >> "$OUT/logs/gate.log"
+$PY "$S/t19_runner.py" --seed 42 --out-dir "$OUT" > "$OUT/logs/first42.log" 2>&1
+echo "[first42] exit=$? $(date '+%F %T')" >> "$OUT/logs/gate.log"
+echo "AWAITING_CODEX_RELEASE $(date '+%F %T') — 首轮seed42完成，停止；禁止自动其余种子/超时放行；须Codex核查通过+明确放行+captain reassign" > "$OUT/AWAITING_CODEX_RELEASE"
+echo "[gate] AWAITING_CODEX_RELEASE written, STOP. No auto continuation, no timeout release." >> "$OUT/logs/gate.log"
+# 无任何后续种子排队逻辑；无deadline续跑

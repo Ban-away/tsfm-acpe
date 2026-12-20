@@ -1,0 +1,42 @@
+[t18_interp_full_s42] start 2026-12-19 14:00:42
+[t18_interp_full_s42] exit=0 2026-12-19 14:57:48
+[gpu2 interp full] ALL_DONE 2026-12-19 14:57:48
+[gate] interp full s42 terminal 2026-12-19 14:58:42
+[t18_interp_full_s123] start 2026-12-19 14:58:42
+[t18_interp_full_s123] exit=0 2026-12-19 15:55:44
+[t18_interp_full_s456] start 2026-12-19 15:55:44
+[t18_interp_full_s456] exit=0 2026-12-19 16:52:48
+[t18_interp_full_s789] start 2026-12-19 16:52:48
+[t18_interp_full_s789] exit=0 2026-12-19 17:49:56
+[t18_interp_full_s2024] start 2026-12-19 17:49:56
+[t18_interp_full_s2024] exit=0 2026-12-19 18:46:56
+[gpu2 interp full] ALL_DONE 2026-12-19 18:46:56
+[t18_interp_nofilm_s42] start 2026-12-19 18:46:56
+[t18_interp_nofilm_s42] exit=0 2026-12-19 19:44:01
+[t18_interp_nofilm_s123] start 2026-12-19 19:44:01
+[t18_interp_nofilm_s123] exit=0 2026-12-19 20:41:16
+[t18_interp_nofilm_s456] start 2026-12-19 20:41:16
+[t18_interp_nofilm_s456] exit=0 2026-12-19 21:38:21
+[t18_interp_nofilm_s789] start 2026-12-19 21:38:21
+[t18_interp_nofilm_s789] exit=0 2026-12-19 22:35:26
+[t18_interp_nofilm_s2024] start 2026-12-19 22:35:26
+[t18_interp_nofilm_s2024] exit=0 2026-12-19 23:32:27
+[gpu2 interp nofilm] ALL_DONE 2026-12-19 23:32:27
+[t18_interp_scale_s42] start 2026-12-19 23:32:27
+[t18_interp_scale_s42] exit=0 2026-12-20 00:29:38
+[t18_interp_scale_s123] start 2026-12-20 00:29:38
+[t18_interp_scale_s123] exit=0 2026-12-20 01:26:36
+[t18_interp_scale_s456] skip running
+[t18_interp_scale_s789] start 2026-12-20 01:26:36
+[t18_interp_scale_s789] exit=0 2026-12-20 02:23:42
+[t18_interp_scale_s2024] skip running
+[gpu2 interp scale] ALL_DONE 2026-12-20 02:23:42
+[t18_interp_shift_s42] start 2026-12-20 02:23:42
+[t18_interp_shift_s42] exit=0 2026-12-20 03:20:45
+[t18_interp_shift_s123] skip running
+[t18_interp_shift_s456] start 2026-12-20 03:20:45
+[t18_interp_shift_s456] exit=0 2026-12-20 04:17:50
+[t18_interp_shift_s789] skip running
+[t18_interp_shift_s2024] start 2026-12-20 04:17:50
+[t18_interp_shift_s2024] exit=0 2026-12-20 05:14:50
+[gpu2 interp shift] ALL_DONE 2026-12-20 05:14:50

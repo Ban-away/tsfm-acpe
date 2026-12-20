@@ -1,0 +1,12 @@
+HPT: dev=42 test=18 orig_healthy=138828 downsampled=2142 train_win=1716 val_win=426
+strict-stats hash=acbdfa3e8e979fcf n_points=102960
+HPT: test边界核实PASS(wt+1<=len) 跨航班窗总数=1260（口径：窗可跨航班边界,连续秒级采样）
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  67%|██████▋   | 114/170 [00:00<00:00, 1135.87it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1115.47it/s]
+Ep50 loss=54.4941 (595s)
+Ep100 loss=37.2868 (1192s)
+Ep150 loss=33.3823 (1788s)
+Ep200 loss=19.8608 (2384s)
+Ep250 loss=16.8995 (2980s)
+Ep300 loss=15.9055 (3576s)
+t19_HPT_no_s42: composite5=0.8920509653191185 thr=0.011916 test=183247 (3576s)
+T19_RUN_DONE

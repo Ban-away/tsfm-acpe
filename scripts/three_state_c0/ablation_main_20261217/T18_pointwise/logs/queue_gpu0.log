@@ -1,0 +1,29 @@
+[t18_interp_scale_s42] skip terminal
+[t18_interp_scale_s123] skip running
+[t18_interp_scale_s456] start 2026-12-20 00:57:17
+[t18_interp_scale_s456] exit=0 2026-12-20 01:55:00
+[t18_interp_scale_s789] skip running
+[t18_interp_scale_s2024] start 2026-12-20 01:55:00
+[t18_interp_scale_s2024] exit=0 2026-12-20 02:52:38
+[gpu0 interp scale] ALL_DONE 2026-12-20 02:52:38
+[t18_interp_shift_s42] skip running
+[t18_interp_shift_s123] start 2026-12-20 02:52:38
+[t18_interp_shift_s123] exit=0 2026-12-20 03:50:17
+[t18_interp_shift_s456] skip running
+[t18_interp_shift_s789] start 2026-12-20 03:50:17
+[t18_interp_shift_s789] exit=0 2026-12-20 04:47:57
+[t18_interp_shift_s2024] skip running
+[gpu0 interp shift] ALL_DONE 2026-12-20 04:47:57
+[t18_extrap_scale_s42] skip terminal
+[t18_extrap_scale_s123] skip terminal
+[t18_extrap_scale_s456] skip terminal
+[t18_extrap_scale_s789] skip terminal
+[t18_extrap_scale_s2024] skip terminal
+[gpu0 extrap scale] ALL_DONE 2026-12-20 04:47:57
+[t18_extrap_shift_s42] skip terminal
+[t18_extrap_shift_s123] skip terminal
+[t18_extrap_shift_s456] skip terminal
+[t18_extrap_shift_s789] skip running
+[t18_extrap_shift_s2024] start 2026-12-20 04:47:57
+[t18_extrap_shift_s2024] exit=3 2026-12-20 04:56:02
+[gpu0 extrap shift] ALL_DONE 2026-12-20 04:56:02

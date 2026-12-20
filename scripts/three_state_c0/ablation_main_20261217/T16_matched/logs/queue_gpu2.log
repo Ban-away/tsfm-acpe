@@ -1,0 +1,32 @@
+[t16_interp_full_s42] start 2026-12-19 03:40:36
+[t16_interp_full_s42] exit=0 2026-12-19 04:38:09
+[gpu2 interp full] ALL_DONE 2026-12-19 04:38:09
+[gate] interp full s42 terminal 2026-12-19 04:46:17
+[t16_interp_full_s123] start 2026-12-19 04:46:17
+[t16_interp_full_s123] exit=0 2026-12-19 05:43:47
+[t16_interp_full_s456] start 2026-12-19 05:43:47
+[t16_interp_full_s456] exit=0 2026-12-19 06:41:25
+[t16_interp_full_s789] start 2026-12-19 06:41:25
+[t16_interp_full_s789] exit=0 2026-12-19 07:39:01
+[t16_interp_full_s2024] start 2026-12-19 07:39:01
+[t16_interp_full_s2024] exit=0 2026-12-19 08:36:37
+[gpu2 interp full] ALL_DONE 2026-12-19 08:36:37
+[t16_interp_nofilm_s42] start 2026-12-19 08:36:37
+[t16_interp_nofilm_s42] exit=0 2026-12-19 09:34:01
+[t16_interp_nofilm_s123] start 2026-12-19 09:34:01
+[t16_interp_nofilm_s123] exit=0 2026-12-19 10:31:34
+[t16_interp_nofilm_s456] start 2026-12-19 10:31:34
+[t16_interp_nofilm_s42] skip already terminal 2026-12-19 11:57:59
+[t16_interp_nofilm_s123] skip already terminal 2026-12-19 11:57:59
+[t16_interp_nofilm_s456] skip already terminal 2026-12-19 11:57:59
+[t16_interp_nofilm_s789] start 2026-12-19 11:57:59
+[t16_interp_nofilm_s789] exit=0 2026-12-19 12:55:33
+[t16_interp_nofilm_s2024] start 2026-12-19 12:55:33
+[t16_interp_nofilm_s2024] exit=0 2026-12-19 13:53:09
+[gpu2 interp nofilm] ALL_DONE 2026-12-19 13:53:09
+[t16_interp_full_s42] skip already terminal 2026-12-19 13:53:09
+[t16_interp_full_s123] skip already terminal 2026-12-19 13:53:09
+[t16_interp_full_s456] skip already terminal 2026-12-19 13:53:09
+[t16_interp_full_s789] skip already terminal 2026-12-19 13:53:09
+[t16_interp_full_s2024] skip already terminal 2026-12-19 13:53:09
+[gpu2 interp full] ALL_DONE 2026-12-19 13:53:09

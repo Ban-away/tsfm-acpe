@@ -1,0 +1,47 @@
+[
+ {
+  "seed": 42,
+  "working_point_f1_check": true,
+  "original_paper5_late": 0.8076,
+  "frozen_paper5_full_late": 0.8076390925101828,
+  "frozen_auc_late": 0.6916570549788543,
+  "frozen_auc_full": 0.8838383838383838,
+  "frozen_pr_auc": 0.9141059751396275,
+  "frozen_f1": 0.43243243243243246,
+  "frozen_precision": 1.0,
+  "frozen_fpr": 0.0,
+  "frozen_test_pos": 87,
+  "threshold_value": 1.6049643754959106,
+  "note": "描述性重评分：FiLM训练健康窗按原全局P95定义，严格冻结协议需重训"
+ },
+ {
+  "seed": 123,
+  "working_point_f1_check": true,
+  "original_paper5_late": 0.8584,
+  "frozen_paper5_full_late": 0.8583574315821982,
+  "frozen_auc_late": 0.7124183006535948,
+  "frozen_auc_full": 0.8911529083942876,
+  "frozen_pr_auc": 0.9168003146888541,
+  "frozen_f1": 0.7866666666666666,
+  "frozen_precision": 0.9365079365079365,
+  "frozen_fpr": 0.06060606060606061,
+  "frozen_test_pos": 87,
+  "threshold_value": 0.9487476944923401,
+  "note": "描述性重评分：FiLM训练健康窗按原全局P95定义，严格冻结协议需重训"
+ },
+ {
+  "seed": 456,
+  "working_point_f1_check": true,
+  "original_paper5_late": 0.8443,
+  "frozen_paper5_full_late": 0.8443187308502154,
+  "frozen_auc_late": 0.7156862745098038,
+  "frozen_auc_full": 0.8829676071055382,
+  "frozen_pr_auc": 0.918034535575523,
+  "frozen_f1": 0.6616541353383458,
+  "frozen_precision": 0.9565217391304348,
+  "frozen_fpr": 0.030303030303030304,
+  "frozen_test_pos": 87,
+  "threshold_value": 1.1519609689712524,
+  "note": "描述性重评分：FiLM训练健康窗按原全局P95定义，严格冻结协议需重训"
+ }
+]

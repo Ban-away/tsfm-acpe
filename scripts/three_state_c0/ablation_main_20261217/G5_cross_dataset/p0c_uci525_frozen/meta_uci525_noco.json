@@ -1,0 +1,94 @@
+{
+ "dataset": "uci525_noco",
+ "ds_name": "UCI525 no-CO FROZEN-histP95",
+ "n_feat": 6,
+ "N_W": 3,
+ "W": 60,
+ "STR": 60,
+ "N_S_cap": 14,
+ "seeds": [
+  42,
+  123,
+  456
+ ],
+ "methods": [
+  "pca",
+  "knn",
+  "lof",
+  "iforest",
+  "ocsvm"
+ ],
+ "protocol": "G5-CPU-v1",
+ "per_seed": {
+  "42": {
+   "split": "temporal_60_15_25",
+   "n_train": 189,
+   "n_val": 62,
+   "n_test": 153,
+   "test_anom": 87,
+   "n_sensors": 6,
+   "keep_idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "film_npz_crosscheck": {
+    "film_n_test": 153,
+    "our_n_test": 153,
+    "film_anom": 87,
+    "our_anom": 87,
+    "labels_identical": true
+   }
+  },
+  "123": {
+   "split": "temporal_60_15_25",
+   "n_train": 189,
+   "n_val": 62,
+   "n_test": 153,
+   "test_anom": 87,
+   "n_sensors": 6,
+   "keep_idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "film_npz_crosscheck": {
+    "film_n_test": 153,
+    "our_n_test": 153,
+    "film_anom": 87,
+    "our_anom": 87,
+    "labels_identical": true
+   }
+  },
+  "456": {
+   "split": "temporal_60_15_25",
+   "n_train": 189,
+   "n_val": 62,
+   "n_test": 153,
+   "test_anom": 87,
+   "n_sensors": 6,
+   "keep_idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "film_npz_crosscheck": {
+    "film_n_test": 153,
+    "our_n_test": 153,
+    "film_anom": 87,
+    "our_anom": 87,
+    "labels_identical": true
+   }
+  }
+ },
+ "time_s": 10.5
+}

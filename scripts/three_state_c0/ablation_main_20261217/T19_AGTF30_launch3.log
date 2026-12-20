@@ -1,0 +1,3 @@
+manifest pre-frozen: 10 tags
+t19_first42_4gpu.sh: line 50: unexpected EOF while looking for matching `"'
+t19_first42_4gpu.sh: line 52: syntax error: unexpected end of file

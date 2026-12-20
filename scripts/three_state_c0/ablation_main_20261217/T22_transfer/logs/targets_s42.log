@@ -1,0 +1,12 @@
+source DS02 full s42: source_p99=0.002188
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  84%|████████▍ | 143/170 [00:00<00:00, 1402.44it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1360.54it/s]
+frozen model loaded (encoder 170 keys + head, strict=True missing==0)
+DS01: frozen_comp=0.8790 calib_comp=0.8654 test=45582 cal=1914 audit=PASS (280s)
+DS03: frozen_comp=0.8884 calib_comp=0.8797 test=70850 cal=2752 audit=PASS (370s)
+DS04: frozen_comp=0.8209 calib_comp=0.7693 test=60037 cal=2609 audit=PASS (722s)
+DS05: frozen_comp=0.8639 calib_comp=0.8320 test=42694 cal=1992 audit=PASS (653s)
+DS06: frozen_comp=0.8653 calib_comp=0.8278 test=42034 cal=1992 audit=PASS (514s)
+DS07: frozen_comp=0.8729 calib_comp=0.8466 test=47824 cal=1992 audit=PASS (292s)
+DS08a: frozen_comp=0.8854 calib_comp=0.8466 test=62040 cal=2642 audit=PASS (325s)
+DS08c: frozen_comp=0.8568 calib_comp=0.8706 test=35290 cal=2611 audit=PASS (240s)
+T22_FROZEN_DONE

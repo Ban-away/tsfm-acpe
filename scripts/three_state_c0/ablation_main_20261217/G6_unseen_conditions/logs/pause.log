@@ -1,0 +1,16 @@
+=== pause sequence start 2026-12-18 23:08:27 ===
+killed interp s2024 python (just started, 0 progress, will rerun)
+killed interp queue bash
+killed interp gate
+extrap shift s42 terminal 2026-12-18 23:20:27
+killed extrap queue bash
+killed extrap gate
+killed autofinish
+terminal_count=30
+=== G6 PAUSED 2026-12-18 23:20:27 ===
+0, 4 MiB
+1, 14605 MiB
+=== RESUME 3GPU 2026-12-19 00:08:14 ===
+0, NVIDIA GeForce RTX 3090
+1, NVIDIA GeForce RTX 3090
+2, NVIDIA GeForce RTX 3090

@@ -1,0 +1,30 @@
+queue_pids=6989,6990,6991,6993
+queue_exits=0,0,0,0 2026-12-20 08:48:55
+VERIFY_FIRST42_FAIL:
+  - t19_HPTLPT_full_s42: config缺失
+  - t19_HPTLPT_no_s42: config缺失
+  - t19_HPT_full_s42: config缺失
+  - t19_HPT_no_s42: config缺失
+  - t19_LPCHPC_full_s42: config缺失
+  - t19_LPCHPC_no_s42: config缺失
+  - t19_HPC_full_s42: config缺失
+  - t19_HPC_no_s42: config缺失
+  - t19_ALL_full_s42: config缺失
+  - t19_ALL_no_s42: config缺失
+verify_exit=1 2026-12-20 08:48:55
+queue_pids=8457,8458,8459,8461
+queue_exits=0,0,0,0 2026-12-20 08:49:57
+VERIFY_FIRST42_FAIL:
+  - t19_HPTLPT_full_s42: config缺失
+  - t19_HPTLPT_no_s42: config缺失
+  - t19_HPT_full_s42: config缺失
+  - t19_HPT_no_s42: config缺失
+  - t19_LPCHPC_full_s42: config缺失
+  - t19_LPCHPC_no_s42: config缺失
+  - t19_HPC_full_s42: config缺失
+  - t19_HPC_no_s42: config缺失
+  - t19_ALL_full_s42: config缺失
+  - t19_ALL_no_s42: config缺失
+verify_exit=1 2026-12-20 08:49:57
+queue_pids=9890,9891,9892,9893
+queue_exits=0,0,0,0 2026-12-20 12:15:14

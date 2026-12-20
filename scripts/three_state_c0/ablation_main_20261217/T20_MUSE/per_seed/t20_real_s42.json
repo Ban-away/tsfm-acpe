@@ -1,0 +1,63 @@
+{
+  "n_rows": 516000,
+  "n_sampled": 516,
+  "date_range": [
+    "20190203",
+    "20220906"
+  ],
+  "stability_segments": [
+    {
+      "seg": 0,
+      "residual_mean": 8676.9140625,
+      "residual_std": 4233.68212890625
+    },
+    {
+      "seg": 1,
+      "residual_mean": 8575.1220703125,
+      "residual_std": 4235.7060546875
+    },
+    {
+      "seg": 2,
+      "residual_mean": 10866.1162109375,
+      "residual_std": 3349.083984375
+    },
+    {
+      "seg": 3,
+      "residual_mean": 9082.64453125,
+      "residual_std": 5858.32861328125
+    },
+    {
+      "seg": 4,
+      "residual_mean": 8810.021484375,
+      "residual_std": 4327.5546875
+    },
+    {
+      "seg": 5,
+      "residual_mean": 7977.5771484375,
+      "residual_std": 5201.8125
+    },
+    {
+      "seg": 6,
+      "residual_mean": 5749.576171875,
+      "residual_std": 5544.8310546875
+    },
+    {
+      "seg": 7,
+      "residual_mean": 5750.7060546875,
+      "residual_std": 5094.71826171875
+    },
+    {
+      "seg": 8,
+      "residual_mean": 5183.248046875,
+      "residual_std": 4246.0595703125
+    },
+    {
+      "seg": 9,
+      "residual_mean": 5830.2158203125,
+      "residual_std": 3974.6669921875
+    }
+  ],
+  "overall_residual_mean": 7633.06494140625,
+  "overall_residual_std": 4995.025390625,
+  "note": "真实时序无故障起点,只报稳定性(残差漂移/波动),不报检出延迟;跨域探针"
+}

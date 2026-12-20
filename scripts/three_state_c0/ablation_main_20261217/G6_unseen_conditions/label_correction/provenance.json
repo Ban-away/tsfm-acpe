@@ -1,0 +1,10 @@
+{
+ "source": "DS02_\u6807\u7b7e\u4e0e\u57fa\u7ebf\u590d\u6838_20261218/windows.csv",
+ "alignment_verified_against": "g1_scale_s42.npz",
+ "y_sum": 23257,
+ "yl_sum": 11629,
+ "old_sum": 23701,
+ "old_late_sum": 11851,
+ "changed_y": 444,
+ "changed_yl": 222
+}

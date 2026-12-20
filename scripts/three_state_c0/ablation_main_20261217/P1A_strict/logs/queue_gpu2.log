@@ -1,0 +1,10 @@
+done
+[p1a_cnnae_s123] start 2026-12-19 03:21:48
+[p1a_cnnae_s123] exit=0 2026-12-19 03:22:23
+[p1a_cnnae_s456] start 2026-12-19 03:22:23
+[p1a_cnnae_s456] exit=0 2026-12-19 03:23:00
+[p1a_cnnae_s789] start 2026-12-19 03:23:00
+[p1a_cnnae_s789] exit=0 2026-12-19 03:23:25
+[p1a_cnnae_s2024] start 2026-12-19 03:23:25
+[p1a_cnnae_s2024] exit=0 2026-12-19 03:23:53
+[gpu2 cnnae] ALL_DONE 2026-12-19 03:23:53

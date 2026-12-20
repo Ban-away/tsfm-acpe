@@ -1,0 +1,45 @@
+[t18_extrap_full_s42] start 2026-12-19 14:00:42
+[t18_extrap_full_s42] exit=0 2026-12-19 14:51:30
+[gpu1 extrap full] ALL_DONE 2026-12-19 14:51:30
+[gate] extrap full s42 terminal 2026-12-19 14:51:42
+[t18_extrap_full_s123] start 2026-12-19 14:51:42
+[t18_extrap_full_s123] exit=0 2026-12-19 15:42:29
+[t18_extrap_full_s456] start 2026-12-19 15:42:29
+[t18_extrap_full_s456] exit=0 2026-12-19 16:33:16
+[t18_extrap_full_s789] start 2026-12-19 16:33:16
+[t18_extrap_full_s789] exit=0 2026-12-19 17:24:01
+[t18_extrap_full_s2024] start 2026-12-19 17:24:01
+[t18_extrap_full_s2024] exit=0 2026-12-19 18:14:41
+[gpu1 extrap full] ALL_DONE 2026-12-19 18:14:41
+[t18_extrap_nofilm_s42] start 2026-12-19 18:14:41
+[t18_extrap_nofilm_s42] exit=0 2026-12-19 19:05:32
+[t18_extrap_nofilm_s123] start 2026-12-19 19:05:32
+[t18_extrap_nofilm_s123] exit=0 2026-12-19 19:56:15
+[t18_extrap_nofilm_s456] start 2026-12-19 19:56:15
+[t18_extrap_nofilm_s456] exit=0 2026-12-19 20:47:03
+[t18_extrap_nofilm_s789] start 2026-12-19 20:47:03
+[t18_extrap_nofilm_s789] exit=0 2026-12-19 21:37:50
+[t18_extrap_nofilm_s2024] start 2026-12-19 21:37:50
+[t18_extrap_nofilm_s2024] exit=3 2026-12-19 21:42:52
+[gpu1 extrap nofilm] ALL_DONE 2026-12-19 21:42:52
+[t18_extrap_scale_s42] start 2026-12-19 21:42:52
+[t18_extrap_scale_s42] exit=0 2026-12-19 22:33:40
+[t18_extrap_scale_s123] start 2026-12-19 22:33:40
+[t18_extrap_scale_s123] exit=0 2026-12-19 23:24:28
+[t18_extrap_scale_s456] start 2026-12-19 23:24:28
+[t18_extrap_scale_s456] exit=0 2026-12-20 00:15:16
+[t18_extrap_scale_s789] start 2026-12-20 00:15:16
+[t18_extrap_scale_s789] exit=0 2026-12-20 01:06:03
+[t18_extrap_scale_s2024] start 2026-12-20 01:06:03
+[t18_extrap_scale_s2024] exit=0 2026-12-20 01:56:48
+[gpu1 extrap scale] ALL_DONE 2026-12-20 01:56:48
+[t18_extrap_shift_s42] start 2026-12-20 01:56:48
+[t18_extrap_shift_s42] exit=0 2026-12-20 02:47:30
+[t18_extrap_shift_s123] start 2026-12-20 02:47:30
+[t18_extrap_shift_s123] exit=0 2026-12-20 03:38:13
+[t18_extrap_shift_s456] start 2026-12-20 03:38:13
+[t18_extrap_shift_s456] exit=0 2026-12-20 04:28:55
+[t18_extrap_shift_s789] start 2026-12-20 04:28:55
+[t18_extrap_shift_s789] exit=0 2026-12-20 05:19:35
+[t18_extrap_shift_s2024] skip terminal
+[gpu1 extrap shift] ALL_DONE 2026-12-20 05:19:35

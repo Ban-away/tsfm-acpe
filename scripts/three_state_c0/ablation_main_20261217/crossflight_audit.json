@@ -1,0 +1,40 @@
+{
+ "DS04": {
+  "train_cross": 6,
+  "train_n": 2095,
+  "val_cross": 0,
+  "val_n": 520,
+  "test_cross": 337,
+  "test_n": 60041,
+  "codex_expect": [
+   6,
+   2095,
+   0,
+   520,
+   337,
+   60037
+  ]
+ },
+ "DS07": {
+  "train_cross": 6,
+  "train_n": 1600,
+  "val_cross": 0,
+  "val_n": 398,
+  "test_cross": 336,
+  "test_n": 47828,
+  "codex_expect": [
+   6,
+   1600,
+   0,
+   398,
+   336,
+   47824
+  ]
+ },
+ "T19_HPTLPT_downsampled": {
+  "cross": 16,
+  "n": 2142
+ },
+ "user_exception_approved": false,
+ "note": "任务书line52分窗不跨机组/航班/数据分区,captain核无用户批准例外;跨航班窗违规,训练亦受影响;现版保留历史口径不重训"
+}

@@ -1,0 +1,26 @@
+{
+ "INTERP": {
+  "total_scale_rows": 4487547,
+  "region_rows_remaining_in_scale": 206897,
+  "total_region_rows": 213376,
+  "dropped_window_rows": 7740,
+  "codex_expect": [
+   206897,
+   4487547
+  ],
+  "match_codex": true,
+  "note": "尺度仍含留出区采样点（全行协议，被删健康窗之外的区域行仍在尺度）；不可称全流程未见；与G6区域行排除口径不同"
+ },
+ "EXTRAP": {
+  "total_scale_rows": 4473927,
+  "region_rows_remaining_in_scale": 492677,
+  "total_region_rows": 511095,
+  "dropped_window_rows": 21360,
+  "codex_expect": [
+   492677,
+   4473927
+  ],
+  "match_codex": true,
+  "note": "尺度仍含留出区采样点（全行协议，被删健康窗之外的区域行仍在尺度）；不可称全流程未见；与G6区域行排除口径不同"
+ }
+}

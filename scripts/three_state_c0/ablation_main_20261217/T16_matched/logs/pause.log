@@ -1,0 +1,14 @@
+=== pause start 2026-12-19 11:16:36 ===
+killed gpu0 extrap full queue
+killed gpu1 extrap nofilm queue
+killed gpu2 interp nofilm queue
+killed t16 gate
+killed p1b waiter
+killed p1b autofinish
+--- remaining t16/p1b procs (python继续) ---
+33826 /root/autodl-tmp/code/scripts/three_state_c0/t16_runner.py --exp finetune --ep
+35448 /root/autodl-tmp/code/scripts/three_state_c0/t16_runner.py --exp finetune --ep
+36368 /root/autodl-tmp/code/scripts/three_state_c0/t16_runner.py --exp finetune --ep
+terminal_count=10
+=== paused, current runs finishing 2026-12-19 11:16:38 ===
+=== resume 2026-12-19 11:57:59 ===

@@ -1,0 +1,82 @@
+{
+ "source_seed": 42,
+ "source_p99": 0.002187963342294097,
+ "results": {
+  "DS02": {
+   "dataset": "DS02",
+   "source_seed": 42,
+   "dev_ids": [
+    2,
+    5,
+    10,
+    16,
+    18,
+    20
+   ],
+   "test_ids": [
+    11,
+    14,
+    15
+   ],
+   "n_test_windows": 20891,
+   "n_cal_windows": 2626,
+   "cal_hs_all_healthy": true,
+   "inference_rng_seed": 20261219,
+   "source_p99": 0.002187963342294097,
+   "dev_p99": 0.02027461864054203,
+   "frozen": {
+    "composite5": 0.9377827486631756,
+    "auc_late": 0.9846871688791786,
+    "auc_full": 0.9399979950515416,
+    "ap_full": 0.9490333491281353,
+    "confusion": {
+     "TP": 12069,
+     "FP": 723,
+     "FN": 1608,
+     "TN": 6491,
+     "precision": 0.9434803001876173,
+     "recall": 0.882430357534547,
+     "f1": 0.9119347160829651,
+     "fpr": 0.1002217909620183,
+     "n_pos": 13677,
+     "n_neg": 7214
+    },
+    "threshold_p99": 0.002187963342294097
+   },
+   "calibrated": {
+    "composite5": 0.9080016433756117,
+    "auc_late": 0.9846871688791786,
+    "confusion": {
+     "TP": 6893,
+     "FP": 205,
+     "FN": 6784,
+     "TN": 7009,
+     "precision": 0.9711186249647789,
+     "recall": 0.5039847919865468,
+     "f1": 0.6635860409145607,
+     "fpr": 0.0284169670085944,
+     "n_pos": 13677,
+     "n_neg": 7214
+    },
+    "threshold_p99": 0.02027461864054203
+   },
+   "scoring_pass": true,
+   "reproduction_status": "sampling_only_verified",
+   "self_check": {
+    "official_test_ids": [
+     11,
+     14,
+     15
+    ],
+    "n_test": 20891,
+    "max_abs_diff_vs_P1A": 0.02759873867034912,
+    "reproduced": false,
+    "fixed_rng_determinism_bitwise": true,
+    "inference_rng_seed": 20261219,
+    "note": "P1-A自定义test含u20(33692窗);官方test=[11,14,15](20891窗);按官方机组选P1-A分数比对"
+   },
+   "eval_seconds": 1094.9305605888367,
+   "status": "ok"
+  }
+ }
+}

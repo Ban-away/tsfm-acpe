@@ -1,0 +1,113 @@
+{
+ "dataset": "uci525_noco",
+ "ds_name": "UCI525 no-CO FROZEN-histP95",
+ "method": "pca",
+ "seed": 456,
+ "W": 60,
+ "STR": 60,
+ "n_sensors": 6,
+ "protocol": {
+  "name": "G5-CPU-v1",
+  "split": "temporal_60_15_25",
+  "normalization": "train_only",
+  "sensor_selection": "top14_train_window_variance",
+  "train_cap": 2500,
+  "val_cap": 1000,
+  "threshold_rule": "fixed P99",
+  "agg": "max",
+  "model_scope": "per_channel_window",
+  "labels": "CO>历史期P95(冻结)伪标签，any窗标签；不输入CO/NOX"
+ },
+ "hyperparams": {
+  "n_components": 10,
+  "aggregation": "channel_max"
+ },
+ "primary": {
+  "f1": 0.5289,
+  "pr_auc": 0.8485,
+  "auc": 0.8093,
+  "auc_late": 0.6988,
+  "precision": 0.9412,
+  "recall": 0.3678,
+  "fpr": 0.0303,
+  "score": 0.8195,
+  "paper5_full_late": 0.7974,
+  "agg": "max",
+  "threshold": "P99(fixed)",
+  "threshold_value": 0.5103369951248169
+ },
+ "threshold_free": {
+  "pr_auc": 0.8485,
+  "auc": 0.8093,
+  "auc_late": 0.6988
+ },
+ "all_thresholds": {
+  "P80": {
+   "f1": 0.7556,
+   "precision": 0.7312,
+   "recall": 0.7816,
+   "fpr": 0.3788,
+   "score": 0.7532,
+   "paper5_full_late": 0.731,
+   "threshold_value": 0.30782681703567505
+  },
+  "P85": {
+   "f1": 0.7429,
+   "precision": 0.7386,
+   "recall": 0.7471,
+   "fpr": 0.3485,
+   "score": 0.7582,
+   "paper5_full_late": 0.7361,
+   "threshold_value": 0.32720357179641724
+  },
+  "P90": {
+   "f1": 0.7059,
+   "precision": 0.8182,
+   "recall": 0.6207,
+   "fpr": 0.1818,
+   "score": 0.8,
+   "paper5_full_late": 0.7779,
+   "threshold_value": 0.39166149497032166
+  },
+  "P93": {
+   "f1": 0.6803,
+   "precision": 0.8333,
+   "recall": 0.5747,
+   "fpr": 0.1515,
+   "score": 0.804,
+   "paper5_full_late": 0.7819,
+   "threshold_value": 0.4095389246940613
+  },
+  "P95": {
+   "f1": 0.6759,
+   "precision": 0.8448,
+   "recall": 0.5632,
+   "fpr": 0.1364,
+   "score": 0.8084,
+   "paper5_full_late": 0.7863,
+   "threshold_value": 0.42031142115592957
+  },
+  "P97": {
+   "f1": 0.6324,
+   "precision": 0.8776,
+   "recall": 0.4943,
+   "fpr": 0.0909,
+   "score": 0.8154,
+   "paper5_full_late": 0.7933,
+   "threshold_value": 0.46666932106018066
+  },
+  "P99": {
+   "f1": 0.5289,
+   "precision": 0.9412,
+   "recall": 0.3678,
+   "fpr": 0.0303,
+   "score": 0.8195,
+   "paper5_full_late": 0.7974,
+   "threshold_value": 0.5103369951248169
+  }
+ },
+ "n_train": 189,
+ "n_val": 62,
+ "n_test": 153,
+ "time_s": 0.0
+}

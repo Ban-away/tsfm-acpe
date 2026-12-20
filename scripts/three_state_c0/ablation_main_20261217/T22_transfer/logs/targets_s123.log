@@ -1,0 +1,14 @@
+source DS02 full s123: source_p99=0.024491
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  95%|█████████▍| 161/170 [00:00<00:00, 1566.35it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1568.10it/s]
+frozen model loaded (encoder 170 keys + head, strict=True missing==0)
+DS02 self-transfer: {'official_test_ids': [11, 14, 15], 'n_test': 20891, 'max_abs_diff_vs_P1A': 0.0074040889739990234, 'reproduced': False, 'fixed_rng_determinism_bitwise': True, 'inference_rng_seed': 20261219, 'note': 'P1-A自定义test含u20(33692窗);官方test=[11,14,15](20891窗);按官方机组选P1-A分数比对'} reproduction_status=sampling_only_verified
+DS02: frozen_comp=0.8812 calib_comp=0.8524 test=20891 cal=2626 audit=PASS (478s)
+DS01: frozen_comp=0.8382 calib_comp=0.8025 test=45582 cal=1914 audit=PASS (284s)
+DS03: frozen_comp=0.8682 calib_comp=0.8023 test=70850 cal=2752 audit=PASS (369s)
+DS04: frozen_comp=0.7602 calib_comp=0.7130 test=60037 cal=2609 audit=PASS (372s)
+DS05: frozen_comp=0.8186 calib_comp=0.7599 test=42694 cal=1992 audit=PASS (256s)
+DS06: frozen_comp=0.8167 calib_comp=0.7587 test=42034 cal=1992 audit=PASS (251s)
+DS07: frozen_comp=0.8362 calib_comp=0.7837 test=47824 cal=1992 audit=PASS (269s)
+DS08a: frozen_comp=0.8315 calib_comp=0.7570 test=62040 cal=2642 audit=PASS (324s)
+DS08c: frozen_comp=0.8472 calib_comp=0.8059 test=35290 cal=2611 audit=PASS (239s)
+T22_FROZEN_DONE

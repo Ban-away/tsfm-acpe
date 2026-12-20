@@ -1,0 +1,69 @@
+{
+ "DS04": {
+  "original": {
+   "train": 2095,
+   "val": 520,
+   "test": 60037
+  },
+  "input_crossflight_removed": {
+   "train": 2089,
+   "val": 520,
+   "test": 59700
+  },
+  "input_wt1_crossflight_removed": {
+   "train": 2089,
+   "val": 520,
+   "test": 59697
+  },
+  "crossflight_count": {
+   "train": 6,
+   "val": 0,
+   "test": 337
+  }
+ },
+ "DS07": {
+  "original": {
+   "train": 1600,
+   "val": 398,
+   "test": 47824
+  },
+  "input_crossflight_removed": {
+   "train": 1594,
+   "val": 398,
+   "test": 47488
+  },
+  "input_wt1_crossflight_removed": {
+   "train": 1594,
+   "val": 398,
+   "test": 47484
+  },
+  "crossflight_count": {
+   "train": 6,
+   "val": 0,
+   "test": 336
+  }
+ },
+ "DS02": {
+  "original": {
+   "train": 1715,
+   "val": 427,
+   "test": 33692
+  },
+  "input_crossflight_removed": {
+   "train": 1710,
+   "val": 427,
+   "test": 33433
+  },
+  "input_wt1_crossflight_removed": {
+   "train": 1710,
+   "val": 427,
+   "test": 33428
+  },
+  "crossflight_count": {
+   "train": 5,
+   "val": 0,
+   "test": 259
+  }
+ },
+ "note": "原网格test从119起(t>=W);冻结原train/val先切20%再各自滤除跨航班(不重切混入第二变量);DS02自定义test含u20;协议合规恢复line52,重训待Codex发令"
+}

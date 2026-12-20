@@ -1,0 +1,24 @@
+labels v2 official_check: {'applicable': True, 'n_checked': 9, 'all_match': True, 'mismatch': []}
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+strict-stats: n_points=102900 hash=f6461bb9f218612b
+训练窗:1715 验证窗:427
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  89%|████████▉ | 151/170 [00:00<00:00, 1499.84it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1434.29it/s]
+InstanceNorm保留（--internal-in，P1-B入口归一化对照）
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=70.3764 (598s)
+  Ep 100: loss=60.5872 (1196s)
+  Ep 150: loss=53.0747 (1794s)
+  Ep 200: loss=49.3679 (2391s)
+  Ep 250: loss=54.7190 (2989s)
+  Ep 300: loss=34.7182 (3586s)
+开始评测...
+P1A eval: composite5=0.783927132143636 thr=0.126136 det1%=0.23683192157199984 det5%=0.40895214344068453
+警告: full编码器ckpt约477MB/run，注意磁盘
+新协议输出完成: /root/autodl-tmp/code/runs/ablation_main_20261217/P1B_entry (thr_P99=0.126136)
+
+=> finetune_c0:
+   8指标: max_P85(val) 综合=0.7299 F1=0.7497 FPR=0.3886 AUC_l=0.8777 AUC_f=0.7145 acc=0.6755
+   5指标: max_P90(val) 综合=0.7276 F1=0.6952 FPR=0.2857 AUC_l=0.8777
+   TP=16378 FP=4055 FN=6879 TN=6380 n_pos=23257 n_neg=10435 (3661s)
+DONE

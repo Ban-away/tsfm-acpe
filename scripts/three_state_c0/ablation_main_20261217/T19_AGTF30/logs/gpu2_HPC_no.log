@@ -1,0 +1,7 @@
+HPC: dev=42 test=18 orig_healthy=134802 downsampled=2142 train_win=1716 val_win=426
+strict-stats hash=1aef65e8a0ef8429 n_points=102960
+HPC: test边界核实PASS(wt+1<=len) 跨航班窗总数=1377（口径：窗可跨航班边界,连续秒级采样）
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  71%|███████   | 120/170 [00:00<00:00, 1192.58it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1168.25it/s]
+Ep50 loss=47.2119 (592s)
+Ep100 loss=26.2212 (1185s)
+DIVERGED ep106 loss=nan

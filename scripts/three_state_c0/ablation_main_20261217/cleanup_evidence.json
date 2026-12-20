@@ -1,0 +1,22 @@
+{
+ "avail_gb": 5.714587648,
+ "df": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/nvme1n1     55G   50G  5.4G  91% /root/autodl-tmp\n",
+ "deleted": [
+  "/root/autodl-tmp/code/sota/dataset_ncmapss",
+  "/root/autodl-tmp/code/sota/TranAD/.git",
+  "/root/autodl-tmp/code/sota/TranAD/plots",
+  "/root/autodl-tmp/code/sota/TranAD/processed",
+  "/root/autodl-tmp/code/sota/TranAD/checkpoints",
+  "/root/autodl-tmp/results/aero_features.pt",
+  "/root/autodl-tmp/logs_results/GT_dynamic",
+  "/root/autodl-tmp/logs_results/GT_dynamic_h15",
+  "/root/autodl-tmp/logs_results/GT_dynamic_h30",
+  "/root/autodl-tmp/logs_results/GT_dynamic_h60",
+  "/root/autodl-tmp/logs_results/GT_dynamic_h120",
+  "/root/autodl-tmp/logs_results/FDI_DS03_relation",
+  "/root/autodl-tmp/logs_results/FDI_DS03_relation_truth_target",
+  "/root/autodl-tmp/logs_results/FDI_DS03_relation_truth_hgb",
+  "/root/autodl-tmp/logs_results/FDI_DS03_relation_enginecal",
+  "/root/autodl-tmp/_cleanup_archive_20261217"
+ ]
+}

@@ -49,6 +49,8 @@ parser.add_argument("--holdout", type=str, default="none", choices=["none", "int
 parser.add_argument("--strict-stats", action="store_true")
 parser.add_argument("--p1a", action="store_true")
 parser.add_argument("--internal-in", action="store_true")
+parser.add_argument("--official-split", action="store_true")
+parser.add_argument("--noncross-flight", action="store_true")
 args = parser.parse_args()
 if args.no_film and args.film_mode != "full":
     parser.error("--no-film 不能与 --film-mode scale/shift 组合")
@@ -65,8 +67,9 @@ if args.mod_position != "latent":
         parser.error("G4位置臂固定全局输入标准化（单因素=调制位置）")
 if args.holdout != "none" and args.dataset != "DS02":
     parser.error("--holdout 仅支持 DS02（G6 固定划分）")
-if args.strict_stats and (args.dataset != "DS02" or args.holdout != "none"):
-    parser.error("--strict-stats 仅 DS02 且无 holdout（P1-A 严格健康协议）")
+_N1_SUBSETS = {"DS01", "DS02", "DS03", "DS04", "DS05", "DS06", "DS07", "DS08a", "DS08c"}
+if args.strict_stats and (args.dataset not in _N1_SUBSETS or args.holdout != "none"):
+    parser.error("--strict-stats 仅 N1 子集(DS01/02/03/04/05/06/07/08a/08c)且无 holdout（严格健康协议，float64逻辑数据集无关）")
 if args.p1a:
     args.save_ckpt = "full"   # P1-A 强制全量权重(encoder+head)+标准化参数+阈值
 if not args.tag:
@@ -84,6 +87,7 @@ POS = args.mod_position
 INPUT_CONCAT = (POS == "input-concat")
 USE_LATENT_FILM = (POS == "latent") and (not args.no_film)
 STRICT_STATS = args.strict_stats
+NONCROSS = args.noncross_flight
 INTERNAL_IN = args.internal_in
 
 # ===== G6 未见工况固定划分（g6_splits.json，训练前固定，不得重新拟合）=====
@@ -128,10 +132,17 @@ def load_data_split_ncmapss(W, STR, val_ratio=0.2):
                 ww=Wm[t-W+1:t+1].mean(0)
                 if HOLDOUT!="none" and bool(in_region(ww[0],ww[1])):
                     continue   # 留出区域健康窗剔除（固定划分）
-                unit_windows.append((X[t-W+1:t+1],ww))
+                unit_windows.append((t,X[t-W+1:t+1],ww))
         n_val=max(1,int(len(unit_windows)*val_ratio))
-        val_windows.extend(unit_windows[:n_val])
-        train_windows_all.extend(unit_windows[n_val:])
+        if NONCROSS:
+            # 严格航班隔离：先冻结原train/val归属，再各自剔跨航班输入窗+wt+1越界/不同航班窗
+            def _nc_ok(t):
+                return cyc[t-W+1]==cyc[t] and t+1<len(cyc) and cyc[t+1]==cyc[t]
+            val_windows.extend((xw,ww) for (t,xw,ww) in unit_windows[:n_val] if _nc_ok(t))
+            train_windows_all.extend((xw,ww) for (t,xw,ww) in unit_windows[n_val:] if _nc_ok(t))
+        else:
+            val_windows.extend((xw,ww) for (t,xw,ww) in unit_windows[:n_val])
+            train_windows_all.extend((xw,ww) for (t,xw,ww) in unit_windows[n_val:])
     if HOLDOUT!="none":
         axl=[];awl=[];n_excl=0
         for X,Wm in zip(all_X,all_W):
@@ -172,6 +183,8 @@ def load_data_split_ncmapss(W, STR, val_ratio=0.2):
     for u in TEST:
         ud=adapter.load_unit(u);X,Wm,cyc=ud["X"],ud["W"][:,:N_W],ud["cyc"]
         wt=np.array([t for t in window_ends(X.shape[0],W,1,STR) if t>=W])
+        if NONCROSS:
+            wt=np.array([t for t in wt if cyc[t-W+1]==cyc[t] and t+1<len(cyc) and cyc[t+1]==cyc[t]])
         lab=label_row(labels_df,u);t_s=int(lab.t_s_row)-ud["first_row"]
         test_data[u]={"X":X,"Wm":Wm,"cyc":cyc,"t_s":t_s,
                       "y":(wt+1)>=t_s,"yl":(wt+1)>=(t_s+0.5*(len(X)-t_s)),"ye":((wt+1)>=t_s)&((wt+1)<(t_s+0.5*(len(X)-t_s))),"wt":wt}
@@ -205,7 +218,7 @@ threshold_pcts = [85, 90, 93, 95, 97, 99]
 # ============================================================
 # N-CMAPSS DS02（与主线完全一致）
 # ============================================================
-DS_PATHS = {"DS02":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS02-006.h5","DS04":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS04.h5","DS07":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS07.h5"}
+DS_PATHS = {"DS02":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS02-006.h5","DS04":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS04.h5","DS07":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS07.h5","DS01":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS01-005.h5","DS03":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS03-012.h5","DS05":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS05.h5","DS06":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS06.h5","DS08a":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS08a-009.h5","DS08c":"/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS08c-008.h5"}
 DS_PATH = DS_PATHS[args.dataset]
 cfg_data = load_config(None, {"data.kind":"ncmapss","data.path":DS_PATH,"data.dataset":args.dataset})
 adapter = get_adapter(cfg_data)
@@ -213,7 +226,12 @@ N_CH = len(adapter.var_names()[0]); N_W = args.c_dim
 labels_df, _lbl_chk = build_or_load(adapter, "/root/autodl-tmp/code/runs/cache_v2_p0a",
                                     dataset=args.dataset, window_len=W, stride=STR)
 log(f"labels v2 official_check: {_lbl_chk}")
-if args.dataset == "DS02":
+if getattr(args, "official_split", False):
+    _us = adapter.all_units_in_file()
+    tu = sorted(u for u, sp in _us if sp == "dev")
+    TEST = sorted(u for u, sp in _us if sp == "test")
+    log(f"official-split {args.dataset}: dev={tu} test={TEST}")
+elif args.dataset == "DS02":
     tu = [2,5,10,16,18]; TEST = [11,14,15,20]
 else:
     tu = [1,2,3,4,5,6]; TEST = [7,8,9,10]
@@ -676,6 +694,7 @@ if args.out_dir:
                 "per_unit_region": per_unit_region if HOLDOUT != "none" else None,
                 "probe_grid": PROBE_GRID,
                 "threshold_p99_value": thr99, "converged": True,
+                "test_windows": int(len(all_y)),
                 "train_seconds": TRAIN_SECONDS, "final_loss": float(loss.item()),
                 "eval_seconds": EVAL_SECONDS, "mod_position": POS, "extra_param_count": EXTRA_PARAMS,
                 "inference_samples": 1,

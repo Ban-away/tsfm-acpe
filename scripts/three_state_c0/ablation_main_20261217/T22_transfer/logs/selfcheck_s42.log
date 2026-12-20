@@ -1,0 +1,6 @@
+source DS02 full s42: source_p99=0.002188
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  81%|████████  | 138/170 [00:00<00:00, 1377.54it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1304.17it/s]
+frozen model loaded (encoder 170 keys + head, strict=True missing==0)
+DS02 self-transfer: {'official_test_ids': [11, 14, 15], 'n_test': 20891, 'max_abs_diff_vs_P1A': 0.0600283145904541, 'reproduced': False, 'note': 'P1-A自定义test含u20(33692窗);官方test=[11,14,15](20891窗);按官方机组选P1-A分数比对'}
+DS02: frozen_comp=0.9379 calib_comp=0.9081 test=20891 cal=2626 audit=PASS (239s)
+T22_FROZEN_DONE

@@ -1,0 +1,55 @@
+{
+ "DS04": {
+  "historical": {
+   "train": 2095,
+   "val": 520,
+   "test": 60041
+  },
+  "noncross": {
+   "train": 2089,
+   "val": 520,
+   "test": 59704
+  }
+ },
+ "DS07": {
+  "historical": {
+   "train": 1600,
+   "val": 398,
+   "test": 47828
+  },
+  "noncross": {
+   "train": 1597,
+   "val": 395,
+   "test": 47492
+  }
+ },
+ "DS02": {
+  "historical": {
+   "train": 2107,
+   "val": 525,
+   "test": 20894
+  },
+  "noncross": {
+   "train": 2103,
+   "val": 523,
+   "test": 20699
+  }
+ },
+ "T19_HPTLPT_downsampled": {
+  "historical": 2142,
+  "noncross": 2126,
+  "removed_crossflight": 16
+ },
+ "training_signature_template": {
+  "file_sha256": "<原始h5 sha256>",
+  "unit_flight_partition": "dev/test官方分区+窗不跨航班(cyc[wt-W+1]==cyc[wt])",
+  "window_indices": "逐机组窗索引npz(可回退)",
+  "channel_order": "14传感T24..Wf+W alt/Mach/TRA/T2",
+  "normalization_hash": "strict-stats仅训练窗float64总体std+1e-6的mx/sx/mw/sw sha256",
+  "code_version": "<git commit>",
+  "seed": 42,
+  "health_criterion": "DS02 cyc<3 / AGTF30 hs==1",
+  "noncrossflight_rule": "任务书line52,无用户批准例外"
+ },
+ "note": "现版历史口径保留不重训;合规版剔跨航班窗;T22官方test窗跨航班见DS02 historical vs noncross test差;协议合规属恢复line52非变更,但重训需GPU待Codex发令"
+}

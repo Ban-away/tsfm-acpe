@@ -73,9 +73,11 @@ def detection_at_fpr(val_scores, test_scores, y, budget):
     return {"fpr_budget": budget, "threshold": thr, "detection_rate": det, "n_pos": int(y.sum())}
 
 
-def full_eval(scores, val_scores, y, yl, units):
-    """合并窗口评价 + 逐机组 + 机组等权。scores/val_scores 为 max 聚合分数。"""
-    thr = thr_p99(val_scores)
+def full_eval(scores, val_scores, y, yl, units, threshold=None):
+    """合并窗口评价 + 逐机组 + 机组等权。scores/val_scores 为 max 聚合分数。
+    threshold 显式给定时贯穿合并/逐机组/composite5（t22冻结档传源P99，标定档传target dev P99）；
+    None 时回退自身验证P99（向后兼容P1-A/B/C）。"""
+    thr = float(threshold) if threshold is not None else thr_p99(val_scores)
     cm = confusion(scores, y, thr)
     aa = aucs_aps(scores, y, yl)
     comp = composite5(cm["precision"], cm["f1"], cm["fpr"], aa["ap_full"], aa["auc_late"])

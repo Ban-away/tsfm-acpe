@@ -1,0 +1,13 @@
+labels legacy(G6-era) check: {'applicable': True, 'n_checked': 9, 'all_match': True, 'mismatch': []}
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+matched-drop EXTRAP: dropped 299 random windows (seed20261219), remaining 1843
+t16 matched-drop EXTRAP: train=1477 val=366 (随机删299窗,seed20261219)
+EXTRAP: region_test=2051 (区域评测断言过)
+训练窗:1477 验证窗:366
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  92%|█████████▏| 156/170 [00:00<00:00, 1544.65it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1555.45it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=42.2876 (510s)
+  Ep 100: loss=36.7313 (1020s)
+DIVERGED at ep 103: loss=nan

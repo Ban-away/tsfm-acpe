@@ -1,0 +1,11 @@
+unit,split,t_s_row_old_bug,t_s_row_v2,t_s_row_local_v2,t_s_cycle_true,t_s_official,onset_at_cycle_boundary,all_healthy,degraded_at_start,state_rollback,within_cycle_flip,label_version
+1,dev,205501,214966,214966,24,24,True,False,False,False,False,v2_hsrow_20261218
+2,dev,870046,880386,263955,19,19,True,False,False,False,False,v2_hsrow_20261218
+3,dev,2067887,2075605,204729,26,26,True,False,False,False,False,v2_hsrow_20261218
+4,dev,2703885,2708545,161046,36,36,True,False,False,False,False,v2_hsrow_20261218
+5,dev,3054368,3059326,157174,36,36,True,False,False,False,False,v2_hsrow_20261218
+6,dev,3524401,3536314,250867,19,19,True,False,False,False,False,v2_hsrow_20261218
+7,test,198545,206682,206682,24,24,True,False,False,False,False,v2_hsrow_20261218
+8,test,834806,839304,154041,37,37,True,False,False,False,False,v2_hsrow_20261218
+9,test,1306136,1321013,283805,19,19,True,False,False,False,False,v2_hsrow_20261218
+10,test,2636979,2640987,163929,37,37,True,False,False,False,False,v2_hsrow_20261218

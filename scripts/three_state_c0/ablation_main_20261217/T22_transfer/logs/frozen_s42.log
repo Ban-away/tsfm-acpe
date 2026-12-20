@@ -1,0 +1,3 @@
+source DS02 full s42: thr=0.002188 stats_hash=f6461bb9f218612b
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  94%|█████████▍| 160/170 [00:00<00:00, 1585.18it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1588.55it/s]
+frozen model loaded (encoder+head)

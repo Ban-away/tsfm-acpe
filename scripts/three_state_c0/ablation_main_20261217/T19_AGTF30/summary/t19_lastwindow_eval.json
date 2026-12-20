@@ -1,0 +1,33 @@
+{
+ "HPTLPT": {
+  "risk_unit": 3,
+  "units_divisible_by_60": [
+   3
+  ],
+  "n_test_windows": 195466,
+  "n_last_windows_wt1_eq_len": 1,
+  "full_composite5": 0.9443547789697355,
+  "trim_composite5": 0.9443542574105013,
+  "delta_composite5": 5.215592342455722e-07,
+  "full_auc_late": 0.9923894715664734,
+  "trim_auc_late": 0.9923893917231851,
+  "note": "末窗X[len-60:len]数据有效,wt+1==len为窗尾exclusive边界;剔除属协议变更须用户核定"
+ },
+ "ALL": {
+  "risk_unit": 11,
+  "units_divisible_by_60": [
+   11
+  ],
+  "n_test_windows": 218322,
+  "n_last_windows_wt1_eq_len": 1,
+  "full_composite5": 0.9328517991813227,
+  "trim_composite5": 0.9328512610768935,
+  "delta_composite5": 5.381044291263848e-07,
+  "full_auc_late": 0.9908926429463669,
+  "trim_auc_late": 0.9908925815547287,
+  "note": "末窗X[len-60:len]数据有效,wt+1==len为窗尾exclusive边界;剔除属协议变更须用户核定"
+ },
+ "LPCHPC": {
+  "npz_missing": true
+ }
+}

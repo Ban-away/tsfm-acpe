@@ -1,0 +1,268 @@
+{
+ "t16_interp_full_s42": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.9057595170933059
+ },
+ "t16_interp_full_s123": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.921346145452145
+ },
+ "t16_interp_full_s456": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.8895444617491528
+ },
+ "t16_interp_full_s789": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.9078573888256853
+ },
+ "t16_interp_full_s2024": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.9323864021604568
+ },
+ "t16_interp_nofilm_s42": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.8768537026538272
+ },
+ "t16_interp_nofilm_s123": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.8778640244494614
+ },
+ "t16_interp_nofilm_s456": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.8879551252749185
+ },
+ "t16_interp_nofilm_s789": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.8783755305492027
+ },
+ "t16_interp_nofilm_s2024": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.8750576892118971
+ },
+ "t16_extrap_full_s42": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.9477543522612434
+ },
+ "t16_extrap_full_s123": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.9641191345303319
+ },
+ "t16_extrap_full_s456": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.9585035331690157
+ },
+ "t16_extrap_full_s789": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.9463235005405173
+ },
+ "t16_extrap_full_s2024": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.9605779041475468
+ },
+ "t16_extrap_nofilm_s123": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.912001278885097
+ },
+ "t16_extrap_nofilm_s456": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.9145328107763966
+ },
+ "t16_extrap_nofilm_s789": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.9111621501469023
+ },
+ "t16_extrap_nofilm_s2024": {
+  "checks": {
+   "matched_drop_info": true,
+   "region_eval": true,
+   "region_count": true,
+   "head_clip_false": true,
+   "arm_flag": true,
+   "converged": true,
+   "ckpt_full": true,
+   "legacy_labels": true
+  },
+  "all_ok": true,
+  "region_paper5_full": 0.9097627604937824
+ }
+}

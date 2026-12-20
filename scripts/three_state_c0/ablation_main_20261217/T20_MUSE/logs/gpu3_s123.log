@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  84%|████████▎ | 142/170 [00:00<00:00, 1405.52it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1331.25it/s]
+frozen P1-A model loaded
+0-CF: 280点残差mean=2.4548 max=6.4366
+1-TF: 280点残差mean=298.2140 max=342.8293
+2-TE: 280点残差mean=299.1216 max=343.7720
+3-CFTF: 280点残差mean=297.5082 max=342.5503
+4-CFTE: 280点残差mean=297.8994 max=342.4920
+real: sampled=516 residual_mean=7381.0029 std=4845.4854
+T20_SCORE_DONE

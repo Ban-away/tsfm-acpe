@@ -1,0 +1,26 @@
+labels legacy(G6-era) check: {'applicable': True, 'n_checked': 9, 'all_match': True, 'mismatch': []}
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+pointwise-drop EXTRAP: dropped 356 cross-boundary windows, remaining 1786
+t18 pointwise-drop EXTRAP: train=1431 val=355 (剔全部跨界窗)
+EXTRAP: region_test=2051 (区域评测断言过)
+训练窗:1431 验证窗:355
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  89%|████████▉ | 152/170 [00:00<00:00, 1513.14it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1450.21it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2121724 film支路参数量=320 film_mode=scale vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=30.5876 (493s)
+  Ep 100: loss=28.5061 (986s)
+  Ep 150: loss=69.6927 (1479s)
+  Ep 200: loss=15.3720 (1972s)
+  Ep 250: loss=12.0606 (2465s)
+  Ep 300: loss=10.5665 (2958s)
+开始评测...
+G6区域评测完成: region_n=2051 max_P99_paper5_full=0.9148
+警告: full编码器ckpt约477MB/run，注意磁盘
+新协议输出完成: /root/autodl-tmp/code/runs/ablation_main_20261217/T18_pointwise (thr_P99=0.014452)
+
+=> finetune_c0:
+   8指标: max_P85(val) 综合=0.7671 F1=0.7503 FPR=0.2322 AUC_l=0.9587 AUC_f=0.7795 acc=0.6914
+   5指标: max_P95(val) 综合=0.7957 F1=0.6991 FPR=0.1174 AUC_l=0.9587
+   TP=15622 FP=2320 FN=8079 TN=7671 n_pos=23701 n_neg=9991 (3031s)
+DONE

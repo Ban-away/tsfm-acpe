@@ -2,7 +2,7 @@
 """t8 滚动中间归档：每15min把G6/G5新终态run归档本地，校验后删服务器ckpt释放磁盘。
 轻量件(config/log/npz/per_seed)保留服务器；ckpt归档本地后服务器删除。
 用法: python roll_archive.py [小时数=20]"""
-import os, sys, json, time, paramiko
+import os, sys, json, time, hashlib, paramiko
 
 HOST, PORT, USER = "connect.nmb2.seetacloud.com", 37689, "root"
 ROOT = "/root/autodl-tmp/code/runs/ablation_main_20261217"
@@ -10,7 +10,8 @@ LOCAL = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 MANIFEST = os.path.join(LOCAL, "_roll_archive_manifest.json")
 HOURS = float(sys.argv[1]) if len(sys.argv) > 1 else 20.0
 GROUPS = {"G6_unseen_conditions": "g6_", "G5_cross_dataset": "",
-          "T16_matched": "t16_", "P1A_strict": "p1a_", "P1B_entry": "p1b_"}
+          "T16_matched": "t16_", "P1A_strict": "p1a_", "P1B_entry": "p1b_",
+          "T18_pointwise": "t18_"}
 
 def conn():
     for i in range(5):
@@ -88,31 +89,54 @@ while time.time() < t_end:
                 if not ok:
                     print(f"[{cycle}] INCOMPLETE {key}, retry next cycle", flush=True)
                     continue
-                # ckpt 归档成功后删服务器大文件（G6；head+encoder）
-                ck_deleted = m.get(key, {}).get("ckpt_deleted", False)
+                # ckpt 本地归档备份（取回+md5校验，保留本地副本）；服务器原件非必要不删，
+                # 仅当磁盘空闲缓冲<8G时才删已校验归档的服务器ckpt腾空间（用户2026-12-19指示）。
+                prev = m.get(key, {})
+                ck_deleted = prev.get("ckpt_deleted", False)
+                ck_archived = prev.get("ckpt_archived", False)
                 if not failed and grp in GROUPS and not ck_deleted:
-                    all_gone = True
+                    try:
+                        free_g = int(remote_run(c, "df -B1 --output=avail /root/autodl-tmp | tail -1").strip()) / 1e9
+                    except Exception:
+                        free_g = 999.0   # 查询失败保守保留服务器
+                    all_archived = True; all_deleted = True
                     for ckfn in [f"{tag}.head.pt", f"{tag}.encoder.pt"]:
                         rp = f"{rdir}/checkpoints/{ckfn}"
                         lp = os.path.join(LOCAL, grp, "checkpoints", ckfn)
                         try:
-                            sftp.stat(rp)
+                            rsz = sftp.stat(rp).st_size
                         except FileNotFoundError:
                             continue   # 服务器无此件（head-only旧run或已删）
-                        if os.path.exists(lp) and os.path.getsize(lp) > 0:
+                        if not (os.path.exists(lp) and os.path.getsize(lp) == rsz):
+                            all_archived = False; all_deleted = False; continue   # 未取回,下轮
+                        if not ck_archived:
+                            try:
+                                smd = remote_run(c, f"md5sum {rp}").split()[0]
+                                h = hashlib.md5()
+                                with open(lp, "rb") as fh:
+                                    for b in iter(lambda: fh.read(8 * 1024 * 1024), b""):
+                                        h.update(b)
+                                if smd != h.hexdigest():
+                                    print(f"[{cycle}] MD5_MISMATCH {key}/{ckfn}, keep server", flush=True)
+                                    all_archived = False; all_deleted = False; continue
+                            except Exception as e:
+                                print(f"[{cycle}] md5 err {key}/{ckfn}: {e}", flush=True)
+                                all_archived = False; all_deleted = False; continue
+                        # 本地已校验：磁盘紧张才删服务器原件
+                        if free_g < 8.0:
                             sftp.remove(rp)
                         else:
-                            all_gone = False
-                    ck_deleted = all_gone
-                    if ck_deleted:
-                        # 服务器归档标记：供trial_check_g6归档感知校验
+                            all_deleted = False   # 磁盘充足,保留服务器原件
+                    ck_archived = all_archived
+                    ck_deleted = all_deleted
+                    if ck_archived:
                         try:
                             with sftp.open(f"{rdir}/checkpoints/{tag}.ckpt_archived", "w") as fh:
-                                fh.write(time.strftime("%F %T"))
+                                fh.write(time.strftime("%F %T") + f" free={free_g:.1f}G deleted={ck_deleted}")
                         except Exception:
                             pass
                 m[key] = {"complete": True, "failed_run": failed, "ckpt_deleted": ck_deleted,
-                          "archived_at": time.strftime("%F %T")}
+                          "ckpt_archived": ck_archived, "archived_at": time.strftime("%F %T")}
                 newly.append(key)
                 save_manifest(m)
         # 附带轻量汇总件

@@ -1,0 +1,87 @@
+{
+ "experiment": "T22_transfer",
+ "source": "DS02 P1-A full frozen",
+ "n_targets": 8,
+ "n_seeds": 5,
+ "n_audit_pass": 40,
+ "n_total": 40,
+ "reproduction_status_counts": {
+  "null": 8,
+  "not_applicable": 32
+ },
+ "targets": {
+  "DS01": {
+   "n_seeds": 5,
+   "frozen_composite5_mean": 0.8593421831773256,
+   "frozen_composite5_std": 0.015141699509766304,
+   "calib_composite5_mean": 0.8349600166795776,
+   "calib_composite5_std": 0.022825382589818418,
+   "frozen_auc_late_mean": 0.9583011823333398,
+   "calib_auc_late_mean": 0.9583011823333398
+  },
+  "DS03": {
+   "n_seeds": 5,
+   "frozen_composite5_mean": 0.8834804050484534,
+   "frozen_composite5_std": 0.012071094893061093,
+   "calib_composite5_mean": 0.8514802654367463,
+   "calib_composite5_std": 0.030169574100359954,
+   "frozen_auc_late_mean": 0.9730901340426564,
+   "calib_auc_late_mean": 0.9730901340426564
+  },
+  "DS04": {
+   "n_seeds": 5,
+   "frozen_composite5_mean": 0.7927303592604515,
+   "frozen_composite5_std": 0.02177428070624933,
+   "calib_composite5_mean": 0.74557908897443,
+   "calib_composite5_std": 0.02120362846557886,
+   "frozen_auc_late_mean": 0.8197496283837458,
+   "calib_auc_late_mean": 0.8197496283837458
+  },
+  "DS05": {
+   "n_seeds": 5,
+   "frozen_composite5_mean": 0.8403628671917451,
+   "frozen_composite5_std": 0.016579853494193515,
+   "calib_composite5_mean": 0.8033070542446119,
+   "calib_composite5_std": 0.02853220504397801,
+   "frozen_auc_late_mean": 0.9434125890908632,
+   "calib_auc_late_mean": 0.9434125890908632
+  },
+  "DS06": {
+   "n_seeds": 5,
+   "frozen_composite5_mean": 0.8413842164721709,
+   "frozen_composite5_std": 0.01760826199079993,
+   "calib_composite5_mean": 0.7998454002475437,
+   "calib_composite5_std": 0.027355275353746374,
+   "frozen_auc_late_mean": 0.9356391794902583,
+   "calib_auc_late_mean": 0.9356391794902583
+  },
+  "DS07": {
+   "n_seeds": 5,
+   "frozen_composite5_mean": 0.8512973568416828,
+   "frozen_composite5_std": 0.01399595583900106,
+   "calib_composite5_mean": 0.8221857146116538,
+   "calib_composite5_std": 0.02474425589258088,
+   "frozen_auc_late_mean": 0.9491253593844838,
+   "calib_auc_late_mean": 0.9491253593844838
+  },
+  "DS08a": {
+   "n_seeds": 5,
+   "frozen_composite5_mean": 0.8657656838024991,
+   "frozen_composite5_std": 0.020448278362333483,
+   "calib_composite5_mean": 0.8099020503842324,
+   "calib_composite5_std": 0.034542866753195886,
+   "frozen_auc_late_mean": 0.9320113419626738,
+   "calib_auc_late_mean": 0.9320113419626738
+  },
+  "DS08c": {
+   "n_seeds": 5,
+   "frozen_composite5_mean": 0.8622269592715254,
+   "frozen_composite5_std": 0.02347671320459918,
+   "calib_composite5_mean": 0.8401409937056235,
+   "calib_composite5_std": 0.02367781053211464,
+   "frozen_auc_late_mean": 0.9566717513891201,
+   "calib_auc_late_mean": 0.9566717513891201
+  }
+ },
+ "note": "完全冻结(源DS02 P99)vs仅健康标定(target dev P99)两档;官方dev/test分区;cal hs==1核验;固定RNG20261219;DS02自检sampling_only_verified;E2反向历史另一划分不拼双向排名"
+}
