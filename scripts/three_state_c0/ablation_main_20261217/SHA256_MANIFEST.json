@@ -10958,11 +10958,10 @@
   },
   {
    "path": "_roll_archive_manifest.json",
-   "size": 33056,
-   "sha256": "6bfeb53461009766eb1caab6ef63629313e2912d035337172ec140a476b20adb",
+   "size": 42430,
+   "sha256": "820bdf39ff9faa137c29757e2c96d92ac87db30ba830499f846d3f8c8e16e6ef",
    "in_gitee": true,
    "storage": "gitee+local",
-   "content_mismatch": true,
    "crlf_equivalent": true,
    "git_blob_sha256": "eae0f615e528a9852cade005c022d9566cdbe110751bb189eca84dfd5c593dec",
    "note": "本地CRLF vs Git LF换行符差异，内容等价，非缺失"
