@@ -39,8 +39,10 @@ T19_unit_holdout(10/10, s42) / T20_MUSE(12项) / T21_N1(4) + noncross round1-6 /
 - **SHA256_MANIFEST 全量重建**：3314+ 件（路径+大小+SHA256+存放位置）；大权重 200 个 **97.51GB 本地完整留存，仅入清单不入 Gitee**（原仓库 gitignore）。
 - 归档 manifest（roll_archive）340+ 条 run 级记录与文件级清单互为印证；t28/t29/t30 证据件随交付入库。
 - **Gitee**：tsfm-acpe / experiment-minimal-verify / `scripts/three_state_c0/ablation_main_20261217/`；
-  本轮入库文本件 2402+（结果/配置/日志/脚本 code/_server_code/logs_doc 实验日志全量/T24 包/T10-T11 统计件/归档证据）；
-  排除 _archive_cleanup_20261217、patch_*.py、roll_archive.py（captain 管控）。提交与远端哈希见下（commit 后回填）。
+  本轮入库文本件 2404（结果/配置/日志/脚本 code/_server_code/logs_doc 实验日志全量/T24 包/T10-T11 统计件/归档证据）；
+  排除 _archive_cleanup_20261217、patch_*.py、roll_archive.py（captain 管控）。
+  **提交 `4b61f90`（ee97fb7..4b61f90），ls-remote 远端验证 = `4b61f90f6dbc7082eaeb7ab02ff810032632943d`**。
+- roll_archive manifest **355 条 run 级记录全 complete**；文件级 SHA256_MANIFEST 3316 件（大权重 200 个 97.51GB 仅本地+清单）。
 
 ## ④ 待 Codex 项（codex_pending_markers.md，仅标注不放行）
 
