@@ -1,0 +1,27 @@
+{
+ "task": "t19",
+ "variants": [
+  "HPTLPT",
+  "HPT",
+  "LPCHPC",
+  "HPC",
+  "ALL"
+ ],
+ "arms": [
+  "full",
+  "no"
+ ],
+ "seeds": [
+  123,
+  456,
+  789,
+  2024
+ ],
+ "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+ "codex_release": true,
+ "n_positions": 40,
+ "released_by": "Codex 20:16正式放行task=t19限T19_multiseed40位置内未执行项",
+ "released_at": "2026-12-21 20:18:21",
+ "scope": "T19_multiseed五变体×full/no×123/456/789/2024共40位置内未执行项,已在训继续",
+ "history_note": "USER_AUTHORIZED_RESERVE预备历史保留不可倒签,本CODEX_RELEASED为Codex正式放行"
+}

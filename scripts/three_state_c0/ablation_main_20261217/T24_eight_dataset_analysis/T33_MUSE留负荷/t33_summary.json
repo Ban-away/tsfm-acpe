@@ -1,0 +1,65 @@
+{
+ "summary_7fold_mean": {
+  "0_CF_s42": {
+   "mean_detection_p99": 0.14285714285714285,
+   "mean_cross_load_ref_exceed_p99": 0.14285714285714285,
+   "mean_threshold_p99": 6.151820659637451,
+   "folds": 7
+  },
+  "0_CF_s123": {
+   "mean_detection_p99": 0.14285714285714285,
+   "mean_cross_load_ref_exceed_p99": 0.14285714285714285,
+   "mean_threshold_p99": 6.1747955594744,
+   "folds": 7
+  },
+  "1_TF_s42": {
+   "mean_detection_p99": NaN,
+   "mean_cross_load_ref_exceed_p99": 0.14285714285714285,
+   "mean_threshold_p99": 340.76639665876115,
+   "folds": 7
+  },
+  "1_TF_s123": {
+   "mean_detection_p99": NaN,
+   "mean_cross_load_ref_exceed_p99": 0.14285714285714285,
+   "mean_threshold_p99": 340.605215890067,
+   "folds": 7
+  },
+  "2_TE_s42": {
+   "mean_detection_p99": 0.14285714285714285,
+   "mean_cross_load_ref_exceed_p99": 0.14285714285714285,
+   "mean_threshold_p99": 341.1473127092634,
+   "folds": 7
+  },
+  "2_TE_s123": {
+   "mean_detection_p99": 0.14285714285714285,
+   "mean_cross_load_ref_exceed_p99": 0.14285714285714285,
+   "mean_threshold_p99": 341.11997767857144,
+   "folds": 7
+  },
+  "3_CFTF_s42": {
+   "mean_detection_p99": 0.14285714285714285,
+   "mean_cross_load_ref_exceed_p99": 0.14285714285714285,
+   "mean_threshold_p99": 340.51708548409596,
+   "folds": 7
+  },
+  "3_CFTF_s123": {
+   "mean_detection_p99": 0.14285714285714285,
+   "mean_cross_load_ref_exceed_p99": 0.14285714285714285,
+   "mean_threshold_p99": 340.2660827636719,
+   "folds": 7
+  },
+  "4_CFTE_s42": {
+   "mean_detection_p99": 0.14285714285714285,
+   "mean_cross_load_ref_exceed_p99": 0.14285714285714285,
+   "mean_threshold_p99": 340.4578159877232,
+   "folds": 7
+  },
+  "4_CFTE_s123": {
+   "mean_detection_p99": 0.14285714285714285,
+   "mean_cross_load_ref_exceed_p99": 0.14285714285714285,
+   "mean_threshold_p99": 340.29732840401783,
+   "folds": 7
+  }
+ },
+ "note": "CPU预检,复用12份npz;quasi-healthy参考非纯健康;跨负荷超阈率非纯健康FA;双重外推非盲测;描述性不做显著性概括"
+}

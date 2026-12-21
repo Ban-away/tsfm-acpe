@@ -1,0 +1,29 @@
+{
+ "task": "t31_t19_multiseed",
+ "variants": [
+  "HPTLPT",
+  "HPT",
+  "LPCHPC",
+  "HPC",
+  "ALL"
+ ],
+ "arms": [
+  "full",
+  "no"
+ ],
+ "seeds": [
+  123,
+  456,
+  789,
+  2024
+ ],
+ "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+ "p0_ncm_sha256": "8835088426e6e3506442bb8df619858c19fdc889b954e8a683cb5d123e0b8e23",
+ "n_positions": 40,
+ "authorization_source": "captain_autonomous_decision_under_general_user_mandate",
+ "codex_release": false,
+ "released_at": "2026-12-21 19:08:59",
+ "protocol": "整机留出每Fc留前3整机train33/val9/test18互斥,冻结抽样seed20261220每台51网格59起步长60,noncross+strict-stats+p1a300",
+ "channel_fix": "eval RNG态保存(bitwise复现)+per-rule独立标定(max/top3/all_channel各自val_channel P99)+channel_residual/val_channel",
+ "scope_note": "首种42 10项已完成,剩余4种子40位置;no-film发散保留FAILED不补种"
+}

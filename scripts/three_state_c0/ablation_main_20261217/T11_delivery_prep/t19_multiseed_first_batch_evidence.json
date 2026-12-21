@@ -1,0 +1,2370 @@
+{
+ "task": "T19_multiseed首批归档核验",
+ "started": "2026-12-21 20:13:09",
+ "files": {
+  "HOLD_NON_HPTLPT": {
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "USER_AUTHORIZED_RESERVE": {
+   "size": 883,
+   "sha256": "791c422416933a75954639f9267024c4a039cde4f5e31dcf242224b48c9aab54",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "checkpoints/t19_HPTLPT_full_s123_partition_keys.npz": {
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "checkpoints/t19_HPTLPT_full_s123_test_keys.npz": {
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "checkpoints/t19_HPTLPT_full_s123_window_indices.npz": {
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "checkpoints/t19_HPTLPT_full_s2024_partition_keys.npz": {
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "checkpoints/t19_HPTLPT_full_s2024_test_keys.npz": {
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "checkpoints/t19_HPTLPT_full_s2024_window_indices.npz": {
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "checkpoints/t19_HPTLPT_full_s456_partition_keys.npz": {
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "checkpoints/t19_HPTLPT_full_s456_test_keys.npz": {
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "checkpoints/t19_HPTLPT_full_s456_window_indices.npz": {
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "checkpoints/t19_HPTLPT_full_s789_partition_keys.npz": {
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "checkpoints/t19_HPTLPT_full_s789_test_keys.npz": {
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "checkpoints/t19_HPTLPT_full_s789_window_indices.npz": {
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "checkpoints/t19_HPTLPT_no_s456_partition_keys.npz": {
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "checkpoints/t19_HPTLPT_no_s456_test_keys.npz": {
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "checkpoints/t19_HPTLPT_no_s456_window_indices.npz": {
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "first42_expected.json": {
+   "size": 3482,
+   "sha256": "ea8fb95afced414bfdec27007f8007e68b695f257ce8a60542ca8b4c18a5c756",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "logs/chain_gpu0.log": {
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/chain_gpu1.log": {
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/chain_gpu2.log": {
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/chain_gpu3.log": {
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/schedule.log": {
+   "size": 2153,
+   "sha256": "e8d866726905a601f27389f8aff0785cbb83ace55b676af9f890a04c06d4c9f7",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_ALL_full_s123.outer.log": {
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_ALL_full_s2024.outer.log": {
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_ALL_full_s456.outer.log": {
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_ALL_full_s789.outer.log": {
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_ALL_no_s123.outer.log": {
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_ALL_no_s2024.outer.log": {
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_ALL_no_s456.outer.log": {
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_ALL_no_s789.outer.log": {
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPC_full_s123.outer.log": {
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPC_full_s2024.outer.log": {
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPC_full_s456.outer.log": {
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPC_full_s789.outer.log": {
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPC_no_s123.outer.log": {
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPC_no_s2024.outer.log": {
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPC_no_s456.outer.log": {
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPC_no_s789.outer.log": {
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPTLPT_full_s123.outer.log": {
+   "size": 717,
+   "sha256": "44503db7f10a18ff39f577d17e9525e05222c2f3d0c63b327d216d3801bce8a9",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPTLPT_full_s2024.outer.log": {
+   "size": 717,
+   "sha256": "dc2be02008adbea68bf64f8533a411cb47dbd41f95bba8b2b7a44de0b7065c4e",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPTLPT_full_s456.outer.log": {
+   "size": 605,
+   "sha256": "6c131caea532358c28ee677300c3762b1d72e661f556b489a1ebc16c4c7d2104",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPTLPT_full_s789.outer.log": {
+   "size": 630,
+   "sha256": "8b12e860314722a56f52d18210ca2904f0e35a81f6334fb13a651990c6690f3c",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPTLPT_no_s123.outer.log": {
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPTLPT_no_s2024.outer.log": {
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPTLPT_no_s456.outer.log": {
+   "size": 690,
+   "sha256": "4afe1b11b9c913d8103aabc7f7e7954d971b5a0fed3f076d8626a0e4ced0af8b",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPTLPT_no_s789.outer.log": {
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPT_full_s123.outer.log": {
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPT_full_s2024.outer.log": {
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPT_full_s456.outer.log": {
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPT_full_s789.outer.log": {
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPT_no_s123.outer.log": {
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPT_no_s2024.outer.log": {
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPT_no_s456.outer.log": {
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_HPT_no_s789.outer.log": {
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_LPCHPC_full_s123.outer.log": {
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_LPCHPC_full_s2024.outer.log": {
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_LPCHPC_full_s456.outer.log": {
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_LPCHPC_full_s789.outer.log": {
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_LPCHPC_no_s123.outer.log": {
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_LPCHPC_no_s2024.outer.log": {
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_LPCHPC_no_s456.outer.log": {
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "logs/t19_LPCHPC_no_s789.outer.log": {
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "per_seed/t19_HPTLPT_full_s456.FAILED.json": {
+   "size": 1451,
+   "sha256": "1621a612d414165dcaaca55fab615dca65dc1c05ebede028734b89c101cc8dbb",
+   "ok": true,
+   "action": "already_ok"
+  }
+ },
+ "npz_load": {
+  "checkpoints/t19_HPTLPT_full_s123_partition_keys.npz": {
+   "keys": [
+    "train_keys",
+    "val_keys",
+    "orig_train_keys",
+    "orig_val_keys"
+   ],
+   "shapes": {
+    "train_keys": [
+     1669,
+     2
+    ],
+    "val_keys": [
+     457,
+     2
+    ],
+    "orig_train_keys": [
+     1683,
+     2
+    ],
+    "orig_val_keys": [
+     459,
+     2
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_full_s123_test_keys.npz": {
+   "keys": [
+    "test_keys"
+   ],
+   "shapes": {
+    "test_keys": [
+     194143,
+     2
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_full_s123_window_indices.npz": {
+   "keys": [
+    "full_u5",
+    "full_u6",
+    "full_u7",
+    "full_u8",
+    "full_u13",
+    "full_u14",
+    "full_u15",
+    "full_u16",
+    "full_u17",
+    "full_u18",
+    "full_u19",
+    "full_u20",
+    "full_u22",
+    "full_u24",
+    "full_u26",
+    "full_u27",
+    "full_u28",
+    "full_u31",
+    "full_u32",
+    "full_u33",
+    "full_u35",
+    "full_u36",
+    "full_u37",
+    "full_u38",
+    "full_u39",
+    "full_u40",
+    "full_u41",
+    "full_u42",
+    "full_u43",
+    "full_u44",
+    "full_u45",
+    "full_u46",
+    "full_u47",
+    "full_u48",
+    "full_u49",
+    "full_u50",
+    "full_u51",
+    "full_u52",
+    "full_u53",
+    "full_u54",
+    "full_u57",
+    "full_u58",
+    "ds_u5",
+    "ds_u6",
+    "ds_u7",
+    "ds_u8",
+    "ds_u13",
+    "ds_u14",
+    "ds_u15",
+    "ds_u16",
+    "ds_u17",
+    "ds_u18",
+    "ds_u19",
+    "ds_u20",
+    "ds_u22",
+    "ds_u24",
+    "ds_u26",
+    "ds_u27",
+    "ds_u28",
+    "ds_u31",
+    "ds_u32",
+    "ds_u33",
+    "ds_u35",
+    "ds_u36",
+    "ds_u37",
+    "ds_u38",
+    "ds_u39",
+    "ds_u40",
+    "ds_u41",
+    "ds_u42",
+    "ds_u43",
+    "ds_u44",
+    "ds_u45",
+    "ds_u46",
+    "ds_u47",
+    "ds_u48",
+    "ds_u49",
+    "ds_u50",
+    "ds_u51",
+    "ds_u52",
+    "ds_u53",
+    "ds_u54",
+    "ds_u57",
+    "ds_u58"
+   ],
+   "shapes": {
+    "full_u5": [
+     2465
+    ],
+    "full_u6": [
+     3059
+    ],
+    "full_u7": [
+     4247
+    ],
+    "full_u8": [
+     2718
+    ],
+    "full_u13": [
+     3677
+    ],
+    "full_u14": [
+     2511
+    ],
+    "full_u15": [
+     3072
+    ],
+    "full_u16": [
+     3998
+    ],
+    "full_u17": [
+     2598
+    ],
+    "full_u18": [
+     3826
+    ],
+    "full_u19": [
+     4042
+    ],
+    "full_u20": [
+     2215
+    ],
+    "full_u22": [
+     4218
+    ],
+    "full_u24": [
+     3341
+    ],
+    "full_u26": [
+     2852
+    ],
+    "full_u27": [
+     3613
+    ],
+    "full_u28": [
+     3933
+    ],
+    "full_u31": [
+     4314
+    ],
+    "full_u32": [
+     2266
+    ],
+    "full_u33": [
+     3754
+    ],
+    "full_u35": [
+     2338
+    ],
+    "full_u36": [
+     3180
+    ],
+    "full_u37": [
+     3735
+    ],
+    "full_u38": [
+     2736
+    ],
+    "full_u39": [
+     3087
+    ],
+    "full_u40": [
+     3731
+    ],
+    "full_u41": [
+     2305
+    ],
+    "full_u42": [
+     3367
+    ],
+    "full_u43": [
+     4099
+    ],
+    "full_u44": [
+     2644
+    ],
+    "full_u45": [
+     3311
+    ],
+    "full_u46": [
+     3890
+    ],
+    "full_u47": [
+     2489
+    ],
+    "full_u48": [
+     3157
+    ],
+    "full_u49": [
+     4104
+    ],
+    "full_u50": [
+     2500
+    ],
+    "full_u51": [
+     3271
+    ],
+    "full_u52": [
+     4729
+    ],
+    "full_u53": [
+     2507
+    ],
+    "full_u54": [
+     3585
+    ],
+    "full_u57": [
+     3152
+    ],
+    "full_u58": [
+     4734
+    ],
+    "ds_u5": [
+     51
+    ],
+    "ds_u6": [
+     51
+    ],
+    "ds_u7": [
+     51
+    ],
+    "ds_u8": [
+     51
+    ],
+    "ds_u13": [
+     51
+    ],
+    "ds_u14": [
+     51
+    ],
+    "ds_u15": [
+     51
+    ],
+    "ds_u16": [
+     51
+    ],
+    "ds_u17": [
+     51
+    ],
+    "ds_u18": [
+     51
+    ],
+    "ds_u19": [
+     51
+    ],
+    "ds_u20": [
+     51
+    ],
+    "ds_u22": [
+     51
+    ],
+    "ds_u24": [
+     51
+    ],
+    "ds_u26": [
+     51
+    ],
+    "ds_u27": [
+     51
+    ],
+    "ds_u28": [
+     51
+    ],
+    "ds_u31": [
+     51
+    ],
+    "ds_u32": [
+     51
+    ],
+    "ds_u33": [
+     51
+    ],
+    "ds_u35": [
+     51
+    ],
+    "ds_u36": [
+     51
+    ],
+    "ds_u37": [
+     51
+    ],
+    "ds_u38": [
+     51
+    ],
+    "ds_u39": [
+     51
+    ],
+    "ds_u40": [
+     51
+    ],
+    "ds_u41": [
+     51
+    ],
+    "ds_u42": [
+     51
+    ],
+    "ds_u43": [
+     51
+    ],
+    "ds_u44": [
+     51
+    ],
+    "ds_u45": [
+     51
+    ],
+    "ds_u46": [
+     51
+    ],
+    "ds_u47": [
+     51
+    ],
+    "ds_u48": [
+     51
+    ],
+    "ds_u49": [
+     51
+    ],
+    "ds_u50": [
+     51
+    ],
+    "ds_u51": [
+     51
+    ],
+    "ds_u52": [
+     51
+    ],
+    "ds_u53": [
+     51
+    ],
+    "ds_u54": [
+     51
+    ],
+    "ds_u57": [
+     51
+    ],
+    "ds_u58": [
+     51
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_full_s2024_partition_keys.npz": {
+   "keys": [
+    "train_keys",
+    "val_keys",
+    "orig_train_keys",
+    "orig_val_keys"
+   ],
+   "shapes": {
+    "train_keys": [
+     1669,
+     2
+    ],
+    "val_keys": [
+     457,
+     2
+    ],
+    "orig_train_keys": [
+     1683,
+     2
+    ],
+    "orig_val_keys": [
+     459,
+     2
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_full_s2024_test_keys.npz": {
+   "keys": [
+    "test_keys"
+   ],
+   "shapes": {
+    "test_keys": [
+     194143,
+     2
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_full_s2024_window_indices.npz": {
+   "keys": [
+    "full_u5",
+    "full_u6",
+    "full_u7",
+    "full_u8",
+    "full_u13",
+    "full_u14",
+    "full_u15",
+    "full_u16",
+    "full_u17",
+    "full_u18",
+    "full_u19",
+    "full_u20",
+    "full_u22",
+    "full_u24",
+    "full_u26",
+    "full_u27",
+    "full_u28",
+    "full_u31",
+    "full_u32",
+    "full_u33",
+    "full_u35",
+    "full_u36",
+    "full_u37",
+    "full_u38",
+    "full_u39",
+    "full_u40",
+    "full_u41",
+    "full_u42",
+    "full_u43",
+    "full_u44",
+    "full_u45",
+    "full_u46",
+    "full_u47",
+    "full_u48",
+    "full_u49",
+    "full_u50",
+    "full_u51",
+    "full_u52",
+    "full_u53",
+    "full_u54",
+    "full_u57",
+    "full_u58",
+    "ds_u5",
+    "ds_u6",
+    "ds_u7",
+    "ds_u8",
+    "ds_u13",
+    "ds_u14",
+    "ds_u15",
+    "ds_u16",
+    "ds_u17",
+    "ds_u18",
+    "ds_u19",
+    "ds_u20",
+    "ds_u22",
+    "ds_u24",
+    "ds_u26",
+    "ds_u27",
+    "ds_u28",
+    "ds_u31",
+    "ds_u32",
+    "ds_u33",
+    "ds_u35",
+    "ds_u36",
+    "ds_u37",
+    "ds_u38",
+    "ds_u39",
+    "ds_u40",
+    "ds_u41",
+    "ds_u42",
+    "ds_u43",
+    "ds_u44",
+    "ds_u45",
+    "ds_u46",
+    "ds_u47",
+    "ds_u48",
+    "ds_u49",
+    "ds_u50",
+    "ds_u51",
+    "ds_u52",
+    "ds_u53",
+    "ds_u54",
+    "ds_u57",
+    "ds_u58"
+   ],
+   "shapes": {
+    "full_u5": [
+     2465
+    ],
+    "full_u6": [
+     3059
+    ],
+    "full_u7": [
+     4247
+    ],
+    "full_u8": [
+     2718
+    ],
+    "full_u13": [
+     3677
+    ],
+    "full_u14": [
+     2511
+    ],
+    "full_u15": [
+     3072
+    ],
+    "full_u16": [
+     3998
+    ],
+    "full_u17": [
+     2598
+    ],
+    "full_u18": [
+     3826
+    ],
+    "full_u19": [
+     4042
+    ],
+    "full_u20": [
+     2215
+    ],
+    "full_u22": [
+     4218
+    ],
+    "full_u24": [
+     3341
+    ],
+    "full_u26": [
+     2852
+    ],
+    "full_u27": [
+     3613
+    ],
+    "full_u28": [
+     3933
+    ],
+    "full_u31": [
+     4314
+    ],
+    "full_u32": [
+     2266
+    ],
+    "full_u33": [
+     3754
+    ],
+    "full_u35": [
+     2338
+    ],
+    "full_u36": [
+     3180
+    ],
+    "full_u37": [
+     3735
+    ],
+    "full_u38": [
+     2736
+    ],
+    "full_u39": [
+     3087
+    ],
+    "full_u40": [
+     3731
+    ],
+    "full_u41": [
+     2305
+    ],
+    "full_u42": [
+     3367
+    ],
+    "full_u43": [
+     4099
+    ],
+    "full_u44": [
+     2644
+    ],
+    "full_u45": [
+     3311
+    ],
+    "full_u46": [
+     3890
+    ],
+    "full_u47": [
+     2489
+    ],
+    "full_u48": [
+     3157
+    ],
+    "full_u49": [
+     4104
+    ],
+    "full_u50": [
+     2500
+    ],
+    "full_u51": [
+     3271
+    ],
+    "full_u52": [
+     4729
+    ],
+    "full_u53": [
+     2507
+    ],
+    "full_u54": [
+     3585
+    ],
+    "full_u57": [
+     3152
+    ],
+    "full_u58": [
+     4734
+    ],
+    "ds_u5": [
+     51
+    ],
+    "ds_u6": [
+     51
+    ],
+    "ds_u7": [
+     51
+    ],
+    "ds_u8": [
+     51
+    ],
+    "ds_u13": [
+     51
+    ],
+    "ds_u14": [
+     51
+    ],
+    "ds_u15": [
+     51
+    ],
+    "ds_u16": [
+     51
+    ],
+    "ds_u17": [
+     51
+    ],
+    "ds_u18": [
+     51
+    ],
+    "ds_u19": [
+     51
+    ],
+    "ds_u20": [
+     51
+    ],
+    "ds_u22": [
+     51
+    ],
+    "ds_u24": [
+     51
+    ],
+    "ds_u26": [
+     51
+    ],
+    "ds_u27": [
+     51
+    ],
+    "ds_u28": [
+     51
+    ],
+    "ds_u31": [
+     51
+    ],
+    "ds_u32": [
+     51
+    ],
+    "ds_u33": [
+     51
+    ],
+    "ds_u35": [
+     51
+    ],
+    "ds_u36": [
+     51
+    ],
+    "ds_u37": [
+     51
+    ],
+    "ds_u38": [
+     51
+    ],
+    "ds_u39": [
+     51
+    ],
+    "ds_u40": [
+     51
+    ],
+    "ds_u41": [
+     51
+    ],
+    "ds_u42": [
+     51
+    ],
+    "ds_u43": [
+     51
+    ],
+    "ds_u44": [
+     51
+    ],
+    "ds_u45": [
+     51
+    ],
+    "ds_u46": [
+     51
+    ],
+    "ds_u47": [
+     51
+    ],
+    "ds_u48": [
+     51
+    ],
+    "ds_u49": [
+     51
+    ],
+    "ds_u50": [
+     51
+    ],
+    "ds_u51": [
+     51
+    ],
+    "ds_u52": [
+     51
+    ],
+    "ds_u53": [
+     51
+    ],
+    "ds_u54": [
+     51
+    ],
+    "ds_u57": [
+     51
+    ],
+    "ds_u58": [
+     51
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_full_s456_partition_keys.npz": {
+   "keys": [
+    "train_keys",
+    "val_keys",
+    "orig_train_keys",
+    "orig_val_keys"
+   ],
+   "shapes": {
+    "train_keys": [
+     1669,
+     2
+    ],
+    "val_keys": [
+     457,
+     2
+    ],
+    "orig_train_keys": [
+     1683,
+     2
+    ],
+    "orig_val_keys": [
+     459,
+     2
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_full_s456_test_keys.npz": {
+   "keys": [
+    "test_keys"
+   ],
+   "shapes": {
+    "test_keys": [
+     194143,
+     2
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_full_s456_window_indices.npz": {
+   "keys": [
+    "full_u5",
+    "full_u6",
+    "full_u7",
+    "full_u8",
+    "full_u13",
+    "full_u14",
+    "full_u15",
+    "full_u16",
+    "full_u17",
+    "full_u18",
+    "full_u19",
+    "full_u20",
+    "full_u22",
+    "full_u24",
+    "full_u26",
+    "full_u27",
+    "full_u28",
+    "full_u31",
+    "full_u32",
+    "full_u33",
+    "full_u35",
+    "full_u36",
+    "full_u37",
+    "full_u38",
+    "full_u39",
+    "full_u40",
+    "full_u41",
+    "full_u42",
+    "full_u43",
+    "full_u44",
+    "full_u45",
+    "full_u46",
+    "full_u47",
+    "full_u48",
+    "full_u49",
+    "full_u50",
+    "full_u51",
+    "full_u52",
+    "full_u53",
+    "full_u54",
+    "full_u57",
+    "full_u58",
+    "ds_u5",
+    "ds_u6",
+    "ds_u7",
+    "ds_u8",
+    "ds_u13",
+    "ds_u14",
+    "ds_u15",
+    "ds_u16",
+    "ds_u17",
+    "ds_u18",
+    "ds_u19",
+    "ds_u20",
+    "ds_u22",
+    "ds_u24",
+    "ds_u26",
+    "ds_u27",
+    "ds_u28",
+    "ds_u31",
+    "ds_u32",
+    "ds_u33",
+    "ds_u35",
+    "ds_u36",
+    "ds_u37",
+    "ds_u38",
+    "ds_u39",
+    "ds_u40",
+    "ds_u41",
+    "ds_u42",
+    "ds_u43",
+    "ds_u44",
+    "ds_u45",
+    "ds_u46",
+    "ds_u47",
+    "ds_u48",
+    "ds_u49",
+    "ds_u50",
+    "ds_u51",
+    "ds_u52",
+    "ds_u53",
+    "ds_u54",
+    "ds_u57",
+    "ds_u58"
+   ],
+   "shapes": {
+    "full_u5": [
+     2465
+    ],
+    "full_u6": [
+     3059
+    ],
+    "full_u7": [
+     4247
+    ],
+    "full_u8": [
+     2718
+    ],
+    "full_u13": [
+     3677
+    ],
+    "full_u14": [
+     2511
+    ],
+    "full_u15": [
+     3072
+    ],
+    "full_u16": [
+     3998
+    ],
+    "full_u17": [
+     2598
+    ],
+    "full_u18": [
+     3826
+    ],
+    "full_u19": [
+     4042
+    ],
+    "full_u20": [
+     2215
+    ],
+    "full_u22": [
+     4218
+    ],
+    "full_u24": [
+     3341
+    ],
+    "full_u26": [
+     2852
+    ],
+    "full_u27": [
+     3613
+    ],
+    "full_u28": [
+     3933
+    ],
+    "full_u31": [
+     4314
+    ],
+    "full_u32": [
+     2266
+    ],
+    "full_u33": [
+     3754
+    ],
+    "full_u35": [
+     2338
+    ],
+    "full_u36": [
+     3180
+    ],
+    "full_u37": [
+     3735
+    ],
+    "full_u38": [
+     2736
+    ],
+    "full_u39": [
+     3087
+    ],
+    "full_u40": [
+     3731
+    ],
+    "full_u41": [
+     2305
+    ],
+    "full_u42": [
+     3367
+    ],
+    "full_u43": [
+     4099
+    ],
+    "full_u44": [
+     2644
+    ],
+    "full_u45": [
+     3311
+    ],
+    "full_u46": [
+     3890
+    ],
+    "full_u47": [
+     2489
+    ],
+    "full_u48": [
+     3157
+    ],
+    "full_u49": [
+     4104
+    ],
+    "full_u50": [
+     2500
+    ],
+    "full_u51": [
+     3271
+    ],
+    "full_u52": [
+     4729
+    ],
+    "full_u53": [
+     2507
+    ],
+    "full_u54": [
+     3585
+    ],
+    "full_u57": [
+     3152
+    ],
+    "full_u58": [
+     4734
+    ],
+    "ds_u5": [
+     51
+    ],
+    "ds_u6": [
+     51
+    ],
+    "ds_u7": [
+     51
+    ],
+    "ds_u8": [
+     51
+    ],
+    "ds_u13": [
+     51
+    ],
+    "ds_u14": [
+     51
+    ],
+    "ds_u15": [
+     51
+    ],
+    "ds_u16": [
+     51
+    ],
+    "ds_u17": [
+     51
+    ],
+    "ds_u18": [
+     51
+    ],
+    "ds_u19": [
+     51
+    ],
+    "ds_u20": [
+     51
+    ],
+    "ds_u22": [
+     51
+    ],
+    "ds_u24": [
+     51
+    ],
+    "ds_u26": [
+     51
+    ],
+    "ds_u27": [
+     51
+    ],
+    "ds_u28": [
+     51
+    ],
+    "ds_u31": [
+     51
+    ],
+    "ds_u32": [
+     51
+    ],
+    "ds_u33": [
+     51
+    ],
+    "ds_u35": [
+     51
+    ],
+    "ds_u36": [
+     51
+    ],
+    "ds_u37": [
+     51
+    ],
+    "ds_u38": [
+     51
+    ],
+    "ds_u39": [
+     51
+    ],
+    "ds_u40": [
+     51
+    ],
+    "ds_u41": [
+     51
+    ],
+    "ds_u42": [
+     51
+    ],
+    "ds_u43": [
+     51
+    ],
+    "ds_u44": [
+     51
+    ],
+    "ds_u45": [
+     51
+    ],
+    "ds_u46": [
+     51
+    ],
+    "ds_u47": [
+     51
+    ],
+    "ds_u48": [
+     51
+    ],
+    "ds_u49": [
+     51
+    ],
+    "ds_u50": [
+     51
+    ],
+    "ds_u51": [
+     51
+    ],
+    "ds_u52": [
+     51
+    ],
+    "ds_u53": [
+     51
+    ],
+    "ds_u54": [
+     51
+    ],
+    "ds_u57": [
+     51
+    ],
+    "ds_u58": [
+     51
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_full_s789_partition_keys.npz": {
+   "keys": [
+    "train_keys",
+    "val_keys",
+    "orig_train_keys",
+    "orig_val_keys"
+   ],
+   "shapes": {
+    "train_keys": [
+     1669,
+     2
+    ],
+    "val_keys": [
+     457,
+     2
+    ],
+    "orig_train_keys": [
+     1683,
+     2
+    ],
+    "orig_val_keys": [
+     459,
+     2
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_full_s789_test_keys.npz": {
+   "keys": [
+    "test_keys"
+   ],
+   "shapes": {
+    "test_keys": [
+     194143,
+     2
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_full_s789_window_indices.npz": {
+   "keys": [
+    "full_u5",
+    "full_u6",
+    "full_u7",
+    "full_u8",
+    "full_u13",
+    "full_u14",
+    "full_u15",
+    "full_u16",
+    "full_u17",
+    "full_u18",
+    "full_u19",
+    "full_u20",
+    "full_u22",
+    "full_u24",
+    "full_u26",
+    "full_u27",
+    "full_u28",
+    "full_u31",
+    "full_u32",
+    "full_u33",
+    "full_u35",
+    "full_u36",
+    "full_u37",
+    "full_u38",
+    "full_u39",
+    "full_u40",
+    "full_u41",
+    "full_u42",
+    "full_u43",
+    "full_u44",
+    "full_u45",
+    "full_u46",
+    "full_u47",
+    "full_u48",
+    "full_u49",
+    "full_u50",
+    "full_u51",
+    "full_u52",
+    "full_u53",
+    "full_u54",
+    "full_u57",
+    "full_u58",
+    "ds_u5",
+    "ds_u6",
+    "ds_u7",
+    "ds_u8",
+    "ds_u13",
+    "ds_u14",
+    "ds_u15",
+    "ds_u16",
+    "ds_u17",
+    "ds_u18",
+    "ds_u19",
+    "ds_u20",
+    "ds_u22",
+    "ds_u24",
+    "ds_u26",
+    "ds_u27",
+    "ds_u28",
+    "ds_u31",
+    "ds_u32",
+    "ds_u33",
+    "ds_u35",
+    "ds_u36",
+    "ds_u37",
+    "ds_u38",
+    "ds_u39",
+    "ds_u40",
+    "ds_u41",
+    "ds_u42",
+    "ds_u43",
+    "ds_u44",
+    "ds_u45",
+    "ds_u46",
+    "ds_u47",
+    "ds_u48",
+    "ds_u49",
+    "ds_u50",
+    "ds_u51",
+    "ds_u52",
+    "ds_u53",
+    "ds_u54",
+    "ds_u57",
+    "ds_u58"
+   ],
+   "shapes": {
+    "full_u5": [
+     2465
+    ],
+    "full_u6": [
+     3059
+    ],
+    "full_u7": [
+     4247
+    ],
+    "full_u8": [
+     2718
+    ],
+    "full_u13": [
+     3677
+    ],
+    "full_u14": [
+     2511
+    ],
+    "full_u15": [
+     3072
+    ],
+    "full_u16": [
+     3998
+    ],
+    "full_u17": [
+     2598
+    ],
+    "full_u18": [
+     3826
+    ],
+    "full_u19": [
+     4042
+    ],
+    "full_u20": [
+     2215
+    ],
+    "full_u22": [
+     4218
+    ],
+    "full_u24": [
+     3341
+    ],
+    "full_u26": [
+     2852
+    ],
+    "full_u27": [
+     3613
+    ],
+    "full_u28": [
+     3933
+    ],
+    "full_u31": [
+     4314
+    ],
+    "full_u32": [
+     2266
+    ],
+    "full_u33": [
+     3754
+    ],
+    "full_u35": [
+     2338
+    ],
+    "full_u36": [
+     3180
+    ],
+    "full_u37": [
+     3735
+    ],
+    "full_u38": [
+     2736
+    ],
+    "full_u39": [
+     3087
+    ],
+    "full_u40": [
+     3731
+    ],
+    "full_u41": [
+     2305
+    ],
+    "full_u42": [
+     3367
+    ],
+    "full_u43": [
+     4099
+    ],
+    "full_u44": [
+     2644
+    ],
+    "full_u45": [
+     3311
+    ],
+    "full_u46": [
+     3890
+    ],
+    "full_u47": [
+     2489
+    ],
+    "full_u48": [
+     3157
+    ],
+    "full_u49": [
+     4104
+    ],
+    "full_u50": [
+     2500
+    ],
+    "full_u51": [
+     3271
+    ],
+    "full_u52": [
+     4729
+    ],
+    "full_u53": [
+     2507
+    ],
+    "full_u54": [
+     3585
+    ],
+    "full_u57": [
+     3152
+    ],
+    "full_u58": [
+     4734
+    ],
+    "ds_u5": [
+     51
+    ],
+    "ds_u6": [
+     51
+    ],
+    "ds_u7": [
+     51
+    ],
+    "ds_u8": [
+     51
+    ],
+    "ds_u13": [
+     51
+    ],
+    "ds_u14": [
+     51
+    ],
+    "ds_u15": [
+     51
+    ],
+    "ds_u16": [
+     51
+    ],
+    "ds_u17": [
+     51
+    ],
+    "ds_u18": [
+     51
+    ],
+    "ds_u19": [
+     51
+    ],
+    "ds_u20": [
+     51
+    ],
+    "ds_u22": [
+     51
+    ],
+    "ds_u24": [
+     51
+    ],
+    "ds_u26": [
+     51
+    ],
+    "ds_u27": [
+     51
+    ],
+    "ds_u28": [
+     51
+    ],
+    "ds_u31": [
+     51
+    ],
+    "ds_u32": [
+     51
+    ],
+    "ds_u33": [
+     51
+    ],
+    "ds_u35": [
+     51
+    ],
+    "ds_u36": [
+     51
+    ],
+    "ds_u37": [
+     51
+    ],
+    "ds_u38": [
+     51
+    ],
+    "ds_u39": [
+     51
+    ],
+    "ds_u40": [
+     51
+    ],
+    "ds_u41": [
+     51
+    ],
+    "ds_u42": [
+     51
+    ],
+    "ds_u43": [
+     51
+    ],
+    "ds_u44": [
+     51
+    ],
+    "ds_u45": [
+     51
+    ],
+    "ds_u46": [
+     51
+    ],
+    "ds_u47": [
+     51
+    ],
+    "ds_u48": [
+     51
+    ],
+    "ds_u49": [
+     51
+    ],
+    "ds_u50": [
+     51
+    ],
+    "ds_u51": [
+     51
+    ],
+    "ds_u52": [
+     51
+    ],
+    "ds_u53": [
+     51
+    ],
+    "ds_u54": [
+     51
+    ],
+    "ds_u57": [
+     51
+    ],
+    "ds_u58": [
+     51
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_no_s456_partition_keys.npz": {
+   "keys": [
+    "train_keys",
+    "val_keys",
+    "orig_train_keys",
+    "orig_val_keys"
+   ],
+   "shapes": {
+    "train_keys": [
+     1669,
+     2
+    ],
+    "val_keys": [
+     457,
+     2
+    ],
+    "orig_train_keys": [
+     1683,
+     2
+    ],
+    "orig_val_keys": [
+     459,
+     2
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_no_s456_test_keys.npz": {
+   "keys": [
+    "test_keys"
+   ],
+   "shapes": {
+    "test_keys": [
+     194143,
+     2
+    ]
+   }
+  },
+  "checkpoints/t19_HPTLPT_no_s456_window_indices.npz": {
+   "keys": [
+    "full_u5",
+    "full_u6",
+    "full_u7",
+    "full_u8",
+    "full_u13",
+    "full_u14",
+    "full_u15",
+    "full_u16",
+    "full_u17",
+    "full_u18",
+    "full_u19",
+    "full_u20",
+    "full_u22",
+    "full_u24",
+    "full_u26",
+    "full_u27",
+    "full_u28",
+    "full_u31",
+    "full_u32",
+    "full_u33",
+    "full_u35",
+    "full_u36",
+    "full_u37",
+    "full_u38",
+    "full_u39",
+    "full_u40",
+    "full_u41",
+    "full_u42",
+    "full_u43",
+    "full_u44",
+    "full_u45",
+    "full_u46",
+    "full_u47",
+    "full_u48",
+    "full_u49",
+    "full_u50",
+    "full_u51",
+    "full_u52",
+    "full_u53",
+    "full_u54",
+    "full_u57",
+    "full_u58",
+    "ds_u5",
+    "ds_u6",
+    "ds_u7",
+    "ds_u8",
+    "ds_u13",
+    "ds_u14",
+    "ds_u15",
+    "ds_u16",
+    "ds_u17",
+    "ds_u18",
+    "ds_u19",
+    "ds_u20",
+    "ds_u22",
+    "ds_u24",
+    "ds_u26",
+    "ds_u27",
+    "ds_u28",
+    "ds_u31",
+    "ds_u32",
+    "ds_u33",
+    "ds_u35",
+    "ds_u36",
+    "ds_u37",
+    "ds_u38",
+    "ds_u39",
+    "ds_u40",
+    "ds_u41",
+    "ds_u42",
+    "ds_u43",
+    "ds_u44",
+    "ds_u45",
+    "ds_u46",
+    "ds_u47",
+    "ds_u48",
+    "ds_u49",
+    "ds_u50",
+    "ds_u51",
+    "ds_u52",
+    "ds_u53",
+    "ds_u54",
+    "ds_u57",
+    "ds_u58"
+   ],
+   "shapes": {
+    "full_u5": [
+     2465
+    ],
+    "full_u6": [
+     3059
+    ],
+    "full_u7": [
+     4247
+    ],
+    "full_u8": [
+     2718
+    ],
+    "full_u13": [
+     3677
+    ],
+    "full_u14": [
+     2511
+    ],
+    "full_u15": [
+     3072
+    ],
+    "full_u16": [
+     3998
+    ],
+    "full_u17": [
+     2598
+    ],
+    "full_u18": [
+     3826
+    ],
+    "full_u19": [
+     4042
+    ],
+    "full_u20": [
+     2215
+    ],
+    "full_u22": [
+     4218
+    ],
+    "full_u24": [
+     3341
+    ],
+    "full_u26": [
+     2852
+    ],
+    "full_u27": [
+     3613
+    ],
+    "full_u28": [
+     3933
+    ],
+    "full_u31": [
+     4314
+    ],
+    "full_u32": [
+     2266
+    ],
+    "full_u33": [
+     3754
+    ],
+    "full_u35": [
+     2338
+    ],
+    "full_u36": [
+     3180
+    ],
+    "full_u37": [
+     3735
+    ],
+    "full_u38": [
+     2736
+    ],
+    "full_u39": [
+     3087
+    ],
+    "full_u40": [
+     3731
+    ],
+    "full_u41": [
+     2305
+    ],
+    "full_u42": [
+     3367
+    ],
+    "full_u43": [
+     4099
+    ],
+    "full_u44": [
+     2644
+    ],
+    "full_u45": [
+     3311
+    ],
+    "full_u46": [
+     3890
+    ],
+    "full_u47": [
+     2489
+    ],
+    "full_u48": [
+     3157
+    ],
+    "full_u49": [
+     4104
+    ],
+    "full_u50": [
+     2500
+    ],
+    "full_u51": [
+     3271
+    ],
+    "full_u52": [
+     4729
+    ],
+    "full_u53": [
+     2507
+    ],
+    "full_u54": [
+     3585
+    ],
+    "full_u57": [
+     3152
+    ],
+    "full_u58": [
+     4734
+    ],
+    "ds_u5": [
+     51
+    ],
+    "ds_u6": [
+     51
+    ],
+    "ds_u7": [
+     51
+    ],
+    "ds_u8": [
+     51
+    ],
+    "ds_u13": [
+     51
+    ],
+    "ds_u14": [
+     51
+    ],
+    "ds_u15": [
+     51
+    ],
+    "ds_u16": [
+     51
+    ],
+    "ds_u17": [
+     51
+    ],
+    "ds_u18": [
+     51
+    ],
+    "ds_u19": [
+     51
+    ],
+    "ds_u20": [
+     51
+    ],
+    "ds_u22": [
+     51
+    ],
+    "ds_u24": [
+     51
+    ],
+    "ds_u26": [
+     51
+    ],
+    "ds_u27": [
+     51
+    ],
+    "ds_u28": [
+     51
+    ],
+    "ds_u31": [
+     51
+    ],
+    "ds_u32": [
+     51
+    ],
+    "ds_u33": [
+     51
+    ],
+    "ds_u35": [
+     51
+    ],
+    "ds_u36": [
+     51
+    ],
+    "ds_u37": [
+     51
+    ],
+    "ds_u38": [
+     51
+    ],
+    "ds_u39": [
+     51
+    ],
+    "ds_u40": [
+     51
+    ],
+    "ds_u41": [
+     51
+    ],
+    "ds_u42": [
+     51
+    ],
+    "ds_u43": [
+     51
+    ],
+    "ds_u44": [
+     51
+    ],
+    "ds_u45": [
+     51
+    ],
+    "ds_u46": [
+     51
+    ],
+    "ds_u47": [
+     51
+    ],
+    "ds_u48": [
+     51
+    ],
+    "ds_u49": [
+     51
+    ],
+    "ds_u50": [
+     51
+    ],
+    "ds_u51": [
+     51
+    ],
+    "ds_u52": [
+     51
+    ],
+    "ds_u53": [
+     51
+    ],
+    "ds_u54": [
+     51
+    ],
+    "ds_u57": [
+     51
+    ],
+    "ds_u58": [
+     51
+    ]
+   }
+  }
+ },
+ "issues": [],
+ "failed_content": {
+  "diverged_epoch": 56,
+  "final_loss": "nan",
+  "status": "diverged"
+ },
+ "exit2_rejected_not_complete": {
+  "n": 40,
+  "tags": [
+   "t19_ALL_full_s123",
+   "t19_ALL_full_s2024",
+   "t19_ALL_full_s456",
+   "t19_ALL_full_s789",
+   "t19_ALL_no_s123",
+   "t19_ALL_no_s2024",
+   "t19_ALL_no_s456",
+   "t19_ALL_no_s789",
+   "t19_HPC_full_s123",
+   "t19_HPC_full_s2024",
+   "t19_HPC_full_s456",
+   "t19_HPC_full_s789",
+   "t19_HPC_no_s123",
+   "t19_HPC_no_s2024",
+   "t19_HPC_no_s456",
+   "t19_HPC_no_s789",
+   "t19_HPTLPT_full_s123",
+   "t19_HPTLPT_full_s2024",
+   "t19_HPTLPT_full_s456",
+   "t19_HPTLPT_full_s789",
+   "t19_HPTLPT_no_s123",
+   "t19_HPTLPT_no_s2024",
+   "t19_HPTLPT_no_s456",
+   "t19_HPTLPT_no_s789",
+   "t19_HPT_full_s123",
+   "t19_HPT_full_s2024",
+   "t19_HPT_full_s456",
+   "t19_HPT_full_s789",
+   "t19_HPT_no_s123",
+   "t19_HPT_no_s2024",
+   "t19_HPT_no_s456",
+   "t19_HPT_no_s789",
+   "t19_LPCHPC_full_s123",
+   "t19_LPCHPC_full_s2024",
+   "t19_LPCHPC_full_s456",
+   "t19_LPCHPC_full_s789",
+   "t19_LPCHPC_no_s123",
+   "t19_LPCHPC_no_s2024",
+   "t19_LPCHPC_no_s456",
+   "t19_LPCHPC_no_s789"
+  ]
+ },
+ "exit3_diverged": {
+  "n": 1,
+  "tags": [
+   "t19_HPTLPT_full_s456"
+  ]
+ },
+ "USER_AUTHORIZED_RESERVE": "{\n \"task\": \"t31_t19_multiseed\",\n \"variants\": [\n  \"HPTLPT\",\n  \"HPT\",\n  \"LPCHPC\",\n  \"HPC\",\n  \"ALL\"\n ],\n \"arms\": [\n  \"full\",\n  \"no\"\n ],\n \"seeds\": [\n  123,\n  456,\n  789,\n  2024\n ],\n \"version\": \"5f7c72a497b670d354c66438eedcc45de47376b5\",\n \"p0_ncm_sha256\": \"8835088426e6e3506442bb8df619858c19fdc889b954e8a683cb5d123e0b8e23\",\n \"n_positions\": 40,\n \"authorization_source\": \"captain_autonomous_decision_under_general_user_mandate\",\n \"codex_release\": false,\n \"released_at\": \"2026-12-21 19:08:59\",\n \"protocol\": \"整机留出每Fc留前3整机train33/val9/test18互斥,冻结抽样seed20261220每台51网格59起步长60,noncross+strict-stats+p1a300\",\n \"channel_fix\": \"eval RNG态保存(bitwise复现)+per-rule独立标定(max/top3/all_channel各自val_channel P99)+channel_residual/val_channel\",\n \"scope_note\": \"首种42 10项已完成,剩余4种子40位置;no-film发散保留FAILED不补种\"\n}",
+ "HOLD_NON_HPTLPT": "",
+ "first42_expected.json": "{\n \"tags\": [\n  \"t19_HPTLPT_full_s123\",\n  \"t19_HPTLPT_full_s456\",\n  \"t19_HPTLPT_full_s789\",\n  \"t19_HPTLPT_full_s2024\",\n  \"t19_HPTLPT_no_s123\",\n  \"t19_HPTLPT_no_s456\",\n  \"t19_HPTLPT_no_s789\",\n  \"t19_HPTLPT_no_s2024\",\n  \"t19_HPT_full_s123\",\n  \"t19_HPT_full_s456\",\n  \"t19_HPT_full_s789\",\n  \"t19_HPT_full_s2024\",\n  \"t19_HPT_no_s123\",\n  \"t19_HPT_no_s456\",\n  \"t19_HPT_no_s789\",\n  \"t19_HPT_no_s2024\",\n  \"t19_LPCHPC_full_s123\",\n  \"t19_LPCHPC_full_s456\",\n  \"t19_LPCHPC_full_s789\",\n  \"t19_LPCHPC_full_s2024\",\n  \"t19_LPCHPC_no_s123\",\n  \"t19_LPCHPC_no_s456\",\n  \"t19_LPCHPC_no_s789\",\n  \"t19_LPCHPC_no_s2024\",\n  \"t19_HPC_full_s123\",\n  \"t19_HPC_full_s456\",\n  \"t19_HPC_full_s789\",\n  \"t19_HPC_full_s2024\",\n  \"t19_HPC_no_s123\",\n  \"t19_HPC_no_s456\",\n  \"t19_HPC_no_s789\",\n  \"t19_HPC_no_s2024\",\n  \"t19_ALL_full_s123\",\n  \"t19_ALL_full_s456\",\n  \"t19_ALL_full_s789\",\n  \"t19_ALL_full_s2024\",\n  \"t19_ALL_no_s123\",\n  \"t19_ALL_no",
+ "capacity": {
+  "free_GiB": 8.15,
+  "ckpt_upper_GiB_per_pos": 0.453,
+  "inflight_running": 2,
+  "queued_hptlpt": 5,
+  "reserve_inflight_GiB": 3.17,
+  "safety_GiB": 2.0,
+  "headroom_after_reserve_GiB": 2.98,
+  "full_40pos_need_GiB": 18.1,
+  "verdict": "HPTLPT范围可容纳；全40位置19GiB>容量，非HPTLPT已HOLD，容量不足只等待+归档器滚动删已校验ckpt",
+  "note": "在途待写+安全量已预留；未核验不释放冗余；不删文件"
+ },
+ "summary": {
+  "files": 64,
+  "all_verified": true,
+  "npz_loaded": 15,
+  "exit2_n": 40,
+  "exit3_n": 1,
+  "elapsed_s": 29.2
+ },
+ "pending": "成功项权重(encoder+head)/三规则原始数据(scores_max/top3/all_channel)/val_channel/configs/raw_scores/per_seed 尚未产出（HPTLPT full s123/s2024 Ep300评测中），产出后增量核验+权重恢复验证",
+ "all_ok": true,
+ "finished": "2026-12-21 20:13:38"
+}

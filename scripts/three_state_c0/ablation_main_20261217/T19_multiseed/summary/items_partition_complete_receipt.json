@@ -1,0 +1,40 @@
+{
+ "complete_time": "2026-12-21 20:21:00",
+ "issue": "items缺partition_hash/part_hash_3way/cross_flight_total",
+ "no_retrain": true,
+ "real_values": {
+  "t19_HPTLPT_full_s123": {
+   "partition_hash": "a6962f8a20ae0186",
+   "part_hash_3way": "71c2e5f326d8ef55",
+   "cross_flight_total": 0,
+   "train_n": 33,
+   "val_n": 9,
+   "test_n": 18,
+   "partition_keys": true,
+   "test_keys": true,
+   "nonzero_hash": true
+  },
+  "t19_HPTLPT_full_s789": {
+   "partition_hash": "a6962f8a20ae0186",
+   "part_hash_3way": "71c2e5f326d8ef55",
+   "cross_flight_total": 0,
+   "train_n": 33,
+   "val_n": 9,
+   "test_n": 18,
+   "partition_keys": true,
+   "test_keys": true,
+   "nonzero_hash": true
+  },
+  "t19_HPTLPT_full_s2024": {
+   "partition_hash": "a6962f8a20ae0186",
+   "part_hash_3way": "71c2e5f326d8ef55",
+   "cross_flight_total": 0,
+   "train_n": 33,
+   "val_n": 9,
+   "test_n": 18,
+   "partition_keys": true,
+   "test_keys": true,
+   "nonzero_hash": true
+  }
+ }
+}

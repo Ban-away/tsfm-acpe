@@ -1,0 +1,22 @@
+{
+  "tags": [
+    "t19_HPTLPT_no_s123",
+    "nc_DS08c_full_s123",
+    "nc_DS08c_no_s123",
+    "t19_HPT_full_s456",
+    "nc_DS08c_full_s456",
+    "nc_DS08c_no_s456",
+    "t19_HPTLPT_no_s789",
+    "nc_DS08c_full_s789",
+    "nc_DS08c_no_s789",
+    "t19_HPTLPT_no_s2024",
+    "nc_DS08c_full_s2024",
+    "nc_DS08c_no_s2024"
+  ],
+  "hashes": {
+    "t19_runner.py": "4c62e71a22cadaafb0ac79b5e118fe6db355f871611b8f6b509eb1248c9dbbab",
+    "t21_noncross_runner.py": "38ee13f647d01a115dd518971851c5e3978427cc28f60ccffe2b27bc5c072f6d",
+    "p0_ncm.py": "8835088426e6e3506442bb8df619858c19fdc889b954e8a683cb5d123e0b8e23"
+  },
+  "version": "5f7c72a497b670d354c66438eedcc45de47376b5"
+}

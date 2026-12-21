@@ -1,0 +1,12 @@
+{"tag": "t19_HPTLPT_no_s2024", "status": "scheduled", "time": "2026-12-21 20:37:48", "gpu": 3}
+{"tag": "t19_HPTLPT_no_s789", "status": "scheduled", "time": "2026-12-21 20:37:48", "gpu": 2}
+{"tag": "t19_HPT_full_s456", "status": "scheduled", "time": "2026-12-21 20:37:48", "gpu": 1}
+{"tag": "t19_HPTLPT_no_s123", "status": "scheduled", "time": "2026-12-21 20:37:48", "gpu": 0}
+{"tag": "trace42", "status": "idle_only_planned", "time": "2026-12-21 20:39:35"}
+{"tag": "replay123", "status": "idle_only_planned", "time": "2026-12-21 20:39:35"}
+{"tag": "dispatch", "status": "online", "time": "2026-12-21 20:53:49", "pid": 4364}
+{"tag": "t19_HPTLPT_full_s123", "status": "success", "time": "2026-12-21 20:53:50"}
+{"tag": "t19_HPTLPT_full_s456", "status": "diverged", "time": "2026-12-21 20:53:50"}
+{"tag": "t19_HPTLPT_full_s789", "status": "success", "time": "2026-12-21 20:53:50"}
+{"tag": "t19_HPTLPT_full_s2024", "status": "success", "time": "2026-12-21 20:53:50"}
+{"tag": "t19_HPTLPT_no_s456", "status": "success", "time": "2026-12-21 20:53:50"}

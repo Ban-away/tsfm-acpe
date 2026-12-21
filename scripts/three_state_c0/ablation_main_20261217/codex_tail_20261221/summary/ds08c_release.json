@@ -1,0 +1,19 @@
+{
+  "task": "t21_noncross",
+  "datasets": [
+    "DS08c"
+  ],
+  "arms": [
+    "full",
+    "no"
+  ],
+  "seeds": [
+    123,
+    456,
+    789,
+    2024
+  ],
+  "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+  "released_at": "2026-12-21 20:37:37",
+  "scope": "fixed stability extension; 42 failure retained, no replacements"
+}

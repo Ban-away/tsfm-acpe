@@ -1,0 +1,6 @@
+{'tag': 'dispatch', 'status': 'online', 'time': '2026-12-21 20:53:49', 'pid': 4364}
+{'tag': 't19_HPTLPT_full_s123', 'status': 'success', 'time': '2026-12-21 20:53:50'}
+{'tag': 't19_HPTLPT_full_s456', 'status': 'diverged', 'time': '2026-12-21 20:53:50'}
+{'tag': 't19_HPTLPT_full_s789', 'status': 'success', 'time': '2026-12-21 20:53:50'}
+{'tag': 't19_HPTLPT_full_s2024', 'status': 'success', 'time': '2026-12-21 20:53:50'}
+{'tag': 't19_HPTLPT_no_s456', 'status': 'success', 'time': '2026-12-21 20:53:50'}

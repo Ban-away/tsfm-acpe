@@ -5,12 +5,12 @@
  "branch": "experiment-minimal-verify",
  "gitee_path": "scripts/three_state_c0/ablation_main_20261217",
  "policy": "大权重(*.pt>50MB)与*.npz按原仓库gitignore不入Gitee，本地完整留存；本清单路径+大小+SHA256",
- "n_files": 3349,
- "n_gitee": 2427,
- "n_local_only": 922,
+ "n_files": 3486,
+ "n_gitee": 2546,
+ "n_local_only": 940,
  "big_weights_count": 200,
  "big_weights_bytes": 97511306906,
- "total_bytes": 101171295966,
+ "total_bytes": 101235478330,
  "files": [
   {
    "path": "G1_film_branch/README.md",
@@ -20118,8 +20118,8 @@
   },
   {
    "path": "_roll_archive_manifest.json",
-   "size": 96011,
-   "sha256": "3689c189d8781198c6f6149c0e5f42e0c6ce74043033049dc31a6fb982243e1e",
+   "size": 96192,
+   "sha256": "7d1f107ec9c6c936bcb211937bd97ef9370f03932dcd0d1bf2319800021d68e9",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -21714,8 +21714,8 @@
   },
   {
    "path": "_server_code/roll_archive.py",
-   "size": 11841,
-   "sha256": "7bfbc5fea9cb9b4bb9dd8b870f193d47af6b45553ea75d4eec9b4e97ff3daeb4",
+   "size": 12131,
+   "sha256": "459ee7faccc6581810374d26e2a8b2b2b6c6d407f78f2fc5c9dfcec3f67a0b88",
    "in_gitee": false,
    "storage": "local_only(管控/patch排除)"
   },
@@ -22043,8 +22043,8 @@
   },
   {
    "path": "_server_code/t17_supplement_eval.py",
-   "size": 6034,
-   "sha256": "6b792232d6b5cb5f351939fc18c011fdae1fe3a9e165c2cf23475eec302ce8bc",
+   "size": 6131,
+   "sha256": "5bc84f7ed36a51c9ccb60565e9a5f4937f0ebec1cf3531761a292c5c9294e93a",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -22197,8 +22197,8 @@
   },
   {
    "path": "_server_code/t19_runner.py",
-   "size": 21175,
-   "sha256": "092c920677813ae271972e52ee3eebae3a335427b1ea91c01e7cefe2a7b30070",
+   "size": 25552,
+   "sha256": "4c62e71a22cadaafb0ac79b5e118fe6db355f871611b8f6b509eb1248c9dbbab",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -23454,7 +23454,967 @@
    "sha256": "ccb8a3fd59571b7ffd284c285851c6a5a738997dae6cb5628890170844efccf1",
    "in_gitee": true,
    "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/dispatch_v2.lock",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/dispatch_v2.py",
+   "size": 11185,
+   "sha256": "dd92f0151bdea4a4d1be5219bf1c0174d006fceed069d2bb6acc245f8877cd9f",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/events.jsonl",
+   "size": 1044,
+   "sha256": "ad966494d5b8875dca514d2c25a622860910bd7aee4fbc9f33b477505ba9712d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/mirror.lock",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/mirror.log",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/mirror.py",
+   "size": 1538,
+   "sha256": "b5f647aaadb3eccc42a0e664de0f6f0dba87fd774c827bc399669e893be8dc05",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/offline.py",
+   "size": 5055,
+   "sha256": "a3c5b79f9b41161945c3c6b2441ef519d71ec0c1ed6a0758dea88bacdfbd6574",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/plan.json",
+   "size": 671,
+   "sha256": "b6e316a5e7bae6e9c88f37c6ec5fb6801a780844983e5fab44fd42c871c1a9b2",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/replay123.lock",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/replay123.py",
+   "size": 19658,
+   "sha256": "98160ac9a2985b55501126a44064990d64a888f662e1c7a9741b4f10b7374ae7",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/replay123.wait.log",
+   "size": 83,
+   "sha256": "c7d95bb3a6d98901e366483a083f3b54777fe3b0728f066f882a1f4092a82eb8",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/tail_queue.py",
+   "size": 5595,
+   "sha256": "bc0b3d987c6b1abaa708ea392e7dfa8cc45acf24ba35ee7c22216b94bd5465e4",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/trace42.lock",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/trace42.py",
+   "size": 43996,
+   "sha256": "84687dd78cb25222b0abd48f6721d438fc9e5454754933d1105dd74331c6018a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/trace42.wait.log",
+   "size": 81,
+   "sha256": "1ad7ade491e8e161ad5d4ac86cb19f86a07c3335f4a8a88c90eb5592de24e738",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/watch_v2.lock",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/watch_v2.log",
+   "size": 504,
+   "sha256": "673e5fe4bd098d0b5e98eaac39cf9c40829fa05f53d59d78294cbe88dd0e1ed9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/watch_v2.py",
+   "size": 338,
+   "sha256": "81a5c9c3010005a08190fe5a3655d0e7fcee1af42a9048c8337fcb104848e53a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/worker0.lock",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/worker0.log",
+   "size": 94,
+   "sha256": "897ac6e73ef344ad57d92dd32a77b5cbe5118e5dad30898991c3887ff4817719",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/worker1.lock",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/worker1.log",
+   "size": 93,
+   "sha256": "b909be179a3e650c344fc155174f0ed8dd9f905c908d51f30f8bd9ea3ca95d2e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/worker2.lock",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/worker2.log",
+   "size": 94,
+   "sha256": "31b71c4b1243bba623ed708972d398fb1726ea6685b94049d55622377b0b0312",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/worker3.lock",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/worker3.log",
+   "size": 95,
+   "sha256": "642cab95edb193f0652863db65696840d74be982de33829693903e6137f0fd0e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/接续与审核说明.md",
+   "size": 6100,
+   "sha256": "1f206b166b9c06f1401c6dfce4bdb3fec222dc7b1a18fc85b2fadcd508669ff5",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/isolated_scheduler_tests/events_with_mock_205210.jsonl",
+   "size": 3182,
+   "sha256": "32f409be5c5620f524be9178acd3b056d804249e465f20f8289c2a79d5439cae",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/isolated_scheduler_tests/test_only.jsonl",
+   "size": 2642,
+   "sha256": "b4ed0f73c49d5ff51a527373b35d2392c93e641a9a9cac66496827d0124bf849",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/previous_local/T19_multiseed/first42_expected.json",
+   "size": 3482,
+   "sha256": "ea8fb95afced414bfdec27007f8007e68b695f257ce8a60542ca8b4c18a5c756",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/replay123/CODEX_RELEASED",
+   "size": 526,
+   "sha256": "2bdb65c1f76b507317ce72b8171794db02e8b114d1f4764e1823132f79fc0663",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/dispatch_v2.json",
+   "size": 2010,
+   "sha256": "a8341f6668672bbc09532f01308fa10dda36bd0b3d9a91b10d7c520ebde38149",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/ds08c_manifest.json",
+   "size": 235,
+   "sha256": "f504f3c696ccdb0b6e08b31cfcb1ad460798aba3a57e1aaa98f4c6556823483b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/ds08c_release.json",
+   "size": 328,
+   "sha256": "e3982de9a514955d9f24fd706818e3badedfada4789711658223c0986b4d70e4",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/events.jsonl.log",
+   "size": 1044,
+   "sha256": "ad966494d5b8875dca514d2c25a622860910bd7aee4fbc9f33b477505ba9712d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/plan.json",
+   "size": 671,
+   "sha256": "b6e316a5e7bae6e9c88f37c6ec5fb6801a780844983e5fab44fd42c871c1a9b2",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/replay123.wait.log",
+   "size": 83,
+   "sha256": "c7d95bb3a6d98901e366483a083f3b54777fe3b0728f066f882a1f4092a82eb8",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/t19_manifest.json",
+   "size": 123316,
+   "sha256": "e4a3f4ce9917d59d484d6e39c99c80823411b9430814aef7914b03c6f747bcdf",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/trace42.wait.log",
+   "size": 81,
+   "sha256": "1ad7ade491e8e161ad5d4ac86cb19f86a07c3335f4a8a88c90eb5592de24e738",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/worker0.log",
+   "size": 94,
+   "sha256": "897ac6e73ef344ad57d92dd32a77b5cbe5118e5dad30898991c3887ff4817719",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/worker1.log",
+   "size": 93,
+   "sha256": "b909be179a3e650c344fc155174f0ed8dd9f905c908d51f30f8bd9ea3ca95d2e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/worker2.log",
+   "size": 94,
+   "sha256": "31b71c4b1243bba623ed708972d398fb1726ea6685b94049d55622377b0b0312",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/worker3.log",
+   "size": 95,
+   "sha256": "642cab95edb193f0652863db65696840d74be982de33829693903e6137f0fd0e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/CODEX_RELEASED",
+   "size": 328,
+   "sha256": "e3982de9a514955d9f24fd706818e3badedfada4789711658223c0986b4d70e4",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/first42_expected.json",
+   "size": 235,
+   "sha256": "f504f3c696ccdb0b6e08b31cfcb1ad460798aba3a57e1aaa98f4c6556823483b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/CODEX_RELEASED",
+   "size": 609,
+   "sha256": "8a0083a2876ee2072ec9644b31ca7ef04aa30885e74e6a0b270be8e673fdfe61",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/HOLD_NON_HPTLPT",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/USER_AUTHORIZED_RESERVE",
+   "size": 883,
+   "sha256": "791c422416933a75954639f9267024c4a039cde4f5e31dcf242224b48c9aab54",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/first42_expected.json",
+   "size": 123316,
+   "sha256": "e4a3f4ce9917d59d484d6e39c99c80823411b9430814aef7914b03c6f747bcdf",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s123.head.pt",
+   "size": 8511589,
+   "sha256": "f01d8722a8d36e392907ade802138f7872cf6c0f629dda310d1fbd61d7fb0448",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s123_partition_keys.npz",
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s123_test_keys.npz",
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s123_window_indices.npz",
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s2024.encoder.pt.t23part",
+   "size": 25821184,
+   "sha256": "4fe12abd9f58654dacf5154865356aa7365ad6c9561729e833a31bfb1a62040f",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s2024_partition_keys.npz",
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s2024_test_keys.npz",
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s2024_window_indices.npz",
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s456_partition_keys.npz",
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s456_test_keys.npz",
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s456_window_indices.npz",
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s789_partition_keys.npz",
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s789_test_keys.npz",
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s789_window_indices.npz",
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s456_partition_keys.npz",
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s456_test_keys.npz",
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s456_window_indices.npz",
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPTLPT_full_s123.json",
+   "size": 3281,
+   "sha256": "1177d0f91899e30506b26d368730590b934fc401413c3d4265c1761c1436711d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/chain_gpu0.log",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/chain_gpu1.log",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/chain_gpu2.log",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/chain_gpu3.log",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/schedule.log",
+   "size": 2153,
+   "sha256": "e8d866726905a601f27389f8aff0785cbb83ace55b676af9f890a04c06d4c9f7",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_ALL_full_s123.outer.log",
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_ALL_full_s2024.outer.log",
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_ALL_full_s456.outer.log",
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_ALL_full_s789.outer.log",
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_ALL_no_s123.outer.log",
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_ALL_no_s2024.outer.log",
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_ALL_no_s456.outer.log",
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_ALL_no_s789.outer.log",
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPC_full_s123.outer.log",
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPC_full_s2024.outer.log",
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPC_full_s456.outer.log",
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPC_full_s789.outer.log",
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPC_no_s123.outer.log",
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPC_no_s2024.outer.log",
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPC_no_s456.outer.log",
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPC_no_s789.outer.log",
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPTLPT_full_s123.outer.log",
+   "size": 717,
+   "sha256": "44503db7f10a18ff39f577d17e9525e05222c2f3d0c63b327d216d3801bce8a9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPTLPT_full_s2024.outer.log",
+   "size": 717,
+   "sha256": "dc2be02008adbea68bf64f8533a411cb47dbd41f95bba8b2b7a44de0b7065c4e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPTLPT_full_s456.outer.log",
+   "size": 605,
+   "sha256": "6c131caea532358c28ee677300c3762b1d72e661f556b489a1ebc16c4c7d2104",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPTLPT_full_s789.outer.log",
+   "size": 630,
+   "sha256": "8b12e860314722a56f52d18210ca2904f0e35a81f6334fb13a651990c6690f3c",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPTLPT_no_s123.outer.log",
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPTLPT_no_s2024.outer.log",
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPTLPT_no_s456.outer.log",
+   "size": 690,
+   "sha256": "4afe1b11b9c913d8103aabc7f7e7954d971b5a0fed3f076d8626a0e4ced0af8b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPTLPT_no_s789.outer.log",
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPT_full_s123.outer.log",
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPT_full_s2024.outer.log",
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPT_full_s456.outer.log",
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPT_full_s789.outer.log",
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPT_no_s123.outer.log",
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPT_no_s2024.outer.log",
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPT_no_s456.outer.log",
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPT_no_s789.outer.log",
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_LPCHPC_full_s123.outer.log",
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_LPCHPC_full_s2024.outer.log",
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_LPCHPC_full_s456.outer.log",
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_LPCHPC_full_s789.outer.log",
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_LPCHPC_no_s123.outer.log",
+   "size": 116,
+   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_LPCHPC_no_s2024.outer.log",
+   "size": 117,
+   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_LPCHPC_no_s456.outer.log",
+   "size": 116,
+   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_LPCHPC_no_s789.outer.log",
+   "size": 116,
+   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_full_s123.json",
+   "size": 67773,
+   "sha256": "3bd943406eaaaee6370f7e60735f1cd18d02c87543769ee709af146885d2e6d3",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_full_s456.FAILED.json",
+   "size": 1451,
+   "sha256": "1621a612d414165dcaaca55fab615dca65dc1c05ebede028734b89c101cc8dbb",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPTLPT_full_s123.npz",
+   "size": 16730350,
+   "sha256": "b4e7b6dfb05b81f9dc81ac5fccf5840af354dcad4811c2f1e091b73ee4b1f453",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/summary/exit1_manifest_repair_receipt.json",
+   "size": 2244,
+   "sha256": "cf2d21e8673b9eda1049c5304eda8a8cd6cf290b6cab5b954369305cce6b86dc",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/summary/items_partition_complete_receipt.json",
+   "size": 954,
+   "sha256": "d1efa9ffd1dfcf6bff7972b71e0063b5ca2c76c3b4df2d3f26e6dd194f8eacb0",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/ISOLATED_superseded.md",
+   "size": 956,
+   "sha256": "468512e4f7d7a573350da66afb1a355683d0c17902b9a0198febdea4e2a5be17",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/T33_数据字典判定_20261221.md",
+   "size": 5648,
+   "sha256": "1dc094027ffe48519b5d046b9f19e7e38078c7af5b294edb4d685f0e92a32526",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/T33_预检报告_20261221.md",
+   "size": 4548,
+   "sha256": "314e6e56b5c30ca9a4e9b626fe604bfabfad08d2bff4768ae6612c4a30ca58c0",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/T33_预注册_20261221.md",
+   "size": 5151,
+   "sha256": "8732eddf900d114808cb3cb381b02f9f37b3b28a5e4dab9ab2645a123c8075c7",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/t33_data_check.json",
+   "size": 5905,
+   "sha256": "cc6df12dbe982588363e7701745d6bbe7a455fd788b5f59c5e5f6e76622a3b60",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/t33_leave_load_out.csv",
+   "size": 5463,
+   "sha256": "9fecb3a3965ac3e62b38bb110b17e07d83901748b53e7df49bb60a9ccff84e40",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/t33_raw_data_dictionary.json",
+   "size": 6866,
+   "sha256": "9aa690c6c304c04d8ad449bd97aefad0c1128eb32a29f1cd663b86b3442a07fd",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/t33_summary.json",
+   "size": 2061,
+   "sha256": "0f91ccfeefef85659e64d4f017a0cb8afdabba81f0184060221288fc6b4565a9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/codex_raw_20261221/analysis.py",
+   "size": 2781,
+   "sha256": "a735133490daf25c0ce34c28e0ae809b9882bf23007def49b04b684fe91b6074",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/codex_raw_20261221/folds.csv",
+   "size": 2348,
+   "sha256": "7c76fc1f5913c7f3649b88f204543c8f9ef477d231bc8a4c287f39a81e12077f",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/codex_raw_20261221/predictions.csv",
+   "size": 19936,
+   "sha256": "4183484fdd36d7395138ea9ec84594717e0ab5b57e75b162b1deca758b740718",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/codex_raw_20261221/responses.csv",
+   "size": 17864,
+   "sha256": "1e1674a38e8c5229dbd9eb9abbc740f63d7cdf392574ecb43d7db19801e8dce9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/codex_raw_20261221/sources.json",
+   "size": 3214,
+   "sha256": "3a6fa41bf3548619c414dd18d950ae50261acc34028de23af80b0587a4e8c132",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/codex_raw_20261221/方案.md",
+   "size": 793,
+   "sha256": "8ade3c037589409504e23ae0a964b879c48cf61416e98005115dc1efcea3ce1e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/scripts/t33_leave_load_out.py",
+   "size": 6816,
+   "sha256": "fe028251389a25a103bc4e3fed0961754290efd61c024de77474da78f5e4652b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T24_eight_dataset_analysis/T33_MUSE留负荷/scripts/t33_raw_data_dictionary.py",
+   "size": 2692,
+   "sha256": "99362f2adfad23e7c1496b47317fb7a5632a49d9df96d36e1edef9467a4b591e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T11_delivery_prep/t11_addendum_20261221_night.md",
+   "size": 5039,
+   "sha256": "c17d7c5cfa36b0a5b60cb62b6bd69b2eb16c401e54b7f7852555aaf1a3d3ce47",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T11_delivery_prep/codex_tail_archive_evidence.json",
+   "size": 11336,
+   "sha256": "66d0b6052f6a172786215ee5a840c6f8a811d90a03b3e578c707a061f5620c1d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T11_delivery_prep/t19_multiseed_first_batch_evidence.json",
+   "size": 41794,
+   "sha256": "f14ea1c515cb7d34f330c934297a34d83277bd3804048d026ced02976227d567",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T11_delivery_prep/full_integrity_reverify.json",
+   "size": 2588,
+   "sha256": "e054c889eb6c1b4c2f345a5e7594932062ddb8c942e85f150f0aa114e8b97533",
+   "in_gitee": true,
+   "storage": "gitee+local"
   }
  ],
- "backup_semantics": "本地归档=全量（含npz/pt大文件）；Gitee=仅文本件+SHA256清单。不得表述为仓库完整双备份。"
+ "backup_semantics": "本地归档=全量（含npz/pt大文件）；Gitee=仅文本件+SHA256清单。不得表述为仓库完整双备份。",
+ "sim_isolation_note": "isolated_scheduler_tests为模拟测试留证（PID99999/tmp9f1n9adj），不计真实执行；正式events.jsonl 12行干净无模拟标记"
 }

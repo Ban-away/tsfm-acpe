@@ -1,0 +1,106 @@
+{
+ "repair_time": "2026-12-21 20:18:18",
+ "issue": "exit1 KeyError items（清单写入bug,训练成功NPZ已产出）",
+ "tags": [
+  "t19_HPTLPT_full_s2024",
+  "t19_HPTLPT_full_s789",
+  "t19_HPTLPT_full_s123"
+ ],
+ "no_retrain": true,
+ "no_log_modify": true,
+ "products_verified": {
+  "t19_HPTLPT_full_s2024": {
+   "encoder_keys": 170,
+   "head_keys": 10,
+   "npz_keys": [
+    "scores",
+    "y",
+    "yl",
+    "units",
+    "wt",
+    "val_scores",
+    "channel_residual",
+    "val_channel",
+    "test_top3",
+    "test_all",
+    "val_top3",
+    "val_all"
+   ],
+   "has_channel": true,
+   "has_eval_rng": true,
+   "config": true,
+   "log": true,
+   "test_keys": true,
+   "all_ok": true
+  },
+  "t19_HPTLPT_full_s789": {
+   "encoder_keys": 170,
+   "head_keys": 10,
+   "npz_keys": [
+    "scores",
+    "y",
+    "yl",
+    "units",
+    "wt",
+    "val_scores",
+    "channel_residual",
+    "val_channel",
+    "test_top3",
+    "test_all",
+    "val_top3",
+    "val_all"
+   ],
+   "has_channel": true,
+   "has_eval_rng": true,
+   "config": true,
+   "log": true,
+   "test_keys": true,
+   "all_ok": true
+  },
+  "t19_HPTLPT_full_s123": {
+   "encoder_keys": 170,
+   "head_keys": 10,
+   "npz_keys": [
+    "scores",
+    "y",
+    "yl",
+    "units",
+    "wt",
+    "val_scores",
+    "channel_residual",
+    "val_channel",
+    "test_top3",
+    "test_all",
+    "val_top3",
+    "val_all"
+   ],
+   "has_channel": true,
+   "has_eval_rng": true,
+   "config": true,
+   "log": true,
+   "test_keys": true,
+   "all_ok": true
+  }
+ },
+ "hashes": {
+  "t19_HPTLPT_full_s2024": {
+   "encoder_sha256": "696a8b21f555e585",
+   "head_sha256": "1ac172d93a66f299",
+   "npz_sha256": "5e4ec39860c4ce5c",
+   "config_hash": "a65c23a17d8544e0aeb8ac5f89b9f5604c0da949614aa34598c356953408a3dc"
+  },
+  "t19_HPTLPT_full_s789": {
+   "encoder_sha256": "5d01abe00b3ba445",
+   "head_sha256": "4f45cf3a8c2cba7a",
+   "npz_sha256": "117114a50b9e4c6b",
+   "config_hash": "91d0c8aad22cc11ffecf0585ddedf26b2f2d048886598906bf66057b4bce05c5"
+  },
+  "t19_HPTLPT_full_s123": {
+   "encoder_sha256": "50987322dfc3ca10",
+   "head_sha256": "f01d8722a8d36e39",
+   "npz_sha256": "b4e7b6dfb05b81f9",
+   "config_hash": "1177d0f91899e30506b26d368730590b934fc401413c3d4265c1761c1436711d"
+  }
+ },
+ "all_products_ok": true
+}

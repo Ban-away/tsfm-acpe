@@ -1,0 +1,14 @@
+{"tag": "t19_HPT_full_s456", "status": "started", "time": "2026-12-21 20:52:10", "gpu": 1, "pid": 99999, "log": "/tmp/tmp9f1n9adj/t/logs/t19_HPT_full_s456.1797857530973112280.codex_resume.log"}
+{"tag": "t19_HPTLPT_no_s123", "status": "started", "time": "2026-12-21 20:52:10", "gpu": 0, "pid": 99999, "log": "/tmp/tmp9f1n9adj/t/logs/t19_HPTLPT_no_s123.1797857530974283115.codex_resume.log"}
+{"tag": "t19_HPTLPT_no_s789", "status": "started", "time": "2026-12-21 20:52:10", "gpu": 2, "pid": 99999, "log": "/tmp/tmp9f1n9adj/t/logs/t19_HPTLPT_no_s789.1797857530975420503.codex_resume.log"}
+{"tag": "t19_HPTLPT_no_s2024", "status": "started", "time": "2026-12-21 20:52:10", "gpu": 3, "pid": 99999, "log": "/tmp/tmp9f1n9adj/t/logs/t19_HPTLPT_no_s2024.1797857530976463340.codex_resume.log"}
+{"tag": "nc_DS08c_full_s456", "status": "started", "time": "2026-12-21 20:52:10", "gpu": 1, "pid": 99999, "log": "/tmp/tmp9f1n9adj/d/logs/nc_DS08c_full_s456.1797857530977943261.codex_resume.log"}
+{"tag": "nc_DS08c_no_s456", "status": "started", "time": "2026-12-21 20:52:10", "gpu": 1, "pid": 99999, "log": "/tmp/tmp9f1n9adj/d/logs/nc_DS08c_no_s456.1797857530979252290.codex_resume.log"}
+{"tag": "nc_DS08c_full_s123", "status": "started", "time": "2026-12-21 20:52:10", "gpu": 0, "pid": 99999, "log": "/tmp/tmp9f1n9adj/d/logs/nc_DS08c_full_s123.1797857530980544425.codex_resume.log"}
+{"tag": "nc_DS08c_full_s789", "status": "started", "time": "2026-12-21 20:52:10", "gpu": 2, "pid": 99999, "log": "/tmp/tmp9f1n9adj/d/logs/nc_DS08c_full_s789.1797857530981757665.codex_resume.log"}
+{"tag": "nc_DS08c_full_s2024", "status": "started", "time": "2026-12-21 20:52:10", "gpu": 3, "pid": 99999, "log": "/tmp/tmp9f1n9adj/d/logs/nc_DS08c_full_s2024.1797857530983323610.codex_resume.log"}
+{"tag": "nc_DS08c_no_s123", "status": "started", "time": "2026-12-21 20:52:10", "gpu": 0, "pid": 99999, "log": "/tmp/tmp9f1n9adj/d/logs/nc_DS08c_no_s123.1797857530984761261.codex_resume.log"}
+{"tag": "nc_DS08c_no_s789", "status": "started", "time": "2026-12-21 20:52:10", "gpu": 2, "pid": 99999, "log": "/tmp/tmp9f1n9adj/d/logs/nc_DS08c_no_s789.1797857530986478327.codex_resume.log"}
+{"tag": "nc_DS08c_no_s2024", "status": "started", "time": "2026-12-21 20:52:10", "gpu": 3, "pid": 99999, "log": "/tmp/tmp9f1n9adj/d/logs/nc_DS08c_no_s2024.1797857530987751791.codex_resume.log"}
+{"tag": "trace42", "status": "diagnostic_started", "time": "2026-12-21 20:52:10", "gpu": 3, "pid": 99999, "log": "/tmp/tmp9f1n9adj/trace42/run.log"}
+{"tag": "replay123", "status": "diagnostic_started", "time": "2026-12-21 20:52:10", "gpu": 3, "pid": 99999, "log": "/tmp/tmp9f1n9adj/replay123/run.log"}
