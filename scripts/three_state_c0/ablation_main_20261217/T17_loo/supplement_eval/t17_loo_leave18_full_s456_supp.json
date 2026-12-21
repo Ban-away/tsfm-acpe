@@ -1,0 +1,16 @@
+{
+ "tag": "t17_loo_leave18_full_s456",
+ "leaveout_unit": 18,
+ "n_leaveout_windows": 14774,
+ "expected": 14774,
+ "grid_match": true,
+ "grid_func": "window_ends",
+ "hs_onset": 193289,
+ "threshold_p99_orig": 0.00109092949423939,
+ "leaveout_eval": {
+  "composite5": 0.949833850021224,
+  "auc_late": 0.9946495950124997,
+  "auc_full": 0.9558184502157507
+ },
+ "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
+}

@@ -5,12 +5,12 @@
  "branch": "experiment-minimal-verify",
  "gitee_path": "scripts/three_state_c0/ablation_main_20261217",
  "policy": "大权重(*.pt>50MB)与*.npz按原仓库gitignore不入Gitee，本地完整留存；本清单路径+大小+SHA256",
- "n_files": 3316,
- "n_gitee": 2404,
- "n_local_only": 912,
+ "n_files": 3349,
+ "n_gitee": 2427,
+ "n_local_only": 922,
  "big_weights_count": 200,
  "big_weights_bytes": 97511306906,
- "total_bytes": 101159608342,
+ "total_bytes": 101171295966,
  "files": [
   {
    "path": "G1_film_branch/README.md",
@@ -23219,10 +23219,242 @@
   },
   {
    "path": "T11_delivery_prep/t11_integration_report.md",
-   "size": 5410,
-   "sha256": "b48582c480bd9949fb6cadb2162d35bb26dd189bf6c243bc04629556f9c84e79",
+   "size": 7467,
+   "sha256": "77b72f536b9394552c14088edc8b895310228e5d00422aa55d2b82c681c25e48",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/leave10_s123.log",
+   "size": 518,
+   "sha256": "fbb7df4e4b17f922140c8674728140208a064d4ecea866054a49cef13f0c28c9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/leave10_s456.log",
+   "size": 516,
+   "sha256": "f04cb59e014790a436d5e6afb021e76edc1097e85f59c93870d02cb349f0877f",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/leave16_s123.log",
+   "size": 515,
+   "sha256": "b8a12b4058ef547e01dfd9469f61d26e76f2221098c2b6b1aa58becb88c442c4",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/leave16_s456.log",
+   "size": 516,
+   "sha256": "959a74032bffdd69ff474f4866429d0588c6753544b5b8261234b8008d2a5709",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/leave18_s123.log",
+   "size": 518,
+   "sha256": "388372049afab5993e2b52179dcaafd14e55150047cdabe49493ecc229d15467",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/leave18_s456.log",
+   "size": 517,
+   "sha256": "1afe967cf61b23846dcac73a7f51394e65ad33dd1622b21ac3bfcaa658dde3e5",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/leave2_s123.log",
+   "size": 516,
+   "sha256": "5620d9fdb4cb4e2d68944982901b26ca507cd1b779d009feb12c6bbc804bbd10",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/leave2_s456.log",
+   "size": 515,
+   "sha256": "9d5617ffa523af5649e41768ac3215fb0c0ff020cf6f8f3b07f900fd35a96852",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/leave5_s123.log",
+   "size": 516,
+   "sha256": "9811dd12c3f6ab7411ed8140c247fbce9c410fc1afdb80dea2a8af191fa7a4fb",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/leave5_s456.log",
+   "size": 516,
+   "sha256": "177fc07636c9589e2e6a5640fbb331619e2c1546a54d775ab9d4d1ef508366a5",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/schedule_ext.log",
+   "size": 516,
+   "sha256": "cf10b97de3beab8c96d4fddf3cdef01fa13812f08987430cacc322b3f949656b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave10_full_s123_leaveout.npz",
+   "size": 1233574,
+   "sha256": "c7c9f291448d24d94ee09beef1b92b9e301d905790a931ab6b0f8570e3884109",
+   "in_gitee": false,
+   "storage": "local_only(npz大文件，Gitee仅文本)"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave10_full_s123_supp.json",
+   "size": 497,
+   "sha256": "50a79d8b18ae8203eeab7f455036a50d074a3bf58a2cd06cdc14f868e457c783",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave10_full_s456_leaveout.npz",
+   "size": 1233574,
+   "sha256": "18958680d5a0b1e4ecd9664f69c77d110fc97ecde8e0c32aec7cc4697bdccefa",
+   "in_gitee": false,
+   "storage": "local_only(npz大文件，Gitee仅文本)"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave10_full_s456_supp.json",
+   "size": 498,
+   "sha256": "cb2156189dbe2494aa57da3e4cc5b9ba8e0303a72b5e5a3b1a23ca29ea1a749d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave16_full_s123_leaveout.npz",
+   "size": 991384,
+   "sha256": "db03c03f8bc1f0bd66ca70308c9c63a706c13ec1f60fe1eb0d60a55a74a129a1",
+   "in_gitee": false,
+   "storage": "local_only(npz大文件，Gitee仅文本)"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave16_full_s123_supp.json",
+   "size": 496,
+   "sha256": "68382996680ebf0000728509b8b1676162fa87851b7234e5834f46358d20766a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave16_full_s456_leaveout.npz",
+   "size": 991384,
+   "sha256": "268ae339caad436112626df5b24b744d36063a721e2d791ff7d8c52fd2daabcd",
+   "in_gitee": false,
+   "storage": "local_only(npz大文件，Gitee仅文本)"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave16_full_s456_supp.json",
+   "size": 497,
+   "sha256": "794bea04d56f82d03e2c7035b5e8848a59e90f9170d3c5f6e3e875f89031d68c",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave18_full_s123_leaveout.npz",
+   "size": 1153858,
+   "sha256": "7b8af0b0b22326f9f47798c6226784ae68ec98023756fba495d33127475cc8bc",
+   "in_gitee": false,
+   "storage": "local_only(npz大文件，Gitee仅文本)"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave18_full_s123_supp.json",
+   "size": 498,
+   "sha256": "749b31e4d018c665a4e96150e3563939eacb7fb420ccf99edfe5662ac5d60155",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave18_full_s456_leaveout.npz",
+   "size": 1153858,
+   "sha256": "bd879d8e587627fd549b4f0a5e6111010e526c517a6f753fabb74a052886a584",
+   "in_gitee": false,
+   "storage": "local_only(npz大文件，Gitee仅文本)"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave18_full_s456_supp.json",
+   "size": 495,
+   "sha256": "8724cae8abd2c9b4353cee8ccead7f7adc02fd00cfd8b972eefd2aa266a2fe5a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave2_full_s123_leaveout.npz",
+   "size": 1104718,
+   "sha256": "b4311a042b5ac7890624c311398bfcb5e00104004d1a4b23db026a39e864e279",
+   "in_gitee": false,
+   "storage": "local_only(npz大文件，Gitee仅文本)"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave2_full_s123_supp.json",
+   "size": 495,
+   "sha256": "0eafa39875dedb2fe04697397bf4ce8e83902d8371ffbfad614df09959614583",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave2_full_s456_leaveout.npz",
+   "size": 1104718,
+   "sha256": "c768ecaaa96ed52c6c93a65160ea8de8ef8df85ddf0c325193bbf9186e5f7dcf",
+   "in_gitee": false,
+   "storage": "local_only(npz大文件，Gitee仅文本)"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave2_full_s456_supp.json",
+   "size": 493,
+   "sha256": "2af58ec3e3692c3630890c78d9c4d05b46ac2f82e94d4dfb11de5ceae20fbdc6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave5_full_s123_leaveout.npz",
+   "size": 1337938,
+   "sha256": "1ae9e911e1a29343e5c5cb0268ed9a3f3ddd22e3f9d7a77d6294ae5d8e401a4c",
+   "in_gitee": false,
+   "storage": "local_only(npz大文件，Gitee仅文本)"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave5_full_s123_supp.json",
+   "size": 495,
+   "sha256": "c20bf6de805cfd03c3de4e94450743b8d1311fee5e1182b08c9f43867dd771d5",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave5_full_s456_leaveout.npz",
+   "size": 1337938,
+   "sha256": "5e6b6bac57ad539e697fb3707b350fadd22fcc40195125d50d5654903c7bf499",
+   "in_gitee": false,
+   "storage": "local_only(npz大文件，Gitee仅文本)"
+  },
+  {
+   "path": "T17_loo/supplement_eval/t17_loo_leave5_full_s456_supp.json",
+   "size": 496,
+   "sha256": "f2af34d292396bcff5cf1e54dc7bd6556960981ebb5cb49b1412a45e6147915b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T11_delivery_prep/t17_supplement_ext_evidence.json",
+   "size": 21362,
+   "sha256": "ca00225713a0bbe49d2ce4f64bcf237bab2f1dae29101e10cca75a574e9d7fd9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T11_delivery_prep/t17_supplement_ext.py",
+   "size": 4849,
+   "sha256": "ccb8a3fd59571b7ffd284c285851c6a5a738997dae6cb5628890170844efccf1",
    "in_gitee": true,
    "storage": "gitee+local"
   }
- ]
+ ],
+ "backup_semantics": "本地归档=全量（含npz/pt大文件）；Gitee=仅文本件+SHA256清单。不得表述为仓库完整双备份。"
 }

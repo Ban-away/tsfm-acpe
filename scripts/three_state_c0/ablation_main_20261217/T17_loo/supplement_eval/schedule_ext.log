@@ -1,0 +1,10 @@
+[gpu2 leave16 s123 supp] exit=0 2026-12-21 17:14:39
+[gpu0 leave2 s123 supp] exit=0 2026-12-21 17:14:42
+[gpu3 leave18 s123 supp] exit=0 2026-12-21 17:14:43
+[gpu1 leave5 s456 supp] exit=0 2026-12-21 17:14:49
+[gpu2 leave16 s456 supp] exit=0 2026-12-21 17:15:14
+[gpu0 leave2 s456 supp] exit=0 2026-12-21 17:15:20
+[gpu3 leave18 s456 supp] exit=0 2026-12-21 17:15:22
+[gpu1 leave10 s123 supp] exit=0 2026-12-21 17:15:29
+[gpu0 leave5 s123 supp] exit=0 2026-12-21 17:16:03
+[gpu1 leave10 s456 supp] exit=0 2026-12-21 17:16:09

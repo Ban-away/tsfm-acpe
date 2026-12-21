@@ -1,0 +1,4 @@
+t17_loo_leave16_full_s456 留出机整轨迹窗=12691 期望12691 grid_match=True hs起点=194619
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  88%|████████▊ | 150/170 [00:00<00:00, 1493.09it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1483.61it/s]
+t17_loo_leave16_full_s456 补评完成 grid_match=True eval={'composite5': 0.9380704859363215, 'auc_late': 0.9919894069799431, 'auc_full': 0.9295280477372185}
+T17_SUPPLEMENT_EVAL_DONE
