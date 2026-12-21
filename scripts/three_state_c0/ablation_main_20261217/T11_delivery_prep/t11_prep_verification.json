@@ -1,0 +1,11 @@
+{
+ "task": "t11交付准备（captain 2026-12-19指令）",
+ "scope": "G1-G4/P1-A/P1-B/P1-C（已完成验收组）",
+ "excluded": "T16未完成(runner进行中)；G5/G6不在本批清单；T17-T22未开始",
+ "authoritative_label": "v2_corrected(P0-A windows.csv)",
+ "issues": [],
+ "notes": [
+  "核定标签下 restoreIN 无 raw npz，无法重评 → F3 主族(main vs restoreIN)仅原标签历史口径可用；论文正文核定口径仅引用 main vs perwin（F3c/F3b_corrected）与 P1-B。旧0.8627/0.9831不得与核定0.9836/0.5176混排。"
+ ],
+ "all_ok": true
+}

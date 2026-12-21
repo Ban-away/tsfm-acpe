@@ -1,0 +1,13 @@
+HPC KEY_CHECK no_cross_partition_move=True n_train=1673 n_val=454
+HPC: dev=42 test=18 orig_healthy=134802 downsampled=2142 train_win=1673 val_win=454
+strict-stats hash=3fbe7064ebaf46a1 n_points=100380
+HPC: test边界核实PASS(wt+1<=len) 跨航班窗总数=0（口径：窗可跨航班边界,连续秒级采样）
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  69%|██████▉   | 117/170 [00:00<00:00, 1134.27it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1126.17it/s]
+Ep50 loss=39.8354 (582s)
+Ep100 loss=26.0336 (1164s)
+Ep150 loss=27.4221 (1746s)
+Ep200 loss=17.3450 (2329s)
+Ep250 loss=14.1778 (2911s)
+Ep300 loss=14.1601 (3494s)
+t19_HPC_no_s42: composite5=0.7923486819768267 thr=0.028500 test=208923 (3494s)
+T19_RUN_DONE

@@ -1,0 +1,23 @@
+{
+ "task": "t21_noncross",
+ "datasets": [
+  "DS04",
+  "DS07"
+ ],
+ "arms": [
+  "full",
+  "no"
+ ],
+ "seeds": [
+  123,
+  456,
+  789,
+  2024
+ ],
+ "version": "ea964b3279a29aad41cdd202c6c7cabb28e8d5c0",
+ "p0_ncm_sha256": "8835088426e6e3506442bb8df619858c19fdc889b954e8a683cb5d123e0b8e23",
+ "released_by": "Codex 14:22 formal scoped release",
+ "released_at": "2026-12-20 14:23:40",
+ "forbid_rerun_seed42": true,
+ "scope_note": "仅t21_noncross DS04/DS07 full/no×123/456/789/2024=16项;其他任务/子集/T19/DS02不放行"
+}

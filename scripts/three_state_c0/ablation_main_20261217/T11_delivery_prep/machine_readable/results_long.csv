@@ -1,0 +1,408 @@
+﻿experiment,arm,seed,metric,value,status,label_version,protocol,source
+G1-G4_corrected,concat,123,score,0.9099304862803418,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,2024,score,0.896709058699259,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,42,score,0.9286944769236504,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,456,score,0.90954733392085,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,789,score,0.9122125370789969,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,123,late,0.9747023964672309,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,2024,late,0.9715864902961008,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,42,late,0.9814057826658389,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,456,late,0.9745537941098769,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,789,late,0.9771181250611357,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,123,full,0.8768499312045387,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,2024,full,0.8784316262448477,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,42,full,0.8999816121021336,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,456,full,0.8844776556548946,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,789,full,0.8892547058442137,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,123,ap,0.9251584594544273,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,2024,ap,0.9215920153472241,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,42,ap,0.9391390196003836,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,456,ap,0.9273269593083319,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,789,ap,0.9309459607355894,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,123,f1,0.7743168841761827,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,2024,f1,0.7042261147359017,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,42,f1,0.8438956421467352,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,456,f1,0.7776875856120947,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,789,f1,0.7727574750830565,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,123,precision,0.9507981220657277,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,2024,precision,0.9507309941520468,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,42,precision,0.9561761663672492,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,456,precision,0.9482833281781627,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,789,precision,0.9524979524979525,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,123,recall,0.6530936922216967,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,2024,recall,0.5592294792965559,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,42,recall,0.7552134841123103,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,456,recall,0.659113385217354,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,789,recall,0.6500838457238681,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,123,fpr,0.07532343076185913,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,2024,fpr,0.06459032103497844,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,42,fpr,0.07714422616195496,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,456,fpr,0.08011499760421657,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,concat,789,fpr,0.07225682798275036,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,123,score,0.9034583040920738,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,2024,score,0.8996947695347629,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,42,score,0.9297249978769144,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,456,score,0.8878781959927432,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,789,score,0.9108208062497212,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,123,late,0.9767648305275413,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,2024,late,0.9760073198090599,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,42,late,0.9841680474203307,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,456,late,0.9693862462284119,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,789,late,0.9798256758362289,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,123,full,0.8850779520163016,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,2024,full,0.8407934762169487,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,42,full,0.902954515922467,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,456,full,0.8308037876556077,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,789,full,0.8878422289107242,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,123,ap,0.9294474332979918,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,2024,ap,0.9125298773624919,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,42,ap,0.9425067927711882,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,456,ap,0.9027315688796675,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,789,ap,0.9329188496839793,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,123,f1,0.7060549262488794,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,2024,f1,0.735332052328183,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,42,f1,0.8598699095022625,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,456,f1,0.7046163779188637,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,789,f1,0.7388959390862944,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,123,precision,0.95868987902036,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,2024,precision,0.9480114021989955,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,42,precision,0.9513950456323338,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,456,precision,0.9411426518145886,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,789,precision,0.9592915493924624,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,123,recall,0.5587995012254375,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,2024,recall,0.6005933697381434,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,42,recall,0.7844089951412478,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,456,recall,0.5630992819366213,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,789,recall,0.6008513565808143,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,123,fpr,0.05366554863440345,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,2024,fpr,0.07340680402491614,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,42,fpr,0.08931480594154288,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,456,fpr,0.07848586487781505,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,det,789,fpr,0.05682798275035937,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,42,score,0.9280110423813188,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,123,score,0.9096512258456542,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,456,score,0.9181424454268882,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,789,score,0.9331996842717452,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,2024,score,0.9266287253541368,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,42,late,0.9868045144544156,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,123,late,0.9784597147201889,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,456,late,0.9813032553410721,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,789,late,0.9853138060110053,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,2024,late,0.9861621922917935,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,42,full,0.9116230283563636,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,123,full,0.8721597996298067,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,456,full,0.8889186698435734,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,789,full,0.9063133389684428,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,2024,full,0.9123236721635389,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,42,ap,0.9492009140577105,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,123,ap,0.925647957478567,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,456,ap,0.9344630114090362,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,789,ap,0.9451271946085495,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,2024,ap,0.9491342603512882,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,42,f1,0.8959249618526165,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,123,f1,0.7639789928946555,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,456,f1,0.8057668012583913,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,789,f1,0.8658946231002326,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,2024,f1,0.8933330337280633,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,42,precision,0.9369221382644202,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,123,precision,0.951947135433374,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,456,precision,0.9504441327723235,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,789,precision,0.9542818680749715,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,2024,precision,0.9356114092064388,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,42,recall,0.858365223373608,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,123,recall,0.6380014619254418,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,456,recall,0.6993163348669218,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,789,recall,0.7924925828782732,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,2024,recall,0.8547104097691017,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,42,fpr,0.12879731672256828,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,123,fpr,0.07177767129851462,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,456,fpr,0.08126497364638237,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,789,fpr,0.08461907043603258,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,full,2024,fpr,0.13109726880689987,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,42,score,0.8716447537784452,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,123,score,0.8787697907213259,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,789,score,0.8756809005604687,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,2024,score,0.8863437685327057,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,42,late,0.9576889212653326,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,123,late,0.9600133572577658,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,789,late,0.9561023854067284,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,2024,late,0.9639877210106359,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,42,full,0.8416986614372652,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,123,full,0.845700801314715,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,789,full,0.8321553795294054,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,2024,full,0.8586897651353466,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,42,ap,0.8975239762601764,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,123,ap,0.9003524899947887,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,789,ap,0.8935360137328798,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,2024,ap,0.9080772452016911,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,42,f1,0.635052484851933,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,123,f1,0.6735919761931004,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,789,f1,0.6802951626127357,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,2024,f1,0.6861585632939116,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,42,precision,0.9382985877605918,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,123,precision,0.9377061756808592,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,789,precision,0.9334733368334208,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,2024,precision,0.9443146710873332,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,42,recall,0.4799415229823279,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,123,recall,0.5255621963279873,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,789,recall,0.535150707313927,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,2024,recall,0.538848518725545,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,42,fpr,0.07034020124580738,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,123,fpr,0.077815045519885,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,789,fpr,0.08500239578342118,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,no,2024,fpr,0.07081935793004313,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,123,score,0.5991742077218146,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,2024,score,0.5992549366384502,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,42,score,0.5993951994036155,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,456,score,0.5998837465914428,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,789,score,0.5964673520617086,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,123,late,0.5175500155752435,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,2024,late,0.518470582760824,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,42,late,0.5181547593910663,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,456,late,0.518888467696655,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,789,late,0.5149099978619143,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,123,full,0.5143717048964284,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,2024,full,0.5151344225383173,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,42,full,0.5153309289036513,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,456,full,0.5150032019665511,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,789,full,0.513155167754389,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,123,ap,0.7007858986937552,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,2024,ap,0.7009087854046532,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,42,ap,0.701437617302465,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,456,ap,0.7013703934360548,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,789,ap,0.6995812745645623,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,123,f1,0.10772964156422803,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,2024,f1,0.07960967676356984,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,42,f1,0.06971980992954285,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,456,f1,0.08641126259152879,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,789,f1,0.08262050512830908,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,123,precision,0.7202127659574468,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,2024,precision,0.7316890881913304,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,42,precision,0.7367965367965368,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,456,precision,0.7305061559507524,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,789,precision,0.7226950354609929,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,123,recall,0.0582190308294277,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,2024,recall,0.04209485316248871,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,42,recall,0.03659113385217354,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,456,recall,0.04592165799544223,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,789,recall,0.0438147654469622,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,123,fpr,0.050407283181600385,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,2024,fpr,0.034403449928126495,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,42,fpr,0.0291327264015333,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,456,fpr,0.037757546717776716,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,perwin,789,fpr,0.03747005270723527,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,123,score,0.9222686938330196,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,2024,score,0.909915172459541,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,42,score,0.918805527270349,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,456,score,0.9222797084214003,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,789,score,0.9215472456876009,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,123,late,0.9810051990090041,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,2024,late,0.9784762735135694,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,42,late,0.9798897088870583,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,456,late,0.9807764705661339,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,789,late,0.9801574831089297,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,123,full,0.895830162494008,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,2024,full,0.8805359681807162,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,42,full,0.889996967078493,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,456,full,0.8942636516337858,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,789,full,0.8947846812184403,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,123,ap,0.9381610557898139,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,2024,ap,0.9296890811372953,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,42,ap,0.9352318508915343,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,456,ap,0.937103355745982,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,789,ap,0.9368404129114234,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,123,f1,0.8114056781086161,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,2024,f1,0.7623318385650224,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,42,f1,0.8069245628807766,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,456,f1,0.8185119748723989,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,789,f1,0.8194954690178791,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,123,precision,0.9549449909773561,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,2024,precision,0.9514313284014152,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,42,precision,0.9515215232755097,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,456,precision,0.9533009431266076,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,789,precision,0.9520286803619189,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,123,recall,0.7053790256696908,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,2024,recall,0.6359375671840736,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,42,recall,0.7004772756589414,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,456,recall,0.7171174270112224,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,789,recall,0.719353312981038,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,123,fpr,0.07417345471969335,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,2024,fpr,0.07235265931959751,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,42,fpr,0.07954000958313369,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,456,fpr,0.07829420220412074,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,resid,789,fpr,0.08078581696214662,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,123,score,0.8859556325991195,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,2024,score,0.9298562463444864,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,42,score,0.9350732497209073,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,456,score,0.9263631034803215,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,789,score,0.9350376681722041,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,123,late,0.9688478018958888,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,2024,late,0.9855912150068527,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,42,late,0.9865426021662255,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,456,late,0.9838769326466977,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,789,late,0.9868386960756813,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,123,full,0.8425998394350216,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,2024,full,0.9123603346444952,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,42,full,0.9090560345485628,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,456,full,0.8995151301907465,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,789,full,0.9147482045737182,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,123,ap,0.9062472135073101,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,2024,ap,0.9480382925311388,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,42,ap,0.947761785891256,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,456,ap,0.9409597723069281,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,789,ap,0.9500670287698291,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,123,f1,0.6726007265063916,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,2024,f1,0.8942190532063722,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,42,f1,0.8804790086924358,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,456,f1,0.8627551855576082,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,789,f1,0.8962454399202411,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,123,precision,0.9470560674683742,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,2024,precision,0.9408385166896158,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,42,precision,0.9521976098804941,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,456,precision,0.9457090126115042,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,789,precision,0.9473558152902855,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,123,recall,0.5214774046523627,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,2024,recall,0.852001547921056,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,42,recall,0.8188072408307177,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,456,recall,0.7931805477920626,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,789,recall,0.8503676312508062,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,123,fpr,0.06497364638236704,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,2024,fpr,0.11940584571154768,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,42,fpr,0.09161475802587446,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,456,fpr,0.1014853857211308,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,sampnokl,789,fpr,0.10531863919501677,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,123,score,0.906552896215944,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,2024,score,0.8989981850335251,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,42,score,0.9305348077289312,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,456,score,0.9096510093462534,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,789,score,0.9085587408887807,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,123,late,0.9765047306058148,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,2024,late,0.9736574307861047,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,42,late,0.9845747775328935,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,456,late,0.9783419752098125,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,789,late,0.9790600289564713,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,123,full,0.8564952143358273,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,2024,full,0.8487401858844442,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,42,full,0.9040251365963279,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,456,full,0.8658870891595071,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,789,full,0.8535755128333209,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,123,ap,0.9183770525539887,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,2024,ap,0.9131691332684198,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,42,ap,0.9441479920439969,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,456,ap,0.9236198097565074,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,789,ap,0.9192665941369463,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,123,f1,0.7690774341937132,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,2024,f1,0.7294198639023486,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,42,f1,0.8783986347808039,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,456,f1,0.7648042823686851,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,789,f1,0.7882022753470656,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,123,precision,0.947961947961948,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,2024,precision,0.949276361130255,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,42,precision,0.9472296826817865,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,456,precision,0.9525,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,789,precision,0.9446212985764911,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,123,recall,0.6469880036118157,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,2024,recall,0.592251795158447,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,42,recall,0.8188932364449413,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,456,recall,0.6389044158747904,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,789,recall,0.6762265124478651,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,123,fpr,0.0791566842357451,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,2024,fpr,0.07053186391950168,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,42,fpr,0.10167704839482511,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,456,fpr,0.07101102060373742,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,scale,789,fpr,0.08835649257307139,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,123,score,0.9160423541229109,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,2024,score,0.9128588945262578,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,456,score,0.9121547829941286,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,789,score,0.9278552968928853,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,123,late,0.9785085511756573,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,2024,late,0.9775821844173923,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,456,late,0.976848628116733,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,789,late,0.9825626980285627,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,123,full,0.8809374012294323,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,2024,full,0.8841774415455937,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,456,full,0.8862539245285267,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,789,full,0.8960749347734391,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,123,ap,0.9313634063159064,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,2024,ap,0.9298438928986282,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,456,ap,0.9297821208412924,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,789,ap,0.9390057875178541,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,123,f1,0.8011639185257032,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,2024,f1,0.7850618218521322,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,456,f1,0.7768843198127131,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,789,f1,0.8335356674598164,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,123,precision,0.9501533742331288,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,2024,precision,0.950100775667257,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,456,precision,0.9516239635932922,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,789,precision,0.9573874728094149,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,123,recall,0.6925656791503634,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,2024,recall,0.668873887431741,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,456,recall,0.6563615255621963,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,789,recall,0.7380573590746872,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,123,fpr,0.08097747963584093,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,2024,fpr,0.07829420220412074,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,456,fpr,0.07436511739338764,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+G1-G4_corrected,shift,789,fpr,0.07321514135122185,converged,v2_corrected,"main DS02 (original runs, corrected labels)",corrected/corrected_per_seed.csv
+P1A_strict,full,42,composite5,0.9356606666338406,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,full,123,composite5,0.8833211845355236,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,full,456,composite5,0.9320900989686031,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,full,789,composite5,0.9173867271104926,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,full,2024,composite5,0.9195145862121891,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,no,42,composite5,0.8858174853489995,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,no,123,composite5,0.8781338294675196,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,no,789,composite5,0.8803194963985778,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,no,2024,composite5,0.8750090127212109,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,cnnae,42,composite5,0.9014341084228491,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,cnnae,123,composite5,0.9114398464915524,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,cnnae,456,composite5,0.89262599675573,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,cnnae,789,composite5,0.8640490047453426,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,cnnae,2024,composite5,0.9076192741553728,converged,v2_hsrow_20261218,strict train-window-only stats,p1a/p1a_recomputed.json
+P1A_strict,no,456,composite5,,diverged,v2_hsrow_20261218,strict,per_seed FAILED
+P1B_entry,IN,42,composite5,0.7776188471414326,converged,v2_hsrow_20261218,strict + internal-in,p1b/p1b_recomputed.json
+P1B_entry,IN,42,auc_late,0.877448660559262,converged,v2_hsrow_20261218,strict + internal-in,p1b/p1b_recomputed.json
+P1B_entry,IN,123,composite5,0.7810731621250615,converged,v2_hsrow_20261218,strict + internal-in,p1b/p1b_recomputed.json
+P1B_entry,IN,123,auc_late,0.8961464712014754,converged,v2_hsrow_20261218,strict + internal-in,p1b/p1b_recomputed.json
+P1B_entry,IN,456,composite5,0.7795174597906371,converged,v2_hsrow_20261218,strict + internal-in,p1b/p1b_recomputed.json
+P1B_entry,IN,456,auc_late,0.8885615324157897,converged,v2_hsrow_20261218,strict + internal-in,p1b/p1b_recomputed.json
+P1B_entry,IN,789,composite5,0.7839271321436359,converged,v2_hsrow_20261218,strict + internal-in,p1b/p1b_recomputed.json
+P1B_entry,IN,789,auc_late,0.8777213846852392,converged,v2_hsrow_20261218,strict + internal-in,p1b/p1b_recomputed.json
+P1B_entry,IN,2024,composite5,0.7932634056835968,converged,v2_hsrow_20261218,strict + internal-in,p1b/p1b_recomputed.json
+P1B_entry,IN,2024,auc_late,0.8830960334364386,converged,v2_hsrow_20261218,strict + internal-in,p1b/p1b_recomputed.json
+P1C_event,cnnae,42,fa_per_100h_unit_equal,34.84187051499186,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,cnnae,123,fa_per_100h_unit_equal,64.41944329751372,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,cnnae,456,fa_per_100h_unit_equal,65.81694200896544,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,cnnae,789,fa_per_100h_unit_equal,115.1017295999106,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,cnnae,2024,fa_per_100h_unit_equal,59.07436555220519,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,cnnae,42,fa_per_100h_pooled,34.43421765024364,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,cnnae,123,fa_per_100h_pooled,63.02111532214402,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,cnnae,456,fa_per_100h_pooled,53.275582024905255,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,cnnae,789,fa_per_100h_pooled,104.60205739036276,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,cnnae,2024,fa_per_100h_pooled,56.52409312398484,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,full,42,fa_per_100h_unit_equal,65.85689833743214,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,full,123,fa_per_100h_unit_equal,10.56004299227478,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,full,456,fa_per_100h_unit_equal,72.73003978579646,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,full,789,fa_per_100h_unit_equal,15.682409527315125,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,full,2024,fa_per_100h_unit_equal,30.486653880756435,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,full,42,fa_per_100h_pooled,52.62587980508934,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,full,123,fa_per_100h_pooled,10.395235517054683,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,full,456,fa_per_100h_pooled,59.772604223064434,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,full,789,fa_per_100h_pooled,15.592853275582026,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,full,2024,fa_per_100h_pooled,28.58689767190038,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,knn,0,fa_per_100h_unit_equal,89.13026149615838,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,knn,0,fa_per_100h_pooled,64.32051976177586,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,lof,0,fa_per_100h_unit_equal,28.575887740107014,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,lof,0,fa_per_100h_pooled,21.440173253925284,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,mad,0,fa_per_100h_unit_equal,107.06899804331049,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,mad,0,fa_per_100h_pooled,114.99729290741745,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,no,42,fa_per_100h_unit_equal,28.312001546474157,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,no,123,fa_per_100h_unit_equal,38.68928965694744,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,no,789,fa_per_100h_unit_equal,31.521606659822154,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,no,2024,fa_per_100h_unit_equal,26.981639862742313,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,no,42,fa_per_100h_pooled,27.287493232268545,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,no,123,fa_per_100h_pooled,35.733622089875475,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,no,789,fa_per_100h_pooled,29.2365998917163,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,no,2024,fa_per_100h_pooled,25.33838657282079,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,ols,0,fa_per_100h_unit_equal,6.40844034303416,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,ols,0,fa_per_100h_pooled,6.497022198159177,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,pca,0,fa_per_100h_unit_equal,29.485836194246726,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json
+P1C_event,pca,0,fa_per_100h_pooled,23.389279913373038,ok,v2_hsrow_20261218,"k3 confirm, global P99",p1c/p1c_recomputed.json

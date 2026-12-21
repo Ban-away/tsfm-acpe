@@ -1,0 +1,284 @@
+{
+ "group": "P1B_entry",
+ "base": "D:\\Personal\\wxw\\西北工业大学\\学习\\0-毕业论文\\方案与实验\\实验结果\\主配置消融_20261217\\P1B_entry",
+ "n_files": 39,
+ "total_bytes": 2451507480,
+ "failed_records": [],
+ "empty_failed_sentinels": [],
+ "rollback_versions": [],
+ "files": [
+  {
+   "path": "checkpoints/p1b_in_s123.encoder.pt",
+   "bytes": 477990123,
+   "md5": "be345cd6d172f32d467f1fab38316cd1",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/p1b_in_s123.head.pt",
+   "bytes": 8493653,
+   "md5": "26a6934b075da311c5b8f3485b1ef036",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/p1b_in_s2024.encoder.pt",
+   "bytes": 477990299,
+   "md5": "732e3a4ae6e9a401b7fac8988d9028b1",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/p1b_in_s2024.head.pt",
+   "bytes": 8493669,
+   "md5": "92a6f38e44ccbe015f341d792fd7a4c4",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/p1b_in_s42.encoder.pt",
+   "bytes": 477989947,
+   "md5": "a9cbe518b2332e0d1be1d56bc5dfabde",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/p1b_in_s42.head.pt",
+   "bytes": 8493637,
+   "md5": "902d11e39857af9f0961ca8635f60d04",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/p1b_in_s456.encoder.pt",
+   "bytes": 477990123,
+   "md5": "69316271c336291581c33a8e52a679c1",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/p1b_in_s456.head.pt",
+   "bytes": 8493653,
+   "md5": "362dce20092b1d11652424a09b2e450a",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/p1b_in_s789.encoder.pt",
+   "bytes": 477990123,
+   "md5": "916e9254e79d635038fff6756d3f76b2",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/p1b_in_s789.head.pt",
+   "bytes": 8493653,
+   "md5": "b3c2ef32997de75f53958d351834718c",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "configs/p1b_in_s123.json",
+   "bytes": 74770,
+   "md5": "6dce1f86191934fe1afd963b078c6269",
+   "class": "config",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "configs/p1b_in_s2024.json",
+   "bytes": 74723,
+   "md5": "e7bfee952782b0d36497470ae718b8c4",
+   "class": "config",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "configs/p1b_in_s42.json",
+   "bytes": 74760,
+   "md5": "4032b64ce79e36b75a5b6263b7c3c909",
+   "class": "config",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "configs/p1b_in_s456.json",
+   "bytes": 74715,
+   "md5": "ced7b87b2a4d0d73f48be407aef08b93",
+   "class": "config",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "configs/p1b_in_s789.json",
+   "bytes": 74746,
+   "md5": "ebe8e09520e37642b761c45e5f0bbb40",
+   "class": "config",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/autofinish.log",
+   "bytes": 7755,
+   "md5": "0c910ee605cad8c96bdef349c5ccdb63",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/p1b_in_s123.log",
+   "bytes": 1419,
+   "md5": "fb926b4a4fd101ac0d3993e19b1feb30",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/p1b_in_s2024.log",
+   "bytes": 1419,
+   "md5": "5ba071feca8e0552706c8ceca1587087",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/p1b_in_s42.log",
+   "bytes": 1420,
+   "md5": "d0f3e4c57cd1f325ddb2b7b25b3fd2a1",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/p1b_in_s456.log",
+   "bytes": 1416,
+   "md5": "d5382d86a392a733e62acc0e96b913c8",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/p1b_in_s789.log",
+   "bytes": 1418,
+   "md5": "7a3c177b04ab2bb06280c05a9b41dc49",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/queue_gpu0.log",
+   "bytes": 363,
+   "md5": "c6265c97d4aa35a63366ffbb9a0beeb6",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/p1b_in_s123.json",
+   "bytes": 20497,
+   "md5": "22d9c74b19b06d80a685580a4235ecf8",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/p1b_in_s123.p1a_eval.json",
+   "bytes": 3381,
+   "md5": "873ba4b3196770b23dbf5a51eb8c9a80",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/p1b_in_s2024.json",
+   "bytes": 20390,
+   "md5": "145ac2f497c2d3d75b7f0ad93448747d",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/p1b_in_s2024.p1a_eval.json",
+   "bytes": 3386,
+   "md5": "c897fc2a1bfef8f7f6357503b96f75ca",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/p1b_in_s42.json",
+   "bytes": 20481,
+   "md5": "ffe645acf1d7d72d2eb4926c1fe2695c",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/p1b_in_s42.p1a_eval.json",
+   "bytes": 3388,
+   "md5": "78a40f915806e673551d3e70c6610a37",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/p1b_in_s456.json",
+   "bytes": 20397,
+   "md5": "d8461fbd0e1509abadcfac69994ef8ff",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/p1b_in_s456.p1a_eval.json",
+   "bytes": 3370,
+   "md5": "7612c6574bc291c6446fbb4da57c60b0",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/p1b_in_s789.json",
+   "bytes": 20462,
+   "md5": "f40f148320a6cd9b756ca723e290072a",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/p1b_in_s789.p1a_eval.json",
+   "bytes": 3385,
+   "md5": "f15d7dd756cb191b18ec7feed51b2d88",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "raw_scores/p1b_in_s123.npz",
+   "bytes": 3722173,
+   "md5": "9c3d12e4b8724f958f1884bb8753037c",
+   "class": "raw_scores",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "raw_scores/p1b_in_s2024.npz",
+   "bytes": 3715096,
+   "md5": "a19e017dd473fdfe6d7faff3e1d4cc80",
+   "class": "raw_scores",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "raw_scores/p1b_in_s42.npz",
+   "bytes": 3707693,
+   "md5": "a3d07fbb05c728fca59c04cd31aa0a2d",
+   "class": "raw_scores",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "raw_scores/p1b_in_s456.npz",
+   "bytes": 3730585,
+   "md5": "56baedd31fe08712e13190f1a38b0f2d",
+   "class": "raw_scores",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "raw_scores/p1b_in_s789.npz",
+   "bytes": 3702292,
+   "md5": "d787bb45def9cf925583fd50c4f5136d",
+   "class": "raw_scores",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "summary/p1b_summary.json",
+   "bytes": 2045,
+   "md5": "acdee60ce0e202a8cdcda9d69d4c93ff",
+   "class": "summary",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "summary/p1b_table.md",
+   "bytes": 655,
+   "md5": "5cf613f81aa4f1a9ce7e0666857066f3",
+   "class": "summary",
+   "empty_failed_sentinel": false
+  }
+ ]
+}

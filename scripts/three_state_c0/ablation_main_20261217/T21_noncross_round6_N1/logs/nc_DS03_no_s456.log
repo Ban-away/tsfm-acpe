@@ -1,0 +1,12 @@
+labels v2 official_check: {'applicable': False, 'reason': '无 DS03 官�[nc_DS03_no_s456] exit=3 2026-12-21 05:30:02
+T21_NONCROSS_RUNNER_FAILED
+, 3, 4, 5, 6, 7, 8, 9] test=[10, 11, 12, 13, 14, 15]
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+strict-stats: n_points=132120 hash=024facd8acbd9606
+训练窗:2202 验证窗:550
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  89%|████████▉ | 152/170 [00:00<00:00, 1518.48it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1452.43it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=36.9839 (765s)
+DIVERGED at ep 65: loss=nan

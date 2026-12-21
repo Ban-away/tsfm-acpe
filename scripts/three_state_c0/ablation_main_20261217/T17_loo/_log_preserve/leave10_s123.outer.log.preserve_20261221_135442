@@ -1,0 +1,58 @@
+[T17 LOO] leave10 tu=[2, 5, 16, 18] seed=123 gpu=3 tag=t17_loo_leave10_full_s123
+labels v2 official_check: {'applicable': True, 'n_checked': 9, 'all_match': True, 'mismatch': []}
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+strict-stats: n_points=85500 hash=a586515d9307758f
+训练窗:1425 验证窗:356
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  84%|████████▍ | 143/170 [00:00<00:00, 1418.11it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1324.07it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+Traceback (most recent call last):
+  File "/root/autodl-tmp/code/scripts/three_state_c0/t17_loo_runner.py", line 31, in <module>
+    exec(compile(src, f"{S}/p0_ncm.py", "exec"), g)
+  File "/root/autodl-tmp/code/scripts/three_state_c0/p0_ncm.py", line 372, in <module>
+    h = pipe.model.encode(context=context, group_ids=gid)[0].last_hidden_state
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/chronos-src/src/chronos/chronos2/model.py", line 629, in encode
+    encoder_outputs: Chronos2EncoderOutput = self.encoder(
+                                             ^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/chronos-src/src/chronos/chronos2/model.py", line 173, in forward
+    layer_outputs: Chronos2EncoderBlockOutput = layer_module(
+                                                ^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/chronos-src/src/chronos/chronos2/model.py", line 77, in forward
+    group_self_attn_outputs: AttentionOutput = self.layer[1](
+                                               ^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/chronos-src/src/chronos/chronos2/layers.py", line 404, in forward
+    attention_output: AttentionOutput = self.self_attention(
+                                        ^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/chronos-src/src/chronos/chronos2/layers.py", line 328, in forward
+    attn_output, attn_weights = self._sdpa_attention(query_states, key_states, value_states, mask)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/chronos-src/src/chronos/chronos2/layers.py", line 259, in _sdpa_attention
+    attn_output = nn.functional.scaled_dot_product_attention(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 222.00 MiB. GPU 0 has a total capacity of 23.57 GiB of which 172.19 MiB is free. Process 147587 has 1.43 GiB memory in use. Process 148542 has 12.24 GiB memory in use. Including non-PyTorch memory, this process has 9.71 GiB memory in use. Of the allocated memory 9.39 GiB is allocated by PyTorch, and 29.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

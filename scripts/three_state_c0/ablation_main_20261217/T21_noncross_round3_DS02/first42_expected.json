@@ -1,0 +1,632 @@
+{
+ "tags": [
+  "nc_DS02_full_s123",
+  "nc_DS02_full_s456",
+  "nc_DS02_full_s789",
+  "nc_DS02_full_s2024",
+  "nc_DS02_no_s123",
+  "nc_DS02_no_s456",
+  "nc_DS02_no_s789",
+  "nc_DS02_no_s2024",
+  "nc_DS02_cnnae_s123",
+  "nc_DS02_cnnae_s456",
+  "nc_DS02_cnnae_s789",
+  "nc_DS02_cnnae_s2024"
+ ],
+ "seeds": [
+  123,
+  456,
+  789,
+  2024
+ ],
+ "datasets": [
+  "DS02"
+ ],
+ "arms": [
+  "full",
+  "no",
+  "cnnae"
+ ],
+ "expected_sample_counts": {
+  "nc_DS02_full_s123": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_full_s456": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_full_s789": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_full_s2024": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_no_s123": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_no_s456": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_no_s789": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_no_s2024": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_cnnae_s123": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_cnnae_s456": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_cnnae_s789": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_cnnae_s2024": [
+   1710,
+   427,
+   33428
+  ]
+ },
+ "frozen_at": "2026-12-20 14:53:41",
+ "round": 3,
+ "items": {
+  "nc_DS02_no_s123": {
+   "tag": "nc_DS02_no_s123",
+   "dataset": "DS02",
+   "arm": "no",
+   "seed": 123,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1710,
+    427,
+    33428
+   ],
+   "status": "failed"
+  },
+  "nc_DS02_full_s123": {
+   "tag": "nc_DS02_full_s123",
+   "dataset": "DS02",
+   "arm": "full",
+   "seed": 123,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1710,
+    427,
+    33428
+   ],
+   "config_hash": "824612080d78cb651ef0272e21f19d67fd151eb8bc48df6d763032c0bb44747b",
+   "train_units": [
+    2,
+    5,
+    10,
+    16,
+    18
+   ],
+   "test_units": [
+    11,
+    14,
+    15,
+    20
+   ],
+   "partition_hash": "f22f6292374b922bf812322a978ac358bb3414919635d24888dee03245e1cf92",
+   "stats_hash": "a83ded411f52dcd7b7e83857e9feb833033b44d6e9d63a7887d5ef718bad093a",
+   "status": "converged",
+   "composite5": 0.9134702771119271,
+   "n_windows": 33428,
+   "sample_counts_actual": [
+    1710,
+    427,
+    33428
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS02_cnnae_s123": {
+   "tag": "nc_DS02_cnnae_s123",
+   "dataset": "DS02",
+   "arm": "cnnae",
+   "seed": 123,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "config_hash": "ae3de2c4b5d90f8e15b0fcd016813a2cb1d36b652cc4b7dbfdf48f35e0f4b9c9",
+   "train_units": [
+    2,
+    5,
+    10,
+    16,
+    18
+   ],
+   "test_units": [
+    11,
+    14,
+    15,
+    20
+   ],
+   "partition_hash": "f22f6292374b922bf812322a978ac358bb3414919635d24888dee03245e1cf92",
+   "n_windows": 33428,
+   "status": "converged",
+   "composite5": 0.9195759895339904,
+   "noncross_flight": true,
+   "key_check": {
+    "key_check_tag": "nc_DS02_full_s123",
+    "stats_sha256": "a83ded411f52dcd7b7e83857e9feb833033b44d6e9d63a7887d5ef718bad093a",
+    "train_units": [
+     2,
+     5,
+     10,
+     16,
+     18
+    ],
+    "test_units": [
+     11,
+     14,
+     15,
+     20
+    ],
+    "train_windows": 1710,
+    "val_windows": 427,
+    "test_windows": 33428,
+    "channel_order": [
+     "T24",
+     "T30",
+     "T48",
+     "T50",
+     "P15",
+     "P2",
+     "P21",
+     "P24",
+     "Ps30",
+     "P40",
+     "P50",
+     "Nf",
+     "Nc",
+     "Wf"
+    ],
+    "mismatch": [],
+    "ref_test_windows": 33428
+   }
+  },
+  "nc_DS02_full_s456": {
+   "tag": "nc_DS02_full_s456",
+   "dataset": "DS02",
+   "arm": "full",
+   "seed": 456,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1710,
+    427,
+    33428
+   ],
+   "config_hash": "20eb6ac456c912b0e3cf7f0c746b8adf2b18c839135ab413f537b5ab600d20d5",
+   "train_units": [
+    2,
+    5,
+    10,
+    16,
+    18
+   ],
+   "test_units": [
+    11,
+    14,
+    15,
+    20
+   ],
+   "partition_hash": "f22f6292374b922bf812322a978ac358bb3414919635d24888dee03245e1cf92",
+   "stats_hash": "a83ded411f52dcd7b7e83857e9feb833033b44d6e9d63a7887d5ef718bad093a",
+   "status": "converged",
+   "composite5": 0.9362413603190044,
+   "n_windows": 33428,
+   "sample_counts_actual": [
+    1710,
+    427,
+    33428
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS02_cnnae_s456": {
+   "tag": "nc_DS02_cnnae_s456",
+   "dataset": "DS02",
+   "arm": "cnnae",
+   "seed": 456,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "config_hash": "d3fd1f68af403d4efb3be51c85b2b4e6c8a81fc22491a075d1e04178bfc21234",
+   "train_units": [
+    2,
+    5,
+    10,
+    16,
+    18
+   ],
+   "test_units": [
+    11,
+    14,
+    15,
+    20
+   ],
+   "partition_hash": "f22f6292374b922bf812322a978ac358bb3414919635d24888dee03245e1cf92",
+   "n_windows": 33428,
+   "status": "converged",
+   "composite5": 0.8527650744333206,
+   "noncross_flight": true,
+   "key_check": {
+    "key_check_tag": "nc_DS02_full_s456",
+    "stats_sha256": "a83ded411f52dcd7b7e83857e9feb833033b44d6e9d63a7887d5ef718bad093a",
+    "train_units": [
+     2,
+     5,
+     10,
+     16,
+     18
+    ],
+    "test_units": [
+     11,
+     14,
+     15,
+     20
+    ],
+    "train_windows": 1710,
+    "val_windows": 427,
+    "test_windows": 33428,
+    "channel_order": [
+     "T24",
+     "T30",
+     "T48",
+     "T50",
+     "P15",
+     "P2",
+     "P21",
+     "P24",
+     "Ps30",
+     "P40",
+     "P50",
+     "Nf",
+     "Nc",
+     "Wf"
+    ],
+    "mismatch": [],
+    "ref_test_windows": 33428
+   }
+  },
+  "nc_DS02_no_s456": {
+   "tag": "nc_DS02_no_s456",
+   "dataset": "DS02",
+   "arm": "no",
+   "seed": 456,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1710,
+    427,
+    33428
+   ],
+   "config_hash": "c6c48db0de5c0b0b805bab60996d697cb483e3ede252817878d073fba86c6169",
+   "train_units": [
+    2,
+    5,
+    10,
+    16,
+    18
+   ],
+   "test_units": [
+    11,
+    14,
+    15,
+    20
+   ],
+   "partition_hash": "f22f6292374b922bf812322a978ac358bb3414919635d24888dee03245e1cf92",
+   "stats_hash": "a83ded411f52dcd7b7e83857e9feb833033b44d6e9d63a7887d5ef718bad093a",
+   "status": "converged",
+   "composite5": 0.9075342896375151,
+   "n_windows": 33428,
+   "sample_counts_actual": [
+    1710,
+    427,
+    33428
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS02_full_s789": {
+   "tag": "nc_DS02_full_s789",
+   "dataset": "DS02",
+   "arm": "full",
+   "seed": 789,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1710,
+    427,
+    33428
+   ],
+   "config_hash": "edcaae8d5f38a4a4ca2735ef5c694a94dd2852e14407155b48b7574216c6a9f9",
+   "train_units": [
+    2,
+    5,
+    10,
+    16,
+    18
+   ],
+   "test_units": [
+    11,
+    14,
+    15,
+    20
+   ],
+   "partition_hash": "f22f6292374b922bf812322a978ac358bb3414919635d24888dee03245e1cf92",
+   "stats_hash": "a83ded411f52dcd7b7e83857e9feb833033b44d6e9d63a7887d5ef718bad093a",
+   "status": "converged",
+   "composite5": 0.9279524272193062,
+   "n_windows": 33428,
+   "sample_counts_actual": [
+    1710,
+    427,
+    33428
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS02_cnnae_s789": {
+   "tag": "nc_DS02_cnnae_s789",
+   "dataset": "DS02",
+   "arm": "cnnae",
+   "seed": 789,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "config_hash": "c128ade22590f035f71a47d641ff83a5bc2c4d5fd6495aa7cfc42c57a0e66684",
+   "train_units": [
+    2,
+    5,
+    10,
+    16,
+    18
+   ],
+   "test_units": [
+    11,
+    14,
+    15,
+    20
+   ],
+   "partition_hash": "f22f6292374b922bf812322a978ac358bb3414919635d24888dee03245e1cf92",
+   "n_windows": 33428,
+   "status": "converged",
+   "composite5": 0.9111099066996987,
+   "noncross_flight": true,
+   "key_check": {
+    "key_check_tag": "nc_DS02_full_s789",
+    "stats_sha256": "a83ded411f52dcd7b7e83857e9feb833033b44d6e9d63a7887d5ef718bad093a",
+    "train_units": [
+     2,
+     5,
+     10,
+     16,
+     18
+    ],
+    "test_units": [
+     11,
+     14,
+     15,
+     20
+    ],
+    "train_windows": 1710,
+    "val_windows": 427,
+    "test_windows": 33428,
+    "channel_order": [
+     "T24",
+     "T30",
+     "T48",
+     "T50",
+     "P15",
+     "P2",
+     "P21",
+     "P24",
+     "Ps30",
+     "P40",
+     "P50",
+     "Nf",
+     "Nc",
+     "Wf"
+    ],
+    "mismatch": [],
+    "ref_test_windows": 33428
+   }
+  },
+  "nc_DS02_no_s789": {
+   "tag": "nc_DS02_no_s789",
+   "dataset": "DS02",
+   "arm": "no",
+   "seed": 789,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1710,
+    427,
+    33428
+   ],
+   "config_hash": "71eee41290531fdd11eb37fc81b4bca56eedb84f189b0cf260445ffb32d208ed",
+   "train_units": [
+    2,
+    5,
+    10,
+    16,
+    18
+   ],
+   "test_units": [
+    11,
+    14,
+    15,
+    20
+   ],
+   "partition_hash": "f22f6292374b922bf812322a978ac358bb3414919635d24888dee03245e1cf92",
+   "stats_hash": "a83ded411f52dcd7b7e83857e9feb833033b44d6e9d63a7887d5ef718bad093a",
+   "status": "converged",
+   "composite5": 0.8900498795383764,
+   "n_windows": 33428,
+   "sample_counts_actual": [
+    1710,
+    427,
+    33428
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS02_no_s2024": {
+   "tag": "nc_DS02_no_s2024",
+   "dataset": "DS02",
+   "arm": "no",
+   "seed": 2024,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1710,
+    427,
+    33428
+   ],
+   "config_hash": "672699af839f19a1a0c8ac7aaa5697513c0e1fa4d96a62b46e54075d80335e1e",
+   "train_units": [
+    2,
+    5,
+    10,
+    16,
+    18
+   ],
+   "test_units": [
+    11,
+    14,
+    15,
+    20
+   ],
+   "partition_hash": "f22f6292374b922bf812322a978ac358bb3414919635d24888dee03245e1cf92",
+   "stats_hash": "a83ded411f52dcd7b7e83857e9feb833033b44d6e9d63a7887d5ef718bad093a",
+   "status": "converged",
+   "composite5": 0.8873793948552157,
+   "n_windows": 33428,
+   "sample_counts_actual": [
+    1710,
+    427,
+    33428
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS02_full_s2024": {
+   "tag": "nc_DS02_full_s2024",
+   "dataset": "DS02",
+   "arm": "full",
+   "seed": 2024,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1710,
+    427,
+    33428
+   ],
+   "config_hash": "d17bf68594227ddc91f2d3cac4c963f31e0663a08d5b6adb491fa27eca1dfa45",
+   "train_units": [
+    2,
+    5,
+    10,
+    16,
+    18
+   ],
+   "test_units": [
+    11,
+    14,
+    15,
+    20
+   ],
+   "partition_hash": "f22f6292374b922bf812322a978ac358bb3414919635d24888dee03245e1cf92",
+   "stats_hash": "a83ded411f52dcd7b7e83857e9feb833033b44d6e9d63a7887d5ef718bad093a",
+   "status": "converged",
+   "composite5": 0.9213991365593233,
+   "n_windows": 33428,
+   "sample_counts_actual": [
+    1710,
+    427,
+    33428
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS02_cnnae_s2024": {
+   "tag": "nc_DS02_cnnae_s2024",
+   "dataset": "DS02",
+   "arm": "cnnae",
+   "seed": 2024,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "config_hash": "101f5eff104de0f3a71930ec7dae7375b4409e8598d7e48b44c3dffe1f958e46",
+   "train_units": [
+    2,
+    5,
+    10,
+    16,
+    18
+   ],
+   "test_units": [
+    11,
+    14,
+    15,
+    20
+   ],
+   "partition_hash": "f22f6292374b922bf812322a978ac358bb3414919635d24888dee03245e1cf92",
+   "n_windows": 33428,
+   "status": "converged",
+   "composite5": 0.9079242244517358,
+   "noncross_flight": true,
+   "key_check": {
+    "key_check_tag": "nc_DS02_full_s2024",
+    "stats_sha256": "a83ded411f52dcd7b7e83857e9feb833033b44d6e9d63a7887d5ef718bad093a",
+    "train_units": [
+     2,
+     5,
+     10,
+     16,
+     18
+    ],
+    "test_units": [
+     11,
+     14,
+     15,
+     20
+    ],
+    "train_windows": 1710,
+    "val_windows": 427,
+    "test_windows": 33428,
+    "channel_order": [
+     "T24",
+     "T30",
+     "T48",
+     "T50",
+     "P15",
+     "P2",
+     "P21",
+     "P24",
+     "Ps30",
+     "P40",
+     "P50",
+     "Nf",
+     "Nc",
+     "Wf"
+    ],
+    "mismatch": [],
+    "ref_test_windows": 33428
+   }
+  }
+ }
+}

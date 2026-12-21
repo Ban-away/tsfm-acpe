@@ -1,0 +1,26 @@
+labels v2 official_check: {'applicable': False, 'reason': '无 DS05 官方[nc_DS05_full_s456] exit=0 2026-12-21 07:26:11
+T21_NONCROSS_RUNNER_DONE
+3, 4, 5, 6] test=[7, 8, 9, 10]
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+strict-stats: n_points=95640 hash=5f166286fbace89e
+训练窗:1594 验证窗:398
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  88%|████████▊ | 150/170 [00:00<00:00, 1498.05it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1432.39it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=42.0256 (547s)
+  Ep 100: loss=46.6637 (1095s)
+  Ep 150: loss=26.2634 (1642s)
+  Ep 200: loss=22.3267 (2189s)
+  Ep 250: loss=18.1930 (2735s)
+  Ep 300: loss=14.1048 (3282s)
+开始评测...
+P1A eval: composite5=0.8298743337870983 thr=0.041356 det1%=0.21557503867973182 det5%=0.4862300154718927
+警告: full编码器ckpt约477MB/run，注意磁盘
+新协议输出完成: /root/autodl-tmp/code/runs/ablation_main_20261217/T21_noncross_round6_N1 (thr_P99=0.041356)
+
+=> finetune_c0:
+   8指标: max_P85(val) 综合=0.7529 F1=0.7147 FPR=0.1841 AUC_l=0.9572 AUC_f=0.7825 acc=0.6696
+   5指标: max_P93(val) 综合=0.7928 F1=0.6813 FPR=0.1086 AUC_l=0.9572
+   TP=17532 FP=2446 FN=11553 TN=10840 n_pos=29085 n_neg=13286 (3373s)
+DONE

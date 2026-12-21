@@ -1,0 +1,13 @@
+LPCHPC KEY_CHECK no_cross_partition_move=True n_train=1670 n_val=457
+LPCHPC: dev=42 test=18 orig_healthy=133713 downsampled=2142 train_win=1670 val_win=457
+strict-stats hash=a157b90d6d3d6474 n_points=100200
+LPCHPC: test边界核实PASS(wt+1<=len) 跨航班窗总数=0（口径：窗可跨航班边界,连续秒级采样）
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  90%|█████████ | 153/170 [00:00<00:00, 1518.14it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1481.59it/s]
+Ep50 loss=65.8539 (578s)
+Ep100 loss=48.8911 (1157s)
+Ep150 loss=27.0063 (1736s)
+Ep200 loss=17.6181 (2315s)
+Ep250 loss=8.3976 (2894s)
+Ep300 loss=13.4927 (3473s)
+t19_LPCHPC_no_s42: composite5=0.8066807916531827 thr=0.015298 test=229675 (3473s)
+T19_RUN_DONE

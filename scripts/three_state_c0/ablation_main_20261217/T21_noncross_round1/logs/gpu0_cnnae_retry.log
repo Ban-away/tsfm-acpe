@@ -1,0 +1,10 @@
+strict-stats hash=a83ded411f52dcd7
+KEY_CHECK_PASS vs nc_DS02_full_s42
+Ep50 loss=0.0219 (3s)
+Ep100 loss=0.0118 (5s)
+Ep150 loss=0.0091 (7s)
+Ep200 loss=0.0072 (11s)
+Ep250 loss=0.0066 (13s)
+early stop @Ep300 best_val=0.0066
+P1A CNN-AE s42: composite5=0.9036304843402607 thr=0.004121 ep=300
+DONE

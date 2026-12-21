@@ -1,0 +1,8 @@
+{
+ "file": "/root/autodl-tmp/code/runs/ablation_main_20261217/T21_noncross_round1/configs/nc_DS02_full_s42.json",
+ "original_config_hash_in_manifest": "d86da44ac71fb53b8063629d291e95cc1569929c7de070736e57fe3beef74b03",
+ "current_config_hash": "035a73c4be938ffc673b9b71aea62f372ef136341d770f85d681833f5c353a71",
+ "revision_reason": "补test_windows字段(原config未写=None,从per_seed权威值33428补);仅test_windows字段差异,训练代码/数据/划分/统计不变",
+ "revised_at": "2026-12-20 14:23:40",
+ "note": "保留原始config_hash记录于manifest,修订另记;禁止仅覆写历史"
+}

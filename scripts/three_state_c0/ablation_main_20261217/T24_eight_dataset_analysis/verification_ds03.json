@@ -1,0 +1,114 @@
+{
+ "n_pairs": 4,
+ "seeds": [
+  42,
+  123,
+  789,
+  2024
+ ],
+ "per_seed": [
+  {
+   "seed": 42,
+   "arm": "full",
+   "round": "T21_noncross_round4_N1",
+   "composite5_recomputed": 0.9501243026720836,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 42,
+   "arm": "no",
+   "round": "T21_noncross_round4_N1",
+   "composite5_recomputed": 0.8941412029381037,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 123,
+   "arm": "full",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.8837951825779122,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 123,
+   "arm": "no",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.8767421713881536,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 789,
+   "arm": "full",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.9398429989935565,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 789,
+   "arm": "no",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.8702661449328304,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 2024,
+   "arm": "full",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.9144199755659048,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 2024,
+   "arm": "no",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.8663530594287125,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  }
+ ],
+ "codex_3pct_full_gain_pp": {
+  "42": {
+   "recomputed": 30.444367332775414,
+   "codex_expected": 30.44,
+   "match": true
+  },
+  "123": {
+   "recomputed": 11.424547365842708,
+   "codex_expected": 11.42,
+   "match": true
+  },
+  "789": {
+   "recomputed": 27.701006307280927,
+   "codex_expected": 27.7,
+   "match": true
+  },
+  "2024": {
+   "recomputed": 17.03169969994489,
+   "codex_expected": 17.03,
+   "match": true
+  }
+ },
+ "all_match": true
+}

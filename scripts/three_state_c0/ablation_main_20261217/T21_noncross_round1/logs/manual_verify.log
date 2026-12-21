@@ -1,0 +1,6 @@
+2026-12-20 14:19:07 CNN-AE核验: converged=True samples=(1710, 427, 33428) match=True manifest=True composite5=0.9036304843402607
+2026-12-20 14:39:07 全9项终态,运行verify_noncross固定清单验收
+2026-12-20 14:39:07 verify_noncross_exit=0
+VERIFY_NONCROSS_PASS 9/9项全过 → AWAITING_CODEX_RELEASE written
+
+2026-12-20 14:39:07 MANUAL_VERIFY_WAITER_DONE

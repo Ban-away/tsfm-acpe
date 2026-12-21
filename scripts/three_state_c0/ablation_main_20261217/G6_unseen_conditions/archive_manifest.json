@@ -350,63 +350,63 @@
  "T16_matched/t16_interp_full_s2024": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:02:19"
  },
  "T16_matched/t16_interp_full_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:02:49"
  },
  "T16_matched/t16_interp_full_s456": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:03:36"
  },
  "T16_matched/t16_interp_full_s789": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:04:16"
  },
  "T16_matched/t16_interp_nofilm_s123": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:04:39"
  },
  "T16_matched/t16_interp_nofilm_s2024": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:05:14"
  },
  "T16_matched/t16_interp_nofilm_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:06:00"
  },
  "T16_matched/t16_interp_nofilm_s456": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:06:35"
  },
  "T16_matched/t16_interp_nofilm_s789": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:07:14"
  },
@@ -448,56 +448,56 @@
  "P1A_strict/p1a_full_s123": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:07:46"
  },
  "P1A_strict/p1a_full_s2024": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:07:59"
  },
  "P1A_strict/p1a_full_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:08:17"
  },
  "P1A_strict/p1a_full_s456": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:08:40"
  },
  "P1A_strict/p1a_full_s789": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:09:02"
  },
  "P1A_strict/p1a_no_s123": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:09:53"
  },
  "P1A_strict/p1a_no_s2024": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:11:34"
  },
  "P1A_strict/p1a_no_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:14:42"
  },
@@ -511,119 +511,119 @@
  "P1A_strict/p1a_no_s789": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:17:03"
  },
  "P1B_entry/p1b_in_s123": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:17:55"
  },
  "P1B_entry/p1b_in_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:18:42"
  },
  "T18_pointwise/t18_extrap_full_s123": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:20:11"
  },
  "T18_pointwise/t18_extrap_full_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:25:33"
  },
  "T18_pointwise/t18_extrap_full_s456": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:29:59"
  },
  "T18_pointwise/t18_interp_full_s123": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:35:51"
  },
  "T18_pointwise/t18_interp_full_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:42:24"
  },
  "T18_pointwise/t18_interp_full_s456": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 17:52:39"
  },
  "P1B_entry/p1b_in_s456": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 18:20:43"
  },
  "T18_pointwise/t18_extrap_full_s2024": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 18:24:25"
  },
  "T18_pointwise/t18_extrap_full_s789": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 18:28:57"
  },
  "T18_pointwise/t18_interp_full_s789": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 18:32:06"
  },
  "P1B_entry/p1b_in_s789": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 18:57:23"
  },
  "T18_pointwise/t18_interp_full_s2024": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 19:10:27"
  },
  "T18_pointwise/t18_extrap_nofilm_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 19:37:55"
  },
  "P1B_entry/p1b_in_s2024": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 20:09:40"
  },
@@ -686,14 +686,14 @@
  "T18_pointwise/t18_extrap_nofilm_s123": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 20:31:12"
  },
  "T18_pointwise/t18_interp_nofilm_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 20:40:40"
  },
@@ -721,14 +721,14 @@
  "T18_pointwise/t18_extrap_nofilm_s456": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 21:15:33"
  },
  "T18_pointwise/t18_interp_nofilm_s123": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 21:32:04"
  },
@@ -798,14 +798,14 @@
  "T18_pointwise/t18_extrap_nofilm_s789": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 22:12:22"
  },
  "T18_pointwise/t18_interp_nofilm_s456": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-19 23:05:19"
  },
@@ -973,28 +973,28 @@
  "T18_pointwise/t18_extrap_scale_s123": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 00:05:29"
  },
  "T18_pointwise/t18_extrap_scale_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 00:10:02"
  },
  "T18_pointwise/t18_interp_nofilm_s2024": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 00:11:55"
  },
  "T18_pointwise/t18_interp_nofilm_s789": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 00:12:49"
  },
@@ -1092,7 +1092,7 @@
  "T18_pointwise/t18_interp_scale_s456": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 02:00:43"
  },
@@ -1106,14 +1106,14 @@
  "T18_pointwise/t18_extrap_shift_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 03:00:53"
  },
  "T18_pointwise/t18_interp_scale_s2024": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 03:01:06"
  },
@@ -1141,14 +1141,14 @@
  "T18_pointwise/t18_extrap_shift_s456": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 04:31:14"
  },
  "T18_pointwise/t18_interp_shift_s456": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 04:31:37"
  },
@@ -1183,14 +1183,14 @@
  "T21_N1/t21_DS07_full_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 08:30:50"
  },
  "T21_N1/t21_DS07_no_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 08:31:02"
  },
@@ -1218,49 +1218,49 @@
  "T19_AGTF30/t19_ALL_full_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 10:47:05"
  },
  "T19_AGTF30/t19_HPTLPT_full_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 10:47:16"
  },
  "T19_AGTF30/t19_HPTLPT_no_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 10:47:27"
  },
  "T19_AGTF30/t19_HPT_full_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 10:47:41"
  },
  "T19_AGTF30/t19_ALL_no_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 11:15:41"
  },
  "T19_AGTF30/t19_HPT_no_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 11:15:58"
  },
  "T19_AGTF30/t19_LPCHPC_no_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 11:16:12"
  },
@@ -1274,8 +1274,1958 @@
  "T19_AGTF30/t19_LPCHPC_full_s42": {
   "complete": true,
   "failed_run": false,
-  "ckpt_deleted": false,
+  "ckpt_deleted": true,
   "ckpt_archived": true,
   "archived_at": "2026-12-20 12:17:40"
+ },
+ "G1_film_branch/g1_no_s456": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-20 12:47:05"
+ },
+ "G1_film_branch/g1_scale_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:06"
+ },
+ "G1_film_branch/g1_scale_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:07"
+ },
+ "G1_film_branch/g1_scale_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:08"
+ },
+ "G1_film_branch/g1_scale_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:09"
+ },
+ "G1_film_branch/g1_scale_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:10"
+ },
+ "G1_film_branch/g1_shift_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:11"
+ },
+ "G1_film_branch/g1_shift_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:12"
+ },
+ "G1_film_branch/g1_shift_s42": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-20 12:47:12"
+ },
+ "G1_film_branch/g1_shift_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:13"
+ },
+ "G1_film_branch/g1_shift_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:14"
+ },
+ "G2_strict_vae/g2_det_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:15"
+ },
+ "G2_strict_vae/g2_det_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:16"
+ },
+ "G2_strict_vae/g2_det_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:17"
+ },
+ "G2_strict_vae/g2_det_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:17"
+ },
+ "G2_strict_vae/g2_det_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:18"
+ },
+ "G2_strict_vae/g2_sampnokl_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:19"
+ },
+ "G2_strict_vae/g2_sampnokl_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:20"
+ },
+ "G2_strict_vae/g2_sampnokl_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:20"
+ },
+ "G2_strict_vae/g2_sampnokl_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:21"
+ },
+ "G2_strict_vae/g2_sampnokl_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:22"
+ },
+ "G3_norm_identity/g3_perwin_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:23"
+ },
+ "G3_norm_identity/g3_perwin_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:24"
+ },
+ "G3_norm_identity/g3_perwin_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:24"
+ },
+ "G3_norm_identity/g3_perwin_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:25"
+ },
+ "G3_norm_identity/g3_perwin_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:26"
+ },
+ "G4_mod_position/g4_concat_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:27"
+ },
+ "G4_mod_position/g4_concat_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:28"
+ },
+ "G4_mod_position/g4_concat_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:29"
+ },
+ "G4_mod_position/g4_concat_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:29"
+ },
+ "G4_mod_position/g4_concat_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:30"
+ },
+ "G4_mod_position/g4_repr_s123": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-20 12:47:30"
+ },
+ "G4_mod_position/g4_repr_s2024": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-20 12:47:30"
+ },
+ "G4_mod_position/g4_repr_s42": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-20 12:47:31"
+ },
+ "G4_mod_position/g4_repr_s456": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-20 12:47:31"
+ },
+ "G4_mod_position/g4_repr_s789": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-20 12:47:31"
+ },
+ "G4_mod_position/g4_resid_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:32"
+ },
+ "G4_mod_position/g4_resid_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:33"
+ },
+ "G4_mod_position/g4_resid_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:34"
+ },
+ "G4_mod_position/g4_resid_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:35"
+ },
+ "G4_mod_position/g4_resid_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:47:35"
+ },
+ "T20_MUSE/t20_0_CF_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:48:31"
+ },
+ "T20_MUSE/t20_0_CF_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:48:32"
+ },
+ "T20_MUSE/t20_1_TF_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:48:32"
+ },
+ "T20_MUSE/t20_1_TF_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:48:33"
+ },
+ "T20_MUSE/t20_2_TE_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:48:33"
+ },
+ "T20_MUSE/t20_2_TE_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:48:33"
+ },
+ "T20_MUSE/t20_3_CFTF_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:48:34"
+ },
+ "T20_MUSE/t20_3_CFTF_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:48:34"
+ },
+ "T20_MUSE/t20_4_CFTE_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:48:34"
+ },
+ "T20_MUSE/t20_4_CFTE_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:48:35"
+ },
+ "T20_MUSE/t20_real_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:48:35"
+ },
+ "T20_MUSE/t20_real_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 12:48:36"
+ },
+ "T21_noncross_round1/nc_DS07_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 13:23:51"
+ },
+ "T21_noncross_round1/nc_DS07_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 13:26:35"
+ },
+ "T21_noncross_round1/nc_DS04_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 13:42:42"
+ },
+ "T21_noncross_round1/nc_DS04_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 13:45:58"
+ },
+ "T21_noncross_round1/nc_DS02_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 14:18:18"
+ },
+ "T21_noncross_round1/nc_DS02_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 14:20:23"
+ },
+ "T21_noncross_round1/nc_DS02_cnnae_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 14:26:07"
+ },
+ "T21_noncross_round1/t19_HPTLPT_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 14:45:08"
+ },
+ "T21_noncross_round1/t19_HPTLPT_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 14:49:34"
+ },
+ "T21_noncross_round2/nc_DS04_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 15:52:17"
+ },
+ "T21_noncross_round2/nc_DS04_full_s456": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-20 15:52:17"
+ },
+ "T21_noncross_round2/nc_DS04_no_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 15:53:54"
+ },
+ "T21_noncross_round2/nc_DS04_no_s456": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-20 15:53:55"
+ },
+ "T21_noncross_round2/nc_DS07_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 15:55:37"
+ },
+ "T21_noncross_round2/nc_DS07_no_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 15:57:01"
+ },
+ "T21_noncross_round2/nc_DS07_full_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 16:50:55"
+ },
+ "T21_noncross_round2/nc_DS07_no_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 16:55:41"
+ },
+ "T21_noncross_round2/nc_DS04_full_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 17:20:44"
+ },
+ "T21_noncross_round2/nc_DS04_no_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 18:01:31"
+ },
+ "T21_noncross_round2/nc_DS07_full_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 18:24:25"
+ },
+ "T21_noncross_round2/nc_DS07_no_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 18:50:01"
+ },
+ "T21_noncross_round3_DS02/nc_DS02_no_s123": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-20 18:50:02"
+ },
+ "T21_noncross_round2/nc_DS04_full_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 19:28:20"
+ },
+ "T21_noncross_round2/nc_DS04_no_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 19:52:36"
+ },
+ "T21_noncross_round2/nc_DS07_full_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 20:10:59"
+ },
+ "T21_noncross_round2/nc_DS07_no_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 20:29:53"
+ },
+ "T21_noncross_round3_DS02/nc_DS02_cnnae_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 20:30:04"
+ },
+ "T21_noncross_round3_DS02/nc_DS02_cnnae_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 20:30:14"
+ },
+ "T21_noncross_round3_DS02/nc_DS02_cnnae_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 20:30:24"
+ },
+ "T21_noncross_round3_DS02/nc_DS02_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 21:01:45"
+ },
+ "T21_noncross_round3_DS02/nc_DS02_full_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 21:32:22"
+ },
+ "T21_noncross_round3_DS02/nc_DS02_full_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 22:00:17"
+ },
+ "T21_noncross_round3_DS02/nc_DS02_no_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 23:00:38"
+ },
+ "T21_noncross_round3_DS02/nc_DS02_no_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 23:29:30"
+ },
+ "T21_noncross_round4_N1/nc_DS01_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 23:29:33"
+ },
+ "T21_noncross_round4_N1/nc_DS01_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 23:29:35"
+ },
+ "T21_noncross_round4_N1/nc_DS03_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-20 23:57:15"
+ },
+ "T21_noncross_round4_N1/nc_DS03_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:09:58"
+ },
+ "T21_noncross_round4_N1/nc_DS05_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:12:41"
+ },
+ "T21_noncross_round4_N1/nc_DS05_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:14:31"
+ },
+ "T21_noncross_round4_N1/nc_DS06_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:15:58"
+ },
+ "T21_noncross_round4_N1/nc_DS06_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:17:35"
+ },
+ "T21_noncross_round4_N1/nc_DS08a_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:19:02"
+ },
+ "T21_noncross_round4_N1/nc_DS08c_no_s42": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-21 00:19:02"
+ },
+ "T19_unit_holdout/t19_HPTLPT_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:20:27"
+ },
+ "T19_unit_holdout/t19_HPTLPT_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:21:50"
+ },
+ "T21_noncross_round3_DS02/nc_DS02_cnnae_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:37:09"
+ },
+ "T21_noncross_round3_DS02/nc_DS02_full_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:38:25"
+ },
+ "T21_noncross_round3_DS02/nc_DS02_no_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:39:44"
+ },
+ "T21_noncross_round4_N1/nc_DS08a_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:41:07"
+ },
+ "T21_noncross_round4_N1/nc_DS08c_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:42:23"
+ },
+ "T19_unit_holdout/t19_HPT_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 00:59:00"
+ },
+ "T19_unit_holdout/t19_HPT_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 01:00:31"
+ },
+ "T19_unit_holdout/t19_LPCHPC_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 01:32:33"
+ },
+ "T19_unit_holdout/t19_LPCHPC_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 01:33:47"
+ },
+ "T19_unit_holdout/t19_HPC_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 02:01:56"
+ },
+ "T19_unit_holdout/t19_HPC_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 02:18:30"
+ },
+ "T19_unit_holdout/t19_ALL_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 02:31:46"
+ },
+ "T19_unit_holdout/t19_ALL_no_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 02:46:54"
+ },
+ "T21_noncross_round5_DS01/nc_DS01_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 03:40:30",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 02:57:32",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS01_full_s123] exit=0 2026-12-21 02:57:32\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round5_DS01/nc_DS01_full_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 03:42:21",
+  "supp_t30": {
+   "log_corruption": {
+    "utf8_strict_ok": false,
+    "errors": [
+     {
+      "start": 74,
+      "end": 75,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"able': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS01_full_s2024] exit=0 2026-12-21 0\""
+     }
+    ],
+    "chars_replaced": 1,
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "at": "2026-12-21 05:36:19",
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 03:27:56",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 74,
+      "end": 75,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"able': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS01_full_s2024] exit=0 2026-12-21 0\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS01_full_s2024] exit=0 2026-12-21 03:27:56\"",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round5_DS01/nc_DS01_full_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 03:43:44",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 02:58:39",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS01_full_s456] exit=0 2026-12-21 02:58:39\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round5_DS01/nc_DS01_full_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 03:45:00",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 03:23:15",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS01_full_s789] exit=0 2026-12-21 03:23:15\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round5_DS01/nc_DS01_no_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 04:01:50",
+  "supp_t30": {
+   "log_corruption": {
+    "utf8_strict_ok": false,
+    "errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s123] exit=0 2026-12-21 03:5\""
+     }
+    ],
+    "chars_replaced": 1,
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "at": "2026-12-21 05:36:19",
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 03:52:54",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s123] exit=0 2026-12-21 03:5\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s123] exit=0 2026-12-21 03:52:54\"",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round5_DS01/nc_DS01_no_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 04:03:07",
+  "supp_t30": {
+   "log_corruption": {
+    "utf8_strict_ok": false,
+    "errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s456] exit=0 2026-12-21 03:5\""
+     }
+    ],
+    "chars_replaced": 1,
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "at": "2026-12-21 05:36:19",
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 03:52:56",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s456] exit=0 2026-12-21 03:5\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s456] exit=0 2026-12-21 03:52:56\"",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round5_DS01/nc_DS01_no_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 04:19:36",
+  "supp_t30": {
+   "log_corruption": {
+    "utf8_strict_ok": false,
+    "errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s789] exit=0 2026-12-21 04:1\""
+     }
+    ],
+    "chars_replaced": 1,
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "at": "2026-12-21 05:36:19",
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 04:18:05",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s789] exit=0 2026-12-21 04:1\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s789] exit=0 2026-12-21 04:18:05\"",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round5_DS01/nc_DS01_no_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 04:31:47",
+  "supp_t30": {
+   "log_corruption": {
+    "utf8_strict_ok": false,
+    "errors": [
+     {
+      "start": 71,
+      "end": 73,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96[nc_DS01_no_s2024] exit=0 2026-12-21 04:\""
+     }
+    ],
+    "chars_replaced": 1,
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "at": "2026-12-21 05:36:19",
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 04:22:56",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 73,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96[nc_DS01_no_s2024] exit=0 2026-12-21 04:\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96[nc_DS01_no_s2024] exit=0 2026-12-21 04:22:56\"",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS03_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 05:17:11",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 05:12:56",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS03_full_s123] exit=0 2026-12-21 05:12:56\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS03_full_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 05:18:37",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 05:11:26",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS03_full_s456] exit=0 2026-12-21 05:11:26\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS03_no_s456": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-21 05:33:54",
+  "supp_t30": {
+   "failure_trio_archived": true,
+   "trio_sha256": {
+    "nc_DS03_no_s456.log": "44b440cfe2de9c7e13fa39c5bbf8ba0a659fac7c9e810b4b1c625048b9eb1140",
+    "nc_DS03_no_s456.FAILED.json": "e39af795c22f7507bd6e57317c54d075c6a9966cf196015186bd3a61632fc79c",
+    "nc_DS03_no_s456.outer_exit.json": "93d43aa773d3267545fd0fcca8b6e2667bbedf212791fdae529f911cb30e4cee"
+   },
+   "log_corruption": {
+    "bytes": 811,
+    "utf8_strict_ok": false,
+    "errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s456] exit=3 2026-12-21 05:3\""
+     }
+    ],
+    "head_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s456] exit=3 2026-12-21 05:30:02\\nT21_NONCROSS_RUNNER_FAILED\\n, 3, 4, 5, 6, 7,\"",
+    "chars_replaced": 1,
+    "official_check_present": true,
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=3 2026-12-21 05:30:02",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s456] exit=3 2026-12-21 05:3\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s456] exit=3 2026-12-21 05:30:02\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   },
+   "at": "2026-12-21 05:36:19"
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS03_full_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 05:39:02",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 05:37:14",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS03_full_s789] exit=0 2026-12-21 05:37:14\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS03_full_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 05:47:11",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 05:42:23",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 74,
+      "end": 75,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"able': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS03_full_s2024] exit=0 2026-12-21 0\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS03_full_s2024] exit=0 2026-12-21 05:42:23\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS03_no_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 06:32:06",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 06:29:38",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s123] exit=0 2026-12-21 06:2\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s123] exit=0 2026-12-21 06:29:38\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS05_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 06:47:18",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 06:39:49",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS05_full_s123] exit=0 2026-12-21 06:39:49\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS03_no_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 07:02:05",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 06:56:24",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 73,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96[nc_DS03_no_s2024] exit=0 2026-12-21 06:\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96[nc_DS03_no_s2024] exit=0 2026-12-21 06:56:24\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS03_no_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 07:03:21",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 06:49:50",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s789] exit=0 2026-12-21 06:4\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s789] exit=0 2026-12-21 06:49:50\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS05_full_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 07:32:07",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 07:26:11",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS05_full_s456] exit=0 2026-12-21 07:26:11\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS05_full_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 07:47:09",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 07:37:11",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS05_full_s789] exit=0 2026-12-21 07:37:11\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS05_full_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 08:02:11",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 07:47:40",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 74,
+      "end": 75,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"able': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS05_full_s2024] exit=0 2026-12-21 0\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS05_full_s2024] exit=0 2026-12-21 07:47:40\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS05_no_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 08:03:31",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 07:53:32",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6[nc_DS05_no_s123] exit=0 2026-12-21 07:5\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6[nc_DS05_no_s123] exit=0 2026-12-21 07:53:32\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS05_no_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 08:32:19",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 08:22:52",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6[nc_DS05_no_s456] exit=0 2026-12-21 08:2\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6[nc_DS05_no_s456] exit=0 2026-12-21 08:22:52\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS05_no_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 08:47:16",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 08:44:59",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 73,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96[nc_DS05_no_s2024] exit=0 2026-12-21 08:\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96[nc_DS05_no_s2024] exit=0 2026-12-21 08:44:59\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS05_no_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 08:48:42",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 08:34:08",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6[nc_DS05_no_s789] exit=0 2026-12-21 08:3\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6[nc_DS05_no_s789] exit=0 2026-12-21 08:34:08\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS06_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 09:02:10",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 08:50:25",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS06_full_s123] exit=0 2026-12-21 08:50:25\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS06_full_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 09:32:15",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 09:19:20",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS06_full_s456] exit=0 2026-12-21 09:19:20\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS06_full_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 09:48:45",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 09:31:10",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS06_full_s789] exit=0 2026-12-21 09:31:10\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS06_full_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 09:47:20",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 09:42:29",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 74,
+      "end": 75,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"able': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS06_full_s2024] exit=0 2026-12-21 0\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS06_full_s2024] exit=0 2026-12-21 09:42:29\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS06_no_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 10:05:29",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 09:47:23",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6[nc_DS06_no_s123] exit=0 2026-12-21 09:4\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6[nc_DS06_no_s123] exit=0 2026-12-21 09:47:23\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS06_no_s789": {
+  "complete": true,
+  "failed_run": true,
+  "ckpt_deleted": false,
+  "ckpt_archived": false,
+  "archived_at": "2026-12-21 10:05:29",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=3 2026-12-21 09:48:47",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6[nc_DS06_no_s789] exit=3 2026-12-21 09:4\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6[nc_DS06_no_s789] exit=3 2026-12-21 09:48:47\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   },
+   "failure_trio_archived": true,
+   "trio_sha256": {
+    "nc_DS06_no_s789.FAILED.json": "fea0fa8a3b3c0a7a1a96a51b2e0730fa38930ea5c11100226dade4c8cf6576ea",
+    "nc_DS06_no_s789.outer_exit.json": "654587c4a25b8d6060a0ae8e813d4d72943dfda47560f690e1199af84dc97523",
+    "nc_DS06_no_s789.log": "d7c15150d951073bf4b53cb71540d73d01d651c4371c88e0b4f79edfb9ecefa1"
+   },
+   "failed_content": {
+    "diverged_epoch": 92,
+    "final_loss": "nan",
+    "outer_exit_code": 3
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS06_no_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 10:22:02",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 10:15:40",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 72,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6[nc_DS06_no_s456] exit=0 2026-12-21 10:1\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6[nc_DS06_no_s456] exit=0 2026-12-21 10:15:40\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS06_no_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 10:47:19",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 10:39:56",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 71,
+      "end": 73,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96[nc_DS06_no_s2024] exit=0 2026-12-21 10:\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96[nc_DS06_no_s2024] exit=0 2026-12-21 10:39:56\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS08a_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 11:17:12",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 11:03:30",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS08a_full_s123] exit=0 2026-12-21 11:03:30\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS08a_full_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 11:18:40",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 11:05:18",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS08a_full_s456] exit=0 2026-12-21 11:05:18\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS08a_full_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 11:35:19",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 11:31:10",
+    "encoding_break": false,
+    "encoding_errors": [],
+    "replacement_chars": 0,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS08a_full_s789] exit=0 2026-12-21 11:31:10\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS08a_full_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 12:02:14",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 11:56:40",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 75,
+      "end": 76,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"ble': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS08a_full_s2024] exit=0 2026-12-21 \""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS08a_full_s2024] exit=0 2026-12-21 11:56:40\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS08a_no_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 12:32:23",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 12:19:29",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 72,
+      "end": 73,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"icable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6[nc_DS08a_no_s123] exit=0 2026-12-21 12:\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6[nc_DS08a_no_s123] exit=0 2026-12-21 12:19:29\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS08a_no_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": true,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 12:33:51",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 12:21:27",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 72,
+      "end": 73,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"icable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6[nc_DS08a_no_s456] exit=0 2026-12-21 12:\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6[nc_DS08a_no_s456] exit=0 2026-12-21 12:21:27\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS08a_no_s789": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 13:03:18",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 12:46:44",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 72,
+      "end": 73,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"icable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6[nc_DS08a_no_s789] exit=0 2026-12-21 12:\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6[nc_DS08a_no_s789] exit=0 2026-12-21 12:46:44\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T21_noncross_round6_N1/nc_DS08a_no_s2024": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 13:17:19",
+  "supp_t30": {
+   "log_corruption": {
+    "first_line_overwrite": true,
+    "official_check_truncated": true,
+    "exit_insertion": "exit=0 2026-12-21 13:13:00",
+    "encoding_break": true,
+    "encoding_errors": [
+     {
+      "start": 72,
+      "end": 74,
+      "reason": "invalid continuation byte",
+      "context_repr": "b\"icable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96[nc_DS08a_no_s2024] exit=0 2026-12-21 13\""
+     }
+    ],
+    "replacement_chars": 1,
+    "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96[nc_DS08a_no_s2024] exit=0 2026-12-21 13:13:00\"",
+    "note": "首行覆盖与编码断裂独立标注；原件保留不拼造",
+    "incremental_at": "2026-12-21 13:42:01"
+   }
+  }
+ },
+ "T17_loo/t17_loo_leave10_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 15:36:46"
+ },
+ "T17_loo/t17_loo_leave10_full_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 15:38:09"
+ },
+ "T17_loo/t17_loo_leave16_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 15:39:34"
+ },
+ "T17_loo/t17_loo_leave16_full_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 15:40:59"
+ },
+ "T17_loo/t17_loo_leave18_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 15:42:29"
+ },
+ "T17_loo/t17_loo_leave2_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 15:43:57"
+ },
+ "T17_loo/t17_loo_leave2_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 15:45:32"
+ },
+ "T17_loo/t17_loo_leave5_full_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 15:47:01"
+ },
+ "T17_loo/t17_loo_leave10_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 16:17:39"
+ },
+ "T17_loo/t17_loo_leave18_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 16:19:15"
+ },
+ "T17_loo/t17_loo_leave18_full_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 16:20:51"
+ },
+ "T17_loo/t17_loo_leave2_full_s456": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 16:22:26"
+ },
+ "T17_loo/t17_loo_leave16_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 17:02:35"
+ },
+ "T17_loo/t17_loo_leave5_full_s42": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 17:04:05"
+ },
+ "T17_loo/t17_loo_leave5_full_s123": {
+  "complete": true,
+  "failed_run": false,
+  "ckpt_deleted": false,
+  "ckpt_archived": true,
+  "archived_at": "2026-12-21 17:17:52"
  }
 }

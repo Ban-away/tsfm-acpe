@@ -1,0 +1,3 @@
+[nc_DS08c_no_s42] start 2026-12-20 22:50:01 expected=(2089, 522, 35057)
+[nc_DS08c_no_s42] exit=3 2026-12-20 23:06:48
+T21_NONCROSS_RUNNER_FAILED

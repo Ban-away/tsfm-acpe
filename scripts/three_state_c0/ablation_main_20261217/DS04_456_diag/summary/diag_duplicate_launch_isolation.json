@@ -1,0 +1,11 @@
+{
+ "issue": "diag_DS04_full_s456重复launch: 12:32:09 GPU2(PID138627首进程) + 12:34:10 GPU3(PID138980第二次)共享输出",
+ "first_process_last_ckpt_tmp_FileNotFoundError": true,
+ "exit0_12:49:20仅第二次": true,
+ "mark": "重复尝试+共享文件风险",
+ "evidence_attribution": "按PID/时间/批次/哈希核归属,无法证明的检查点/批记录隔离待核(不重跑)",
+ "attempted_persistence_fix": "attempted仅内存致重启重复→改持久化启动记录文件",
+ "waiter_scope_fix": "恢复formal_active+formal_all_terminal校验+原一次限制(captain12:30督促填GPU2/3致scope改,须恢复)",
+ "empty_card_mutex_evidence": "12:32-12:49诊断时round6至13:13在训,核空卡互斥",
+ "isolated_at": "2026-12-21 13:41:33"
+}

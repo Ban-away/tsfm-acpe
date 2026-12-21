@@ -1,0 +1,242 @@
+{
+ "group": "G3_norm_identity",
+ "base": "D:\\Personal\\wxw\\西北工业大学\\学习\\0-毕业论文\\方案与实验\\实验结果\\主配置消融_20261217\\G3_norm_identity",
+ "n_files": 33,
+ "total_bytes": 61073265,
+ "failed_records": [],
+ "empty_failed_sentinels": [],
+ "rollback_versions": [],
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 2680,
+   "md5": "cf34578d67808609c6246915e4fad5fd",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/g3_perwin_s123.head.pt",
+   "bytes": 8492805,
+   "md5": "df0f3ec6d24ad24d27711179c53b4bcd",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/g3_perwin_s2024.head.pt",
+   "bytes": 8492821,
+   "md5": "9b9ad0f7ba4cf0cb88f4b506125c117a",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/g3_perwin_s42.head.pt",
+   "bytes": 8492789,
+   "md5": "1f39eb692c76dac0b3efb05f72f5b0da",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/g3_perwin_s456.head.pt",
+   "bytes": 8492805,
+   "md5": "8879b4549f00fdc710d86dc390afadf5",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "checkpoints/g3_perwin_s789.head.pt",
+   "bytes": 8492805,
+   "md5": "43e08512aa0089d78378fbd39943689d",
+   "class": "checkpoint",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "configs/g3_perwin_s123.json",
+   "bytes": 1753,
+   "md5": "4e31a41d309152c1236498fac7b47661",
+   "class": "config",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "configs/g3_perwin_s2024.json",
+   "bytes": 1756,
+   "md5": "65248583c3f5389ecf69dc2f6c91ea06",
+   "class": "config",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "configs/g3_perwin_s42.json",
+   "bytes": 1752,
+   "md5": "89805031b06d4801b5ab949f437fc042",
+   "class": "config",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "configs/g3_perwin_s456.json",
+   "bytes": 1754,
+   "md5": "53e8fd26e93576906fb0745f3c331a4a",
+   "class": "config",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "configs/g3_perwin_s789.json",
+   "bytes": 1754,
+   "md5": "277d8ca1e2f436a675db7ddff6234322",
+   "class": "config",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/autofinish.log",
+   "bytes": 2964,
+   "md5": "ea261ec5afe6d177432ca8ca22af1e5f",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/g3_perwin_s123.log",
+   "bytes": 957,
+   "md5": "32e8104994fedf86000598eb9ebc1d8d",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/g3_perwin_s2024.log",
+   "bytes": 1045,
+   "md5": "3c811664d53673939221e33cfafcbbab",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/g3_perwin_s42.log",
+   "bytes": 1046,
+   "md5": "18526ee28ebbaacdabe4a6b8694c1711",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/g3_perwin_s456.log",
+   "bytes": 1045,
+   "md5": "594e923a220938830f92de244f141b23",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/g3_perwin_s789.log",
+   "bytes": 960,
+   "md5": "09424d1438f8d639b9320a0a5e875de7",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/queue_gpu0.log",
+   "bytes": 347,
+   "md5": "b4f81d66ca59db75c0d1e5873f0c41b1",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logs/queue_gpu1.log",
+   "bytes": 260,
+   "md5": "5fca2a61c6d69972d3f7b120154f011a",
+   "class": "log",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/g3_perwin_s123.json",
+   "bytes": 15876,
+   "md5": "a5c62798f0393e4bb2fa30d0e2580271",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/g3_perwin_s2024.json",
+   "bytes": 15867,
+   "md5": "f5fedf3766760f67ee90a788a75a1cbc",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/g3_perwin_s42.json",
+   "bytes": 15911,
+   "md5": "28a01e78f4157bf27f03d275669ffac4",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/g3_perwin_s456.json",
+   "bytes": 15788,
+   "md5": "620cbe0c1fa27bf37acfb231a9f25dbc",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_seed/g3_perwin_s789.json",
+   "bytes": 16023,
+   "md5": "b5ed47da91511e7737a54371ecaec7e5",
+   "class": "per_seed",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "raw_scores/g3_perwin_s123.npz",
+   "bytes": 3698180,
+   "md5": "7d8d030995a559209eaaa316e69c35ca",
+   "class": "raw_scores",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "raw_scores/g3_perwin_s2024.npz",
+   "bytes": 3694115,
+   "md5": "22430cec90e29dceac526fa0336f729d",
+   "class": "raw_scores",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "raw_scores/g3_perwin_s42.npz",
+   "bytes": 3697278,
+   "md5": "a46f37b174dfeb005deaa4f56bff365e",
+   "class": "raw_scores",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "raw_scores/g3_perwin_s456.npz",
+   "bytes": 3703131,
+   "md5": "79e33e64a3b8f5eae732bd5933b18729",
+   "class": "raw_scores",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "raw_scores/g3_perwin_s789.npz",
+   "bytes": 3695815,
+   "md5": "166950168dfffc56c17217fae174da50",
+   "class": "raw_scores",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "summary/g3_2x2_table.md",
+   "bytes": 2294,
+   "md5": "172d18da0a6810b905b6234167ecd448",
+   "class": "summary",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "summary/g3_summary.json",
+   "bytes": 11171,
+   "md5": "9a4c8dce00ba2ff8d0d08bc5a838c5c5",
+   "class": "summary",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "summary/restoreIN_archive_verification.json",
+   "bytes": 2869,
+   "md5": "f5d46178be05ed6e0f63bd9f7d250a74",
+   "class": "summary",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "summary/trial_check_g3.json",
+   "bytes": 4849,
+   "md5": "5a23844d5ebbbc8fcb9097d9ba28c429",
+   "class": "summary",
+   "empty_failed_sentinel": false
+  }
+ ]
+}

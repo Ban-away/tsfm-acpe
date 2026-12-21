@@ -1,0 +1,5 @@
+DS02 repr(原G4) train=1715 val=427 stats_hash=167ec1b7dca360b1
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  99%|█████████▉| 169/170 [00:00<00:00, 1689.67it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1685.14it/s]
+AUX_WARNING ep1 batch1 kl=178982592.0 repr_after=26.8（预警非停止）
+PRE_BACKWARD_ANOMALY ep1 batch2 loss=14518066176.0
+T26_DIAG_DONE stop_ep=1 reason=non_finite_or_divergence exit=3

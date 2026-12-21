@@ -1,0 +1,90 @@
+{
+ "task": "T17日志旁路留存",
+ "ts": "20261221_135442",
+ "preserved_n": 12,
+ "verified_ok": 12,
+ "files": {
+  "T17_loo/_log_preserve/leave10_s123.outer.log.preserve_20261221_135442": {
+   "size": 4731,
+   "sha256": "e92e9565d6beb3f3a77e09e13343c794df88ed7bc32a90c4fc21cf8e08fd7c4e",
+   "ok": true,
+   "src_mtime": "2026-12-21 13:36:12"
+  },
+  "T17_loo/_log_preserve/leave10_s42.outer.log.preserve_20261221_135442": {
+   "size": 2311,
+   "sha256": "6162e239b0b0e6c71efb7a7229ada6d8c02646623c790fafe58027fc831f184a",
+   "ok": true,
+   "src_mtime": "2026-12-21 13:35:54"
+  },
+  "T17_loo/_log_preserve/leave10_s456.outer.log.preserve_20261221_135442": {
+   "size": 764,
+   "sha256": "e36b79ad04120b955d9593989e0fa7f9735f7910a09858c16ddc9dd0e9ddd058",
+   "ok": true,
+   "src_mtime": "2026-12-21 13:48:01"
+  },
+  "T17_loo/_log_preserve/leave16_s123.outer.log.preserve_20261221_135442": {
+   "size": 764,
+   "sha256": "4a0f84d915654416e99c04a07e0f8d4762716911906b04f56846e6e88a37b84f",
+   "ok": true,
+   "src_mtime": "2026-12-21 13:48:17"
+  },
+  "T17_loo/_log_preserve/leave16_s42.outer.log.preserve_20261221_135442": {
+   "size": 4727,
+   "sha256": "e859148069c214ffb368ecd673dc074e112e05127065374bcf5b3bbb73607d35",
+   "ok": true,
+   "src_mtime": "2026-12-21 13:36:49"
+  },
+  "T17_loo/_log_preserve/leave2_s123.outer.log.preserve_20261221_135442": {
+   "size": 4728,
+   "sha256": "8cb56d1c9132f5984ac5a8f4b51995edd62d4419c74a153047474ccb600a47fe",
+   "ok": true,
+   "src_mtime": "2026-12-21 13:35:54"
+  },
+  "T17_loo/_log_preserve/leave2_s42.outer.log.preserve_20261221_135442": {
+   "size": 793,
+   "sha256": "5d7c9e93b450a106f29f57fc8147017357ea108e84273f5136cbc1a3455cdfeb",
+   "ok": true,
+   "src_mtime": "2026-12-21 13:53:38"
+  },
+  "T17_loo/_log_preserve/leave2_s456.outer.log.preserve_20261221_135442": {
+   "size": 2312,
+   "sha256": "7829f463c51a03214c0270459be8d2ad6164e26e65c167b8dc9b9ad7e8d970e9",
+   "ok": true,
+   "src_mtime": "2026-12-21 13:36:12"
+  },
+  "T17_loo/_log_preserve/leave5_s123.outer.log.preserve_20261221_135442": {
+   "size": 2312,
+   "sha256": "3712eb7db7240e71873cfdc38c342438e791313af05807b5b8e8672ed9e981db",
+   "ok": true,
+   "src_mtime": "2026-12-21 13:36:49"
+  },
+  "T17_loo/_log_preserve/leave5_s42.outer.log.preserve_20261221_135442": {
+   "size": 2310,
+   "sha256": "dc39ed3f0a44c9967d8004ddeee4897b2ba6eb8638a588aa40040b157aea4f08",
+   "ok": true,
+   "src_mtime": "2026-12-21 13:36:30"
+  },
+  "T17_loo/_log_preserve/leave5_s456.outer.log.preserve_20261221_135442": {
+   "size": 793,
+   "sha256": "df36a07910a484f9461ef1fee5833b25afde40a0c93f6ab04e4296c5c71977a9",
+   "ok": true,
+   "src_mtime": "2026-12-21 13:53:05"
+  },
+  "T17_loo/_log_preserve/schedule.log.preserve_20261221_135442": {
+   "size": 460,
+   "sha256": "6ef28666517f4b7e62f8673218b5f446f4c7d4edc5ab9c06a1195d89147a98f6",
+   "ok": true,
+   "src_mtime": "2026-12-21 13:36:50"
+  }
+ },
+ "oom_exit1_schedule": [
+  "logs/schedule.log",
+  "logs/leave2_s123.outer.log",
+  "logs/leave10_s42.outer.log",
+  "logs/leave2_s456.outer.log",
+  "logs/leave10_s123.outer.log",
+  "logs/leave5_s42.outer.log",
+  "logs/leave5_s123.outer.log",
+  "logs/leave16_s42.outer.log"
+ ]
+}

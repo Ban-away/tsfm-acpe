@@ -1,0 +1,97 @@
+{
+ "generated": "2026-12-19T20:10:58",
+ "groups": {
+  "G1_film_branch": {
+   "n_files": 59,
+   "total_MB": 110.2,
+   "verify": "ALL_OK",
+   "bad": [],
+   "failed_records": 2,
+   "empty_sentinels": 0,
+   "rollback_versions": 0
+  },
+  "G2_strict_vae": {
+   "n_files": 57,
+   "total_MB": 122.3,
+   "verify": "ALL_OK",
+   "bad": [],
+   "failed_records": 0,
+   "empty_sentinels": 0,
+   "rollback_versions": 0
+  },
+  "G3_norm_identity": {
+   "n_files": 33,
+   "total_MB": 61.1,
+   "verify": "ALL_OK",
+   "bad": [],
+   "failed_records": 0,
+   "empty_sentinels": 0,
+   "rollback_versions": 0
+  },
+  "G4_mod_position": {
+   "n_files": 68,
+   "total_MB": 130.2,
+   "verify": "ALL_OK",
+   "bad": [],
+   "failed_records": 5,
+   "empty_sentinels": 0,
+   "rollback_versions": 0
+  },
+  "P1A_strict": {
+   "n_files": 143,
+   "total_MB": 4430.7,
+   "verify": "ALL_OK",
+   "bad": [],
+   "failed_records": 20,
+   "empty_sentinels": 19,
+   "rollback_versions": 0
+  },
+  "P1B_entry": {
+   "n_files": 39,
+   "total_MB": 2451.5,
+   "verify": "ALL_OK",
+   "bad": [],
+   "failed_records": 0,
+   "empty_sentinels": 0,
+   "rollback_versions": 0,
+   "verified_at": "2026-12-19T20:11:05"
+  },
+  "P1C_event": {
+   "n_files": 15,
+   "total_MB": 1.7,
+   "verify": "ALL_OK",
+   "bad": [],
+   "failed_records": 0,
+   "empty_sentinels": 0,
+   "rollback_versions": 1
+  },
+  "T10_stats_recompute": {
+   "n_files": 13,
+   "total_MB": 0.2,
+   "verify": "ALL_OK",
+   "bad": [],
+   "failed_records": 0,
+   "empty_sentinels": 0,
+   "rollback_versions": 0
+  },
+  "E3_reuse_source": {
+   "n_files": 53,
+   "total_MB": 4.2,
+   "verify": "ALL_OK",
+   "bad": [],
+   "failed_records": 0,
+   "empty_sentinels": 0,
+   "rollback_versions": 0
+  },
+  "DS02_review_package": {
+   "n_files": 27,
+   "total_MB": 13.5,
+   "verify": "ALL_OK",
+   "bad": [],
+   "failed_records": 0,
+   "empty_sentinels": 0,
+   "rollback_versions": 0
+  }
+ },
+ "all_ok": true
+}

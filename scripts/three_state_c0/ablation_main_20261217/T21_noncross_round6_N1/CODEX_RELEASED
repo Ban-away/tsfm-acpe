@@ -1,0 +1,48 @@
+{
+ "task": "t21_noncross",
+ "datasets": [
+  "DS03",
+  "DS05",
+  "DS06",
+  "DS08a"
+ ],
+ "arms": [
+  "full",
+  "no"
+ ],
+ "seeds": [
+  123,
+  456,
+  789,
+  2024
+ ],
+ "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+ "p0_ncm_sha256": "8835088426e6e3506442bb8df619858c19fdc889b954e8a683cb5d123e0b8e23",
+ "runner_sha256": "38ee13f647d01a115dd518971851c5e3978427cc28f60ccffe2b27bc5c072f6d",
+ "released_by": "Codex 01:43 N1 round6 scoped release",
+ "released_at": "2026-12-21 01:47:00",
+ "forbid_rerun_seed42": true,
+ "forbid_DS01": true,
+ "forbid_DS08c": true,
+ "forbid_T19": true,
+ "protocol": "official-split/noncross/strict-stats/p1a300轮不变,与首轮同",
+ "first_seed42_reviewed": {
+  "DS03": [
+   0.950124,
+   0.894141
+  ],
+  "DS05": [
+   0.891867,
+   0.801437
+  ],
+  "DS06": [
+   0.897204,
+   0.790813
+  ],
+  "DS08a": [
+   0.867818,
+   0.764857
+  ]
+ },
+ "scope_note": "仅DS03/05/06/08a full/no×123-2024=32项;禁重复42/DS01;不放DS08c(no42失败)/T19/其他"
+}

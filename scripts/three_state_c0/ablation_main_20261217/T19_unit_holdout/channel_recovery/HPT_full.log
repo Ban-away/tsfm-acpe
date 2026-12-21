@@ -1,0 +1,3 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1905.53it/s]
+t19_HPT_full_s42 恢复: bitwise=False allclose=False maxdiff=0.015073716640472412 n=181970 rules={'max': 0.9324, 'top3_mean': 0.9157, 'all_channel_mean': 0.8675}
+T19_CHANNEL_RECOVERY_DONE

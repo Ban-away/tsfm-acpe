@@ -1,0 +1,25 @@
+{
+ "task": "t21_noncross",
+ "datasets": [
+  "DS01",
+  "DS03",
+  "DS05",
+  "DS06",
+  "DS08a",
+  "DS08c"
+ ],
+ "arms": [
+  "full",
+  "no"
+ ],
+ "seeds": [
+  42
+ ],
+ "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+ "p0_ncm_sha256": "8835088426e6e3506442bb8df619858c19fdc889b954e8a683cb5d123e0b8e23",
+ "released_by": "Codex 16:02 N1其余6份独立批准12项",
+ "released_at": "2026-12-20 16:12:15",
+ "forbid_other_seeds": true,
+ "protocol": "显式--official-split,原测试网格119先冻原20%再筛strict-stats P1A同前",
+ "scope_note": "仅DS01/03/05/06/08a/08c×full/no seed42各一次=12项;不复用DS04/07批量许可;扩种须Codex分组独立审过"
+}

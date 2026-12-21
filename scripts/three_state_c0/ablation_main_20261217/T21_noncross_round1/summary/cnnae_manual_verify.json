@@ -1,0 +1,50 @@
+{
+ "tag": "nc_DS02_cnnae_s42",
+ "converged": true,
+ "sample_counts": [
+  1710,
+  427,
+  33428
+ ],
+ "sample_match": true,
+ "manifest_entry": true,
+ "key_check": {
+  "key_check_tag": "nc_DS02_full_s42",
+  "stats_sha256": "a83ded411f52dcd7b7e83857e9feb833033b44d6e9d63a7887d5ef718bad093a",
+  "train_units": [
+   2,
+   5,
+   10,
+   16,
+   18
+  ],
+  "test_units": [
+   11,
+   14,
+   15,
+   20
+  ],
+  "train_windows": 1710,
+  "val_windows": 427,
+  "test_windows": 33428,
+  "channel_order": [
+   "T24",
+   "T30",
+   "T48",
+   "T50",
+   "P15",
+   "P2",
+   "P21",
+   "P24",
+   "Ps30",
+   "P40",
+   "P50",
+   "Nf",
+   "Nc",
+   "Wf"
+  ],
+  "mismatch": [],
+  "ref_test_windows": 33428
+ },
+ "composite5": 0.9036304843402607
+}

@@ -6,7 +6,7 @@ dev按Fc航程分层留出健康验证，test分区固定(18台)。p1a_eval共�
 硬约束：仅seed42；CODEX_RELEASED非空才其余；子进程失败→FAILED+exit；AWAITING由外层verify写。
 用法: python t19_runner.py --variant HPTLPT --arm full --seed 42 --gpu 0 --out-dir <T19_AGTF30>
 """
-import torch, torch.nn as nn, numpy as np, sys, io, os, json, time, argparse, hashlib, h5py, shutil
+import torch, torch.nn as nn, numpy as np, sys, io, os, json, time, argparse, hashlib, h5py, shutil, subprocess
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 sys.path.insert(0, "/root/autodl-tmp/code/src")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,7 +24,14 @@ pa.add_argument("--gpu", type=str, default="0")
 pa.add_argument("--out-dir", type=str, required=True)
 pa.add_argument("--ep", type=int, default=300)
 pa.add_argument("--noncross-flight", action="store_true")
+pa.add_argument("--unit-holdout", action="store_true")
 args = pa.parse_args()
+# 整机留出映射（Codex16:02核定,每Fc原编号升序前3台验证,其余训练,33/9/18互斥）
+HOLDOUT_MAP = {"HPTLPT": {1: [5, 8, 14], 2: [6, 15, 18], 3: [7, 13, 16]},
+               "HPT": {1: [1, 4, 7], 2: [5, 11, 14], 3: [9, 12, 18]},
+               "LPCHPC": {1: [1, 4, 7], 2: [2, 8, 11], 3: [6, 9, 12]},
+               "HPC": {1: [3, 6, 9], 2: [4, 7, 13], 3: [2, 5, 8]},
+               "ALL": {1: [9, 15, 18], 2: [10, 13, 16], 3: [2, 5, 8]}}
 OD = args.out_dir
 for sub in ["configs", "logs", "checkpoints", "raw_scores", "per_seed", "summary"]:
     os.makedirs(f"{OD}/{sub}", exist_ok=True)
@@ -37,8 +44,11 @@ def released(seed, variant, arm):
         sc = json.load(open(p, encoding="utf-8"))
     except Exception:
         return False
+    _commit = subprocess.run(["git", "-C", "/root/autodl-tmp/code", "rev-parse", "HEAD"],
+                             capture_output=True, text=True).stdout.strip()
     return (sc.get("task") == "t19" and seed in sc.get("seeds", [])
-            and variant in sc.get("variants", []) and arm in sc.get("arms", []))
+            and variant in sc.get("variants", []) and arm in sc.get("arms", [])
+            and (not sc.get("version") or sc["version"] == _commit))   # 版本绑定,错版拒
 def release_exists_for_seed(seed):
     p = f"{OD}/CODEX_RELEASED"
     if not os.path.exists(p):
@@ -56,16 +66,16 @@ if os.path.exists(f"{OD}/AWAITING_CODEX_RELEASE") and not release_exists_for_see
     log("AWAITING_CODEX_RELEASE已存在且未范围放行，拒绝"); sys.exit(2)
 
 os.environ["CUDA_VISIBLE_DEVICES"] = args.gpu
-try:
-    os.mkdir(f"{OD}/.lock_{TAG}")   # per-tag原子锁防同tag重入
-except FileExistsError:
-    log(f"[{TAG}] 锁存在（重入防护），退出"); sys.exit(0)
 W = 60; STR = 60; N_S = 14; N_W = 4; LATENT = 64; D_M = 768
 BS = 64; EP = args.ep; LR_ENC = 0.001; LR_HEAD = 0.005; WD = 0.001; GRAD_CLIP = 1.0; KL_WEIGHT = 0.001
 MODEL = "/root/autodl-tmp/models/amazon/chronos-2"
 DATA = f"/root/autodl-tmp/data/AGTF30/AGTF30_{args.variant}.h5"
 TAG = f"t19_{args.variant}_{args.arm}_s{args.seed}"
 USE_FILM = (args.arm == "full")
+try:
+    os.mkdir(f"{OD}/.lock_{TAG}")   # per-tag原子锁防同tag重入（TAG定义后）
+except FileExistsError:
+    log(f"[{TAG}] 锁存在（重入防护），退出"); sys.exit(0)
 T_START = time.time()
 
 # ===== AGTF30数据加载（健康=hs==1，dev按Fc分层验证，test固定）=====
@@ -125,22 +135,30 @@ def _nc_ok(u, t):
     cyc = _cyc_map[u]
     return cyc[t - W + 1] == cyc[t] and t + 1 < len(cyc) and cyc[t + 1] == cyc[t]
 train_keys = []; val_keys = []; orig_val_keys = []; orig_train_keys = []
-for fc, fc_units in fc_groups.items():
-    fc_hw = [(u, t) for u in fc_units for t in downsampled[u]]   # 原始下采样索引
-    nv = max(1, int(len(fc_hw) * 0.2))
-    val_set = set(fc_hw[:nv]); train_set = set(fc_hw[nv:])   # 冻结原归属
-    orig_val_keys.extend(fc_hw[:nv]); orig_train_keys.extend(fc_hw[nv:])
-    if args.noncross_flight:
-        val_set = {(u, t) for (u, t) in val_set if _nc_ok(u, t)}
-        train_set = {(u, t) for (u, t) in train_set if _nc_ok(u, t)}
-    val_keys.extend(sorted(val_set)); train_keys.extend(sorted(train_set))
-    for u in fc_units:
-        ud = unit_rows(u, "dev")
-        for t in downsampled[u]:
-            if (u, t) in val_set:
-                val_windows.append((ud["X"][t - W + 1:t + 1], ud["W"][t - W + 1:t + 1].mean(0)))
-            elif (u, t) in train_set:
-                train_windows_all.append((ud["X"][t - W + 1:t + 1], ud["W"][t - W + 1:t + 1].mean(0)))
+holdout_units = sorted(u for fc in HOLDOUT_MAP[args.variant] for u in HOLDOUT_MAP[args.variant][fc])
+train_unit_list = [u for u in dev_units if u not in holdout_units]
+if args.unit_holdout:
+    # 整机留出：holdout机组窗全归val,其余全归train（33/9互斥,冻结原抽样不补抽）
+    val_set = {(u, t) for u in holdout_units for t in downsampled[u]}
+    train_set = {(u, t) for u in train_unit_list for t in downsampled[u]}
+else:
+    val_set = set(); train_set = set()
+    for fc, fc_units in fc_groups.items():
+        fc_hw = [(u, t) for u in fc_units for t in downsampled[u]]
+        nv = max(1, int(len(fc_hw) * 0.2))
+        val_set.update(fc_hw[:nv]); train_set.update(fc_hw[nv:])
+orig_val_keys.extend(sorted(val_set)); orig_train_keys.extend(sorted(train_set))
+if args.noncross_flight:
+    val_set = {(u, t) for (u, t) in val_set if _nc_ok(u, t)}
+    train_set = {(u, t) for (u, t) in train_set if _nc_ok(u, t)}
+val_keys.extend(sorted(val_set)); train_keys.extend(sorted(train_set))
+for u in dev_units:
+    ud = unit_rows(u, "dev")
+    for t in downsampled[u]:
+        if (u, t) in val_set:
+            val_windows.append((ud["X"][t - W + 1:t + 1], ud["W"][t - W + 1:t + 1].mean(0)))
+        elif (u, t) in train_set:
+            train_windows_all.append((ud["X"][t - W + 1:t + 1], ud["W"][t - W + 1:t + 1].mean(0)))
 # 键交集逐窗自检：确认无窗跨分区移动（val⊆原val,train⊆原train,互不移动）
 _vk = set(val_keys); _tk = set(train_keys); _ovk = set(orig_val_keys); _otk = set(orig_train_keys)
 KEY_CHECK = {"val_subset_orig_val": _vk <= _ovk, "train_subset_orig_train": _tk <= _otk,
@@ -185,7 +203,7 @@ test_data = {}
 cross_flight_total = 0
 for u in test_units:
     ud = unit_rows(u, "test"); X, hs, cyc = ud["X"], ud["hs"], ud["cyc"]
-    wt = np.array([t for t in range(W - 1, len(X), STR)])
+    wt = np.array([t for t in range(W - 1, len(X) - 1, STR)])   # T19原网格测试从59起,上界len-1（Codex16:04）
     if args.noncross_flight:
         wt = np.array([t for t in wt if cyc[t - W + 1] == cyc[t] and t + 1 < len(cyc) and cyc[t + 1] == cyc[t]])
     assert (wt + 1 <= len(X)).all(), f"{args.variant} u{u} 末窗wt+1越界"   # 边界核实
@@ -196,6 +214,9 @@ for u in test_units:
     cross_flight_total += cross
     test_data[u] = {"X": X, "W": ud["W"], "wt": wt, "y": y, "yl": yl, "t_s": t_s, "cross_flight": cross}
 log(f"{args.variant}: test边界核实PASS(wt+1<=len) 跨航班窗总数={cross_flight_total}（口径：窗可跨航班边界,连续秒级采样）")
+# 存真实三分区键之test_keys（train/val键见_partition_keys.npz）
+_test_keys = [(u, int(t)) for u in test_units for t in test_data[u]["wt"]]
+np.savez(f"{OD}/checkpoints/{TAG}_test_keys.npz", test_keys=np.array(_test_keys, dtype=object))
 
 # ===== 模型 =====
 torch.manual_seed(args.seed); np.random.seed(args.seed)
@@ -275,7 +296,9 @@ commit = subprocess.run(["git", "-C", "/root/autodl-tmp/code", "rev-parse", "HEA
 cfg = {"variant": args.variant, "arm": args.arm, "seed": args.seed, "tag": TAG, "W": W, "STR": STR,
        "EP": EP, "BS": BS, "LR_ENC": LR_ENC, "LR_HEAD": LR_HEAD, "WD": WD, "GRAD_CLIP": GRAD_CLIP,
        "KL_WEIGHT": KL_WEIGHT, "use_film": USE_FILM, "health_criterion": "hs==1",
-       "train_units": dev_units, "test_units": test_units, "strict_stats": STATS_META,
+       "train_units": (train_unit_list if args.unit_holdout else dev_units),
+       "val_units": (holdout_units if args.unit_holdout else None),
+       "unit_holdout": args.unit_holdout, "test_units": test_units, "strict_stats": STATS_META,
        "downsample_protocol": DOWNSAMPLE_META,
        "train_windows": len(train_tensors), "val_windows": len(val_tensors), "test_windows": int(len(test_y)),
        "threshold_p99": thr, "commit": commit, "data_path": DATA, "model_path": MODEL,
@@ -297,10 +320,14 @@ json.dump(EV, open(f"{OD}/per_seed/{TAG}.p1a_eval.json", "w"), indent=2, default
 # 清单生成（first42_expected.json，fcntl原子锁，4卡并行各更新单项；含downsample_protocol+cross_flight）
 import fcntl
 cfg_hash = hashlib.sha256(open(f"{OD}/configs/{TAG}.json", "rb").read()).hexdigest()
-part_hash = hashlib.sha256(json.dumps([dev_units, test_units]).encode()).hexdigest()
+part_hash = hashlib.sha256(json.dumps([dev_units, test_units]).encode()).hexdigest()   # 兼容旧窗口协议
+# 整机留出三分区哈希（train/val/test三名单,辨别验证名单;Codex16:12）
+part_hash_3way = hashlib.sha256(json.dumps([train_unit_list, holdout_units, test_units]).encode()).hexdigest()
 meta = {"tag": TAG, "variant": args.variant, "arm": args.arm, "seed": args.seed,
-        "config_hash": cfg_hash, "partition_hash": part_hash,
-        "train_units": dev_units, "test_units": test_units,
+        "config_hash": cfg_hash, "partition_hash": part_hash, "part_hash_3way": part_hash_3way,
+        "train_units": (train_unit_list if args.unit_holdout else dev_units),
+        "val_units": (holdout_units if args.unit_holdout else None),
+        "unit_holdout": args.unit_holdout, "test_units": test_units,
         "n_windows": int(len(test_y)), "status": "converged", "composite5": EV["composite5"],
         "downsample_protocol": DOWNSAMPLE_META, "cross_flight_total": cross_flight_total}
 mp = f"{OD}/first42_expected.json"

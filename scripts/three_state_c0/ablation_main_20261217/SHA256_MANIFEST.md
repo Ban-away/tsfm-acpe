@@ -1,105 +1,209 @@
-# SHA256 归档清单（t23 校正版：按 git 实际入库 + CRLF 标注 + 清理记录）
+# SHA256 全量归档清单（t11 整合交付）
 
-- 总文件 1750；**实际入 Gitee 1108**；仅本地 642。
-- Gitee 例外 641 项：104 个 .ckpt_archived + 4 个 .gitkeep（checkpoints/ 被原仓库 DEST/.gitignore 排除）+ 大权重/npz。
-- CRLF 等价 11 项：本地 CRLF vs Git LF，规范化后内容哈希一致，非缺失（明细见 JSON crlf_equivalent_files）。
-- 大权重(>50MB .pt) 94 个共 44.93 GB 本地完整留存；其中 90 个服务器件已 SHA256 复核后删除（释放 21.89 GB）。
-- 服务器 df：/dev/nvme1n1    125G  118G  7.7G  94% /root/autodl-tmp → /dev/nvme1n1    125G   97G   29G  78% /root/autodl-tmp。
-- t19_runner.py 修复版（2aabbde 冻结划分）与 t19_noncross_precheck.json 已入库（哈希见 JSON t19_fix_confirmation）。
+- 总文件 3314（101.16 GB）；入Gitee 2402；仅本地 912。
+- 大权重(>50MB .pt) 200 个共 97.51 GB 本地完整留存，路径+SHA256见JSON。
+- 排除：_archive_cleanup_20261217、patch脚本、roll_archive.py(captain管控)、*.npz/*.pt(gitignore)。
+- 校验：sha256sum 与 SHA256_MANIFEST.json 比对。
 
-| 组 | 大权重文件 | 大小(MB) | SHA256(前16位) | 服务器件 |
-|---|---|---|---|---|
-| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_extrap_shift_s123.encoder.pt | 478.0 | 990d988932c221c9 | 保留 |
-| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_extrap_shift_s2024.encoder.pt | 478.0 | 04d57305795de8bf | 保留 |
-| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_extrap_shift_s42.encoder.pt | 478.0 | b4ccab5039a9034d | 保留 |
-| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_extrap_shift_s789.encoder.pt | 478.0 | 97efb55222fb3479 | 保留 |
-| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_interp_scale_s2024.encoder.pt | 478.0 | cff4f654b87ef78d | 保留 |
-| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_interp_shift_s123.encoder.pt | 478.0 | 83d74c6c635e0264 | 保留 |
-| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_interp_shift_s2024.encoder.pt | 478.0 | 2a19e2682a36ef38 | 保留 |
-| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_interp_shift_s42.encoder.pt | 478.0 | f3e285ae5f4d2cb9 | 保留 |
-| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_interp_shift_s456.encoder.pt | 478.0 | 74cde11a6a323987 | 保留 |
-| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_interp_shift_s789.encoder.pt | 478.0 | d8ba62c7768bb397 | 保留 |
-| P1A_strict | P1A_strict/checkpoints/p1a_full_s123.encoder.pt | 478.0 | 1bd8586e32419a91 | 保留 |
-| P1A_strict | P1A_strict/checkpoints/p1a_full_s2024.encoder.pt | 478.0 | c204fc5f93c25ca9 | 保留 |
-| P1A_strict | P1A_strict/checkpoints/p1a_full_s42.encoder.pt | 478.0 | 46f752cf8a64339f | 保留 |
-| P1A_strict | P1A_strict/checkpoints/p1a_full_s456.encoder.pt | 478.0 | ba0dc7b3a3203098 | 保留 |
-| P1A_strict | P1A_strict/checkpoints/p1a_full_s789.encoder.pt | 478.0 | f7d0a7c8ff29e327 | 保留 |
-| P1A_strict | P1A_strict/checkpoints/p1a_no_s123.encoder.pt | 478.0 | a6099b6b39c1cf5d | 保留 |
-| P1A_strict | P1A_strict/checkpoints/p1a_no_s2024.encoder.pt | 478.0 | 69705edcd856cedd | 保留 |
-| P1A_strict | P1A_strict/checkpoints/p1a_no_s42.encoder.pt | 478.0 | fa72127de18c0b64 | 保留 |
-| P1A_strict | P1A_strict/checkpoints/p1a_no_s789.encoder.pt | 478.0 | 75b599ebf45860a0 | 保留 |
-| P1B_entry | P1B_entry/checkpoints/p1b_in_s123.encoder.pt | 478.0 | bbe72de2b2175c92 | 保留 |
-| P1B_entry | P1B_entry/checkpoints/p1b_in_s2024.encoder.pt | 478.0 | 0482f39f8ab7586c | 保留 |
-| P1B_entry | P1B_entry/checkpoints/p1b_in_s42.encoder.pt | 478.0 | 3285295580f991ff | 保留 |
-| P1B_entry | P1B_entry/checkpoints/p1b_in_s456.encoder.pt | 478.0 | af80bc0ef3515d64 | 保留 |
-| P1B_entry | P1B_entry/checkpoints/p1b_in_s789.encoder.pt | 478.0 | 1c8631ba9aa2b7e0 | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_extrap_full_s123.encoder.pt | 478.0 | 6b4d570df883fcc6 | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_extrap_full_s2024.encoder.pt | 478.0 | d257644bcf6edd2f | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_extrap_full_s42.encoder.pt | 478.0 | eed86c2350b42302 | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_extrap_full_s456.encoder.pt | 478.0 | 3d5ca2ed6bec0af7 | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_extrap_full_s789.encoder.pt | 478.0 | 524e3507cdfba9b5 | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_extrap_nofilm_s123.encoder.pt | 478.0 | 7b2d80743ec227e2 | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_extrap_nofilm_s2024.encoder.pt | 478.0 | e7768b7c5592d08f | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_extrap_nofilm_s456.encoder.pt | 478.0 | 0e408160a9de0578 | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_extrap_nofilm_s789.encoder.pt | 478.0 | ecc87c065bbf37cf | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_interp_full_s123.encoder.pt | 478.0 | 77cf124b7340efba | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_interp_full_s2024.encoder.pt | 478.0 | c894b881caa30a0a | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_interp_full_s42.encoder.pt | 478.0 | 62c2779bfc0090e6 | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_interp_full_s456.encoder.pt | 478.0 | 98674167a132aecf | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_interp_full_s789.encoder.pt | 478.0 | 299e8e3e124b34cc | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_interp_nofilm_s123.encoder.pt | 478.0 | 0604b0ec4cc9ecf2 | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_interp_nofilm_s2024.encoder.pt | 478.0 | c43833c9731b9718 | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_interp_nofilm_s42.encoder.pt | 478.0 | fd2e3f9ae3ed7718 | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_interp_nofilm_s456.encoder.pt | 478.0 | c0d43571b7d14c4b | 保留 |
-| T16_matched | T16_matched/checkpoints/t16_interp_nofilm_s789.encoder.pt | 478.0 | 4cb67f9a80e204eb | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_full_s123.encoder.pt | 478.0 | 6d8e777411689642 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_full_s2024.encoder.pt | 478.0 | b8a913fa0bd55739 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_full_s42.encoder.pt | 478.0 | d097cf3685e2e69d | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_full_s456.encoder.pt | 478.0 | f78a37fbe2ef5907 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_full_s789.encoder.pt | 478.0 | c16f27f6a70b430d | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_nofilm_s123.encoder.pt | 478.0 | 78cb55895e766a47 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_nofilm_s42.encoder.pt | 478.0 | 7fbff92d35362985 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_nofilm_s456.encoder.pt | 478.0 | c52d39d2c8953955 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_nofilm_s789.encoder.pt | 478.0 | 90a6de1dc64d4b79 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_scale_s123.encoder.pt | 478.0 | 73fb9efe269d0012 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_scale_s2024.encoder.pt | 478.0 | 97f2693ac94b6d42 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_scale_s42.encoder.pt | 478.0 | 4a15d94c321964b1 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_scale_s456.encoder.pt | 478.0 | cf547646414d8729 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_scale_s789.encoder.pt | 478.0 | 31bc2ce6e9356cde | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_shift_s123.encoder.pt | 478.0 | f01db3977a21057e | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_shift_s42.encoder.pt | 478.0 | 673aec7818d46773 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_shift_s456.encoder.pt | 478.0 | e68a253923789e0b | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_shift_s789.encoder.pt | 478.0 | e2ee063ea4327ee1 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_full_s123.encoder.pt | 478.0 | 77fed5b65a4c42ea | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_full_s2024.encoder.pt | 478.0 | ec07be424ae64940 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_full_s42.encoder.pt | 478.0 | bf5526748051cd6f | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_full_s456.encoder.pt | 478.0 | c751b70853d66a11 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_full_s789.encoder.pt | 478.0 | 658cf6a36c246a06 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_nofilm_s123.encoder.pt | 478.0 | 2fc80e43f6e06e60 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_nofilm_s2024.encoder.pt | 478.0 | 823a08d40a1a800b | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_nofilm_s42.encoder.pt | 478.0 | 0eff0a0f399439e2 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_nofilm_s456.encoder.pt | 478.0 | 028325a691c36567 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_nofilm_s789.encoder.pt | 478.0 | 466c74b3e5a72230 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_scale_s123.encoder.pt | 478.0 | 1cec07e24646bc8f | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_scale_s2024.encoder.pt | 478.0 | bffc406559238753 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_scale_s42.encoder.pt | 478.0 | c625edb4d054f8ef | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_scale_s456.encoder.pt | 478.0 | 92a2696db0adfc16 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_scale_s789.encoder.pt | 478.0 | 4d92b71369aa662b | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_shift_s123.encoder.pt | 478.0 | 29a35184effd97ce | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_shift_s2024.encoder.pt | 478.0 | b08172c00455cb02 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_shift_s42.encoder.pt | 478.0 | c7b5207e16304167 | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_shift_s456.encoder.pt | 478.0 | 942f6b668117d4ad | 保留 |
-| T18_pointwise | T18_pointwise/checkpoints/t18_interp_shift_s789.encoder.pt | 478.0 | d4883db59cff6954 | 保留 |
-| T19_AGTF30 | T19_AGTF30/checkpoints/t19_ALL_full_s42.encoder.pt | 478.0 | a9d414d98d4f4c7c | 保留 |
-| T19_AGTF30 | T19_AGTF30/checkpoints/t19_ALL_no_s42.encoder.pt | 478.0 | a67cd6863463f914 | 保留 |
-| T19_AGTF30 | T19_AGTF30/checkpoints/t19_HPC_full_s42.encoder.pt | 478.0 | 48c8246db6ba350a | 保留 |
-| T19_AGTF30 | T19_AGTF30/checkpoints/t19_HPTLPT_full_s42.encoder.pt | 478.0 | 990bea670804452e | 保留 |
-| T19_AGTF30 | T19_AGTF30/checkpoints/t19_HPTLPT_no_s42.encoder.pt | 478.0 | 93fc2d35dc86fc94 | 保留 |
-| T19_AGTF30 | T19_AGTF30/checkpoints/t19_HPT_full_s42.encoder.pt | 478.0 | 45bb8f9c04f56007 | 保留 |
-| T19_AGTF30 | T19_AGTF30/checkpoints/t19_HPT_no_s42.encoder.pt | 478.0 | c2775acca552e0aa | 保留 |
-| T19_AGTF30 | T19_AGTF30/checkpoints/t19_LPCHPC_full_s42.encoder.pt | 478.0 | 9eed65928e65893e | 保留 |
-| T19_AGTF30 | T19_AGTF30/checkpoints/t19_LPCHPC_no_s42.encoder.pt | 478.0 | 1ae6d76d161859e7 | 保留 |
-| T21_N1 | T21_N1/checkpoints/t21_DS04_full_s42.encoder.pt | 478.0 | d096d2d7fb0a236f | 保留 |
-| T21_N1 | T21_N1/checkpoints/t21_DS04_no_s42.encoder.pt | 478.0 | f1179406fd57c9e4 | 保留 |
-| T21_N1 | T21_N1/checkpoints/t21_DS07_full_s42.encoder.pt | 478.0 | aaec8a1b3b6e2324 | 保留 |
-| T21_N1 | T21_N1/checkpoints/t21_DS07_no_s42.encoder.pt | 478.0 | bddadd1713274825 | 保留 |
+| 组 | 大权重文件 | 大小(MB) | SHA256(前16) |
+|---|---|---|---|
+| DS04_456_diag | DS04_456_diag/diag_batches/diag_DS04_full_s456_last_ckpt.pt | 1430.2 | 6f4a184aaf0b1a74 |
+| DS04_456_diag | DS04_456_diag/diag_batches/diag_DS04_no_s456_last_ckpt.pt | 1430.2 | daed628ebea4107c |
+| G4_repr_diag | G4_repr_diag/diag_batches/diag_G4_repr_s42_last_ckpt.pt | 486.5 | bddcfb1d8167a094 |
+| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_extrap_shift_s123.encoder.pt | 478.0 | 990d988932c221c9 |
+| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_extrap_shift_s2024.encoder.pt | 478.0 | 04d57305795de8bf |
+| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_extrap_shift_s42.encoder.pt | 478.0 | b4ccab5039a9034d |
+| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_extrap_shift_s789.encoder.pt | 478.0 | 97efb55222fb3479 |
+| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_interp_scale_s2024.encoder.pt | 478.0 | cff4f654b87ef78d |
+| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_interp_shift_s123.encoder.pt | 478.0 | 83d74c6c635e0264 |
+| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_interp_shift_s2024.encoder.pt | 478.0 | 2a19e2682a36ef38 |
+| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_interp_shift_s42.encoder.pt | 478.0 | f3e285ae5f4d2cb9 |
+| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_interp_shift_s456.encoder.pt | 478.0 | 74cde11a6a323987 |
+| G6_unseen_conditions | G6_unseen_conditions/checkpoints/g6_interp_shift_s789.encoder.pt | 478.0 | d8ba62c7768bb397 |
+| P1A_strict | P1A_strict/checkpoints/p1a_full_s123.encoder.pt | 478.0 | 1bd8586e32419a91 |
+| P1A_strict | P1A_strict/checkpoints/p1a_full_s2024.encoder.pt | 478.0 | c204fc5f93c25ca9 |
+| P1A_strict | P1A_strict/checkpoints/p1a_full_s42.encoder.pt | 478.0 | 46f752cf8a64339f |
+| P1A_strict | P1A_strict/checkpoints/p1a_full_s456.encoder.pt | 478.0 | ba0dc7b3a3203098 |
+| P1A_strict | P1A_strict/checkpoints/p1a_full_s789.encoder.pt | 478.0 | f7d0a7c8ff29e327 |
+| P1A_strict | P1A_strict/checkpoints/p1a_no_s123.encoder.pt | 478.0 | a6099b6b39c1cf5d |
+| P1A_strict | P1A_strict/checkpoints/p1a_no_s2024.encoder.pt | 478.0 | 69705edcd856cedd |
+| P1A_strict | P1A_strict/checkpoints/p1a_no_s42.encoder.pt | 478.0 | fa72127de18c0b64 |
+| P1A_strict | P1A_strict/checkpoints/p1a_no_s789.encoder.pt | 478.0 | 75b599ebf45860a0 |
+| P1B_entry | P1B_entry/checkpoints/p1b_in_s123.encoder.pt | 478.0 | bbe72de2b2175c92 |
+| P1B_entry | P1B_entry/checkpoints/p1b_in_s2024.encoder.pt | 478.0 | 0482f39f8ab7586c |
+| P1B_entry | P1B_entry/checkpoints/p1b_in_s42.encoder.pt | 478.0 | 3285295580f991ff |
+| P1B_entry | P1B_entry/checkpoints/p1b_in_s456.encoder.pt | 478.0 | af80bc0ef3515d64 |
+| P1B_entry | P1B_entry/checkpoints/p1b_in_s789.encoder.pt | 478.0 | 1c8631ba9aa2b7e0 |
+| T16_matched | T16_matched/checkpoints/t16_extrap_full_s123.encoder.pt | 478.0 | 6b4d570df883fcc6 |
+| T16_matched | T16_matched/checkpoints/t16_extrap_full_s2024.encoder.pt | 478.0 | d257644bcf6edd2f |
+| T16_matched | T16_matched/checkpoints/t16_extrap_full_s42.encoder.pt | 478.0 | eed86c2350b42302 |
+| T16_matched | T16_matched/checkpoints/t16_extrap_full_s456.encoder.pt | 478.0 | 3d5ca2ed6bec0af7 |
+| T16_matched | T16_matched/checkpoints/t16_extrap_full_s789.encoder.pt | 478.0 | 524e3507cdfba9b5 |
+| T16_matched | T16_matched/checkpoints/t16_extrap_nofilm_s123.encoder.pt | 478.0 | 7b2d80743ec227e2 |
+| T16_matched | T16_matched/checkpoints/t16_extrap_nofilm_s2024.encoder.pt | 478.0 | e7768b7c5592d08f |
+| T16_matched | T16_matched/checkpoints/t16_extrap_nofilm_s456.encoder.pt | 478.0 | 0e408160a9de0578 |
+| T16_matched | T16_matched/checkpoints/t16_extrap_nofilm_s789.encoder.pt | 478.0 | ecc87c065bbf37cf |
+| T16_matched | T16_matched/checkpoints/t16_interp_full_s123.encoder.pt | 478.0 | 77cf124b7340efba |
+| T16_matched | T16_matched/checkpoints/t16_interp_full_s2024.encoder.pt | 478.0 | c894b881caa30a0a |
+| T16_matched | T16_matched/checkpoints/t16_interp_full_s42.encoder.pt | 478.0 | 62c2779bfc0090e6 |
+| T16_matched | T16_matched/checkpoints/t16_interp_full_s456.encoder.pt | 478.0 | 98674167a132aecf |
+| T16_matched | T16_matched/checkpoints/t16_interp_full_s789.encoder.pt | 478.0 | 299e8e3e124b34cc |
+| T16_matched | T16_matched/checkpoints/t16_interp_nofilm_s123.encoder.pt | 478.0 | 0604b0ec4cc9ecf2 |
+| T16_matched | T16_matched/checkpoints/t16_interp_nofilm_s2024.encoder.pt | 478.0 | c43833c9731b9718 |
+| T16_matched | T16_matched/checkpoints/t16_interp_nofilm_s42.encoder.pt | 478.0 | fd2e3f9ae3ed7718 |
+| T16_matched | T16_matched/checkpoints/t16_interp_nofilm_s456.encoder.pt | 478.0 | c0d43571b7d14c4b |
+| T16_matched | T16_matched/checkpoints/t16_interp_nofilm_s789.encoder.pt | 478.0 | 4cb67f9a80e204eb |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave10_full_s123.encoder.pt | 478.0 | 5eb90341552ea2c8 |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave10_full_s42.encoder.pt | 478.0 | 482ee59d64e655e4 |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave10_full_s456.encoder.pt | 478.0 | 101578b6ec6dd8e5 |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave16_full_s123.encoder.pt | 478.0 | 77a2e6fcb2f5a937 |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave16_full_s42.encoder.pt | 478.0 | 8618821045744288 |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave16_full_s456.encoder.pt | 478.0 | b946f9175c8d0073 |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave18_full_s123.encoder.pt | 478.0 | 7fb599f98647e881 |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave18_full_s42.encoder.pt | 478.0 | c1c89240ec0810dc |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave18_full_s456.encoder.pt | 478.0 | a76590c0814eff1e |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave2_full_s123.encoder.pt | 478.0 | 01d2b59b1b99a244 |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave2_full_s42.encoder.pt | 478.0 | da93c2d8cb092c23 |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave2_full_s456.encoder.pt | 478.0 | 73f9a6ebb2242c6c |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave5_full_s123.encoder.pt | 478.0 | 4c10e55773a3d972 |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave5_full_s42.encoder.pt | 478.0 | e9443ac2f33d5132 |
+| T17_loo | T17_loo/checkpoints/t17_loo_leave5_full_s456.encoder.pt | 478.0 | 96de102bf094919a |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_full_s123.encoder.pt | 478.0 | 6d8e777411689642 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_full_s2024.encoder.pt | 478.0 | b8a913fa0bd55739 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_full_s42.encoder.pt | 478.0 | d097cf3685e2e69d |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_full_s456.encoder.pt | 478.0 | f78a37fbe2ef5907 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_full_s789.encoder.pt | 478.0 | c16f27f6a70b430d |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_nofilm_s123.encoder.pt | 478.0 | 78cb55895e766a47 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_nofilm_s42.encoder.pt | 478.0 | 7fbff92d35362985 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_nofilm_s456.encoder.pt | 478.0 | c52d39d2c8953955 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_nofilm_s789.encoder.pt | 478.0 | 90a6de1dc64d4b79 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_scale_s123.encoder.pt | 478.0 | 73fb9efe269d0012 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_scale_s2024.encoder.pt | 478.0 | 97f2693ac94b6d42 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_scale_s42.encoder.pt | 478.0 | 4a15d94c321964b1 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_scale_s456.encoder.pt | 478.0 | cf547646414d8729 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_scale_s789.encoder.pt | 478.0 | 31bc2ce6e9356cde |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_shift_s123.encoder.pt | 478.0 | f01db3977a21057e |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_shift_s42.encoder.pt | 478.0 | 673aec7818d46773 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_shift_s456.encoder.pt | 478.0 | e68a253923789e0b |
+| T18_pointwise | T18_pointwise/checkpoints/t18_extrap_shift_s789.encoder.pt | 478.0 | e2ee063ea4327ee1 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_full_s123.encoder.pt | 478.0 | 77fed5b65a4c42ea |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_full_s2024.encoder.pt | 478.0 | ec07be424ae64940 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_full_s42.encoder.pt | 478.0 | bf5526748051cd6f |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_full_s456.encoder.pt | 478.0 | c751b70853d66a11 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_full_s789.encoder.pt | 478.0 | 658cf6a36c246a06 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_nofilm_s123.encoder.pt | 478.0 | 2fc80e43f6e06e60 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_nofilm_s2024.encoder.pt | 478.0 | 823a08d40a1a800b |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_nofilm_s42.encoder.pt | 478.0 | 0eff0a0f399439e2 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_nofilm_s456.encoder.pt | 478.0 | 028325a691c36567 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_nofilm_s789.encoder.pt | 478.0 | 466c74b3e5a72230 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_scale_s123.encoder.pt | 478.0 | 1cec07e24646bc8f |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_scale_s2024.encoder.pt | 478.0 | bffc406559238753 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_scale_s42.encoder.pt | 478.0 | c625edb4d054f8ef |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_scale_s456.encoder.pt | 478.0 | 92a2696db0adfc16 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_scale_s789.encoder.pt | 478.0 | 4d92b71369aa662b |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_shift_s123.encoder.pt | 478.0 | 29a35184effd97ce |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_shift_s2024.encoder.pt | 478.0 | b08172c00455cb02 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_shift_s42.encoder.pt | 478.0 | c7b5207e16304167 |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_shift_s456.encoder.pt | 478.0 | 942f6b668117d4ad |
+| T18_pointwise | T18_pointwise/checkpoints/t18_interp_shift_s789.encoder.pt | 478.0 | d4883db59cff6954 |
+| T19_AGTF30 | T19_AGTF30/checkpoints/t19_ALL_full_s42.encoder.pt | 478.0 | a9d414d98d4f4c7c |
+| T19_AGTF30 | T19_AGTF30/checkpoints/t19_ALL_no_s42.encoder.pt | 478.0 | a67cd6863463f914 |
+| T19_AGTF30 | T19_AGTF30/checkpoints/t19_HPC_full_s42.encoder.pt | 478.0 | 48c8246db6ba350a |
+| T19_AGTF30 | T19_AGTF30/checkpoints/t19_HPTLPT_full_s42.encoder.pt | 478.0 | 990bea670804452e |
+| T19_AGTF30 | T19_AGTF30/checkpoints/t19_HPTLPT_no_s42.encoder.pt | 478.0 | 93fc2d35dc86fc94 |
+| T19_AGTF30 | T19_AGTF30/checkpoints/t19_HPT_full_s42.encoder.pt | 478.0 | 45bb8f9c04f56007 |
+| T19_AGTF30 | T19_AGTF30/checkpoints/t19_HPT_no_s42.encoder.pt | 478.0 | c2775acca552e0aa |
+| T19_AGTF30 | T19_AGTF30/checkpoints/t19_LPCHPC_full_s42.encoder.pt | 478.0 | 9eed65928e65893e |
+| T19_AGTF30 | T19_AGTF30/checkpoints/t19_LPCHPC_no_s42.encoder.pt | 478.0 | 1ae6d76d161859e7 |
+| T19_unit_holdout | T19_unit_holdout/checkpoints/t19_ALL_full_s42.encoder.pt | 478.0 | 7f31d7c3891bbd9c |
+| T19_unit_holdout | T19_unit_holdout/checkpoints/t19_ALL_no_s42.encoder.pt | 478.0 | ec6f6a13cc3963cb |
+| T19_unit_holdout | T19_unit_holdout/checkpoints/t19_HPC_full_s42.encoder.pt | 478.0 | 214799bf80b37d7e |
+| T19_unit_holdout | T19_unit_holdout/checkpoints/t19_HPC_no_s42.encoder.pt | 478.0 | 754a38b0ec433883 |
+| T19_unit_holdout | T19_unit_holdout/checkpoints/t19_HPTLPT_full_s42.encoder.pt | 478.0 | 35d0f149065ccb25 |
+| T19_unit_holdout | T19_unit_holdout/checkpoints/t19_HPTLPT_no_s42.encoder.pt | 478.0 | 910b7f351dcd74c6 |
+| T19_unit_holdout | T19_unit_holdout/checkpoints/t19_HPT_full_s42.encoder.pt | 478.0 | 46350e87947fd3cf |
+| T19_unit_holdout | T19_unit_holdout/checkpoints/t19_HPT_no_s42.encoder.pt | 478.0 | 9ec015fe53776133 |
+| T19_unit_holdout | T19_unit_holdout/checkpoints/t19_LPCHPC_full_s42.encoder.pt | 478.0 | 7ec43bc67d7d9525 |
+| T19_unit_holdout | T19_unit_holdout/checkpoints/t19_LPCHPC_no_s42.encoder.pt | 478.0 | 8aa28437626ce30a |
+| T21_N1 | T21_N1/checkpoints/t21_DS04_full_s42.encoder.pt | 478.0 | d096d2d7fb0a236f |
+| T21_N1 | T21_N1/checkpoints/t21_DS04_no_s42.encoder.pt | 478.0 | f1179406fd57c9e4 |
+| T21_N1 | T21_N1/checkpoints/t21_DS07_full_s42.encoder.pt | 478.0 | aaec8a1b3b6e2324 |
+| T21_N1 | T21_N1/checkpoints/t21_DS07_no_s42.encoder.pt | 478.0 | bddadd1713274825 |
+| T21_noncross_round1 | T21_noncross_round1/checkpoints/nc_DS02_full_s42.encoder.pt | 478.0 | d218b9b17a174d9a |
+| T21_noncross_round1 | T21_noncross_round1/checkpoints/nc_DS02_no_s42.encoder.pt | 478.0 | dfb978f36ccaade0 |
+| T21_noncross_round1 | T21_noncross_round1/checkpoints/nc_DS04_full_s42.encoder.pt | 478.0 | 52a58d98f813f772 |
+| T21_noncross_round1 | T21_noncross_round1/checkpoints/nc_DS04_no_s42.encoder.pt | 478.0 | 1d45fa31cfb4a826 |
+| T21_noncross_round1 | T21_noncross_round1/checkpoints/nc_DS07_full_s42.encoder.pt | 478.0 | e719c060443a9ec8 |
+| T21_noncross_round1 | T21_noncross_round1/checkpoints/nc_DS07_no_s42.encoder.pt | 478.0 | 4f4bcca1a5f78ebc |
+| T21_noncross_round1 | T21_noncross_round1/checkpoints/t19_HPTLPT_full_s42.encoder.pt | 478.0 | ba4f9d5e65f175aa |
+| T21_noncross_round1 | T21_noncross_round1/checkpoints/t19_HPTLPT_no_s42.encoder.pt | 478.0 | 15bfe4c87f60e93d |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS04_full_s123.encoder.pt | 478.0 | 71c2eaf0852af661 |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS04_full_s2024.encoder.pt | 478.0 | 710bb819cad5464f |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS04_full_s789.encoder.pt | 478.0 | 7cf105aefe06afbd |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS04_no_s123.encoder.pt | 478.0 | 2ef2a7a998bd99db |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS04_no_s2024.encoder.pt | 478.0 | 6cb8f0c08ec77bc1 |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS04_no_s789.encoder.pt | 478.0 | daf6cb78645e8857 |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS07_full_s123.encoder.pt | 478.0 | 55bb213cab2bd9a1 |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS07_full_s2024.encoder.pt | 478.0 | 17ba43b9a2f24cfa |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS07_full_s456.encoder.pt | 478.0 | f1cb5b760cb309c9 |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS07_full_s789.encoder.pt | 478.0 | b0182d5ad6e02ea5 |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS07_no_s123.encoder.pt | 478.0 | a84efc9925edd4c9 |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS07_no_s2024.encoder.pt | 478.0 | b8469c48dde3df15 |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS07_no_s456.encoder.pt | 478.0 | 0c3612b1d1ed4fca |
+| T21_noncross_round2 | T21_noncross_round2/checkpoints/nc_DS07_no_s789.encoder.pt | 478.0 | 58af50786d7a4546 |
+| T21_noncross_round3_DS02 | T21_noncross_round3_DS02/checkpoints/nc_DS02_full_s123.encoder.pt | 478.0 | c3686601e70e7ec7 |
+| T21_noncross_round3_DS02 | T21_noncross_round3_DS02/checkpoints/nc_DS02_full_s2024.encoder.pt | 478.0 | 66da5e64db855b43 |
+| T21_noncross_round3_DS02 | T21_noncross_round3_DS02/checkpoints/nc_DS02_full_s456.encoder.pt | 478.0 | 8c310ff0cec63b7a |
+| T21_noncross_round3_DS02 | T21_noncross_round3_DS02/checkpoints/nc_DS02_full_s789.encoder.pt | 478.0 | 5e7b2b7307c41f4e |
+| T21_noncross_round3_DS02 | T21_noncross_round3_DS02/checkpoints/nc_DS02_no_s2024.encoder.pt | 478.0 | 90060dbf8bfe06cf |
+| T21_noncross_round3_DS02 | T21_noncross_round3_DS02/checkpoints/nc_DS02_no_s456.encoder.pt | 478.0 | 60b9d4c3f848fafa |
+| T21_noncross_round3_DS02 | T21_noncross_round3_DS02/checkpoints/nc_DS02_no_s789.encoder.pt | 478.0 | 69777e6ebd638e88 |
+| T21_noncross_round4_N1 | T21_noncross_round4_N1/checkpoints/nc_DS01_full_s42.encoder.pt | 478.0 | d4391dad063c28ba |
+| T21_noncross_round4_N1 | T21_noncross_round4_N1/checkpoints/nc_DS01_no_s42.encoder.pt | 478.0 | 323920b18449a288 |
+| T21_noncross_round4_N1 | T21_noncross_round4_N1/checkpoints/nc_DS03_full_s42.encoder.pt | 478.0 | 020108428d6399f8 |
+| T21_noncross_round4_N1 | T21_noncross_round4_N1/checkpoints/nc_DS03_no_s42.encoder.pt | 478.0 | 07e528a9e8b7bcbd |
+| T21_noncross_round4_N1 | T21_noncross_round4_N1/checkpoints/nc_DS05_full_s42.encoder.pt | 478.0 | 0e5a55a771fdc2ba |
+| T21_noncross_round4_N1 | T21_noncross_round4_N1/checkpoints/nc_DS05_no_s42.encoder.pt | 478.0 | 798e7eb44d17f111 |
+| T21_noncross_round4_N1 | T21_noncross_round4_N1/checkpoints/nc_DS06_full_s42.encoder.pt | 478.0 | 0ff5f98eaecced56 |
+| T21_noncross_round4_N1 | T21_noncross_round4_N1/checkpoints/nc_DS06_no_s42.encoder.pt | 478.0 | 64ad80f10b1c723a |
+| T21_noncross_round4_N1 | T21_noncross_round4_N1/checkpoints/nc_DS08a_full_s42.encoder.pt | 478.0 | 8f0ddfdcabb3cb7b |
+| T21_noncross_round4_N1 | T21_noncross_round4_N1/checkpoints/nc_DS08a_no_s42.encoder.pt | 478.0 | c2583dfe9694343c |
+| T21_noncross_round4_N1 | T21_noncross_round4_N1/checkpoints/nc_DS08c_full_s42.encoder.pt | 478.0 | f6ea8e376ec785ad |
+| T21_noncross_round5_DS01 | T21_noncross_round5_DS01/checkpoints/nc_DS01_full_s123.encoder.pt | 478.0 | 9d7b9dcafefdced0 |
+| T21_noncross_round5_DS01 | T21_noncross_round5_DS01/checkpoints/nc_DS01_full_s2024.encoder.pt | 478.0 | c2581934717123cd |
+| T21_noncross_round5_DS01 | T21_noncross_round5_DS01/checkpoints/nc_DS01_full_s456.encoder.pt | 478.0 | 7ea75351f5c5f0c1 |
+| T21_noncross_round5_DS01 | T21_noncross_round5_DS01/checkpoints/nc_DS01_full_s789.encoder.pt | 478.0 | fd103fbb05cba4c0 |
+| T21_noncross_round5_DS01 | T21_noncross_round5_DS01/checkpoints/nc_DS01_no_s123.encoder.pt | 478.0 | b68392de113b2ae0 |
+| T21_noncross_round5_DS01 | T21_noncross_round5_DS01/checkpoints/nc_DS01_no_s2024.encoder.pt | 478.0 | 5b94f8ddf88a28f6 |
+| T21_noncross_round5_DS01 | T21_noncross_round5_DS01/checkpoints/nc_DS01_no_s456.encoder.pt | 478.0 | 7ab312f6e3b5a1d8 |
+| T21_noncross_round5_DS01 | T21_noncross_round5_DS01/checkpoints/nc_DS01_no_s789.encoder.pt | 478.0 | 2ca8267dde89ef53 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS03_full_s123.encoder.pt | 478.0 | 7dfa967bb356d28a |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS03_full_s2024.encoder.pt | 478.0 | 52897f6e6a0b0a51 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS03_full_s456.encoder.pt | 478.0 | 91c22b36d0b21e38 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS03_full_s789.encoder.pt | 478.0 | e3a008ceca2c2194 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS03_no_s123.encoder.pt | 478.0 | baf39516f55924e5 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS03_no_s2024.encoder.pt | 478.0 | 207dcf0d34dd7a19 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS03_no_s789.encoder.pt | 478.0 | 7dd6ce8dacebbbe8 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS05_full_s123.encoder.pt | 478.0 | 4bb6f1d1bcce8a42 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS05_full_s2024.encoder.pt | 478.0 | 42b05ad9d0cb429a |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS05_full_s456.encoder.pt | 478.0 | f21207a05b8d9237 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS05_full_s789.encoder.pt | 478.0 | a3182ba36839deda |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS05_no_s123.encoder.pt | 478.0 | b388e35ed816917b |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS05_no_s2024.encoder.pt | 478.0 | 583d944747c3d557 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS05_no_s456.encoder.pt | 478.0 | d7db883140e21ba5 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS05_no_s789.encoder.pt | 478.0 | fad15d673769105e |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS06_full_s123.encoder.pt | 478.0 | dc2af9170fe945dd |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS06_full_s2024.encoder.pt | 478.0 | c5bfa7f5d0e57798 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS06_full_s456.encoder.pt | 478.0 | 8cbf5b52ec577ee7 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS06_full_s789.encoder.pt | 478.0 | 267e75763af36fb2 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS06_no_s123.encoder.pt | 478.0 | a8ee69b2382665a8 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS06_no_s2024.encoder.pt | 478.0 | b2f20a53f1a9be46 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS06_no_s456.encoder.pt | 478.0 | e8ba7e63a95be29e |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS08a_full_s123.encoder.pt | 478.0 | 8d14b34e5d54281d |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS08a_full_s2024.encoder.pt | 478.0 | 14668444153fe30c |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS08a_full_s456.encoder.pt | 478.0 | 26d33e134e78bcac |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS08a_full_s789.encoder.pt | 478.0 | 9d8ea83f81327fdb |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS08a_no_s123.encoder.pt | 478.0 | eb8d9e57d1be1a96 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS08a_no_s2024.encoder.pt | 478.0 | 77a99f830e7d3b63 |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS08a_no_s456.encoder.pt | 478.0 | 3d4a4b88f613203b |
+| T21_noncross_round6_N1 | T21_noncross_round6_N1/checkpoints/nc_DS08a_no_s789.encoder.pt | 478.0 | b95843def5beae04 |

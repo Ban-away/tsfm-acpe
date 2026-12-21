@@ -1,0 +1,2 @@
+[T17 LOO] leave16 tu=[2, 5, 10, 18] seed=42 gpu=2 tag=t17_loo_leave16_full_s42
+[T17 LOO] t17_loo_leave16_full_s42 锁存在（他链在跑/已跑）,跳过

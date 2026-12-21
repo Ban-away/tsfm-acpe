@@ -1,0 +1,47 @@
+{
+ "leave2": {
+  "unit": 2,
+  "total_rows": 853142,
+  "grid_windows": 14219,
+  "noncross_windows": 14145,
+  "expected": 14144,
+  "match": false,
+  "hs_onset_row": 188863
+ },
+ "leave5": {
+  "unit": 5,
+  "total_rows": 1033420,
+  "grid_windows": 17223,
+  "noncross_windows": 17135,
+  "expected": 17134,
+  "match": false,
+  "hs_onset_row": 188550
+ },
+ "leave10": {
+  "unit": 10,
+  "total_rows": 952711,
+  "grid_windows": 15878,
+  "noncross_windows": 15797,
+  "expected": 15796,
+  "match": false,
+  "hs_onset_row": 188050
+ },
+ "leave16": {
+  "unit": 16,
+  "total_rows": 765295,
+  "grid_windows": 12754,
+  "noncross_windows": 12692,
+  "expected": 12691,
+  "match": false,
+  "hs_onset_row": 194619
+ },
+ "leave18": {
+  "unit": 18,
+  "total_rows": 890719,
+  "grid_windows": 14845,
+  "noncross_windows": 14775,
+  "expected": 14774,
+  "match": false,
+  "hs_onset_row": 193289
+ }
+}

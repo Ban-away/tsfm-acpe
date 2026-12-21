@@ -1,0 +1,24 @@
+{
+ "task": "t21_noncross",
+ "datasets": [
+  "DS01"
+ ],
+ "arms": [
+  "full",
+  "no"
+ ],
+ "seeds": [
+  123,
+  456,
+  789,
+  2024
+ ],
+ "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+ "p0_ncm_sha256": "8835088426e6e3506442bb8df619858c19fdc889b954e8a683cb5d123e0b8e23",
+ "runner_sha256": "38ee13f647d01a115dd518971851c5e3978427cc28f60ccffe2b27bc5c072f6d",
+ "released_by": "Codex 23:35 DS01-005 scoped release",
+ "released_at": "2026-12-20 23:38:24",
+ "forbid_rerun_seed42": true,
+ "protocol": "DS01官方dev1-6 test7-10,网格119先冻原20%再筛nc,严格统计,推理采样1,与首轮同",
+ "scope_note": "仅DS01 full/no×123/456/789/2024=8项;42已成功禁重跑;不得扩其他子集;DS08a/T19未放行"
+}

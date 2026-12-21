@@ -1,0 +1,12 @@
+labels v2 official_check: {'applicable': False, 'reason': '无 DS06 官�[nc_DS06_no_s789] exit=3 2026-12-21 09:48:47
+T21_NONCROSS_RUNNER_FAILED
+, 3, 4, 5, 6] test=[7, 8, 9, 10]
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+strict-stats: n_points=95640 hash=282c8c92c8cb4be7
+训练窗:1594 验证窗:398
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  89%|████████▉ | 151/170 [00:00<00:00, 1495.75it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1446.29it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=70.4760 (550s)
+DIVERGED at ep 92: loss=nan

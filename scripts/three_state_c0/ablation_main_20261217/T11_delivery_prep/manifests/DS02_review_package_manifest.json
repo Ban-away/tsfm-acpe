@@ -1,0 +1,200 @@
+{
+ "group": "DS02_review_package",
+ "base": "D:\\Personal\\wxw\\西北工业大学\\学习\\0-毕业论文\\方案与实验\\04_实验结果汇总\\DS02_标签与基线复核_20261218",
+ "n_files": 27,
+ "total_bytes": 13515430,
+ "failed_records": [],
+ "empty_failed_sentinels": [],
+ "rollback_versions": [],
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 308,
+   "md5": "a7d2e67b8d82e637deee9041be5ea3ce",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "all_metrics.csv",
+   "bytes": 51693,
+   "md5": "1fcc1837154bf52ea4f5b2ed833b5555",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "audit.py",
+   "bytes": 11171,
+   "md5": "ac2934663278d60e179189e6568c7ec9",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "baseline_val_test.npz",
+   "bytes": 2295766,
+   "md5": "4ee241326f16e2df133783f5f026c907",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "condition.csv",
+   "bytes": 16530,
+   "md5": "2f36bef8052a8c2775b608929d00980b",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "coverage.csv",
+   "bytes": 578,
+   "md5": "f555935c0046c5ad89186ffc54a05c52",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "coverage.npz",
+   "bytes": 256642,
+   "md5": "22cd8a1eafa94533635e6e1e0dcdcd78",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "diagnostics.py",
+   "bytes": 3639,
+   "md5": "78b24f7088916fcff6f2dda93234b0e7",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "doi.csv",
+   "bytes": 5420,
+   "md5": "f93cb96f2f3598eb30df11b6fe6e8509",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "engines.csv",
+   "bytes": 489,
+   "md5": "b14121a302a6d10c96e0b0e5432e65a7",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "events.csv",
+   "bytes": 58296,
+   "md5": "37da41c4c3ac35885b7f7fdcfcc50a78",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "g6_input_check.csv",
+   "bytes": 568,
+   "md5": "c6024a7dee5ed1ba3a6961621cf31415",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "g6_label_check.csv",
+   "bytes": 321,
+   "md5": "27960e9a3eba8b621c41fc6b0ff77c47",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "metadata.json",
+   "bytes": 379,
+   "md5": "c1014b68b9b94eb1c9d65dbd141e3fe0",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "paired.csv",
+   "bytes": 1160,
+   "md5": "b79c71ffd85cbb0379aa886e64c69af4",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "precision.csv",
+   "bytes": 3281,
+   "md5": "4c4576e4d857eab52bc90ddee012ebae",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "rescored.csv",
+   "bytes": 41817,
+   "md5": "ec689e669fe15c4ff4df1aea9c7b61ec",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "roc.csv",
+   "bytes": 2230,
+   "md5": "74379c81fc066d8cf36e550c58fac3cc",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "scale.csv",
+   "bytes": 1230,
+   "md5": "24fa075dfa4ac1c4ad3938e375f35952",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "scores.npz",
+   "bytes": 8219153,
+   "md5": "694355b939e376bdbed1987dd1588bc1",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "sensitivity.csv",
+   "bytes": 5445,
+   "md5": "4a550ff2635ec827a03d4ecdce1d964d",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "sources.csv",
+   "bytes": 24105,
+   "md5": "751da357040612c63b0d0d9afbc03e2c",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "supplement.py",
+   "bytes": 2192,
+   "md5": "dd994df3f56d839ad155cad45cfcb2bd",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "uci525_cnnae.csv",
+   "bytes": 508,
+   "md5": "50e6df7030f72d53efcf924da0728208",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "verify_equations.py",
+   "bytes": 3626,
+   "md5": "05e806356d3122faeebf174f58e5d04a",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "windows.csv",
+   "bytes": 2485953,
+   "md5": "399736d63621175e660f293dd536ee84",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "zotero.csv",
+   "bytes": 22930,
+   "md5": "df46437fd7afc01a31279c05472278e9",
+   "class": "other",
+   "empty_failed_sentinel": false
+  }
+ ]
+}

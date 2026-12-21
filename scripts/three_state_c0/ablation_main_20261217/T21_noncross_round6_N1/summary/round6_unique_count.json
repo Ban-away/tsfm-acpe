@@ -1,0 +1,47 @@
+{
+ "success": [
+  "nc_DS03_full_s123",
+  "nc_DS03_full_s456"
+ ],
+ "failed": [
+  "nc_DS03_no_s456"
+ ],
+ "running": [
+  "nc_DS03_full_s789",
+  "nc_DS03_full_s2024",
+  "nc_DS03_no_s123",
+  "nc_DS03_no_s789"
+ ],
+ "pending": [
+  "nc_DS03_no_s2024",
+  "nc_DS05_full_s123",
+  "nc_DS05_full_s456",
+  "nc_DS05_full_s789",
+  "nc_DS05_full_s2024",
+  "nc_DS05_no_s123",
+  "nc_DS05_no_s456",
+  "nc_DS05_no_s789",
+  "nc_DS05_no_s2024",
+  "nc_DS06_full_s123",
+  "nc_DS06_full_s456",
+  "nc_DS06_full_s789",
+  "nc_DS06_full_s2024",
+  "nc_DS06_no_s123",
+  "nc_DS06_no_s456",
+  "nc_DS06_no_s789",
+  "nc_DS06_no_s2024",
+  "nc_DS08a_full_s123",
+  "nc_DS08a_full_s456",
+  "nc_DS08a_full_s789",
+  "nc_DS08a_full_s2024",
+  "nc_DS08a_no_s123",
+  "nc_DS08a_no_s456",
+  "nc_DS08a_no_s789",
+  "nc_DS08a_no_s2024"
+ ],
+ "derived_excluded": [
+  "nc_DS03_full_s456.p1a_eval.json",
+  "nc_DS03_full_s123.p1a_eval.json",
+  "nc_DS03_no_s456.outer_exit.json"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "HPTLPT": {
+  "holdout_units_by_Fc": {
+   "1": [
+    5,
+    8,
+    14
+   ],
+   "2": [
+    6,
+    15,
+    18
+   ],
+   "3": [
+    7,
+    13,
+    16
+   ]
+  },
+  "holdout_units": [
+   5,
+   6,
+   7,
+   8,
+   13,
+   14,
+   15,
+   16,
+   18
+  ],
+  "train_units": [
+   17,
+   19,
+   20,
+   22,
+   24,
+   26,
+   27,
+   28,
+   31,
+   32,
+   33,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   57,
+   58
+  ],
+  "unit_holdout_noncross_counts": {
+   "train": 1669,
+   "val": 457
+  },
+  "expected": {
+   "train": 1669,
+   "val": 457
+  },
+  "match_expected": true,
+  "current_window_split_unit_intersection": [
+   14,
+   16,
+   18
+  ],
+  "current_window_split_violates_unit_isolation": true,
+  "note": "整机留出修正版冻结原抽样不补抽;现窗口级切分u14/16/18交集违背机组隔离;保留原组作窗口敏感性,修正版独立目录待Codex核定协议"
+ }
+}

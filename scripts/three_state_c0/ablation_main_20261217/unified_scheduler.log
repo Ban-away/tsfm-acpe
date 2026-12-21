@@ -1,0 +1,23 @@
+launched nc_DS01_no_s42 GPU1 pid=62303 2026-12-20 20:31:34
+launched nc_DS02_cnnae_s2024 GPU2 pid=62624 2026-12-20 20:34:04
+launched nc_DS03_full_s42 GPU3 pid=62625 2026-12-20 20:34:04
+launched nc_DS03_no_s42 GPU2 pid=63058 2026-12-20 20:35:04
+launched nc_DS05_full_s42 GPU0 pid=63345 2026-12-20 20:37:35
+launched nc_DS05_no_s42 GPU1 pid=65251 2026-12-20 21:26:15
+launched nc_DS06_full_s42 GPU0 pid=66268 2026-12-20 21:35:17
+launched nc_DS06_no_s42 GPU3 pid=67341 2026-12-20 21:53:20
+launched nc_DS08a_full_s42 GPU2 pid=67579 2026-12-20 21:54:20
+launched nc_DS08a_no_s42 GPU1 pid=68813 2026-12-20 22:22:56
+launched nc_DS08c_full_s42 GPU0 pid=69379 2026-12-20 22:32:58
+launched nc_DS08c_no_s42 GPU3 pid=70178 2026-12-20 22:50:01
+launched t19_HPTLPT_full_s42 GPU3 pid=70984 2026-12-20 23:07:04
+launched t19_HPTLPT_no_s42 GPU2 pid=71239 2026-12-20 23:10:35
+launched t19_HPT_full_s42 GPU1 pid=72938 2026-12-20 23:38:40
+launched t19_HPT_no_s42 GPU0 pid=73673 2026-12-20 23:47:12
+launched t19_LPCHPC_full_s42 GPU3 pid=74752 2026-12-21 00:13:17
+launched t19_LPCHPC_no_s42 GPU2 pid=75086 2026-12-21 00:17:18
+launched t19_HPC_full_s42 GPU1 pid=76443 2026-12-21 00:44:23
+launched t19_HPC_no_s42 GPU0 pid=76982 2026-12-21 00:53:55
+launched t19_ALL_full_s42 GPU3 pid=78835 2026-12-21 01:20:59
+launched t19_ALL_no_s42 GPU2 pid=79128 2026-12-21 01:25:30
+UNIFIED_ALL_TERMINAL

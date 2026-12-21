@@ -1,0 +1,31 @@
+{
+ "tag": "t19_HPT_full_s42",
+ "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+ "reproduce_bitwise": false,
+ "reproduce_allclose": false,
+ "max_diff": 0.015073716640472412,
+ "n_test": 181970,
+ "orig_n": 181970,
+ "rules_independent_P99": {
+  "max": {
+   "composite5": 0.9323513407217842,
+   "auc_late": 0.9941499804362798
+  },
+  "top3_mean": {
+   "composite5": 0.9157020613108001,
+   "auc_late": 0.9933643159080758
+  },
+  "all_channel_mean": {
+   "composite5": 0.8675334207869623,
+   "auc_late": 0.9882312390778739
+  }
+ },
+ "channel_residual_saved": "/root/autodl-tmp/code/runs/ablation_main_20261217/T19_unit_holdout/channel_recovery/t19_HPT_full_s42_channel.npz",
+ "note": "重前向不重训,采样RNG固定seed42;bitwise不符因eval RNG态未存标明,channel_residual为新产物",
+ "rules_calibration_status": "not_independent_calibration",
+ "rules_isolation_note": "三规则(max/top3/all_channel)共用orig.val_scores+单一cfg.threshold_p99,未生成验证通道误差,非独立标定;隔离勿作原分数或独立标定;原结果及权重保留",
+ "review_plan": "同一次验证+测试推理,按规则分别用各自val_channel_scores标定各自P99阈值(非共用orig thr);未另获授权不新增GPU",
+ "scores_max_isolation": "scores_max_not_allclose_isolated",
+ "scores_max_isolation_note": "10/10 units/wt/y/yl一致但scores_max与原始不allclose(RNG采样态未存),隔离勿作原分数;原结果及权重保留",
+ "units_wt_y_yl_consistent": true
+}

@@ -1,0 +1,8 @@
+DS04 train=2089 val=520 stats_hash=3152ad0dbc51cc6e
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  76%|███████▌  | 129/170 [00:00<00:00, 1259.68it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1217.88it/s]
+ep10 loss=64.9483 (182s)
+ep20 loss=63.6254 (357s)
+ep30 loss=34.8355 (531s)
+ep40 loss=36.0498 (704s)
+诊断停 ep50 无异常(最迟ep50)
+T25_DIAG_DONE stop_ep=50 reason=max_diag_ep_reached_no_anomaly exit=0

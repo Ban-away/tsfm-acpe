@@ -1,0 +1,109 @@
+{
+ "npz_keys": {
+  "t19_HPTLPT_full_s42.npz": [
+   "scores",
+   "y",
+   "yl",
+   "units",
+   "wt",
+   "val_scores"
+  ],
+  "t19_HPTLPT_no_s42.npz": [
+   "scores",
+   "y",
+   "yl",
+   "units",
+   "wt",
+   "val_scores"
+  ],
+  "t19_HPT_full_s42.npz": [
+   "scores",
+   "y",
+   "yl",
+   "units",
+   "wt",
+   "val_scores"
+  ],
+  "t19_HPT_no_s42.npz": [
+   "scores",
+   "y",
+   "yl",
+   "units",
+   "wt",
+   "val_scores"
+  ],
+  "t19_LPCHPC_full_s42.npz": [
+   "scores",
+   "y",
+   "yl",
+   "units",
+   "wt",
+   "val_scores"
+  ],
+  "t19_LPCHPC_no_s42.npz": [
+   "scores",
+   "y",
+   "yl",
+   "units",
+   "wt",
+   "val_scores"
+  ]
+ },
+ "test_keys_count": {
+  "server": 10
+ },
+ "channel_missing": [
+  "t19_HPTLPT_full_s42.npz",
+  "t19_HPTLPT_no_s42.npz",
+  "t19_HPT_full_s42.npz",
+  "t19_HPT_no_s42.npz",
+  "t19_LPCHPC_full_s42.npz",
+  "t19_LPCHPC_no_s42.npz"
+ ],
+ "recovery_plan": {
+  "issue": "t19_runner score()仅scores_max,npz缺验证/测试逐通道误差,无法独立标定前三均值/全通道均值",
+  "archive_check": "远端checkpoints _test_keys.npz计数vs本地镜像,逐件哈希校验完整性,补齐键及分区索引",
+  "recovery": "从已存encoder.pt+head.pt权重+同窗(test_keys/partition_keys)重新前向(不重训),复现原scores_max验证一致后,补存逐通道sq.mean(axis=2) channel_residual+val_channel",
+  "acceptance": "同窗复现原分数(scores_max逐位一致)+各规则独立验P99(前三均值/全通道均值),不能复现标明",
+  "future_save": "t19_runner后续保存补channel_residual(验证/测试逐通道),保护权重/预处理/随机状态/日志",
+  "forbid": "勿擅自重训/新增GPU实验/改协议,可回退修复后反馈,不干扰现有正式训练排队"
+ },
+ "test_keys_files": [
+  "t19_HPTLPT_full_s42_test_keys.npz",
+  "t19_HPTLPT_no_s42_test_keys.npz",
+  "t19_HPT_full_s42_test_keys.npz",
+  "t19_HPT_no_s42_test_keys.npz",
+  "t19_LPCHPC_full_s42_test_keys.npz",
+  "t19_LPCHPC_no_s42_test_keys.npz",
+  "t19_HPC_full_s42_test_keys.npz",
+  "t19_HPC_no_s42_test_keys.npz",
+  "t19_ALL_full_s42_test_keys.npz",
+  "t19_ALL_no_s42_test_keys.npz"
+ ],
+ "key_file_hashes": {
+  "t19_ALL_full_s42_partition_keys.npz": "78bc683e8f71e599",
+  "t19_ALL_full_s42_test_keys.npz": "ec885ea6bda52c26",
+  "t19_ALL_no_s42_partition_keys.npz": "78bc683e8f71e599",
+  "t19_ALL_no_s42_test_keys.npz": "ec885ea6bda52c26",
+  "t19_HPC_full_s42_partition_keys.npz": "1a467ba6e4f6d4cd",
+  "t19_HPC_full_s42_test_keys.npz": "783ac4af39eeb451",
+  "t19_HPC_no_s42_partition_keys.npz": "1a467ba6e4f6d4cd",
+  "t19_HPC_no_s42_test_keys.npz": "783ac4af39eeb451",
+  "t19_HPTLPT_full_s42_partition_keys.npz": "c2c6e30ea3a5b992",
+  "t19_HPTLPT_full_s42_test_keys.npz": "27ecc929e94027f8",
+  "t19_HPTLPT_no_s42_partition_keys.npz": "c2c6e30ea3a5b992",
+  "t19_HPTLPT_no_s42_test_keys.npz": "27ecc929e94027f8",
+  "t19_HPT_full_s42_partition_keys.npz": "fbb357d9e600f49e",
+  "t19_HPT_full_s42_test_keys.npz": "9df30b8b96c2abfe",
+  "t19_HPT_no_s42_partition_keys.npz": "fbb357d9e600f49e",
+  "t19_HPT_no_s42_test_keys.npz": "9df30b8b96c2abfe",
+  "t19_LPCHPC_full_s42_partition_keys.npz": "f431a87fc5e8a3d3",
+  "t19_LPCHPC_full_s42_test_keys.npz": "f270180f634b23d8",
+  "t19_LPCHPC_no_s42_partition_keys.npz": "f431a87fc5e8a3d3",
+  "t19_LPCHPC_no_s42_test_keys.npz": "f270180f634b23d8"
+ },
+ "score_func_scores_max_only": true,
+ "npz_save_keys": [
+  "np.savez(f\"{OD}/raw_scores/{TAG}.npz\", scores=test_s, y=test_y, yl=test_yl, units=test_u, wt=test_wt,"
+ ]
+}

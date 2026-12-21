@@ -1,0 +1,8 @@
+{
+ "original_version": "ea964b3279a29aad41cdd202c6c7cabb28e8d5c0",
+ "new_version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+ "reason": "git diff仅6份调度/清单文件(setup_round2.py/t21_round2_launcher.sh/CODEX_RELEASED/first42_expected.json/round2.json/ds02_full_config_revision.json),p0_ncm/t21_noncross_runner/ablation_lib三训练脚本哈希均未变,Codex独立核确认5f7c72a训练等价",
+ "scope_unchanged": "task=t21_noncross/DS04,DS07/full,no/seeds123,456,789,2024/forbid_rerun42/p0_ncm_sha8835088",
+ "codex_ruling": "14:25:40",
+ "recorded_at": "2026-12-20 14:27:24"
+}

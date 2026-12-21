@@ -1,0 +1,545 @@
+{
+ "tags": [
+  "nc_DS01_full_s42",
+  "nc_DS01_no_s42",
+  "nc_DS03_full_s42",
+  "nc_DS03_no_s42",
+  "nc_DS05_full_s42",
+  "nc_DS05_no_s42",
+  "nc_DS06_full_s42",
+  "nc_DS06_no_s42",
+  "nc_DS08a_full_s42",
+  "nc_DS08a_no_s42",
+  "nc_DS08c_full_s42",
+  "nc_DS08c_no_s42"
+ ],
+ "seed": 42,
+ "expected_sample_counts": {
+  "nc_DS01_full_s42": [
+   1532,
+   382,
+   45245
+  ],
+  "nc_DS01_no_s42": [
+   1532,
+   382,
+   45245
+  ],
+  "nc_DS03_full_s42": [
+   2202,
+   550,
+   70418
+  ],
+  "nc_DS03_no_s42": [
+   2202,
+   550,
+   70418
+  ],
+  "nc_DS05_full_s42": [
+   1594,
+   398,
+   42371
+  ],
+  "nc_DS05_no_s42": [
+   1594,
+   398,
+   42371
+  ],
+  "nc_DS06_full_s42": [
+   1594,
+   398,
+   41716
+  ],
+  "nc_DS06_no_s42": [
+   1594,
+   398,
+   41716
+  ],
+  "nc_DS08a_full_s42": [
+   2115,
+   527,
+   61663
+  ],
+  "nc_DS08a_no_s42": [
+   2115,
+   527,
+   61663
+  ],
+  "nc_DS08c_full_s42": [
+   2089,
+   522,
+   35057
+  ],
+  "nc_DS08c_no_s42": [
+   2089,
+   522,
+   35057
+  ]
+ },
+ "frozen_at": "2026-12-20 16:12:15",
+ "items": {
+  "nc_DS01_full_s42": {
+   "tag": "nc_DS01_full_s42",
+   "dataset": "DS01",
+   "arm": "full",
+   "seed": 42,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1532,
+    382,
+    45245
+   ],
+   "config_hash": "f83392527adeab4140bd6bae8ce2d9d03f4d468f6d4b285d36c4c5ec6609b324",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "test_units": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "partition_hash": "1acf512a7f8568744c812ca4929bbb5ab1018898c3f1f37eeb36a13f6652202e",
+   "stats_hash": "ba9f698583e696465b04ca642a4dd7d32df2be6c442b01ddbd924314467a4660",
+   "status": "converged",
+   "composite5": 0.9032074940708876,
+   "n_windows": 45245,
+   "sample_counts_actual": [
+    1532,
+    382,
+    45245
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS01_no_s42": {
+   "tag": "nc_DS01_no_s42",
+   "dataset": "DS01",
+   "arm": "no",
+   "seed": 42,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1532,
+    382,
+    45245
+   ],
+   "config_hash": "bdfabb65dac8ad4f1732a72b9d6e220632eb83bf1645168fe1f5a5601a2fe134",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "test_units": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "partition_hash": "1acf512a7f8568744c812ca4929bbb5ab1018898c3f1f37eeb36a13f6652202e",
+   "stats_hash": "ba9f698583e696465b04ca642a4dd7d32df2be6c442b01ddbd924314467a4660",
+   "status": "converged",
+   "composite5": 0.8161208101118337,
+   "n_windows": 45245,
+   "sample_counts_actual": [
+    1532,
+    382,
+    45245
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS05_full_s42": {
+   "tag": "nc_DS05_full_s42",
+   "dataset": "DS05",
+   "arm": "full",
+   "seed": 42,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1594,
+    398,
+    42371
+   ],
+   "config_hash": "07cd937ad3c8161cc08df1568860e193962cb4c4979b69b0d61f6f91fd50adb8",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "test_units": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "partition_hash": "1acf512a7f8568744c812ca4929bbb5ab1018898c3f1f37eeb36a13f6652202e",
+   "stats_hash": "5f166286fbace89e7a83ba4076bca0685b9035b065da93efd6a058f538200654",
+   "status": "converged",
+   "composite5": 0.8918665697789576,
+   "n_windows": 42371,
+   "sample_counts_actual": [
+    1594,
+    398,
+    42371
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS03_full_s42": {
+   "tag": "nc_DS03_full_s42",
+   "dataset": "DS03",
+   "arm": "full",
+   "seed": 42,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    2202,
+    550,
+    70418
+   ],
+   "config_hash": "47bb41a2197f05d92a1209c3841ca5005021170e1fd2b6ef3e690f701d4b3bbf",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "test_units": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "partition_hash": "63897b36c9b35de2d6afe8f1cb9799490cc0801e8eb4e3afb6736157d5cc8696",
+   "stats_hash": "024facd8acbd9606c5b2e2ed6636c026438984a4b1e5c1698ec7f81a3765ba9d",
+   "status": "converged",
+   "composite5": 0.9501243026720838,
+   "n_windows": 70418,
+   "sample_counts_actual": [
+    2202,
+    550,
+    70418
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS03_no_s42": {
+   "tag": "nc_DS03_no_s42",
+   "dataset": "DS03",
+   "arm": "no",
+   "seed": 42,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    2202,
+    550,
+    70418
+   ],
+   "config_hash": "b194290945967d2130ad11cda75cdf2f3892fa3a19ab64ee4615a03dbe024d3c",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "test_units": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "partition_hash": "63897b36c9b35de2d6afe8f1cb9799490cc0801e8eb4e3afb6736157d5cc8696",
+   "stats_hash": "024facd8acbd9606c5b2e2ed6636c026438984a4b1e5c1698ec7f81a3765ba9d",
+   "status": "converged",
+   "composite5": 0.8941412029381037,
+   "n_windows": 70418,
+   "sample_counts_actual": [
+    2202,
+    550,
+    70418
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS05_no_s42": {
+   "tag": "nc_DS05_no_s42",
+   "dataset": "DS05",
+   "arm": "no",
+   "seed": 42,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1594,
+    398,
+    42371
+   ],
+   "config_hash": "872afec30e785b6df6426c1a13eec7b45a4146c042e74f5908eb4beee6e0dd3f",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "test_units": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "partition_hash": "1acf512a7f8568744c812ca4929bbb5ab1018898c3f1f37eeb36a13f6652202e",
+   "stats_hash": "5f166286fbace89e7a83ba4076bca0685b9035b065da93efd6a058f538200654",
+   "status": "converged",
+   "composite5": 0.8014367509214144,
+   "n_windows": 42371,
+   "sample_counts_actual": [
+    1594,
+    398,
+    42371
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS06_full_s42": {
+   "tag": "nc_DS06_full_s42",
+   "dataset": "DS06",
+   "arm": "full",
+   "seed": 42,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1594,
+    398,
+    41716
+   ],
+   "config_hash": "fb30c76e78972b78da05656c109625eb9fd322bc983975c4fe1516a8f8b9ce8a",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "test_units": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "partition_hash": "1acf512a7f8568744c812ca4929bbb5ab1018898c3f1f37eeb36a13f6652202e",
+   "stats_hash": "282c8c92c8cb4be7496d59ed02c43f228daaefdc1dbb137416e915d2cc88b226",
+   "status": "converged",
+   "composite5": 0.8972036347935137,
+   "n_windows": 41716,
+   "sample_counts_actual": [
+    1594,
+    398,
+    41716
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS06_no_s42": {
+   "tag": "nc_DS06_no_s42",
+   "dataset": "DS06",
+   "arm": "no",
+   "seed": 42,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1594,
+    398,
+    41716
+   ],
+   "config_hash": "44c89436a4fb8e98248faa3cdb1ab0a936dbf9ddd36e17fd14dfee339b65c5fe",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "test_units": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "partition_hash": "1acf512a7f8568744c812ca4929bbb5ab1018898c3f1f37eeb36a13f6652202e",
+   "stats_hash": "282c8c92c8cb4be7496d59ed02c43f228daaefdc1dbb137416e915d2cc88b226",
+   "status": "converged",
+   "composite5": 0.7908129966709436,
+   "n_windows": 41716,
+   "sample_counts_actual": [
+    1594,
+    398,
+    41716
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS08c_no_s42": {
+   "tag": "nc_DS08c_no_s42",
+   "dataset": "DS08c",
+   "arm": "no",
+   "seed": 42,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    2089,
+    522,
+    35057
+   ],
+   "status": "failed"
+  },
+  "nc_DS08a_full_s42": {
+   "tag": "nc_DS08a_full_s42",
+   "dataset": "DS08a",
+   "arm": "full",
+   "seed": 42,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    2115,
+    527,
+    61663
+   ],
+   "config_hash": "262913f302a8b7fa812fc3b9a00c978956e3adf90ac5111a9ff40dc47e454f3b",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "test_units": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "partition_hash": "63897b36c9b35de2d6afe8f1cb9799490cc0801e8eb4e3afb6736157d5cc8696",
+   "stats_hash": "67eec474f6f11fc4bd000be5d1d060918cbf0e4875f7763ae79eaf1da4e4d3da",
+   "status": "converged",
+   "composite5": 0.8678183687447861,
+   "n_windows": 61663,
+   "sample_counts_actual": [
+    2115,
+    527,
+    61663
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS08a_no_s42": {
+   "tag": "nc_DS08a_no_s42",
+   "dataset": "DS08a",
+   "arm": "no",
+   "seed": 42,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    2115,
+    527,
+    61663
+   ],
+   "config_hash": "d85578e0344127ed2c6b090f4c2b6bd83cc9c0dc2670822982b355c8fac93866",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "test_units": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "partition_hash": "63897b36c9b35de2d6afe8f1cb9799490cc0801e8eb4e3afb6736157d5cc8696",
+   "stats_hash": "67eec474f6f11fc4bd000be5d1d060918cbf0e4875f7763ae79eaf1da4e4d3da",
+   "status": "converged",
+   "composite5": 0.7648566957345962,
+   "n_windows": 61663,
+   "sample_counts_actual": [
+    2115,
+    527,
+    61663
+   ],
+   "sample_counts_match": true
+  },
+  "nc_DS08c_full_s42": {
+   "tag": "nc_DS08c_full_s42",
+   "dataset": "DS08c",
+   "arm": "full",
+   "seed": 42,
+   "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    2089,
+    522,
+    35057
+   ],
+   "config_hash": "2725d9c83b01680ce8cd1cfd16c6d7b9d48e626858062f6088585fbcd8185187",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "test_units": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "partition_hash": "1acf512a7f8568744c812ca4929bbb5ab1018898c3f1f37eeb36a13f6652202e",
+   "stats_hash": "ada5e9dc56f911393e6eba7029b93238b56e5e31dcaed60e0e39ccfb5c178c21",
+   "status": "converged",
+   "composite5": 0.9177548505194373,
+   "n_windows": 35057,
+   "sample_counts_actual": [
+    2089,
+    522,
+    35057
+   ],
+   "sample_counts_match": true
+  }
+ }
+}

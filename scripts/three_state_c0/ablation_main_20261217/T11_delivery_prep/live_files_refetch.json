@@ -1,0 +1,14 @@
+{
+ "sha_bypass_monitor.log": {
+  "local_sha": "e9aaafdacbd33f5878a47296c1b0a116cda1cfefb5388b83ec1f36abae1ba2c6",
+  "server_sha_before": "e9aaafdacbd33f5878a47296c1b0a116cda1cfefb5388b83ec1f36abae1ba2c6",
+  "server_sha_after": "e9aaafdacbd33f5878a47296c1b0a116cda1cfefb5388b83ec1f36abae1ba2c6",
+  "stable_snapshot": true
+ },
+ "G6_unseen_conditions/archive_manifest.json": {
+  "local_sha": "3689c189d8781198c6f6149c0e5f42e0c6ce74043033049dc31a6fb982243e1e",
+  "server_sha_before": "3689c189d8781198c6f6149c0e5f42e0c6ce74043033049dc31a6fb982243e1e",
+  "server_sha_after": "3689c189d8781198c6f6149c0e5f42e0c6ce74043033049dc31a6fb982243e1e",
+  "stable_snapshot": true
+ }
+}

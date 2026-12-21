@@ -31,6 +31,14 @@ TAG = args.tag or f"p1a_cnnae_s{args.seed}"
 OD = args.out_dir
 for sub in ["configs", "logs", "checkpoints", "raw_scores", "per_seed"]:
     os.makedirs(f"{OD}/{sub}", exist_ok=True)
+if os.path.exists(f"{OD}/per_seed/{TAG}.FAILED.json"):
+    log(f"[{TAG}] FAILED终态已存在,非零退出"); sys.exit(1)
+if os.path.exists(f"{OD}/per_seed/{TAG}.json"):
+    log(f"[{TAG}] 收敛终态已存在,跳过"); sys.exit(0)
+try:
+    os.mkdir(f"{OD}/.lock_{TAG}")   # per-tag原子锁防重
+except FileExistsError:
+    log(f"[{TAG}] 锁存在(重入防护),退出"); sys.exit(0)
 T_START = time.time()
 W = 60; STR = 60; EP = 300; BS = 64; LR = 1e-3; WD = 1e-3; PATIENCE = 30
 
@@ -110,10 +118,17 @@ if NONCROSS and args.key_check_tag:
         if kc.get("test_units") != TEST: mism.append("test_units")
         if kc.get("train_windows") != len(train_windows_all): mism.append("train_windows")
         if kc.get("val_windows") != len(val_windows): mism.append("val_windows")
-        if kc.get("test_windows") != int(len(all_y)): mism.append("test_windows")
-        KEY_CHECK["mismatch"] = mism
+        # test_windows以full组per_seed为权威（config可能未写test_windows=None）
+        kpsp = f"{OD}/per_seed/{args.key_check_tag}.json"
+        kc_test = json.load(open(kpsp)).get("test_windows") if os.path.exists(kpsp) else kc.get("test_windows")
+        if kc_test != int(len(all_y)): mism.append("test_windows")
+        KEY_CHECK["mismatch"] = mism; KEY_CHECK["ref_test_windows"] = kc_test
         if mism:
-            log(f"KEY_CHECK_FAIL {mism}"); sys.exit(2)
+            log(f"KEY_CHECK_FAIL {mism}")
+            json.dump({"tag": TAG, "status": "failed", "reason": "key_check_fail", "mismatch": mism,
+                       "key_check": KEY_CHECK, "time": time.strftime("%F %T")},
+                      open(f"{OD}/per_seed/{TAG}.FAILED.json", "w"))
+            sys.exit(2)
         log(f"KEY_CHECK_PASS vs {args.key_check_tag}")
     else:
         KEY_CHECK["note"] = "full组config尚未产出,记录键待full产出后核"
@@ -212,4 +227,21 @@ per_seed = {"arm": TAG, "seed": args.seed, "method": "CNN-AE", "primary_combo": 
             "checkpoint_path": f"{OD}/checkpoints/{TAG}.pt"}
 json.dump(per_seed, open(f"{OD}/per_seed/{TAG}.json", "w"), indent=2, default=str)
 json.dump(EV, open(f"{OD}/per_seed/{TAG}.p1a_eval.json", "w"), indent=2, default=str)
+# 清单条目（首轮固定清单隔离,fcntl锁）
+import fcntl
+meta = {"tag": TAG, "dataset": "DS02", "arm": "cnnae", "seed": args.seed, "version": commit,
+        "config_hash": hashlib.sha256(open(f"{OD}/configs/{TAG}.json", "rb").read()).hexdigest(),
+        "train_units": tu, "test_units": TEST,
+        "partition_hash": hashlib.sha256(json.dumps([tu, TEST]).encode()).hexdigest(),
+        "n_windows": int(len(all_y)), "status": "converged", "composite5": EV["composite5"],
+        "noncross_flight": NONCROSS, "key_check": KEY_CHECK}
+mp = f"{OD}/first42_expected.json"
+with open(f"{OD}/.manifest.lock", "w") as lk:
+    fcntl.flock(lk, fcntl.LOCK_EX)
+    m = json.load(open(mp)) if os.path.exists(mp) else {"tags": [], "items": {}}
+    if TAG not in m["tags"]:
+        m["tags"].append(TAG)
+    m["items"][TAG] = meta
+    json.dump(m, open(mp, "w"), ensure_ascii=False, indent=1)
+    fcntl.flock(lk, fcntl.LOCK_UN)
 log("DONE")

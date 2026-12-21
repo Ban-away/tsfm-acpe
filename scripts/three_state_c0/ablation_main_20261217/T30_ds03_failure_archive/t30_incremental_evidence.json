@@ -1,0 +1,878 @@
+{
+ "task": "t30增量 双类别标注",
+ "started": "2026-12-21 13:41:59",
+ "logs": {
+  "T21_noncross_round5_DS01/logs/nc_DS01_full_s123.log": {
+   "bytes": 1466,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 02:57:32",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS01_full_s123] exit=0 2026-12-21 02:57:32\"",
+   "sha256": "0fccc6dd554b77dab5b4c5efa603c656c188bae52c59165090ac5b9ce64e1ed6",
+   "size": 1466,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "0fccc6dd554b77dab5b4c5efa603c656c188bae52c59165090ac5b9ce64e1ed6"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_full_s2024.log": {
+   "bytes": 1464,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 74,
+     "end": 75,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"able': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS01_full_s2024] exit=0 2026-12-21 0\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 03:27:56",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS01_full_s2024] exit=0 2026-12-21 03:27:56\"",
+   "sha256": "615110bddf3e281ea5133a9ca76c381361eb626499bf72f48db0667269c1197f",
+   "size": 1464,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "615110bddf3e281ea5133a9ca76c381361eb626499bf72f48db0667269c1197f"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_full_s456.log": {
+   "bytes": 1463,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 02:58:39",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS01_full_s456] exit=0 2026-12-21 02:58:39\"",
+   "sha256": "08d0b1015fea2752abd22cec2a7affcc34c0b38b78d3a1485da39fc79d983ab4",
+   "size": 1463,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "08d0b1015fea2752abd22cec2a7affcc34c0b38b78d3a1485da39fc79d983ab4"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_full_s789.log": {
+   "bytes": 1465,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 03:23:15",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS01_full_s789] exit=0 2026-12-21 03:23:15\"",
+   "sha256": "ae60079eea7ba0bacba80afde261589a8f3f6b960c8cf3cb55f607eeb2323c61",
+   "size": 1465,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "ae60079eea7ba0bacba80afde261589a8f3f6b960c8cf3cb55f607eeb2323c61"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_no_s123.log": {
+   "bytes": 1469,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s123] exit=0 2026-12-21 03:5\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 03:52:54",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s123] exit=0 2026-12-21 03:52:54\"",
+   "sha256": "d42a1f26f3319a9b52882c67d600fcb389ee2b1aa19a53a5b25d6ff7e28da046",
+   "size": 1469,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "d42a1f26f3319a9b52882c67d600fcb389ee2b1aa19a53a5b25d6ff7e28da046"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_no_s2024.log": {
+   "bytes": 1468,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 73,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96[nc_DS01_no_s2024] exit=0 2026-12-21 04:\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 04:22:56",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96[nc_DS01_no_s2024] exit=0 2026-12-21 04:22:56\"",
+   "sha256": "6e2c8476e21f1aa5f88ec9a818a789df9092b9b3fff98f8b4c75e345ea1dc750",
+   "size": 1468,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "6e2c8476e21f1aa5f88ec9a818a789df9092b9b3fff98f8b4c75e345ea1dc750"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_no_s456.log": {
+   "bytes": 1467,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s456] exit=0 2026-12-21 03:5\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 03:52:56",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s456] exit=0 2026-12-21 03:52:56\"",
+   "sha256": "a9a7ea2f3f8e55eea60f320d334aea7994f89ac266dee5d1ad76427eb2ae81fa",
+   "size": 1467,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "a9a7ea2f3f8e55eea60f320d334aea7994f89ac266dee5d1ad76427eb2ae81fa"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_no_s789.log": {
+   "bytes": 1465,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s789] exit=0 2026-12-21 04:1\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 04:18:05",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s789] exit=0 2026-12-21 04:18:05\"",
+   "sha256": "2d8df45624333d18f5b3b3e0ae6bdff3003059824bba328a245da707ef821cf2",
+   "size": 1465,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "2d8df45624333d18f5b3b3e0ae6bdff3003059824bba328a245da707ef821cf2"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_full_s123.log": {
+   "bytes": 1486,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 05:12:56",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS03_full_s123] exit=0 2026-12-21 05:12:56\"",
+   "sha256": "81d535acc0f5f5330aaa7a844b020b7173e4719565570135faa54fb366718c6e",
+   "size": 1486,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "81d535acc0f5f5330aaa7a844b020b7173e4719565570135faa54fb366718c6e"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_full_s2024.log": {
+   "bytes": 1485,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 74,
+     "end": 75,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"able': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS03_full_s2024] exit=0 2026-12-21 0\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 05:42:23",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS03_full_s2024] exit=0 2026-12-21 05:42:23\"",
+   "sha256": "6d45757d8fb7cc03cc072778a5cf77a871bc43487f753553c980005d14cd33de",
+   "size": 1485,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "6d45757d8fb7cc03cc072778a5cf77a871bc43487f753553c980005d14cd33de"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_full_s456.log": {
+   "bytes": 1485,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 05:11:26",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS03_full_s456] exit=0 2026-12-21 05:11:26\"",
+   "sha256": "cc01fcda2251b8abb5d92fec982474f19351356c8e96ea9c871685155703192f",
+   "size": 1485,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "cc01fcda2251b8abb5d92fec982474f19351356c8e96ea9c871685155703192f"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_full_s789.log": {
+   "bytes": 1483,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 05:37:14",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS03_full_s789] exit=0 2026-12-21 05:37:14\"",
+   "sha256": "294304dde458383ea7e4993478b23fbfe022fff3a27570c3a969538a663031c6",
+   "size": 1483,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "294304dde458383ea7e4993478b23fbfe022fff3a27570c3a969538a663031c6"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_no_s123.log": {
+   "bytes": 1488,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s123] exit=0 2026-12-21 06:2\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 06:29:38",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s123] exit=0 2026-12-21 06:29:38\"",
+   "sha256": "c1be411e8ff09dcbef48de26a643c4b4a47d6d16c4e2f3edf1f278a08a14992f",
+   "size": 1488,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "c1be411e8ff09dcbef48de26a643c4b4a47d6d16c4e2f3edf1f278a08a14992f"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_no_s2024.log": {
+   "bytes": 1491,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 73,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96[nc_DS03_no_s2024] exit=0 2026-12-21 06:\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 06:56:24",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96[nc_DS03_no_s2024] exit=0 2026-12-21 06:56:24\"",
+   "sha256": "c85e5628cf1fb59fa7618e66e54598301244a9b9a7ab46e825583aa2da9e3480",
+   "size": 1491,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "c85e5628cf1fb59fa7618e66e54598301244a9b9a7ab46e825583aa2da9e3480"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_no_s456.log": {
+   "bytes": 811,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s456] exit=3 2026-12-21 05:3\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=3 2026-12-21 05:30:02",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s456] exit=3 2026-12-21 05:30:02\"",
+   "sha256": "44b440cfe2de9c7e13fa39c5bbf8ba0a659fac7c9e810b4b1c625048b9eb1140",
+   "size": 811,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "44b440cfe2de9c7e13fa39c5bbf8ba0a659fac7c9e810b4b1c625048b9eb1140"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_no_s789.log": {
+   "bytes": 1484,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s789] exit=0 2026-12-21 06:4\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 06:49:50",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s789] exit=0 2026-12-21 06:49:50\"",
+   "sha256": "8b98122f847acb3769e36f940beb9f5a73701b844783de8a5ef3895fee142949",
+   "size": 1484,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "8b98122f847acb3769e36f940beb9f5a73701b844783de8a5ef3895fee142949"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS05_full_s123.log": {
+   "bytes": 1462,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 06:39:49",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS05_full_s123] exit=0 2026-12-21 06:39:49\"",
+   "sha256": "aa55a07d4c1881dead735c38676898a68181e9670b340b4b89a9bbb78647b9da",
+   "size": 1462,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "aa55a07d4c1881dead735c38676898a68181e9670b340b4b89a9bbb78647b9da"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS05_full_s2024.log": {
+   "bytes": 1465,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 74,
+     "end": 75,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"able': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS05_full_s2024] exit=0 2026-12-21 0\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 07:47:40",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS05_full_s2024] exit=0 2026-12-21 07:47:40\"",
+   "sha256": "dc137ea3ea481abae18a8a526ad4431a2be8c2a12aae56f8428dcf027eabb71f",
+   "size": 1465,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "dc137ea3ea481abae18a8a526ad4431a2be8c2a12aae56f8428dcf027eabb71f"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS05_full_s456.log": {
+   "bytes": 1467,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 07:26:11",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS05_full_s456] exit=0 2026-12-21 07:26:11\"",
+   "sha256": "a343b5fb083600e56c224d2f9c1c06d016801246589d1f12f6c176e21c74a0f5",
+   "size": 1467,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "a343b5fb083600e56c224d2f9c1c06d016801246589d1f12f6c176e21c74a0f5"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS05_full_s789.log": {
+   "bytes": 1462,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 07:37:11",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS05_full_s789] exit=0 2026-12-21 07:37:11\"",
+   "sha256": "8eb6a680494ff0a447f4476d199acb61270ee16767f52e02591e9891ca2c0efc",
+   "size": 1462,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "8eb6a680494ff0a447f4476d199acb61270ee16767f52e02591e9891ca2c0efc"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS05_no_s123.log": {
+   "bytes": 1468,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6[nc_DS05_no_s123] exit=0 2026-12-21 07:5\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 07:53:32",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6[nc_DS05_no_s123] exit=0 2026-12-21 07:53:32\"",
+   "sha256": "d431682add65adfd9fb75baa343fc5693c1a4ddae0056f193162effc96334b52",
+   "size": 1468,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "d431682add65adfd9fb75baa343fc5693c1a4ddae0056f193162effc96334b52"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS05_no_s2024.log": {
+   "bytes": 1469,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 73,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96[nc_DS05_no_s2024] exit=0 2026-12-21 08:\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 08:44:59",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6\\x96[nc_DS05_no_s2024] exit=0 2026-12-21 08:44:59\"",
+   "sha256": "3c8a29f627e6ae37e40412110d6762b3d31b6c63165088595b509b3b35b4a821",
+   "size": 1469,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "3c8a29f627e6ae37e40412110d6762b3d31b6c63165088595b509b3b35b4a821"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS05_no_s456.log": {
+   "bytes": 1464,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6[nc_DS05_no_s456] exit=0 2026-12-21 08:2\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 08:22:52",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6[nc_DS05_no_s456] exit=0 2026-12-21 08:22:52\"",
+   "sha256": "4c24db0b0e66e3feafbba251ef1e01a8dcf553ca57ee13f9a391aecc7fe34a4d",
+   "size": 1464,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "4c24db0b0e66e3feafbba251ef1e01a8dcf553ca57ee13f9a391aecc7fe34a4d"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS05_no_s789.log": {
+   "bytes": 1465,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6[nc_DS05_no_s789] exit=0 2026-12-21 08:3\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 08:34:08",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS05 \\xe5\\xae\\x98\\xe6[nc_DS05_no_s789] exit=0 2026-12-21 08:34:08\"",
+   "sha256": "b369957b4b4bee82674b12bf0a117575d822d7253b1c926a9a463e79e40ea1bb",
+   "size": 1465,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "b369957b4b4bee82674b12bf0a117575d822d7253b1c926a9a463e79e40ea1bb"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS06_full_s123.log": {
+   "bytes": 1463,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 08:50:25",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS06_full_s123] exit=0 2026-12-21 08:50:25\"",
+   "sha256": "77543d7a981732058621248109246a2905093bb6ac4ad41e04f4f92fb2af18bb",
+   "size": 1463,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "77543d7a981732058621248109246a2905093bb6ac4ad41e04f4f92fb2af18bb"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS06_full_s2024.log": {
+   "bytes": 1464,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 74,
+     "end": 75,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"able': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS06_full_s2024] exit=0 2026-12-21 0\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 09:42:29",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS06_full_s2024] exit=0 2026-12-21 09:42:29\"",
+   "sha256": "ca999e74797a04c34b76bab8fc6d2d0fbd8024ce21f20dd505b594ae821bc160",
+   "size": 1464,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "ca999e74797a04c34b76bab8fc6d2d0fbd8024ce21f20dd505b594ae821bc160"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS06_full_s456.log": {
+   "bytes": 1465,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 09:19:20",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS06_full_s456] exit=0 2026-12-21 09:19:20\"",
+   "sha256": "b469ed363eeeadca335b50b4134b2f10a8a574b98ef8b7b0f1f57228897a23bb",
+   "size": 1465,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "b469ed363eeeadca335b50b4134b2f10a8a574b98ef8b7b0f1f57228897a23bb"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS06_full_s789.log": {
+   "bytes": 1468,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 09:31:10",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS06_full_s789] exit=0 2026-12-21 09:31:10\"",
+   "sha256": "f749063a3b96d4d093402043202d5cd74e8cb3c3b3707a6ec5cb557d5ba73b32",
+   "size": 1468,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "f749063a3b96d4d093402043202d5cd74e8cb3c3b3707a6ec5cb557d5ba73b32"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS06_no_s123.log": {
+   "bytes": 1466,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6[nc_DS06_no_s123] exit=0 2026-12-21 09:4\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 09:47:23",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6[nc_DS06_no_s123] exit=0 2026-12-21 09:47:23\"",
+   "sha256": "f34746e016bbefd3fdea13cdb69036414d2e43031c4bdc508636675021dd1761",
+   "size": 1466,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "f34746e016bbefd3fdea13cdb69036414d2e43031c4bdc508636675021dd1761"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS06_no_s2024.log": {
+   "bytes": 1473,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 73,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96[nc_DS06_no_s2024] exit=0 2026-12-21 10:\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 10:39:56",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6\\x96[nc_DS06_no_s2024] exit=0 2026-12-21 10:39:56\"",
+   "sha256": "f034cc77c38ab71cee44fe78c25cafc12065bf9452ef4503f219a0a492c8e801",
+   "size": 1473,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "f034cc77c38ab71cee44fe78c25cafc12065bf9452ef4503f219a0a492c8e801"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS06_no_s456.log": {
+   "bytes": 1471,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6[nc_DS06_no_s456] exit=0 2026-12-21 10:1\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 10:15:40",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6[nc_DS06_no_s456] exit=0 2026-12-21 10:15:40\"",
+   "sha256": "0349855ac0ac4e741b75af7dc3541f739c3f71465c3cace29f2bfba680d8c002",
+   "size": 1471,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "0349855ac0ac4e741b75af7dc3541f739c3f71465c3cace29f2bfba680d8c002"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS06_no_s789.log": {
+   "bytes": 790,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6[nc_DS06_no_s789] exit=3 2026-12-21 09:4\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=3 2026-12-21 09:48:47",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS06 \\xe5\\xae\\x98\\xe6[nc_DS06_no_s789] exit=3 2026-12-21 09:48:47\"",
+   "sha256": "d7c15150d951073bf4b53cb71540d73d01d651c4371c88e0b4f79edfb9ecefa1",
+   "size": 790,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "d7c15150d951073bf4b53cb71540d73d01d651c4371c88e0b4f79edfb9ecefa1"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS08a_full_s123.log": {
+   "bytes": 1489,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 11:03:30",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS08a_full_s123] exit=0 2026-12-21 11:03:30\"",
+   "sha256": "718a792ca0a6d27d25ad2a909a513e2357fc638ee4a7212eac88a7e452cdb01a",
+   "size": 1489,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "718a792ca0a6d27d25ad2a909a513e2357fc638ee4a7212eac88a7e452cdb01a"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS08a_full_s2024.log": {
+   "bytes": 1486,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 75,
+     "end": 76,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"ble': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS08a_full_s2024] exit=0 2026-12-21 \""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 11:56:40",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS08a_full_s2024] exit=0 2026-12-21 11:56:40\"",
+   "sha256": "e43a8910a4f2289980b4572976cb5a208a78e689f4d357aa26f7a753d55ea249",
+   "size": 1486,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "e43a8910a4f2289980b4572976cb5a208a78e689f4d357aa26f7a753d55ea249"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS08a_full_s456.log": {
+   "bytes": 1486,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 11:05:18",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS08a_full_s456] exit=0 2026-12-21 11:05:18\"",
+   "sha256": "2b460c9260d084a7d3a4f6700c6366553f860b8410fea903fd4b28a910cc83f7",
+   "size": 1486,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "2b460c9260d084a7d3a4f6700c6366553f860b8410fea903fd4b28a910cc83f7"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS08a_full_s789.log": {
+   "bytes": 1486,
+   "encoding_break": false,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 11:31:10",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS08a_full_s789] exit=0 2026-12-21 11:31:10\"",
+   "sha256": "d51c4d9869017eddcfde1f78d2c98ee9bcddad1ed8ee4b9fc711e510034dcd31",
+   "size": 1486,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "d51c4d9869017eddcfde1f78d2c98ee9bcddad1ed8ee4b9fc711e510034dcd31"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS08a_no_s123.log": {
+   "bytes": 1491,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 72,
+     "end": 73,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"icable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6[nc_DS08a_no_s123] exit=0 2026-12-21 12:\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 12:19:29",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6[nc_DS08a_no_s123] exit=0 2026-12-21 12:19:29\"",
+   "sha256": "f0d4b5d6321934ca1876f7b30c5466a235ba64e0e5daa825f663f45a40e469fd",
+   "size": 1491,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "f0d4b5d6321934ca1876f7b30c5466a235ba64e0e5daa825f663f45a40e469fd"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS08a_no_s2024.log": {
+   "bytes": 1493,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 72,
+     "end": 74,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"icable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96[nc_DS08a_no_s2024] exit=0 2026-12-21 13\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 13:13:00",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6\\x96[nc_DS08a_no_s2024] exit=0 2026-12-21 13:13:00\"",
+   "sha256": "1f195e0ee7e678d53bcd59065241bac67bcada6287c254bb3d0f9bfec5de529c",
+   "size": 1493,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "1f195e0ee7e678d53bcd59065241bac67bcada6287c254bb3d0f9bfec5de529c"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS08a_no_s456.log": {
+   "bytes": 1494,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 72,
+     "end": 73,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"icable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6[nc_DS08a_no_s456] exit=0 2026-12-21 12:\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 12:21:27",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6[nc_DS08a_no_s456] exit=0 2026-12-21 12:21:27\"",
+   "sha256": "ece9b19f58d2021c19d0e764571d44df97c1370e670213cf22410681dfc3ddeb",
+   "size": 1494,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "ece9b19f58d2021c19d0e764571d44df97c1370e670213cf22410681dfc3ddeb"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS08a_no_s789.log": {
+   "bytes": 1492,
+   "encoding_break": true,
+   "encoding_errors": [
+    {
+     "start": 72,
+     "end": 73,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"icable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6[nc_DS08a_no_s789] exit=0 2026-12-21 12:\""
+    }
+   ],
+   "replacement_chars": 1,
+   "first_line_overwrite": true,
+   "official_check_truncated": true,
+   "exit_insertion": "exit=0 2026-12-21 12:46:44",
+   "line1_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS08a \\xe5\\xae\\x98\\xe6[nc_DS08a_no_s789] exit=0 2026-12-21 12:46:44\"",
+   "sha256": "daca64b8aa78262ee327d6ee9b7d8cad7abff5853b9b7d2958ac88ab8b2ba2e6",
+   "size": 1492,
+   "verify_ok": true,
+   "action": "already_current",
+   "local_sha_before": "daca64b8aa78262ee327d6ee9b7d8cad7abff5853b9b7d2958ac88ab8b2ba2e6"
+  }
+ },
+ "staleness": {},
+ "issues": [],
+ "discovered": {
+  "terminal_n": 40,
+  "in_training_n": 0,
+  "terminal": [
+   "T21_noncross_round5_DS01/logs/nc_DS01_full_s123.log",
+   "T21_noncross_round5_DS01/logs/nc_DS01_full_s2024.log",
+   "T21_noncross_round5_DS01/logs/nc_DS01_full_s456.log",
+   "T21_noncross_round5_DS01/logs/nc_DS01_full_s789.log",
+   "T21_noncross_round5_DS01/logs/nc_DS01_no_s123.log",
+   "T21_noncross_round5_DS01/logs/nc_DS01_no_s2024.log",
+   "T21_noncross_round5_DS01/logs/nc_DS01_no_s456.log",
+   "T21_noncross_round5_DS01/logs/nc_DS01_no_s789.log",
+   "T21_noncross_round6_N1/logs/nc_DS03_full_s123.log",
+   "T21_noncross_round6_N1/logs/nc_DS03_full_s2024.log",
+   "T21_noncross_round6_N1/logs/nc_DS03_full_s456.log",
+   "T21_noncross_round6_N1/logs/nc_DS03_full_s789.log",
+   "T21_noncross_round6_N1/logs/nc_DS03_no_s123.log",
+   "T21_noncross_round6_N1/logs/nc_DS03_no_s2024.log",
+   "T21_noncross_round6_N1/logs/nc_DS03_no_s456.log",
+   "T21_noncross_round6_N1/logs/nc_DS03_no_s789.log",
+   "T21_noncross_round6_N1/logs/nc_DS05_full_s123.log",
+   "T21_noncross_round6_N1/logs/nc_DS05_full_s2024.log",
+   "T21_noncross_round6_N1/logs/nc_DS05_full_s456.log",
+   "T21_noncross_round6_N1/logs/nc_DS05_full_s789.log",
+   "T21_noncross_round6_N1/logs/nc_DS05_no_s123.log",
+   "T21_noncross_round6_N1/logs/nc_DS05_no_s2024.log",
+   "T21_noncross_round6_N1/logs/nc_DS05_no_s456.log",
+   "T21_noncross_round6_N1/logs/nc_DS05_no_s789.log",
+   "T21_noncross_round6_N1/logs/nc_DS06_full_s123.log",
+   "T21_noncross_round6_N1/logs/nc_DS06_full_s2024.log",
+   "T21_noncross_round6_N1/logs/nc_DS06_full_s456.log",
+   "T21_noncross_round6_N1/logs/nc_DS06_full_s789.log",
+   "T21_noncross_round6_N1/logs/nc_DS06_no_s123.log",
+   "T21_noncross_round6_N1/logs/nc_DS06_no_s2024.log",
+   "T21_noncross_round6_N1/logs/nc_DS06_no_s456.log",
+   "T21_noncross_round6_N1/logs/nc_DS06_no_s789.log",
+   "T21_noncross_round6_N1/logs/nc_DS08a_full_s123.log",
+   "T21_noncross_round6_N1/logs/nc_DS08a_full_s2024.log",
+   "T21_noncross_round6_N1/logs/nc_DS08a_full_s456.log",
+   "T21_noncross_round6_N1/logs/nc_DS08a_full_s789.log",
+   "T21_noncross_round6_N1/logs/nc_DS08a_no_s123.log",
+   "T21_noncross_round6_N1/logs/nc_DS08a_no_s2024.log",
+   "T21_noncross_round6_N1/logs/nc_DS08a_no_s456.log",
+   "T21_noncross_round6_N1/logs/nc_DS08a_no_s789.log"
+  ],
+  "in_training": []
+ },
+ "manifest_stamped": [
+  "T21_noncross_round5_DS01/nc_DS01_full_s123",
+  "T21_noncross_round5_DS01/nc_DS01_full_s2024",
+  "T21_noncross_round5_DS01/nc_DS01_full_s456",
+  "T21_noncross_round5_DS01/nc_DS01_full_s789",
+  "T21_noncross_round5_DS01/nc_DS01_no_s123",
+  "T21_noncross_round5_DS01/nc_DS01_no_s2024",
+  "T21_noncross_round5_DS01/nc_DS01_no_s456",
+  "T21_noncross_round5_DS01/nc_DS01_no_s789",
+  "T21_noncross_round6_N1/nc_DS03_full_s123",
+  "T21_noncross_round6_N1/nc_DS03_full_s2024",
+  "T21_noncross_round6_N1/nc_DS03_full_s456",
+  "T21_noncross_round6_N1/nc_DS03_full_s789",
+  "T21_noncross_round6_N1/nc_DS03_no_s123",
+  "T21_noncross_round6_N1/nc_DS03_no_s2024",
+  "T21_noncross_round6_N1/nc_DS03_no_s456",
+  "T21_noncross_round6_N1/nc_DS03_no_s789",
+  "T21_noncross_round6_N1/nc_DS05_full_s123",
+  "T21_noncross_round6_N1/nc_DS05_full_s2024",
+  "T21_noncross_round6_N1/nc_DS05_full_s456",
+  "T21_noncross_round6_N1/nc_DS05_full_s789",
+  "T21_noncross_round6_N1/nc_DS05_no_s123",
+  "T21_noncross_round6_N1/nc_DS05_no_s2024",
+  "T21_noncross_round6_N1/nc_DS05_no_s456",
+  "T21_noncross_round6_N1/nc_DS05_no_s789",
+  "T21_noncross_round6_N1/nc_DS06_full_s123",
+  "T21_noncross_round6_N1/nc_DS06_full_s2024",
+  "T21_noncross_round6_N1/nc_DS06_full_s456",
+  "T21_noncross_round6_N1/nc_DS06_full_s789",
+  "T21_noncross_round6_N1/nc_DS06_no_s123",
+  "T21_noncross_round6_N1/nc_DS06_no_s2024",
+  "T21_noncross_round6_N1/nc_DS06_no_s456",
+  "T21_noncross_round6_N1/nc_DS06_no_s789",
+  "T21_noncross_round6_N1/nc_DS08a_full_s123",
+  "T21_noncross_round6_N1/nc_DS08a_full_s2024",
+  "T21_noncross_round6_N1/nc_DS08a_full_s456",
+  "T21_noncross_round6_N1/nc_DS08a_full_s789",
+  "T21_noncross_round6_N1/nc_DS08a_no_s123",
+  "T21_noncross_round6_N1/nc_DS08a_no_s2024",
+  "T21_noncross_round6_N1/nc_DS08a_no_s456",
+  "T21_noncross_round6_N1/nc_DS08a_no_s789"
+ ],
+ "manifest_missing_entries": [],
+ "summary": {
+  "terminal_logs": 40,
+  "first_line_overwrite": 40,
+  "encoding_break": 25,
+  "break_list": [
+   "nc_DS01_full_s2024.log",
+   "nc_DS01_no_s123.log",
+   "nc_DS01_no_s2024.log",
+   "nc_DS01_no_s456.log",
+   "nc_DS01_no_s789.log",
+   "nc_DS03_full_s2024.log",
+   "nc_DS03_no_s123.log",
+   "nc_DS03_no_s2024.log",
+   "nc_DS03_no_s456.log",
+   "nc_DS03_no_s789.log",
+   "nc_DS05_full_s2024.log",
+   "nc_DS05_no_s123.log",
+   "nc_DS05_no_s2024.log",
+   "nc_DS05_no_s456.log",
+   "nc_DS05_no_s789.log",
+   "nc_DS06_full_s2024.log",
+   "nc_DS06_no_s123.log",
+   "nc_DS06_no_s2024.log",
+   "nc_DS06_no_s456.log",
+   "nc_DS06_no_s789.log",
+   "nc_DS08a_full_s2024.log",
+   "nc_DS08a_no_s123.log",
+   "nc_DS08a_no_s2024.log",
+   "nc_DS08a_no_s456.log",
+   "nc_DS08a_no_s789.log"
+  ],
+  "stale_refetched": 0
+ },
+ "all_ok": true,
+ "finished": "2026-12-21 13:42:01"
+}

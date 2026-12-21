@@ -1,0 +1,13 @@
+HPTLPT KEY_CHECK no_cross_partition_move=True n_train=1702 n_val=424
+HPTLPT: dev=42 test=18 orig_healthy=139370 downsampled=2142 train_win=1702 val_win=424
+strict-stats hash=0792c70687d2add0 n_points=102120
+HPTLPT: test边界核实PASS(wt+1<=len) 跨航班窗总数=0（口径：窗可跨航班边界,连续秒级采样）
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  89%|████████▉ | 151/170 [00:00<00:00, 1506.26it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1444.56it/s]
+Ep50 loss=59.5049 (585s)
+Ep100 loss=48.6832 (1171s)
+Ep150 loss=25.7169 (1756s)
+Ep200 loss=17.4675 (2342s)
+Ep250 loss=18.0185 (2927s)
+Ep300 loss=12.2888 (3513s)
+t19_HPTLPT_no_s42: composite5=0.8771621965059054 thr=0.019484 test=194143 (3513s)
+T19_RUN_DONE

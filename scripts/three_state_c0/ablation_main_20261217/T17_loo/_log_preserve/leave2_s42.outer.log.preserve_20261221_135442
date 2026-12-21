@@ -1,0 +1,11 @@
+[T17 LOO] leave2 tu=[5, 10, 16, 18] seed=42 gpu=1 tag=t17_loo_leave2_full_s42
+labels v2 official_check: {'applicable': True, 'n_checked': 9, 'all_match': True, 'mismatch': []}
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+strict-stats: n_points=84840 hash=8c1a3f0afb62ae78
+训练窗:1414 验证窗:353
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  94%|█████████▍| 160/170 [00:00<00:00, 1553.68it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1583.04it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=21.6218 (484s)
+  Ep 100: loss=21.0348 (969s)

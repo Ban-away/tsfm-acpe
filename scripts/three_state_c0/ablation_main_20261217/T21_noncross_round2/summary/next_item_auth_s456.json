@@ -1,0 +1,11 @@
+{
+ "version_eq_HEAD": true,
+ "p0_ncm_SHA_match": true,
+ "scope_DS04_full_s456": true,
+ "non_42": true,
+ "per_tag_lock_free": true,
+ "HEAD": "5f7c72a497b670d354c66438eedcc45de47376b5",
+ "p0_ncm_SHA": "8835088426e6e3506442bb8df619858c19fdc889b954e8a683cb5d123e0b8e23",
+ "disk": "/dev/nvme1n1    125G  100G   26G  80% /root/autodl-tmp",
+ "archive_capacity_ok": true
+}

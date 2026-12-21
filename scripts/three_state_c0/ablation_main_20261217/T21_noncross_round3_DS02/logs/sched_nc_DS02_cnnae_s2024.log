@@ -1,0 +1,10 @@
+strict-stats hash=a83ded411f52dcd7
+KEY_CHECK_PASS vs nc_DS02_full_s2024
+Ep50 loss=0.0228 (3s)
+Ep100 loss=0.0147 (5s)
+Ep150 loss=0.0099 (8s)
+Ep200 loss=0.0083 (10s)
+Ep250 loss=0.0072 (13s)
+Ep300 loss=0.0070 (15s)
+P1A CNN-AE s2024: composite5=0.9079242244517358 thr=0.005667 ep=300
+DONE

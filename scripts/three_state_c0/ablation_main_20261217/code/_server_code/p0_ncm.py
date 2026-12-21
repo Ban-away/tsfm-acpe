@@ -653,6 +653,7 @@ if args.out_dir:
                                    "output-residual": "解码输出+工况残差R(c),作用于标准化输出空间"}[POS],
                 "train_units": tu, "test_units": TEST,
                 "train_windows": len(train_tensors), "val_windows": len(val_tensors),
+                "test_windows": int(len(all_y)),
                 "dataset": args.dataset, "data_path": DS_PATH, "model_path": MODEL,
                 "commit": commit, "torch": torch.__version__, "cuda": torch.version.cuda,
                 "gpu": torch.cuda.get_device_name(0), "python": sys.version.split()[0],

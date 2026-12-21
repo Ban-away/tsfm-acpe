@@ -1,0 +1,283 @@
+{
+ "task": "t30 DS03失败三件+日志损坏标注+缓存核查",
+ "started": "2026-12-21 05:36:17",
+ "files": {
+  "T21_noncross_round6_N1/logs/nc_DS03_no_s456.log": {
+   "size": 811,
+   "sha256": "44b440cfe2de9c7e13fa39c5bbf8ba0a659fac7c9e810b4b1c625048b9eb1140",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "T21_noncross_round6_N1/per_seed/nc_DS03_no_s456.FAILED.json": {
+   "size": 3802,
+   "sha256": "e39af795c22f7507bd6e57317c54d075c6a9966cf196015186bd3a61632fc79c",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "T21_noncross_round6_N1/per_seed/nc_DS03_no_s456.outer_exit.json": {
+   "size": 212,
+   "sha256": "93d43aa773d3267545fd0fcca8b6e2667bbedf212791fdae529f911cb30e4cee",
+   "ok": true,
+   "action": "downloaded"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_full_s123.log": {
+   "size": 1466,
+   "sha256": "0fccc6dd554b77dab5b4c5efa603c656c188bae52c59165090ac5b9ce64e1ed6",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_full_s456.log": {
+   "size": 1463,
+   "sha256": "08d0b1015fea2752abd22cec2a7affcc34c0b38b78d3a1485da39fc79d983ab4",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_full_s789.log": {
+   "size": 1465,
+   "sha256": "ae60079eea7ba0bacba80afde261589a8f3f6b960c8cf3cb55f607eeb2323c61",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_full_s2024.log": {
+   "size": 1464,
+   "sha256": "615110bddf3e281ea5133a9ca76c381361eb626499bf72f48db0667269c1197f",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_no_s123.log": {
+   "size": 1469,
+   "sha256": "d42a1f26f3319a9b52882c67d600fcb389ee2b1aa19a53a5b25d6ff7e28da046",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_no_s2024.log": {
+   "size": 1468,
+   "sha256": "6e2c8476e21f1aa5f88ec9a818a789df9092b9b3fff98f8b4c75e345ea1dc750",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_no_s456.log": {
+   "size": 1467,
+   "sha256": "a9a7ea2f3f8e55eea60f320d334aea7994f89ac266dee5d1ad76427eb2ae81fa",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_no_s789.log": {
+   "size": 1465,
+   "sha256": "2d8df45624333d18f5b3b3e0ae6bdff3003059824bba328a245da707ef821cf2",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_full_s123.log": {
+   "size": 1486,
+   "sha256": "81d535acc0f5f5330aaa7a844b020b7173e4719565570135faa54fb366718c6e",
+   "ok": true,
+   "action": "already_ok"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_full_s456.log": {
+   "size": 1485,
+   "sha256": "cc01fcda2251b8abb5d92fec982474f19351356c8e96ea9c871685155703192f",
+   "ok": true,
+   "action": "already_ok"
+  }
+ },
+ "corruption": {
+  "T21_noncross_round5_DS01/logs/nc_DS01_full_s123.log": {
+   "bytes": 1466,
+   "utf8_strict_ok": true,
+   "errors": [],
+   "head_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS01_full_s123] exit=0 2026-12-21 02:57:32\\nT21_NONCROSS_RUNNER_DONE\\n3, 4, 5, 6] te\"",
+   "chars": 1324,
+   "official_check_present": true
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_full_s456.log": {
+   "bytes": 1463,
+   "utf8_strict_ok": true,
+   "errors": [],
+   "head_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS01_full_s456] exit=0 2026-12-21 02:58:39\\nT21_NONCROSS_RUNNER_DONE\\n3, 4, 5, 6] te\"",
+   "chars": 1321,
+   "official_check_present": true
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_full_s789.log": {
+   "bytes": 1465,
+   "utf8_strict_ok": true,
+   "errors": [],
+   "head_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS01_full_s789] exit=0 2026-12-21 03:23:15\\nT21_NONCROSS_RUNNER_DONE\\n3, 4, 5, 6] te\"",
+   "chars": 1323,
+   "official_check_present": true
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_full_s2024.log": {
+   "bytes": 1464,
+   "utf8_strict_ok": false,
+   "errors": [
+    {
+     "start": 74,
+     "end": 75,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"able': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS01_full_s2024] exit=0 2026-12-21 0\""
+    }
+   ],
+   "head_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96\\xb9\\xe8[nc_DS01_full_s2024] exit=0 2026-12-21 03:27:56\\nT21_NONCROSS_RUNNER_DONE\\n 4, 5, 6] te\"",
+   "chars_replaced": 1,
+   "official_check_present": true
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_no_s123.log": {
+   "bytes": 1469,
+   "utf8_strict_ok": false,
+   "errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s123] exit=0 2026-12-21 03:5\""
+    }
+   ],
+   "head_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s123] exit=0 2026-12-21 03:52:54\\nT21_NONCROSS_RUNNER_DONE\\n 2, 3, 4, 5, 6] te\"",
+   "chars_replaced": 1,
+   "official_check_present": true
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_no_s2024.log": {
+   "bytes": 1468,
+   "utf8_strict_ok": false,
+   "errors": [
+    {
+     "start": 71,
+     "end": 73,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96[nc_DS01_no_s2024] exit=0 2026-12-21 04:\""
+    }
+   ],
+   "head_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6\\x96[nc_DS01_no_s2024] exit=0 2026-12-21 04:22:56\\nT21_NONCROSS_RUNNER_DONE\\n, 3, 4, 5, 6] te\"",
+   "chars_replaced": 1,
+   "official_check_present": true
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_no_s456.log": {
+   "bytes": 1467,
+   "utf8_strict_ok": false,
+   "errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s456] exit=0 2026-12-21 03:5\""
+    }
+   ],
+   "head_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s456] exit=0 2026-12-21 03:52:56\\nT21_NONCROSS_RUNNER_DONE\\n 2, 3, 4, 5, 6] te\"",
+   "chars_replaced": 1,
+   "official_check_present": true
+  },
+  "T21_noncross_round5_DS01/logs/nc_DS01_no_s789.log": {
+   "bytes": 1465,
+   "utf8_strict_ok": false,
+   "errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s789] exit=0 2026-12-21 04:1\""
+    }
+   ],
+   "head_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS01 \\xe5\\xae\\x98\\xe6[nc_DS01_no_s789] exit=0 2026-12-21 04:18:05\\nT21_NONCROSS_RUNNER_DONE\\n 2, 3, 4, 5, 6] te\"",
+   "chars_replaced": 1,
+   "official_check_present": true
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_full_s123.log": {
+   "bytes": 1486,
+   "utf8_strict_ok": true,
+   "errors": [],
+   "head_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS03_full_s123] exit=0 2026-12-21 05:12:56\\nT21_NONCROSS_RUNNER_DONE\\n3, 4, 5, 6, 7,\"",
+   "chars": 1344,
+   "official_check_present": true
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_full_s456.log": {
+   "bytes": 1485,
+   "utf8_strict_ok": true,
+   "errors": [],
+   "head_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6\\x96\\xb9[nc_DS03_full_s456] exit=0 2026-12-21 05:11:26\\nT21_NONCROSS_RUNNER_DONE\\n3, 4, 5, 6, 7,\"",
+   "chars": 1343,
+   "official_check_present": true
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_no_s456.log": {
+   "bytes": 811,
+   "utf8_strict_ok": false,
+   "errors": [
+    {
+     "start": 71,
+     "end": 72,
+     "reason": "invalid continuation byte",
+     "context_repr": "b\"licable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s456] exit=3 2026-12-21 05:3\""
+    }
+   ],
+   "head_repr": "b\"labels v2 official_check: {'applicable': False, 'reason': '\\xe6\\x97\\xa0 DS03 \\xe5\\xae\\x98\\xe6[nc_DS03_no_s456] exit=3 2026-12-21 05:30:02\\nT21_NONCROSS_RUNNER_FAILED\\n, 3, 4, 5, 6, 7,\"",
+   "chars_replaced": 1,
+   "official_check_present": true
+  }
+ },
+ "staleness": {
+  "T21_noncross_round6_N1/logs/nc_DS03_full_s2024.log": {
+   "server_sha256": "6e1d87b15b3157ff785e1e7bf467ad7300f2f6d19ad28ca2a31b6a4dd79ae6a1",
+   "server_size": 907,
+   "local_sha256_before": "6e1d87b15b3157ff785e1e7bf467ad7300f2f6d19ad28ca2a31b6a4dd79ae6a1",
+   "stale": false,
+   "refetched": false
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_full_s789.log": {
+   "server_sha256": "76070b9d727a6bef8821027abd908af123738079c74171c48448e065792ee675",
+   "server_size": 951,
+   "local_sha256_before": "8eba2aa0da87fb87e7769c5cef86887b884473ffad58cd62db9d6dc37de69f18",
+   "stale": true,
+   "local_sha256_after": "76070b9d727a6bef8821027abd908af123738079c74171c48448e065792ee675",
+   "refetched": true,
+   "snapshot_note": "在训日志快照，训练继续更新；终态后由归档进程按大小/sha重取"
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_no_s123.log": {
+   "server_sha256": "cefae61ab13ae385b8269d2007d76f376bbd9b98f772030932f5e3dc09eb8258",
+   "server_size": 783,
+   "local_sha256_before": "cefae61ab13ae385b8269d2007d76f376bbd9b98f772030932f5e3dc09eb8258",
+   "stale": false,
+   "refetched": false
+  },
+  "T21_noncross_round6_N1/logs/nc_DS03_no_s789.log": {
+   "server_sha256": "c4706b76e8080a13fbdba4d738cd07a1e79569bed9d5d12a8cfbce0383387fc0",
+   "server_size": 752,
+   "local_sha256_before": "c4706b76e8080a13fbdba4d738cd07a1e79569bed9d5d12a8cfbce0383387fc0",
+   "stale": false,
+   "refetched": false
+  }
+ },
+ "issues": [],
+ "failed_content": {
+  "diverged_epoch": 65,
+  "final_loss": "nan",
+  "status": "diverged",
+  "converged": false
+ },
+ "outer_exit": {
+  "tag": "nc_DS03_no_s456",
+  "outer_exit_code": 3,
+  "time": "2026-12-21 05:30:02",
+  "note": "p0_ncm详细FAILED已存在保留不覆盖,此外层退出码另存"
+ },
+ "roll_archive_failure_branch": {
+  "files_expr": "(\"per_seed\", f\"{tag}.FAILED.json\")",
+  "covers_log": false,
+  "covers_outer_exit": false,
+  "note": "现失败分支仅FAILED.json；captain待修加log+outer_exit（t30已手动补齐DS03_no_s456三件）"
+ },
+ "manifest_stamped": [
+  "T21_noncross_round6_N1/nc_DS03_no_s456",
+  "T21_noncross_round5_DS01/nc_DS01_full_s2024",
+  "T21_noncross_round5_DS01/nc_DS01_no_s123",
+  "T21_noncross_round5_DS01/nc_DS01_no_s2024",
+  "T21_noncross_round5_DS01/nc_DS01_no_s456",
+  "T21_noncross_round5_DS01/nc_DS01_no_s789"
+ ],
+ "summary": {
+  "trio_ok": true,
+  "terminal_logs_ok": true,
+  "corrupted_logs": 6,
+  "stale_refetched": 1
+ },
+ "all_ok": true,
+ "finished": "2026-12-21 05:36:19"
+}

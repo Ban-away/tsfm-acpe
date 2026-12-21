@@ -1,0 +1,25 @@
+labels v2 official_check: {'applicable': False, 'reason': '无 DS07 官方表记录（阶段0补录后启用）'}
+official-split DS07: dev=[1, 2, 3, 4, 5, 6] test=[7, 8, 9, 10]
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+strict-stats: n_points=95640 hash=1a47554006b816c5
+训练窗:1594 验证窗:398
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  92%|█████████▏| 156/170 [00:00<00:00, 1553.27it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1564.73it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=56.3526 (548s)
+  Ep 100: loss=27.2257 (1097s)
+  Ep 150: loss=33.5038 (1647s)
+  Ep 200: loss=17.4390 (2196s)
+  Ep 250: loss=13.2144 (2745s)
+  Ep 300: loss=11.7819 (3295s)
+开始评测...
+P1A eval: composite5=0.8247674076869421 thr=0.015494 det1%=0.1976028601570742 det5%=0.49739186496307586
+警告: full编码器ckpt约477MB/run，注意磁盘
+新协议输出完成: /root/autodl-tmp/code/runs/ablation_main_20261217/T21_noncross_round2 (thr_P99=0.015494)
+
+=> finetune_c0:
+   8指标: top3_P85(val) 综合=0.8227 F1=0.8421 FPR=0.3051 AUC_l=0.9424 AUC_f=0.8217 acc=0.7806
+   5指标: max_P85(val) 综合=0.8214 F1=0.8309 FPR=0.2731 AUC_l=0.9522
+   TP=27782 FP=4076 FN=6342 TN=9284 n_pos=34124 n_neg=13360 (3397s)
+DONE

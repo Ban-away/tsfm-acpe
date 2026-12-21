@@ -1,0 +1,102 @@
+{
+ "group": "T10_stats_recompute",
+ "base": "D:\\Personal\\wxw\\西北工业大学\\学习\\0-毕业论文\\方案与实验\\实验结果\\主配置消融_20261217\\T10_stats_recompute",
+ "n_files": 13,
+ "total_bytes": 222461,
+ "failed_records": [],
+ "empty_failed_sentinels": [],
+ "rollback_versions": [],
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 6211,
+   "md5": "1efc4ec6b98ced1bdb6ebaa4155078f4",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "g1_four_arm_table.md",
+   "bytes": 3000,
+   "md5": "3b54c8bfed16e13ccfd8cbbdded34df9",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "g1_summary_recomputed.json",
+   "bytes": 27346,
+   "md5": "dcd0e116ba7ffd616fb63eeed5877f11",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "g2_summary_recomputed.json",
+   "bytes": 21511,
+   "md5": "31485477ed87fa02f600433356e8cb5a",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "g2_three_arm_table.md",
+   "bytes": 2390,
+   "md5": "26aef5897b42473a5f3f39e4009ca1cf",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "g3_2x2_table.md",
+   "bytes": 3075,
+   "md5": "d8aa2427fc815f7ded7666bd08e9011c",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "g3_summary_recomputed.json",
+   "bytes": 13615,
+   "md5": "85db9d17242960867adf37cd02f2aa96",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "g4_position_table.md",
+   "bytes": 3694,
+   "md5": "1cb56b78b48c3471fba7ca939e480437",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "g4_summary_recomputed.json",
+   "bytes": 25171,
+   "md5": "b8b69d8a4a17f8bb20124498adcbd887",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "t10_all_groups_overview.md",
+   "bytes": 2930,
+   "md5": "53cbceb507086565f782e6b714ef78b1",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "t10_figures.py",
+   "bytes": 4319,
+   "md5": "e54af546047adff31bb45b731bc2e015",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "t10_recompute.py",
+   "bytes": 47778,
+   "md5": "abe8fb22563f863aa5ea70c82b21c555",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "t10_verification.json",
+   "bytes": 61421,
+   "md5": "1b10b7b38c521c986659fa32023ea3c2",
+   "class": "other",
+   "empty_failed_sentinel": false
+  }
+ ]
+}

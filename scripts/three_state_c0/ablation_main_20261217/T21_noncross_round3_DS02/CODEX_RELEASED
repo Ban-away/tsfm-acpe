@@ -1,0 +1,26 @@
+{
+ "task": "t21_noncross",
+ "datasets": [
+  "DS02"
+ ],
+ "arms": [
+  "full",
+  "no",
+  "cnnae"
+ ],
+ "seeds": [
+  123,
+  456,
+  789,
+  2024
+ ],
+ "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+ "p0_ncm_sha256": "8835088426e6e3506442bb8df619858c19fdc889b954e8a683cb5d123e0b8e23",
+ "p1a_cnnae_sha256": "331151bd7409a154a080b66d627d5b9cda9d81a1412894357bf80debcb7e9a39",
+ "released_by": "Codex 14:51 DS02 formal release",
+ "released_at": "2026-12-20 14:53:41",
+ "forbid_rerun_seed42": true,
+ "protocol": "DS02含u20 1710/427/33428 noncross strict-stats",
+ "cnnae_key_check": "同种子full真实结果( nc_DS02_full_s{seed}),勿引用s42",
+ "scope_note": "仅DS02 full/no/cnnae×123/456/789/2024=12项;seed42复用不重跑;其他不放行"
+}

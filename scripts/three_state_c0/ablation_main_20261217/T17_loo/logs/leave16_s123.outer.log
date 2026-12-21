@@ -1,0 +1,25 @@
+[T17 LOO] leave16 tu=[2, 5, 10, 18] seed=123 gpu=0 tag=t17_loo_leave16_full_s123
+labels v2 official_check: {'applicable': True, 'n_checked': 9, 'all_match': True, 'mismatch': []}
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+strict-stats: n_points=80640 hash=a446e3adb93078c6
+训练窗:1344 验证窗:336
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  90%|█████████ | 153/170 [00:00<00:00, 1521.71it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1453.20it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=58.7460 (467s)
+  Ep 100: loss=32.0721 (936s)
+  Ep 150: loss=19.3939 (1404s)
+  Ep 200: loss=16.3841 (1872s)
+  Ep 250: loss=10.4231 (2340s)
+  Ep 300: loss=9.9569 (2808s)
+开始评测...
+P1A eval: composite5=0.9141899269129432 thr=0.011800 det1%=0.5718989645162688 det5%=0.865950348771717
+警告: full编码器ckpt约477MB/run，注意磁盘
+新协议输出完成: /root/autodl-tmp/code/runs/ablation_main_20261217/T17_loo (thr_P99=0.011800)
+
+=> finetune_c0:
+   8指标: max_P97(val) 综合=0.8747 F1=0.8705 FPR=0.1528 AUC_l=0.9859 AUC_f=0.8931 acc=0.8309
+   5指标: max_P97(val) 综合=0.8855 F1=0.8705 FPR=0.1528 AUC_l=0.9859
+   TP=19008 FP=1581 FN=4073 TN=8766 n_pos=23081 n_neg=10347 (2881s)
+DONE

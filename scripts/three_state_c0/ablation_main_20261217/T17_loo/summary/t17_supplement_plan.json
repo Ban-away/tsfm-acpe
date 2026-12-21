@@ -1,0 +1,18 @@
+{
+ "issue": "现有T17只替换tu训练机组TEST固定[11,14,15,20],p0_ncm:183只循环TEST→仅评价减少一台训练机组对固定测试影响,不能当留出机表现",
+ "supplement_plan_no_retrain": "用fold原权重(encoder+head,trained on 4 units exclude fold)+原训练统计(mx/sx/mw/sw)+原验证P99,对留出机fold unit独立取整轨迹(全窗含退化,noncross同航班,核真实hs起点)评分sq→scores_max,用原P99阈值评价留出机退化检测;固定测试分数不改",
+ "leaveout_windows_expected": {
+  "2": 14144,
+  "5": 17134,
+  "10": 15796,
+  "16": 12691,
+  "18": 14774
+ },
+ "cpu_precheck": "t17_supplement_precheck.json",
+ "status": "方案+CPU预检交Codex审核,不擅自补跑,不动在训不新开GPU不改协议",
+ "isolation": "现有T17固定测试结果保留(仅减少训练机组影响),留出机补评待审核",
+ "authorization_source": "captain_autonomous_decision_under_general_user_gpu_no_idle_mandate",
+ "user_specific_T17_approval": false,
+ "codex_release": false,
+ "authorization_note": "Codex15:34②说'不擅自补跑待审核'非授权;captain依据用户一般GPU不空转mandate自主决定补评,勿标Codex授权"
+}

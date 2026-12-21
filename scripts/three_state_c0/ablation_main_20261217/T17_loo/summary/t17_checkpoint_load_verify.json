@@ -1,0 +1,98 @@
+{
+ "t17_loo_leave10_full_s42.encoder.pt": {
+  "size": 477992475,
+  "sha256": "482ee59d64e655e4",
+  "keys": 170,
+  "load_ok": true
+ },
+ "t17_loo_leave10_full_s42.head.pt": {
+  "size": 8493925,
+  "sha256": "2b2817d1ad6443d7",
+  "keys": 10,
+  "load_ok": true
+ },
+ "t17_loo_leave10_full_s456.encoder.pt": {
+  "size": 477992651,
+  "sha256": "101578b6ec6dd8e5",
+  "keys": 170,
+  "load_ok": true
+ },
+ "t17_loo_leave10_full_s456.head.pt": {
+  "size": 8493941,
+  "sha256": "00d48e2678aa3248",
+  "keys": 10,
+  "load_ok": true
+ },
+ "t17_loo_leave16_full_s123.encoder.pt": {
+  "size": 477992651,
+  "sha256": "77a2e6fcb2f5a937",
+  "keys": 170,
+  "load_ok": true
+ },
+ "t17_loo_leave16_full_s123.head.pt": {
+  "size": 8494005,
+  "sha256": "8618d62544c4415e",
+  "keys": 10,
+  "load_ok": true
+ },
+ "t17_loo_leave16_full_s456.encoder.pt": {
+  "size": 477992651,
+  "sha256": "b946f9175c8d0073",
+  "keys": 170,
+  "load_ok": true
+ },
+ "t17_loo_leave16_full_s456.head.pt": {
+  "size": 8494005,
+  "sha256": "196b3001e06d40c7",
+  "keys": 10,
+  "load_ok": true
+ },
+ "t17_loo_leave18_full_s123.encoder.pt": {
+  "size": 477992651,
+  "sha256": "7fb599f98647e881",
+  "keys": 170,
+  "load_ok": true
+ },
+ "t17_loo_leave18_full_s123.head.pt": {
+  "size": 8494005,
+  "sha256": "e58a907ad58155ac",
+  "keys": 10,
+  "load_ok": true
+ },
+ "t17_loo_leave2_full_s123.encoder.pt": {
+  "size": 477992475,
+  "sha256": "01d2b59b1b99a244",
+  "keys": 170,
+  "load_ok": true
+ },
+ "t17_loo_leave2_full_s123.head.pt": {
+  "size": 8493989,
+  "sha256": "0688b46af643f7ef",
+  "keys": 10,
+  "load_ok": true
+ },
+ "t17_loo_leave2_full_s42.encoder.pt": {
+  "size": 477992299,
+  "sha256": "da93c2d8cb092c23",
+  "keys": 170,
+  "load_ok": true
+ },
+ "t17_loo_leave2_full_s42.head.pt": {
+  "size": 8493973,
+  "sha256": "ffdec5871b87b5e0",
+  "keys": 10,
+  "load_ok": true
+ },
+ "t17_loo_leave5_full_s456.encoder.pt": {
+  "size": 477992475,
+  "sha256": "96de102bf094919a",
+  "keys": 170,
+  "load_ok": true
+ },
+ "t17_loo_leave5_full_s456.head.pt": {
+  "size": 8493989,
+  "sha256": "4a7e69815b84a061",
+  "keys": 10,
+  "load_ok": true
+ }
+}

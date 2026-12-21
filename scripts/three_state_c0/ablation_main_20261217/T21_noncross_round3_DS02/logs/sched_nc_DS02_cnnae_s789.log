@@ -1,0 +1,8 @@
+strict-stats hash=a83ded411f52dcd7
+KEY_CHECK_PASS vs nc_DS02_full_s789
+Ep50 loss=0.0195 (3s)
+Ep100 loss=0.0129 (6s)
+Ep150 loss=0.0097 (8s)
+early stop @Ep190 best_val=0.0082
+P1A CNN-AE s789: composite5=0.9111099066996987 thr=0.005839 ep=190
+DONE

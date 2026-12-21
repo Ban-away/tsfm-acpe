@@ -1,0 +1,118 @@
+{
+ "group": "P1C_event",
+ "base": "D:\\Personal\\wxw\\西北工业大学\\学习\\0-毕业论文\\方案与实验\\实验结果\\P1C_事件级评价与在线稳定性_20261219",
+ "n_files": 15,
+ "total_bytes": 1682216,
+ "failed_records": [],
+ "empty_failed_sentinels": [],
+ "rollback_versions": [
+  "P1C_报告_2026-12-19.md.bak_pre_fa_range"
+ ],
+ "files": [
+  {
+   "path": "P1C_报告_2026-12-19.md",
+   "bytes": 11884,
+   "md5": "395061948c8a3816f6309f0b733478a5",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "P1C_报告_2026-12-19.md.bak_pre_fa_range",
+   "bytes": 11596,
+   "md5": "7e1912e56e58b9ff54dcceb30279698a",
+   "class": "rollback_version",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "README.md",
+   "bytes": 2224,
+   "md5": "c8f0a3d12344f418b81d4e24d7490a85",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "events.csv",
+   "bytes": 1510738,
+   "md5": "c5a53b5b6faad408d514d4296e94ea07",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "logic_validation.json",
+   "bytes": 704,
+   "md5": "29b81ce1499ddbc298857d9e5f9e70d3",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "online/benchmark_cpu.log",
+   "bytes": 1163,
+   "md5": "f5aa96054e0bc11dfeedceaf9492120c",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "online/online_benchmark_cpu.json",
+   "bytes": 2624,
+   "md5": "b50deff58111067ae8eaf3e25497f161",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "online/stream_scores.npz",
+   "bytes": 30292,
+   "md5": "dd3c366331d3f33c7fcd5310f4d7dc68",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "p1c_protocol.json",
+   "bytes": 1436,
+   "md5": "88a29a2afdcd8e697c7ded30a2a18d68",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "per_unit_metrics.csv",
+   "bytes": 66641,
+   "md5": "61d1624b4280eccb2a5c3606c69c4638",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "scripts/p1c_event_replay.py",
+   "bytes": 14702,
+   "md5": "d3bf40291af39d06e5d7748ad884883b",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "scripts/p1c_online_benchmark.py",
+   "bytes": 9865,
+   "md5": "367819434c0e73c6ce5b885cf9733340",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "scripts/p1c_online_benchmark_gpu.py",
+   "bytes": 9164,
+   "md5": "c6a85aa76e7bfbca3597f15a4862ffea",
+   "class": "other",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "summary.json",
+   "bytes": 9178,
+   "md5": "818bdaeda3f158e2306aea875121cbe8",
+   "class": "summary",
+   "empty_failed_sentinel": false
+  },
+  {
+   "path": "uncalibratable.csv",
+   "bytes": 5,
+   "md5": "3bab25a3e651a9e4a00473d2257b99f9",
+   "class": "other",
+   "empty_failed_sentinel": false
+  }
+ ]
+}

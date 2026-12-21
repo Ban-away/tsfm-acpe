@@ -1,0 +1,93 @@
+{
+ "tags": [
+  "nc_DS04_full_s42",
+  "nc_DS04_no_s42",
+  "nc_DS07_full_s42",
+  "nc_DS07_no_s42",
+  "nc_DS02_full_s42",
+  "nc_DS02_no_s42",
+  "nc_DS02_cnnae_s42",
+  "t19_HPTLPT_full_s42",
+  "t19_HPTLPT_no_s42"
+ ],
+ "items": {
+  "nc_DS07_no_s42": {
+   "tag": "nc_DS07_no_s42",
+   "dataset": "DS07",
+   "arm": "no",
+   "seed": 42,
+   "version": "2aabbdec4643154abdb80475c80cd2c53b3207a7",
+   "noncross_flight": true,
+   "expected_sample_counts": [
+    1594,
+    398,
+    47484
+   ],
+   "config_hash": "3bdacaaafcac4606e79319698caffa7a5726b516f68a9c1711a1314c2ebe3cad",
+   "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "test_units": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "partition_hash": "1acf512a7f8568744c812ca4929bbb5ab1018898c3f1f37eeb36a13f6652202e",
+   "stats_hash": "1a47554006b816c5cc028e0191cc8cdf76765dab6f18a744bb57430e6fee9537",
+   "status": "converged",
+   "composite5": 0.8229471017030392,
+   "n_windows": 47484,
+   "sample_counts_actual": [
+    1594,
+    398,
+    47484
+   ],
+   "sample_counts_match": true
+  }
+ },
+ "expected_sample_counts": {
+  "nc_DS04_full_s42": [
+   2089,
+   520,
+   59697
+  ],
+  "nc_DS04_no_s42": [
+   2089,
+   520,
+   59697
+  ],
+  "nc_DS07_full_s42": [
+   1594,
+   398,
+   47484
+  ],
+  "nc_DS07_no_s42": [
+   1594,
+   398,
+   47484
+  ],
+  "nc_DS02_full_s42": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_no_s42": [
+   1710,
+   427,
+   33428
+  ],
+  "nc_DS02_cnnae_s42": [
+   1710,
+   427,
+   33428
+  ],
+  "t19_HPTLPT_full_s42": null,
+  "t19_HPTLPT_no_s42": null
+ }
+}

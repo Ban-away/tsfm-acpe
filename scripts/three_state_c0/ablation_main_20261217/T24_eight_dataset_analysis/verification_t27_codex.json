@@ -1,0 +1,62 @@
+{
+ "checks": [
+  {
+   "item": "DS04_n_pairs",
+   "recomputed": 4,
+   "codex_expected": 4,
+   "tol": 0,
+   "match": true
+  },
+  {
+   "item": "DS04_3pct_full_gain_pp",
+   "recomputed": 14.853918656094383,
+   "codex_expected": 14.854,
+   "tol": 0.05,
+   "match": true
+  },
+  {
+   "item": "DS04_3pct_early_gain_pp",
+   "recomputed": 0.09296858303056216,
+   "codex_expected": 0.093,
+   "tol": 0.05,
+   "match": true
+  },
+  {
+   "item": "DS04_3pct_late_gain_pp",
+   "recomputed": 29.61549970077798,
+   "codex_expected": 29.615,
+   "tol": 0.05,
+   "match": true
+  },
+  {
+   "item": "DS07_n_pairs",
+   "recomputed": 5,
+   "codex_expected": 5,
+   "tol": 0,
+   "match": true
+  },
+  {
+   "item": "DS07_3pct_full_gain_pp",
+   "recomputed": 21.049701090141834,
+   "codex_expected": 21.05,
+   "tol": 0.05,
+   "match": true
+  },
+  {
+   "item": "DS07_3pct_early_gain_pp",
+   "recomputed": 0.9754953687419393,
+   "codex_expected": 0.975,
+   "tol": 0.05,
+   "match": true
+  },
+  {
+   "item": "DS07_3pct_late_gain_pp",
+   "recomputed": 41.11449666002578,
+   "codex_expected": 41.114,
+   "tol": 0.05,
+   "match": true
+  }
+ ],
+ "all_match": true,
+ "n_checks": 8
+}

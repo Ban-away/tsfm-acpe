@@ -1,0 +1,140 @@
+{
+ "n_pairs": 5,
+ "seeds": [
+  42,
+  123,
+  456,
+  789,
+  2024
+ ],
+ "per_seed": [
+  {
+   "seed": 42,
+   "arm": "full",
+   "round": "T21_noncross_round4_N1",
+   "composite5_recomputed": 0.8678183687447861,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 42,
+   "arm": "no",
+   "round": "T21_noncross_round4_N1",
+   "composite5_recomputed": 0.7648566957345962,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 123,
+   "arm": "full",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.7929751336552198,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 123,
+   "arm": "no",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.7694926314659095,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 456,
+   "arm": "full",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.8536615978219386,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 456,
+   "arm": "no",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.7472238698538015,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 789,
+   "arm": "full",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.8980882154973445,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 789,
+   "arm": "no",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.7811092444208072,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 2024,
+   "arm": "full",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.8666433709856317,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 2024,
+   "arm": "no",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.7670376303827103,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  }
+ ],
+ "codex_3pct_full": {
+  "42": {
+   "recomputed": 22.659767020930985,
+   "expected": 22.66,
+   "match": true
+  },
+  "123": {
+   "recomputed": 8.110177750963011,
+   "expected": 8.11,
+   "match": true
+  },
+  "456": {
+   "recomputed": 23.225971132872324,
+   "expected": 23.23,
+   "match": true
+  },
+  "789": {
+   "recomputed": 32.043904023762,
+   "expected": 32.04,
+   "match": true
+  },
+  "2024": {
+   "recomputed": 20.954193159140484,
+   "expected": 20.95,
+   "match": true
+  }
+ },
+ "all_match": true
+}

@@ -1,0 +1,13 @@
+ALL KEY_CHECK no_cross_partition_move=True n_train=1665 n_val=458
+ALL: dev=42 test=18 orig_healthy=138908 downsampled=2142 train_win=1665 val_win=458
+strict-stats hash=cb2b8beffb25a353 n_points=99900
+ALL: test边界核实PASS(wt+1<=len) 跨航班窗总数=0（口径：窗可跨航班边界,连续秒级采样）
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  82%|████████▏ | 139/170 [00:00<00:00, 1386.12it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1357.65it/s]
+Ep50 loss=159.6301 (575s)
+Ep100 loss=14.8134 (1152s)
+Ep150 loss=12.8121 (1729s)
+Ep200 loss=16.0215 (2306s)
+Ep250 loss=15.6608 (2883s)
+Ep300 loss=7.7133 (3460s)
+t19_ALL_full_s42: composite5=0.9425988105925505 thr=0.015266 test=216902 (3460s)
+T19_RUN_DONE

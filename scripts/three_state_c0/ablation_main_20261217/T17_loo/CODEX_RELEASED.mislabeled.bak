@@ -1,0 +1,22 @@
+{
+ "task": "t17_loo",
+ "dataset": "DS02",
+ "arm": "full",
+ "seeds": [
+  42,
+  123,
+  456
+ ],
+ "folds_leave_unit": [
+  2,
+  5,
+  10,
+  16,
+  18
+ ],
+ "version": "5f7c72a497b670d354c66438eedcc45de47376b5",
+ "p0_ncm_sha256": "8835088426e6e3506442bb8df619858c19fdc889b954e8a683cb5d123e0b8e23",
+ "released_by": "user permanent mandate GPU不空转自主决策储备",
+ "released_at": "2026-12-21 13:34:27",
+ "protocol": "DS02训练[2,5,10,16,18]每次留1台5折,full×3种子=15;统计与P99排除留出机;测试[11,14,15,20]单列;noncross-flight+strict-stats+p1a300轮;锁HEAD/p0SHA"
+}

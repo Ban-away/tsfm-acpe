@@ -1,0 +1,3 @@
+[nc_DS03_no_s42] start 2026-12-20 20:35:05 expected=(2202, 550, 70418)
+[nc_DS03_no_s42] exit=0 2026-12-20 21:54:18
+T21_NONCROSS_RUNNER_DONE
