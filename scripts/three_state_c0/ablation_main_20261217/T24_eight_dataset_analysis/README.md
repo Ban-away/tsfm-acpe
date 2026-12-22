@@ -12,21 +12,23 @@
 - **DS05五对增补（09:35）：42/123/456/789/2024全收敛。行数精确1550 FPR/310 P99（1350+200/270+40）。Codex 3%逐种子全段25.60/17.92/11.13/24.87/13.70+早段0.06–0.53全匹配。P99 comp5 0.8631/0.7952；晚段主导（份额1.89–2.00，早段≈0），与DS04同型/与DS03相反。详见报告§14。**
 - **DS06四对增补（11:37）：42/123/456/2024（no_s789 ep92发散排除）。行数精确1700 FPR/340 P99（1550+150/310+30）。Codex 3%逐种子全段28.03/21.60/18.47/22.09+早段0.72/0.11/0.36/0.15全匹配。P99 comp5 0.8755/0.7812；晚段主导（份额1.92–2.00），与DS04/05同型。详见报告§15。**
 - **DS08a五对补齐（13:41）：42/123/456/789/2024全收敛。行数精确1980 FPR/396 P99（1700+280/340+56）。Codex 3%逐种子全段22.66/8.11/23.23/32.04/20.95全匹配。P99 comp5 0.8558/0.7659；低FPR晚段主导+高FPR早段改善（5%早7.78），与DS01/02同型。八数据集汇总见报告§17。**
-- 用户关键数据**29/29独立复算一致**（T24两对口径保留）；混淆/P99/composite5交叉核对72/72一致。
+- **DS08c round7四对增量（01:43/10:13）：123/456/789/2024（42不配对no42 ep69失败保留）。行数精确2180 FPR/436 P99/1130 gains（1980+200/396+40/1026+104）。P99 comp5 0.8556/0.7835，full FPR低于no；低FPR晚段+高FPR早段改善（5%早10.83），归DS01/02/08a类。负结果如实（s123 u10三档负增益）。原八子集不动。Gitee归档experiment-minimal-verify@d92a8c2。详见报告§18/§19。**
+- 用户关键数据**29/29独立复算一致**（T24两对口径保留）；混淆/P99/composite5交叉核对80/80一致。
 - DS04（禁跨航班2对s42/123）：P99 composite5 full/no 0.8064/0.7059（+0.1006），F1 0.3228/0.0804，召回19.51%/4.22%，FPR 3.10%/2.12%，早AUC 0.5318/0.4849。
 - 固定FPR 1–5%全段增益8.07/10.78/12.53/13.89/13.89pp；早段+0.09/+0.19/+0.03/+0.05/−0.15pp；晚段16.0–27.9pp。
 - **增益几乎全来自晚段**（晚段≈全段2倍，早段≈0）；早段检出≈误报水平（3%下3.17%/3.00%）→禁早期预警过度解释。
 - 逐机组（3%）：u7+12.45/u8+11.18/u9+7.49（早−0.39）/u10+18.64pp，均晚段主导。
 - DS07（3对含456补齐）全段增益~16.6–17.4pp晚段主导；DS02（1对描述性）早段高FPR端有增益（异质，n=1谨慎）。
-- 缺失（发散保留不补零不重跑）：DS02 no123 ep89（四对）；DS04 456（四对）；DS03 no456 ep65（四对）；DS06 no789 ep92（四对）。DS01/05/07/08a五对全。八数据集均≥四对。
+- 缺失（发散保留不补零不重跑）：DS02 no123 ep89（四对）；DS04 456（四对）；DS03 no456 ep65（四对）；DS06 no789 ep92（四对）；DS08c no42 ep69（四对123/456/789/2024，42不配对）。DS01/05/07/08a五对全。九数据集均≥四对。
 
 ## 文件
 
-- `P1离线补充分析报告_2026-12-20.md` — 主报告（§9 T27；§10 DS02；§11首种；§12 DS01；§13 DS03；§14 DS05；§15 DS06；§16 DS08a；§17八数据集汇总）
-- `scripts/p1_offline_fpr_analysis.py` — 可复算脚本（八数据集+round1-6自动发现+全部Codex校验+行数打印）
+- `P1离线补充分析报告_2026-12-20.md` — 主报告（§9 T27；§10 DS02；§11首种；§12 DS01；§13 DS03；§14 DS05；§15 DS06；§16 DS08a；§17八子集汇总；§18 DS08c round7；§19 Gitee归档）
+- `scripts/p1_offline_fpr_analysis.py` — 可复算脚本（九数据集+round1-7自动发现+全部Codex校验+行数打印）
 - `scripts/sync_t27.py` / `scripts/sync_ds02.py` — 增量同步脚本
-- `p99_detail.csv`（396行）/ `fixed_fpr_detail.csv`（1980行）/ `gains_detail.csv`（1026行） — 原始明细
-- `summary.json` / `verification.json`（29项）/ `verification_t27_codex.json`（8/8）/ `verification_ds02.json`（8/8）/ `verification_round4.json`（10/10）/ `verification_ds01.json`（10/10）/ `verification_ds03.json`（8/8+3%4/4）/ `verification_ds05.json`（10/10+3%5/5）/ `verification_ds06.json`（8/8+3%4/4）/ `verification_ds08a.json`（10/10+3%5/5）/ `sync_manifest_t27.json` / `sync_manifest_ds02.json`
+- `p99_detail.csv`（436行）/ `fixed_fpr_detail.csv`（2180行）/ `gains_detail.csv`（1130行） — 原始明细
+- `summary.json` / `verification.json`（29项）/ `verification_t27_codex.json`（8/8）/ `verification_ds02.json`（8/8）/ `verification_round4.json`（10/10）/ `verification_ds01.json`（10/10）/ `verification_ds03.json`（8/8+3%4/4）/ `verification_ds05.json`（10/10+3%5/5）/ `verification_ds06.json`（8/8+3%4/4）/ `verification_ds08a.json`（10/10+3%5/5）/ `verification_ds08c.json`（8/8）/ `sync_manifest_t27.json` / `sync_manifest_ds02.json`
+- Gitee：experiment-minimal-verify@d92a8c2，results/T24_P1离线补充分析_固定FPR分阶段_20261220/
 
 ## 复算
 
