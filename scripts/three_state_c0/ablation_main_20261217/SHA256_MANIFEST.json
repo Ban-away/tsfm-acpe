@@ -19712,8 +19712,8 @@
   },
   {
    "path": "T11_delivery_prep/t11_stats_aggregate.py",
-   "size": 10734,
-   "sha256": "2f441d27de03af538d046585da6c99db156f1821104cb6702a9d996145b25052",
+   "size": 10790,
+   "sha256": "b307f0d71b9649c1381b53d7318ea0213e33b77aec73467d4fd057acaadfab4d",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -19740,22 +19740,22 @@
   },
   {
    "path": "T11_delivery_prep/full_integration/t11_failed_registry.csv",
-   "size": 1270,
-   "sha256": "6f03ebfe7a8979c4d1dccdbced70fcafe752a5a3a231334393f92473463c312f",
+   "size": 1382,
+   "sha256": "17f375e7e7e61b57e695a860cd0a2fee552af58cdde1965e3e7363182c0de8c3",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T11_delivery_prep/full_integration/t11_full_stats_aggregate.json",
-   "size": 60902,
-   "sha256": "d037738a8604ef218829dfc3121f44e42389e8e9c660b9f47e96c097e65c473e",
+   "size": 70693,
+   "sha256": "448aea6907aa4c8895d69d82a59beb4b821b2a067bf1df1bca9921f6f9629c9c",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T11_delivery_prep/full_integration/t11_runs_long.csv",
-   "size": 30728,
-   "sha256": "81875ade113722fa95f31750e365a1e992f0be66562c1639ed5bfe9c15c63157",
+   "size": 34909,
+   "sha256": "f0d1ca9d1cd38dcd45b6f639f2cba2901396faeebd0f5dfab9cafa2d5c61bffc",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -20118,8 +20118,8 @@
   },
   {
    "path": "_roll_archive_manifest.json",
-   "size": 96192,
-   "sha256": "7d1f107ec9c6c936bcb211937bd97ef9370f03932dcd0d1bf2319800021d68e9",
+   "size": 104812,
+   "sha256": "c37417a943cebe9414c593b31c2c132d7391941837f032c6a7084214c11ad478",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -21714,8 +21714,8 @@
   },
   {
    "path": "_server_code/roll_archive.py",
-   "size": 12131,
-   "sha256": "459ee7faccc6581810374d26e2a8b2b2b6c6d407f78f2fc5c9dfcec3f67a0b88",
+   "size": 12191,
+   "sha256": "769c63a84c921b0f39a5c2c4dcc8ef1bb2bc12bc7ab5e6dc92bdd1175f1268e4",
    "in_gitee": false,
    "storage": "local_only(管控/patch排除)"
   },
@@ -23212,8 +23212,8 @@
   },
   {
    "path": "T11_delivery_prep/codex_pending_markers.md",
-   "size": 2420,
-   "sha256": "cf976e1670a59f82c4be13a7dd04487fdb9111fc13149f4df22de758a7ef5e1d",
+   "size": 3178,
+   "sha256": "e25ba597ba501a20ec649beb5f0aed30edacf5946258cb71a208bb5d17b63b2f",
    "in_gitee": true,
    "storage": "gitee+local"
   },

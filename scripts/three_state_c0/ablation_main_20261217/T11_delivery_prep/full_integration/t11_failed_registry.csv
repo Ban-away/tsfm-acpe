@@ -20,3 +20,5 @@ T21_noncross_round3_DS02,nc_DS02_no_s123,123,89,nan,diverged
 T21_noncross_round4_N1,nc_DS08c_no_s42,42,69,nan,diverged
 T21_noncross_round6_N1,nc_DS03_no_s456,456,65,nan,diverged
 T21_noncross_round6_N1,nc_DS06_no_s789,789,92,nan,diverged
+T19_multiseed,t19_HPTLPT_full_s456,456,56,nan,diverged
+T19_multiseed,t19_LPCHPC_full_s123,123,19,nan,diverged

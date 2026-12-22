@@ -21,6 +21,7 @@ GROUPS = ["G1_film_branch", "G2_strict_vae", "G3_norm_identity", "G4_mod_positio
           "T16_matched", "T17_loo", "T18_pointwise", "T19_AGTF30", "T19_unit_holdout", "T20_MUSE",
           "T21_N1", "T21_noncross_round1", "T21_noncross_round2", "T21_noncross_round3_DS02",
           "T21_noncross_round4_N1", "T21_noncross_round5_DS01", "T21_noncross_round6_N1",
+          "T21_noncross_round7_DS08c", "T19_multiseed",
           "T22_transfer", "T22_verify_rng", "T22_verify_rng2"]
 SUMMARY_REF = {
     "G1_film_branch": "summary/g1_summary.json", "G2_strict_vae": "summary/g2_summary.json",

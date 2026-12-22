@@ -603,6 +603,22 @@
    },
    "official_summary_ref": null,
    "supplement_eval": {
+    "t17_loo_leave10_full_s123_supp.json": {
+     "tag": "t17_loo_leave10_full_s123",
+     "leaveout_unit": 10,
+     "n_leaveout_windows": 15796,
+     "expected": 15796,
+     "grid_match": true,
+     "grid_func": "window_ends",
+     "hs_onset": 188050,
+     "threshold_p99_orig": 0.002207211684435606,
+     "leaveout_eval": {
+      "composite5": 0.9275239078417791,
+      "auc_late": 0.9877356009037915,
+      "auc_full": 0.8828385901504083
+     },
+     "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
+    },
     "t17_loo_leave10_full_s42_supp.json": {
      "tag": "t17_loo_leave10_full_s42",
      "leaveout_unit": 10,
@@ -616,6 +632,38 @@
       "composite5": 0.9366010295177208,
       "auc_late": 0.9901863387525631,
       "auc_full": 0.9178212074048866
+     },
+     "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
+    },
+    "t17_loo_leave10_full_s456_supp.json": {
+     "tag": "t17_loo_leave10_full_s456",
+     "leaveout_unit": 10,
+     "n_leaveout_windows": 15796,
+     "expected": 15796,
+     "grid_match": true,
+     "grid_func": "window_ends",
+     "hs_onset": 188050,
+     "threshold_p99_orig": 0.0018728713039308786,
+     "leaveout_eval": {
+      "composite5": 0.9346448920965036,
+      "auc_late": 0.9897680205944122,
+      "auc_full": 0.9146252805843378
+     },
+     "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
+    },
+    "t17_loo_leave16_full_s123_supp.json": {
+     "tag": "t17_loo_leave16_full_s123",
+     "leaveout_unit": 16,
+     "n_leaveout_windows": 12691,
+     "expected": 12691,
+     "grid_match": true,
+     "grid_func": "window_ends",
+     "hs_onset": 194619,
+     "threshold_p99_orig": 0.011800033040344715,
+     "leaveout_eval": {
+      "composite5": 0.9072190166784182,
+      "auc_late": 0.9863149238052449,
+      "auc_full": 0.901209412620025
      },
      "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
     },
@@ -635,6 +683,38 @@
      },
      "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
     },
+    "t17_loo_leave16_full_s456_supp.json": {
+     "tag": "t17_loo_leave16_full_s456",
+     "leaveout_unit": 16,
+     "n_leaveout_windows": 12691,
+     "expected": 12691,
+     "grid_match": true,
+     "grid_func": "window_ends",
+     "hs_onset": 194619,
+     "threshold_p99_orig": 0.003940119408071041,
+     "leaveout_eval": {
+      "composite5": 0.9380704859363215,
+      "auc_late": 0.9919894069799431,
+      "auc_full": 0.9295280477372185
+     },
+     "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
+    },
+    "t17_loo_leave18_full_s123_supp.json": {
+     "tag": "t17_loo_leave18_full_s123",
+     "leaveout_unit": 18,
+     "n_leaveout_windows": 14774,
+     "expected": 14774,
+     "grid_match": true,
+     "grid_func": "window_ends",
+     "hs_onset": 193289,
+     "threshold_p99_orig": 0.0016662731068208814,
+     "leaveout_eval": {
+      "composite5": 0.9484041221682398,
+      "auc_late": 0.9933452192122815,
+      "auc_full": 0.9423303089959193
+     },
+     "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
+    },
     "t17_loo_leave18_full_s42_supp.json": {
      "tag": "t17_loo_leave18_full_s42",
      "leaveout_unit": 18,
@@ -648,6 +728,38 @@
       "composite5": 0.9502174068689231,
       "auc_late": 0.9950913542825701,
       "auc_full": 0.9617166970367983
+     },
+     "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
+    },
+    "t17_loo_leave18_full_s456_supp.json": {
+     "tag": "t17_loo_leave18_full_s456",
+     "leaveout_unit": 18,
+     "n_leaveout_windows": 14774,
+     "expected": 14774,
+     "grid_match": true,
+     "grid_func": "window_ends",
+     "hs_onset": 193289,
+     "threshold_p99_orig": 0.00109092949423939,
+     "leaveout_eval": {
+      "composite5": 0.949833850021224,
+      "auc_late": 0.9946495950124997,
+      "auc_full": 0.9558184502157507
+     },
+     "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
+    },
+    "t17_loo_leave2_full_s123_supp.json": {
+     "tag": "t17_loo_leave2_full_s123",
+     "leaveout_unit": 2,
+     "n_leaveout_windows": 14144,
+     "expected": 14144,
+     "grid_match": true,
+     "grid_func": "window_ends",
+     "hs_onset": 188863,
+     "threshold_p99_orig": 0.005564158316701651,
+     "leaveout_eval": {
+      "composite5": 0.9086772324289859,
+      "auc_late": 0.9842416882866574,
+      "auc_full": 0.8130982103755142
      },
      "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
     },
@@ -667,6 +779,38 @@
      },
      "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
     },
+    "t17_loo_leave2_full_s456_supp.json": {
+     "tag": "t17_loo_leave2_full_s456",
+     "leaveout_unit": 2,
+     "n_leaveout_windows": 14144,
+     "expected": 14144,
+     "grid_match": true,
+     "grid_func": "window_ends",
+     "hs_onset": 188863,
+     "threshold_p99_orig": 0.02158074639737606,
+     "leaveout_eval": {
+      "composite5": 0.862830822584101,
+      "auc_late": 0.9492209087930714,
+      "auc_full": 0.7451655882541532
+     },
+     "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
+    },
+    "t17_loo_leave5_full_s123_supp.json": {
+     "tag": "t17_loo_leave5_full_s123",
+     "leaveout_unit": 5,
+     "n_leaveout_windows": 17134,
+     "expected": 17134,
+     "grid_match": true,
+     "grid_func": "window_ends",
+     "hs_onset": 188550,
+     "threshold_p99_orig": 0.004314889665693045,
+     "leaveout_eval": {
+      "composite5": 0.9229211196645878,
+      "auc_late": 0.9891610519556445,
+      "auc_full": 0.8669304063704755
+     },
+     "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
+    },
     "t17_loo_leave5_full_s42_supp.json": {
      "tag": "t17_loo_leave5_full_s42",
      "leaveout_unit": 5,
@@ -680,6 +824,22 @@
       "composite5": 0.9403452910839982,
       "auc_late": 0.994100550637261,
       "auc_full": 0.8867022061792311
+     },
+     "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
+    },
+    "t17_loo_leave5_full_s456_supp.json": {
+     "tag": "t17_loo_leave5_full_s456",
+     "leaveout_unit": 5,
+     "n_leaveout_windows": 17134,
+     "expected": 17134,
+     "grid_match": true,
+     "grid_func": "window_ends",
+     "hs_onset": 188550,
+     "threshold_p99_orig": 0.0026259934529662132,
+     "leaveout_eval": {
+      "composite5": 0.9346726554052871,
+      "auc_late": 0.9928038582381072,
+      "auc_full": 0.8807549830770317
      },
      "note": "用fold原权重(4units exclude留出机)+原训练统计+原验证P99,留出机独立整轨迹补评,固定测试不改,非重训"
     }
@@ -1532,6 +1692,167 @@
    "official_summary_ref": null,
    "supplement_eval": null
   },
+  "T21_noncross_round7_DS08c": {
+   "n_configs": 8,
+   "n_converged_runs": 8,
+   "n_failed": 0,
+   "failed": [],
+   "completion_rate": 1.0,
+   "arm_stats_descriptive": {
+    "full": {
+     "n": 4,
+     "seeds": [
+      123,
+      456,
+      789,
+      2024
+     ],
+     "mean": 0.8555634147733364,
+     "std_ddof1": 0.05264681125516333,
+     "metric": "composite5(P1A协议)"
+    },
+    "no": {
+     "n": 4,
+     "seeds": [
+      123,
+      456,
+      789,
+      2024
+     ],
+     "mean": 0.7835355835753292,
+     "std_ddof1": 0.035019802658409656,
+     "metric": "composite5(P1A协议)"
+    }
+   },
+   "sub_stats_descriptive": {
+    "DS08c": {
+     "full": {
+      "n": 4,
+      "mean": 0.8555634147733364,
+      "std_ddof1": 0.05264681125516333
+     },
+     "no": {
+      "n": 4,
+      "mean": 0.7835355835753292,
+      "std_ddof1": 0.035019802658409656
+     }
+    }
+   },
+   "official_summary_ref": null,
+   "supplement_eval": null
+  },
+  "T19_multiseed": {
+   "n_configs": 38,
+   "n_converged_runs": 38,
+   "n_failed": 2,
+   "failed": [
+    {
+     "tag": "t19_HPTLPT_full_s456",
+     "seed": 456,
+     "diverged_epoch": 56,
+     "final_loss": "nan",
+     "status": "diverged"
+    },
+    {
+     "tag": "t19_LPCHPC_full_s123",
+     "seed": 123,
+     "diverged_epoch": 19,
+     "final_loss": "nan",
+     "status": "diverged"
+    }
+   ],
+   "completion_rate": 1.0,
+   "arm_stats_descriptive": {
+    "full": {
+     "n": 18,
+     "seeds": [
+      123,
+      456,
+      789,
+      2024
+     ],
+     "mean": 0.9285353775889617,
+     "std_ddof1": 0.01735240499776568,
+     "metric": "composite5(P1A协议)"
+    },
+    "no": {
+     "n": 20,
+     "seeds": [
+      123,
+      456,
+      789,
+      2024
+     ],
+     "mean": 0.8418707275887776,
+     "std_ddof1": 0.046657041698698304,
+     "metric": "composite5(P1A协议)"
+    }
+   },
+   "sub_stats_descriptive": {
+    "ALL": {
+     "full": {
+      "n": 4,
+      "mean": 0.9492509927054052,
+      "std_ddof1": 0.0028306942805293206
+     },
+     "no": {
+      "n": 4,
+      "mean": 0.8740766794726373,
+      "std_ddof1": 0.024066979984374844
+     }
+    },
+    "HPC": {
+     "full": {
+      "n": 4,
+      "mean": 0.9137464830381419,
+      "std_ddof1": 0.015048630063251002
+     },
+     "no": {
+      "n": 4,
+      "mean": 0.8045416663449162,
+      "std_ddof1": 0.015392943084233307
+     }
+    },
+    "HPT": {
+     "full": {
+      "n": 4,
+      "mean": 0.9268490178773076,
+      "std_ddof1": 0.006734739109219739
+     },
+     "no": {
+      "n": 4,
+      "mean": 0.8863648075637314,
+      "std_ddof1": 0.014359899643719037
+     }
+    },
+    "HPTLPT": {
+     "full": {
+      "n": 3,
+      "mean": 0.9345111621542008,
+      "std_ddof1": 0.013325967213328769
+     },
+     "no": {
+      "n": 4,
+      "mean": 0.8639013535744771,
+      "std_ddof1": 0.03354882263371866
+     }
+    },
+    "LPCHPC": {
+     "full": {
+      "n": 3,
+      "mean": 0.916905778551763,
+      "std_ddof1": 0.020106039776910396
+     },
+     "no": {
+      "n": 4,
+      "mean": 0.780469130988127,
+      "std_ddof1": 0.009190475926969392
+     }
+    }
+   },
+   "official_summary_ref": null,
+   "supplement_eval": null
+  },
   "T22_transfer": {
    "n_configs": 0,
    "n_converged_runs": 45,
@@ -1836,6 +2157,22 @@
    "tag": "nc_DS06_no_s789",
    "seed": 789,
    "diverged_epoch": 92,
+   "final_loss": "nan",
+   "status": "diverged"
+  },
+  {
+   "group": "T19_multiseed",
+   "tag": "t19_HPTLPT_full_s456",
+   "seed": 456,
+   "diverged_epoch": 56,
+   "final_loss": "nan",
+   "status": "diverged"
+  },
+  {
+   "group": "T19_multiseed",
+   "tag": "t19_LPCHPC_full_s123",
+   "seed": 123,
+   "diverged_epoch": 19,
    "final_loss": "nan",
    "status": "diverged"
   }
