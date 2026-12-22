@@ -1,0 +1,32 @@
+{
+ "arm": "pca",
+ "item": "HPT",
+ "seed": 42,
+ "deterministic": true,
+ "strict_stats": {
+  "n_train_windows": 1670,
+  "n_sample_points": 100200,
+  "accum_dtype": "float64",
+  "std_definition": "population(ddof=0)+1e-6",
+  "stats_sha256": "a2fcb4ce5b107ea06aa4afd508666f657ce17f722df94d89fc9d023299a38180",
+  "health_criterion": "hs==1",
+  "fit_after_split": true,
+  "noncross_flight": true,
+  "partition_source": "T19_unit_holdout partition_keys reused"
+ },
+ "threshold_p99": 0.006966293359987831,
+ "percentile_method": "linear",
+ "protocol": "noncross_strict_valP99",
+ "explained_variance_ratio": [
+  0.7382118684916371,
+  0.24951332724891917,
+  0.005093142988199655,
+  0.0035186507837202496,
+  0.0016591902746368721,
+  0.000941549309514533,
+  0.00029964303651525473,
+  0.0002619600713887505,
+  9.379230294939592e-05,
+  8.147384335963486e-05
+ ]
+}

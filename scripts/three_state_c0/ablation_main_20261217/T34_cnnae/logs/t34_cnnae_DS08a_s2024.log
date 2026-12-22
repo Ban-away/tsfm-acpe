@@ -1,0 +1,7 @@
+DS08a train=2115 val=527 test=61663 stats=67eec474f6f11fc4
+ASSERT_FULL42_PASS vs nc_DS08a_full_s42.json
+Ep50 loss=0.0140
+Ep100 loss=0.0115
+early stop @Ep130
+t34_cnnae_DS08a_s2024: composite5=0.8127645225045741 thr=0.019334 ep=130
+T34_CNNAE_DONE

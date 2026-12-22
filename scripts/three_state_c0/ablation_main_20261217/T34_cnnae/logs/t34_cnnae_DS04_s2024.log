@@ -1,0 +1,9 @@
+DS04 train=2089 val=520 test=59697 stats=3152ad0dbc51cc6e
+ASSERT_FULL42_PASS vs nc_DS04_full_s42.json
+Ep50 loss=0.0168
+Ep100 loss=0.0122
+Ep150 loss=0.0102
+Ep200 loss=0.0091
+early stop @Ep230
+t34_cnnae_DS04_s2024: composite5=0.7435417292031812 thr=0.006310 ep=230
+T34_CNNAE_DONE

@@ -1,0 +1,10 @@
+HPT train=1670 val=454 test=181970 stats=a2fcb4ce5b107ea0
+ASSERT_FULL42_PASS vs t19_HPT_full_s42.json
+Ep50 loss=0.0198
+Ep100 loss=0.0148
+Ep150 loss=0.0120
+Ep200 loss=0.0106
+Ep250 loss=0.0099
+Ep300 loss=0.0097
+t34_cnnae_HPT_s2024: composite5=0.9540084607679287 thr=0.004712 ep=300
+T34_CNNAE_DONE

@@ -1,0 +1,10 @@
+LPCHPC train=1670 val=457 test=229675 stats=a157b90d6d3d6474
+ASSERT_FULL42_PASS vs t19_LPCHPC_full_s42.json
+Ep50 loss=0.0217
+Ep100 loss=0.0146
+Ep150 loss=0.0119
+Ep200 loss=0.0103
+Ep250 loss=0.0097
+Ep300 loss=0.0096
+t34_cnnae_LPCHPC_s789: composite5=0.9499138120963243 thr=0.005190 ep=300
+T34_CNNAE_DONE

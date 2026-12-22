@@ -1,0 +1,10 @@
+ALL train=1665 val=458 test=216902 stats=cb2b8beffb25a353
+ASSERT_FULL42_PASS vs t19_ALL_full_s42.json
+Ep50 loss=0.0268
+Ep100 loss=0.0148
+Ep150 loss=0.0120
+Ep200 loss=0.0108
+Ep250 loss=0.0100
+Ep300 loss=0.0099
+t34_cnnae_ALL_s123: composite5=0.9528369297687069 thr=0.005954 ep=300
+T34_CNNAE_DONE

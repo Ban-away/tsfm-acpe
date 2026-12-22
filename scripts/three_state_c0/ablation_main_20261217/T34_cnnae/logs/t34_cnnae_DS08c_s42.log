@@ -1,0 +1,10 @@
+DS08c train=2089 val=522 test=35057 stats=ada5e9dc56f91139
+ASSERT_FULL42_PASS vs nc_DS08c_full_s42.json
+Ep50 loss=0.0212
+Ep100 loss=0.0105
+Ep150 loss=0.0090
+Ep200 loss=0.0072
+Ep250 loss=0.0066
+Ep300 loss=0.0064
+t34_cnnae_DS08c_s42: composite5=0.8835627709534076 thr=0.005616 ep=300
+T34_CNNAE_DONE

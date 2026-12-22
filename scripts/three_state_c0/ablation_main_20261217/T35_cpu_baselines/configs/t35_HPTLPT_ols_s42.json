@@ -1,0 +1,24 @@
+{
+ "arm": "ols",
+ "item": "HPTLPT",
+ "seed": 42,
+ "deterministic": true,
+ "strict_stats": {
+  "n_train_windows": 1669,
+  "n_sample_points": 100140,
+  "accum_dtype": "float64",
+  "std_definition": "population(ddof=0)+1e-6",
+  "stats_sha256": "ecc31466966ce5b50d15e559ae2038b985cded28b814bb061207efcb05734d40",
+  "health_criterion": "hs==1",
+  "fit_after_split": true,
+  "noncross_flight": true,
+  "partition_source": "T19_unit_holdout partition_keys reused"
+ },
+ "threshold_p99": 0.26761317159561154,
+ "percentile_method": "linear",
+ "protocol": "noncross_strict_valP99",
+ "coef_shape": [
+  5,
+  14
+ ]
+}

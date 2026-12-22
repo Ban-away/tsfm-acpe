@@ -1,0 +1,10 @@
+HPC train=1673 val=454 test=208923 stats=3fbe7064ebaf46a1
+ASSERT_FULL42_PASS vs t19_HPC_full_s42.json
+Ep50 loss=0.0249
+Ep100 loss=0.0145
+Ep150 loss=0.0130
+Ep200 loss=0.0110
+Ep250 loss=0.0105
+Ep300 loss=0.0103
+t34_cnnae_HPC_s42: composite5=0.9282488207334663 thr=0.008351 ep=300
+T34_CNNAE_DONE

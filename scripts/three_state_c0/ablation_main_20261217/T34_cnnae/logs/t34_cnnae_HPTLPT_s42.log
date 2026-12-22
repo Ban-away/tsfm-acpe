@@ -1,0 +1,10 @@
+HPTLPT train=1669 val=457 test=194143 stats=ecc31466966ce5b5
+ASSERT_FULL42_PASS vs t19_HPTLPT_full_s42.json
+Ep50 loss=0.0224
+Ep100 loss=0.0146
+Ep150 loss=0.0113
+Ep200 loss=0.0102
+Ep250 loss=0.0097
+Ep300 loss=0.0095
+t34_cnnae_HPTLPT_s42: composite5=0.963734507056356 thr=0.003966 ep=300
+T34_CNNAE_DONE

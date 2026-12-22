@@ -1,0 +1,32 @@
+{
+ "arm": "pca",
+ "item": "LPCHPC",
+ "seed": 42,
+ "deterministic": true,
+ "strict_stats": {
+  "n_train_windows": 1670,
+  "n_sample_points": 100200,
+  "accum_dtype": "float64",
+  "std_definition": "population(ddof=0)+1e-6",
+  "stats_sha256": "a157b90d6d3d6474c12f2ea9a63dab45b0c043689a26dc3efd8914e242171b45",
+  "health_criterion": "hs==1",
+  "fit_after_split": true,
+  "noncross_flight": true,
+  "partition_source": "T19_unit_holdout partition_keys reused"
+ },
+ "threshold_p99": 0.011737740220879358,
+ "percentile_method": "linear",
+ "protocol": "noncross_strict_valP99",
+ "explained_variance_ratio": [
+  0.7235745001507242,
+  0.26198721565234956,
+  0.0068669839094576265,
+  0.0037307118765594156,
+  0.001690025748886136,
+  0.0009691516209260201,
+  0.0003392554955536166,
+  0.0002907248646832765,
+  0.00010638742047559852,
+  9.93552139121463e-05
+ ]
+}

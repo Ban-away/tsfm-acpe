@@ -1,0 +1,10 @@
+DS01 train=1532 val=382 test=45245 stats=ba9f698583e69646
+ASSERT_FULL42_PASS vs nc_DS01_full_s42.json
+Ep50 loss=0.0238
+Ep100 loss=0.0150
+Ep150 loss=0.0101
+Ep200 loss=0.0079
+Ep250 loss=0.0071
+Ep300 loss=0.0069
+t34_cnnae_DS01_s456: composite5=0.8498387244091019 thr=0.008921 ep=300
+T34_CNNAE_DONE

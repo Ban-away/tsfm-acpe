@@ -1,0 +1,8 @@
+{
+ "check_transfer_40.py": "232914a48630a2f64e284ec26ec7aed40b89a4ca87ff42dd1dc79de4819c8d88",
+ "audit_T36_matched.csv": "401c0789e5e5618749fd109b76c710e0119bab9bd8f7d0db9b0400624a69d0e1",
+ "ds02_scale_check.py": "afe4b9ba0c8a7bf8ba7f1400d757d3adec0ff5d8d8dc9f39a7c8bb9f85455afe",
+ "p1a_corrected.json": "3f7fcb816666eea89df1855ea1b6ec4e04a5fef45ab0565cf11a418470c61073",
+ "p1a_corrected_ols.npz": "971a8d539c96172ab8cb2fb486dee81d511aea6f9b00a5cf072393118f335f42",
+ "p1a_corrected_mad.npz": "5ccdd3c35e82c7b6f8199b94360787be8b99bfebb19eff20dbda400dce8a70f2"
+}

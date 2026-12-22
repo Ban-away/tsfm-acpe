@@ -1,0 +1,70 @@
+{
+  "arm": "CNN-AE",
+  "dataset": "DS08c",
+  "variant": "",
+  "seed": 456,
+  "W": 60,
+  "STR": 60,
+  "EP": 300,
+  "BS": 64,
+  "LR": 0.001,
+  "WD": 0.001,
+  "PATIENCE": 30,
+  "loss": "L1",
+  "optimizer": "AdamW",
+  "architecture": "Conv1d 14->32->16/16->32->14 k3p1 ReLU",
+  "n_params": 5854,
+  "early_stop_ep": 300,
+  "strict_stats": {
+    "n_train_windows": 2089,
+    "n_sample_points": 125340,
+    "accum_dtype": "float64",
+    "std_definition": "population(ddof=0)+1e-6",
+    "channel_order": [
+      "T24",
+      "T30",
+      "T48",
+      "T50",
+      "P15",
+      "P2",
+      "P21",
+      "P24",
+      "Ps30",
+      "P40",
+      "P50",
+      "Nf",
+      "Nc",
+      "Wf"
+    ],
+    "cond_order": [
+      "alt",
+      "Mach",
+      "TRA",
+      "T2"
+    ],
+    "stats_sha256": "ada5e9dc56f911393e6eba7029b93238b56e5e31dcaed60e0e39ccfb5c178c21",
+    "fit_after_split": true,
+    "same_transform_train_val_test": true
+  },
+  "train_windows": 2089,
+  "val_windows": 522,
+  "test_windows": 35057,
+  "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "test_units": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "noncross_flight": true,
+  "commit": "5f7c72a497b670d354c66438eedcc45de47376b5",
+  "threshold_p99": 0.00978440884500742,
+  "train_seconds": 43.181339740753174
+}

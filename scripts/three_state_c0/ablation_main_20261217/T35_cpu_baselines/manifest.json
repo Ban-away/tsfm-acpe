@@ -1,0 +1,646 @@
+{
+ "seed": 42,
+ "protocol": "noncross_strict_valP99_p1a_eval",
+ "methods": [
+  "ols",
+  "pca"
+ ],
+ "items": {
+  "DS01": {
+   "verify": {
+    "item": "DS01",
+    "round": "T21_noncross_round4_N1",
+    "counts_actual": [
+     1532,
+     382,
+     45245
+    ],
+    "counts_expected": [
+     1532,
+     382,
+     45245
+    ],
+    "counts_match": true,
+    "stats_hash": "ba9f698583e696465b04ca642a4dd7d32df2be6c442b01ddbd924314467a4660",
+    "ref_hash": "ba9f698583e696465b04ca642a4dd7d32df2be6c442b01ddbd924314467a4660",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "DS01",
+     "method": "ols",
+     "composite5": 0.6576787596200071,
+     "threshold_p99": 0.5605692407451984,
+     "auc_full": 0.6357380500111532,
+     "auc_early": 0.5001419949244572,
+     "auc_late": 0.7718315726671657,
+     "f1": 0.013761888742775008,
+     "fpr": 0.006920684292379471,
+     "recall": 0.006947660954145438
+    },
+    {
+     "item": "DS01",
+     "method": "pca",
+     "composite5": 0.8289090179980867,
+     "threshold_p99": 0.0042543679892368185,
+     "auc_full": 0.7834906263603886,
+     "auc_early": 0.6260738936553025,
+     "auc_late": 0.9401200869914308,
+     "f1": 0.4247563539078922,
+     "fpr": 0.045723172628304824,
+     "recall": 0.27454068241469815
+    }
+   ]
+  },
+  "DS03": {
+   "verify": {
+    "item": "DS03",
+    "round": "T21_noncross_round4_N1",
+    "counts_actual": [
+     2202,
+     550,
+     70418
+    ],
+    "counts_expected": [
+     2202,
+     550,
+     70418
+    ],
+    "counts_match": true,
+    "stats_hash": "024facd8acbd9606c5b2e2ed6636c026438984a4b1e5c1698ec7f81a3765ba9d",
+    "ref_hash": "024facd8acbd9606c5b2e2ed6636c026438984a4b1e5c1698ec7f81a3765ba9d",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "DS03",
+     "method": "ols",
+     "composite5": 0.6784859290737499,
+     "threshold_p99": 0.5804284869440717,
+     "auc_full": 0.6674873874277006,
+     "auc_early": 0.5186404968542166,
+     "auc_late": 0.8168826319499445,
+     "f1": 0.01431662386508402,
+     "fpr": 0.005040369627105988,
+     "recall": 0.007225816986793493
+    },
+    {
+     "item": "DS03",
+     "method": "pca",
+     "composite5": 0.8412206321390394,
+     "threshold_p99": 0.0045798582978374015,
+     "auc_full": 0.7975189827760659,
+     "auc_early": 0.6464297580943368,
+     "auc_late": 0.9374142513140103,
+     "f1": 0.4713621934949625,
+     "fpr": 0.03971624585802959,
+     "recall": 0.31371068155375476
+    }
+   ]
+  },
+  "DS04": {
+   "verify": {
+    "item": "DS04",
+    "round": "T21_noncross_round1",
+    "counts_actual": [
+     2089,
+     520,
+     59697
+    ],
+    "counts_expected": [
+     2089,
+     520,
+     59697
+    ],
+    "counts_match": true,
+    "stats_hash": "3152ad0dbc51cc6e16a2d9e7af9e01e062a66836628b775b3b5e503599598fcc",
+    "ref_hash": "3152ad0dbc51cc6e16a2d9e7af9e01e062a66836628b775b3b5e503599598fcc",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "DS04",
+     "method": "ols",
+     "composite5": 0.6495573179532214,
+     "threshold_p99": 0.9384258958627705,
+     "auc_full": 0.5588888897425249,
+     "auc_early": 0.507792619615974,
+     "auc_late": 0.604779101364914,
+     "f1": 0.004433644541075159,
+     "fpr": 0.0016268980477223427,
+     "recall": 0.002222744662206929
+    },
+    {
+     "item": "DS04",
+     "method": "pca",
+     "composite5": 0.6969670815286905,
+     "threshold_p99": 0.005465242863859713,
+     "auc_full": 0.6059529504784891,
+     "auc_early": 0.5017690287250268,
+     "auc_late": 0.7087179728870543,
+     "f1": 0.09009301100326249,
+     "fpr": 0.02610784009916331,
+     "recall": 0.04751116715467311
+    }
+   ]
+  },
+  "DS05": {
+   "verify": {
+    "item": "DS05",
+    "round": "T21_noncross_round4_N1",
+    "counts_actual": [
+     1594,
+     398,
+     42371
+    ],
+    "counts_expected": [
+     1594,
+     398,
+     42371
+    ],
+    "counts_match": true,
+    "stats_hash": "5f166286fbace89e7a83ba4076bca0685b9035b065da93efd6a058f538200654",
+    "ref_hash": "5f166286fbace89e7a83ba4076bca0685b9035b065da93efd6a058f538200654",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "DS05",
+     "method": "ols",
+     "composite5": 0.6660018088654355,
+     "threshold_p99": 0.4799667389124399,
+     "auc_full": 0.6276488315365861,
+     "auc_early": 0.5008512679773824,
+     "auc_late": 0.752667621296764,
+     "f1": 0.02377323986589455,
+     "fpr": 0.00699984946560289,
+     "recall": 0.012068076328004126
+    },
+    {
+     "item": "DS05",
+     "method": "pca",
+     "composite5": 0.772541029453277,
+     "threshold_p99": 0.006912080222592158,
+     "auc_full": 0.7221676223414163,
+     "auc_early": 0.5601850767500731,
+     "auc_late": 0.8776769034384116,
+     "f1": 0.25266903914590744,
+     "fpr": 0.02822519945807617,
+     "recall": 0.14646725116039194
+    }
+   ]
+  },
+  "DS06": {
+   "verify": {
+    "item": "DS06",
+    "round": "T21_noncross_round4_N1",
+    "counts_actual": [
+     1594,
+     398,
+     41716
+    ],
+    "counts_expected": [
+     1594,
+     398,
+     41716
+    ],
+    "counts_match": true,
+    "stats_hash": "282c8c92c8cb4be7496d59ed02c43f228daaefdc1dbb137416e915d2cc88b226",
+    "ref_hash": "282c8c92c8cb4be7496d59ed02c43f228daaefdc1dbb137416e915d2cc88b226",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "DS06",
+     "method": "ols",
+     "composite5": 0.6702472490889968,
+     "threshold_p99": 0.48006058486653563,
+     "auc_full": 0.6231070459639195,
+     "auc_early": 0.5063043880887897,
+     "auc_late": 0.7335060833912042,
+     "f1": 0.023361238873630917,
+     "fpr": 0.006873428331936295,
+     "recall": 0.011851205264218088
+    },
+    {
+     "item": "DS06",
+     "method": "pca",
+     "composite5": 0.7820494689118125,
+     "threshold_p99": 0.006927978222100247,
+     "auc_full": 0.7353828193502587,
+     "auc_early": 0.576410435397441,
+     "auc_late": 0.8825782121691252,
+     "f1": 0.25703369225425493,
+     "fpr": 0.026990779547359598,
+     "recall": 0.149063318337474
+    }
+   ]
+  },
+  "DS07": {
+   "verify": {
+    "item": "DS07",
+    "round": "T21_noncross_round1",
+    "counts_actual": [
+     1594,
+     398,
+     47484
+    ],
+    "counts_expected": [
+     1594,
+     398,
+     47484
+    ],
+    "counts_match": true,
+    "stats_hash": "1a47554006b816c5cc028e0191cc8cdf76765dab6f18a744bb57430e6fee9537",
+    "ref_hash": "1a47554006b816c5cc028e0191cc8cdf76765dab6f18a744bb57430e6fee9537",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "DS07",
+     "method": "ols",
+     "composite5": 0.6925120878700508,
+     "threshold_p99": 0.4800122319488135,
+     "auc_full": 0.6290837502114515,
+     "auc_early": 0.4899424067798276,
+     "auc_late": 0.7703404847110263,
+     "f1": 0.03271525082650568,
+     "fpr": 0.0068862275449101795,
+     "recall": 0.016674481303481422
+    },
+    {
+     "item": "DS07",
+     "method": "pca",
+     "composite5": 0.785462589100648,
+     "threshold_p99": 0.007057507085552674,
+     "auc_full": 0.747051533435298,
+     "auc_early": 0.5872199498295003,
+     "auc_late": 0.9001100217781239,
+     "f1": 0.2566382860463354,
+     "fpr": 0.028293413173652696,
+     "recall": 0.14883952643300902
+    }
+   ]
+  },
+  "DS08a": {
+   "verify": {
+    "item": "DS08a",
+    "round": "T21_noncross_round4_N1",
+    "counts_actual": [
+     2115,
+     527,
+     61663
+    ],
+    "counts_expected": [
+     2115,
+     527,
+     61663
+    ],
+    "counts_match": true,
+    "stats_hash": "67eec474f6f11fc4bd000be5d1d060918cbf0e4875f7763ae79eaf1da4e4d3da",
+    "ref_hash": "67eec474f6f11fc4bd000be5d1d060918cbf0e4875f7763ae79eaf1da4e4d3da",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "DS08a",
+     "method": "ols",
+     "composite5": 0.6486675633929968,
+     "threshold_p99": 0.6157016139163178,
+     "auc_full": 0.6107443217275668,
+     "auc_early": 0.5039925337700814,
+     "auc_late": 0.717022090327959,
+     "f1": 0.006929686778157627,
+     "fpr": 0.002584953416985298,
+     "recall": 0.0034807629832459275
+    },
+    {
+     "item": "DS08a",
+     "method": "pca",
+     "composite5": 0.7556507067431488,
+     "threshold_p99": 0.00892715979280082,
+     "auc_full": 0.7213857095451519,
+     "auc_early": 0.5513203410251775,
+     "auc_late": 0.8894893797125745,
+     "f1": 0.16284471472612863,
+     "fpr": 0.021972104044375034,
+     "recall": 0.08947881375597531
+    }
+   ]
+  },
+  "DS08c": {
+   "verify": {
+    "item": "DS08c",
+    "round": "T21_noncross_round4_N1",
+    "counts_actual": [
+     2089,
+     522,
+     35057
+    ],
+    "counts_expected": [
+     2089,
+     522,
+     35057
+    ],
+    "counts_match": true,
+    "stats_hash": "ada5e9dc56f911393e6eba7029b93238b56e5e31dcaed60e0e39ccfb5c178c21",
+    "ref_hash": "ada5e9dc56f911393e6eba7029b93238b56e5e31dcaed60e0e39ccfb5c178c21",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "DS08c",
+     "method": "ols",
+     "composite5": 0.6522643626534413,
+     "threshold_p99": 0.6344867250614964,
+     "auc_full": 0.6516001261839751,
+     "auc_early": 0.5351898021422807,
+     "auc_late": 0.7608633629645383,
+     "f1": 0.020933695366558643,
+     "fpr": 0.006616181745715425,
+     "recall": 0.010616560056858564
+    },
+    {
+     "item": "DS08c",
+     "method": "pca",
+     "composite5": 0.788847295254334,
+     "threshold_p99": 0.006264240900606902,
+     "auc_full": 0.7830487147477326,
+     "auc_early": 0.6387817927954035,
+     "auc_late": 0.913606720459656,
+     "f1": 0.2903310267439686,
+     "fpr": 0.027261857313670784,
+     "recall": 0.17239694385216772
+    }
+   ]
+  },
+  "ALL": {
+   "verify": {
+    "item": "ALL",
+    "counts_actual": [
+     1665,
+     458,
+     216902
+    ],
+    "ref_train_val": [
+     1665,
+     458
+    ],
+    "stats_hash": "cb2b8beffb25a35394535e5d6d86be72103b533f4d3341399b2de44dda90a92f",
+    "ref_hash": "cb2b8beffb25a35394535e5d6d86be72103b533f4d3341399b2de44dda90a92f",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "ALL",
+     "method": "ols",
+     "composite5": 0.8081252806472745,
+     "threshold_p99": 0.2902922090490284,
+     "auc_full": 0.7706894904162902,
+     "auc_early": 0.5958592867394041,
+     "auc_late": 0.9403428079655037,
+     "f1": 0.24314670903162375,
+     "fpr": 0.01080680727860353,
+     "recall": 0.1389631416870377
+    },
+    {
+     "item": "ALL",
+     "method": "pca",
+     "composite5": 0.8921069492180308,
+     "threshold_p99": 0.006717100009926702,
+     "auc_full": 0.9062862430817398,
+     "auc_early": 0.8256227152454161,
+     "auc_late": 0.9825045180493569,
+     "f1": 0.5592938676546708,
+     "fpr": 0.019475819347888296,
+     "recall": 0.391060033651862
+    }
+   ]
+  },
+  "HPC": {
+   "verify": {
+    "item": "HPC",
+    "counts_actual": [
+     1673,
+     454,
+     208923
+    ],
+    "ref_train_val": [
+     1673,
+     454
+    ],
+    "stats_hash": "3fbe7064ebaf46a1b57be9cb4dc4215c710c19fb7f098340b90139cd93e571e6",
+    "ref_hash": "3fbe7064ebaf46a1b57be9cb4dc4215c710c19fb7f098340b90139cd93e571e6",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "HPC",
+     "method": "ols",
+     "composite5": 0.7317956310893934,
+     "threshold_p99": 0.6376622439790004,
+     "auc_full": 0.7292120905303603,
+     "auc_early": 0.5589778507093972,
+     "auc_late": 0.9000127482352744,
+     "f1": 0.01388183737273869,
+     "fpr": 0.002218396132706443,
+     "recall": 0.006995737919054128
+    },
+    {
+     "item": "HPC",
+     "method": "pca",
+     "composite5": 0.8749279953527239,
+     "threshold_p99": 0.011207540356707233,
+     "auc_full": 0.8843218879514215,
+     "auc_early": 0.7808415305410038,
+     "auc_late": 0.9842400144155823,
+     "f1": 0.46532065530583683,
+     "fpr": 0.010181444937421362,
+     "recall": 0.3044593621018186
+    }
+   ]
+  },
+  "HPT": {
+   "verify": {
+    "item": "HPT",
+    "counts_actual": [
+     1670,
+     454,
+     181970
+    ],
+    "ref_train_val": [
+     1670,
+     454
+    ],
+    "stats_hash": "a2fcb4ce5b107ea06aa4afd508666f657ce17f722df94d89fc9d023299a38180",
+    "ref_hash": "a2fcb4ce5b107ea06aa4afd508666f657ce17f722df94d89fc9d023299a38180",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "HPT",
+     "method": "ols",
+     "composite5": 0.8000424420287067,
+     "threshold_p99": 0.20411824186237362,
+     "auc_full": 0.7395457261923215,
+     "auc_early": 0.5666624251919283,
+     "auc_late": 0.9093914015617685,
+     "f1": 0.2938413751384858,
+     "fpr": 0.017078690807799442,
+     "recall": 0.1735806632939854
+    },
+    {
+     "item": "HPT",
+     "method": "pca",
+     "composite5": 0.9261943257851319,
+     "threshold_p99": 0.006966293359987831,
+     "auc_full": 0.9259979592907215,
+     "auc_early": 0.8546036332629569,
+     "auc_late": 0.9945555227287515,
+     "f1": 0.7047103410936654,
+     "fpr": 0.018645543175487465,
+     "recall": 0.5487352445193929
+    }
+   ]
+  },
+  "HPTLPT": {
+   "verify": {
+    "item": "HPTLPT",
+    "counts_actual": [
+     1669,
+     457,
+     194143
+    ],
+    "ref_train_val": [
+     1669,
+     457
+    ],
+    "stats_hash": "ecc31466966ce5b50d15e559ae2038b985cded28b814bb061207efcb05734d40",
+    "ref_hash": "ecc31466966ce5b50d15e559ae2038b985cded28b814bb061207efcb05734d40",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "HPTLPT",
+     "method": "ols",
+     "composite5": 0.848439850147107,
+     "threshold_p99": 0.26761317159561154,
+     "auc_full": 0.7908993742005699,
+     "auc_early": 0.612893378422417,
+     "auc_late": 0.9635178618569162,
+     "f1": 0.40682502903703177,
+     "fpr": 0.010592474650129892,
+     "recall": 0.25655497553503176
+    },
+    {
+     "item": "HPTLPT",
+     "method": "pca",
+     "composite5": 0.9025637852403083,
+     "threshold_p99": 0.008494454402814981,
+     "auc_full": 0.9126362647134421,
+     "auc_early": 0.832240854140044,
+     "auc_late": 0.9894112215903473,
+     "f1": 0.592451946835904,
+     "fpr": 0.013609318696052962,
+     "recall": 0.4234521631791074
+    }
+   ]
+  },
+  "LPCHPC": {
+   "verify": {
+    "item": "LPCHPC",
+    "counts_actual": [
+     1670,
+     457,
+     229675
+    ],
+    "ref_train_val": [
+     1670,
+     457
+    ],
+    "stats_hash": "a157b90d6d3d6474c12f2ea9a63dab45b0c043689a26dc3efd8914e242171b45",
+    "ref_hash": "a157b90d6d3d6474c12f2ea9a63dab45b0c043689a26dc3efd8914e242171b45",
+    "hash_match": true,
+    "test_units_match": true,
+    "test_wt_match": true,
+    "test_y_match": true,
+    "test_yl_match": true
+   },
+   "results": [
+    {
+     "item": "LPCHPC",
+     "method": "ols",
+     "composite5": 0.7862833657620165,
+     "threshold_p99": 0.28961438301730824,
+     "auc_full": 0.755645177167642,
+     "auc_early": 0.5906717562253923,
+     "auc_late": 0.911352425863723,
+     "f1": 0.16316267669617768,
+     "fpr": 0.009055236945366738,
+     "recall": 0.08908937780495403
+    },
+    {
+     "item": "LPCHPC",
+     "method": "pca",
+     "composite5": 0.8102583229581446,
+     "threshold_p99": 0.011737740220879358,
+     "auc_full": 0.866707704792181,
+     "auc_early": 0.7601405765414333,
+     "auc_late": 0.965597483273184,
+     "f1": 0.17464285714285716,
+     "fpr": 0.007457253955007901,
+     "recall": 0.09590779560898509
+    }
+   ]
+  }
+ },
+ "failures": []
+}

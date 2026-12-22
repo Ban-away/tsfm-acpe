@@ -1,0 +1,6 @@
+DS03 train=2202 val=550 test=70418 stats=024facd8acbd9606
+ASSERT_FULL42_PASS vs nc_DS03_full_s42.json
+Ep50 loss=0.0191
+early stop @Ep100
+t34_cnnae_DS03_s42: composite5=0.8669761887882459 thr=0.010441 ep=100
+T34_CNNAE_DONE

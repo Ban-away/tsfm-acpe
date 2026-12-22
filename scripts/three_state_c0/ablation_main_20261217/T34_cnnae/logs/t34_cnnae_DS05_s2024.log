@@ -1,0 +1,6 @@
+DS05 train=1594 val=398 test=42371 stats=5f166286fbace89e
+ASSERT_FULL42_PASS vs nc_DS05_full_s42.json
+Ep50 loss=0.0180
+early stop @Ep80
+t34_cnnae_DS05_s2024: composite5=0.7894625385278448 thr=0.024255 ep=80
+T34_CNNAE_DONE
