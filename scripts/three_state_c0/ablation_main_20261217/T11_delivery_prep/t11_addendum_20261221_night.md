@@ -129,3 +129,17 @@ v27 mtime 20:10:40 < 进程启动时间，新版已加载生效。87G 充足，*
 - **T24 增量**：Codex 10:14 更新分析包至 **9 数据集（+DS08c round7）**，fixed_fpr/gains/p99 CSV 扩容 + verification_ds08c.json 新增，随本次轻量同步入库。
 - **镜像修复跟进**：本地 summary/ds08c_manifest.json = 8 项最新版 SHA **af2ae032…**（==服务器==round7 权威清单）；
   mirror.py = Codex 修好版 SHA **4524f401…**（==服务器，结束条件=dispatch complete+诊断完成）；旧 6 项版与旧 mirror .bak 留存。
+
+## ⑬ 叙述修正与最终版固定（Codex 10:2x 完整性修正指令）
+
+- **叙述修正**：提交 9b5bf70（rebase 后 6a45992）说明中"完整性复验全通过"**不准确**——该提交时点复验实为 **3986/3988**
+  （2 项不一致 = T24 报告 §18/§19 更新版 + README，Codex 并发更新致快照滞后）。
+  修复后提交 **6c0dbd7** 复验 **3988/3988 全通过 0 mismatch 0 missing**（full_integrity_reverify.json 已更新为最终版）。
+  历史提交不改写（不强推）；远端 d92a8c2（Codex T24 DS08c 增量 + results/补充材料）内容保留，本地 rebase 无冲突增量提交。
+- **两件最终版固定（auditor 最新增量版，2180/436/1130 行九子集）**：
+  - P1离线补充分析报告_2026-12-20.md：38260B，SHA256 **7e0ad2b891cb907d…**（含 §18 DS08c round7 四对 + §19 Gitee 归档）
+  - README.md：5354B，SHA256 **36016731ca2ba31a…**
+  - 两件已同步 Gitee worktree 且 SHA256_MANIFEST 条目与当前源一致（manifest_match=True）；
+    CSV 行数 fixed_fpr 2180 / p99 436 / gains 1130，summary 九数据集（+DS08c）✓。
+- 合并补正全项在案：manifest 纳入 no_s789.encoder（4e7ea0a4…）+ 46 对权重 92/92 反向覆盖 + ds08c_manifest 8 项 af2ae032 +
+  mirror.py 4524f401 + T19ms 统计修正（计划40/终态40/95%/失败2/配对18对均值+0.083723 描述性）+ T24 round7 增量。
