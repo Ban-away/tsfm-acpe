@@ -1,0 +1,141 @@
+{
+ "n_pairs": 4,
+ "seeds": [
+  123,
+  456,
+  789,
+  2024
+ ],
+ "per_seed": [
+  {
+   "seed": 123,
+   "arm": "full",
+   "composite5_recomputed": 0.8326741728040679,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true,
+   "n": 35057,
+   "units": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "seed": 123,
+   "arm": "no",
+   "composite5_recomputed": 0.7951070655493151,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true,
+   "n": 35057,
+   "units": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "seed": 456,
+   "arm": "full",
+   "composite5_recomputed": 0.8408539491320857,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true,
+   "n": 35057,
+   "units": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "seed": 456,
+   "arm": "no",
+   "composite5_recomputed": 0.8140579494776761,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true,
+   "n": 35057,
+   "units": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "seed": 789,
+   "arm": "full",
+   "composite5_recomputed": 0.9329628667937049,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true,
+   "n": 35057,
+   "units": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "seed": 789,
+   "arm": "no",
+   "composite5_recomputed": 0.7918799823773263,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true,
+   "n": 35057,
+   "units": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "seed": 2024,
+   "arm": "full",
+   "composite5_recomputed": 0.815762670363487,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true,
+   "n": 35057,
+   "units": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "seed": 2024,
+   "arm": "no",
+   "composite5_recomputed": 0.7330973368969993,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true,
+   "n": 35057,
+   "units": [
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ ],
+ "no42_failed_excluded": true,
+ "all_match": true
+}

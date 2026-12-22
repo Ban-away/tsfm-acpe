@@ -1,0 +1,135 @@
+{
+ "per_dataset": [
+  {
+   "dataset": "DS03",
+   "n_pairs": 4,
+   "arms": [
+    {
+     "arm": "full",
+     "composite5_recomputed": 0.9501243026720836,
+     "codex_expected": 0.950124,
+     "comp5_match": true,
+     "comp5_vs_per_seed": true,
+     "confusion_match": true,
+     "thr_match": true,
+     "finite": true
+    },
+    {
+     "arm": "no",
+     "composite5_recomputed": 0.8941412029381037,
+     "codex_expected": 0.894141,
+     "comp5_match": true,
+     "comp5_vs_per_seed": true,
+     "confusion_match": true,
+     "thr_match": true,
+     "finite": true
+    }
+   ]
+  },
+  {
+   "dataset": "DS05",
+   "n_pairs": 5,
+   "arms": [
+    {
+     "arm": "full",
+     "composite5_recomputed": 0.8918665697789576,
+     "codex_expected": 0.891867,
+     "comp5_match": true,
+     "comp5_vs_per_seed": true,
+     "confusion_match": true,
+     "thr_match": true,
+     "finite": true
+    },
+    {
+     "arm": "no",
+     "composite5_recomputed": 0.8014367509214144,
+     "codex_expected": 0.801437,
+     "comp5_match": true,
+     "comp5_vs_per_seed": true,
+     "confusion_match": true,
+     "thr_match": true,
+     "finite": true
+    }
+   ]
+  },
+  {
+   "dataset": "DS06",
+   "n_pairs": 4,
+   "arms": [
+    {
+     "arm": "full",
+     "composite5_recomputed": 0.8972036347935137,
+     "codex_expected": 0.897204,
+     "comp5_match": true,
+     "comp5_vs_per_seed": true,
+     "confusion_match": true,
+     "thr_match": true,
+     "finite": true
+    },
+    {
+     "arm": "no",
+     "composite5_recomputed": 0.7908129966709437,
+     "codex_expected": 0.790813,
+     "comp5_match": true,
+     "comp5_vs_per_seed": true,
+     "confusion_match": true,
+     "thr_match": true,
+     "finite": true
+    }
+   ]
+  },
+  {
+   "dataset": "DS08a",
+   "n_pairs": 5,
+   "arms": [
+    {
+     "arm": "full",
+     "composite5_recomputed": 0.8678183687447861,
+     "codex_expected": 0.867818,
+     "comp5_match": true,
+     "comp5_vs_per_seed": true,
+     "confusion_match": true,
+     "thr_match": true,
+     "finite": true
+    },
+    {
+     "arm": "no",
+     "composite5_recomputed": 0.7648566957345962,
+     "codex_expected": 0.764857,
+     "comp5_match": true,
+     "comp5_vs_per_seed": true,
+     "confusion_match": true,
+     "thr_match": true,
+     "finite": true
+    }
+   ]
+  },
+  {
+   "dataset": "DS01",
+   "n_pairs": 5,
+   "arms": [
+    {
+     "arm": "full",
+     "composite5_recomputed": 0.9032074940708874,
+     "codex_expected": 0.9032074941,
+     "comp5_match": true,
+     "comp5_vs_per_seed": true,
+     "confusion_match": true,
+     "thr_match": true,
+     "finite": true
+    },
+    {
+     "arm": "no",
+     "composite5_recomputed": 0.8161208101118337,
+     "codex_expected": 0.8161208101,
+     "comp5_match": true,
+     "comp5_vs_per_seed": true,
+     "confusion_match": true,
+     "thr_match": true,
+     "finite": true
+    }
+   ]
+  }
+ ],
+ "all_match": true
+}

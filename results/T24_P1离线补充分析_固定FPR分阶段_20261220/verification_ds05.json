@@ -1,0 +1,150 @@
+{
+ "n_pairs": 5,
+ "seeds": [
+  42,
+  123,
+  456,
+  789,
+  2024
+ ],
+ "per_seed": [
+  {
+   "seed": 42,
+   "arm": "full",
+   "round": "T21_noncross_round4_N1",
+   "composite5_recomputed": 0.8918665697789576,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 42,
+   "arm": "no",
+   "round": "T21_noncross_round4_N1",
+   "composite5_recomputed": 0.8014367509214144,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 123,
+   "arm": "full",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.8633851459940793,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 123,
+   "arm": "no",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.7807831344454934,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 456,
+   "arm": "full",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.8298743337870981,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 456,
+   "arm": "no",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.8015672058559795,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 789,
+   "arm": "full",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.8940718314406604,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 789,
+   "arm": "no",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.7999583988011106,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 2024,
+   "arm": "full",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.8361898355756964,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  },
+  {
+   "seed": 2024,
+   "arm": "no",
+   "round": "T21_noncross_round6_N1",
+   "composite5_recomputed": 0.7924004024159903,
+   "comp5_match": true,
+   "confusion_match": true,
+   "thr_match": true,
+   "finite": true
+  }
+ ],
+ "codex_3pct": {
+  "42": {
+   "full_recomputed": 25.604263365996218,
+   "full_expected": 25.6,
+   "full_match": true,
+   "early_recomputed": 0.5296464438024489,
+   "early_in_0.06_0.53": true
+  },
+  "123": {
+   "full_recomputed": 17.923328176035756,
+   "full_expected": 17.92,
+   "full_match": true,
+   "early_recomputed": 0.061906727197688985,
+   "early_in_0.06_0.53": true
+  },
+  "456": {
+   "full_recomputed": 11.13288636754341,
+   "full_expected": 11.13,
+   "full_match": true,
+   "early_recomputed": 0.09629935341862704,
+   "early_in_0.06_0.53": true
+  },
+  "789": {
+   "full_recomputed": 24.86848891181021,
+   "full_expected": 24.87,
+   "full_match": true,
+   "early_recomputed": 0.28201953501169363,
+   "early_in_0.06_0.53": true
+  },
+  "2024": {
+   "full_recomputed": 13.697782362042288,
+   "full_expected": 13.7,
+   "full_match": true,
+   "early_recomputed": 0.0825423029302521,
+   "early_in_0.06_0.53": true
+  }
+ },
+ "all_match": true
+}
