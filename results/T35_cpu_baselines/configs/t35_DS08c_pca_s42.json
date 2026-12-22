@@ -1,0 +1,31 @@
+{
+ "arm": "pca",
+ "item": "DS08c",
+ "seed": 42,
+ "deterministic": true,
+ "strict_stats": {
+  "n_train_windows": 2089,
+  "n_sample_points": 125340,
+  "accum_dtype": "float64",
+  "std_definition": "population(ddof=0)+1e-6",
+  "stats_sha256": "ada5e9dc56f911393e6eba7029b93238b56e5e31dcaed60e0e39ccfb5c178c21",
+  "health_criterion": "cyc<3",
+  "fit_after_split": true,
+  "noncross_flight": true
+ },
+ "threshold_p99": 0.006264240900606902,
+ "percentile_method": "linear",
+ "protocol": "noncross_strict_valP99",
+ "explained_variance_ratio": [
+  0.7068688254201387,
+  0.28023783008297726,
+  0.006282440943043117,
+  0.002543822508127289,
+  0.0020390765485477735,
+  0.0010151175016358603,
+  0.00034945432504250443,
+  0.0002435533174786167,
+  9.295884697596506e-05,
+  6.051854634627287e-05
+ ]
+}

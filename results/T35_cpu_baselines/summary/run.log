@@ -1,0 +1,14 @@
+[DS01] counts=(1532, 382, 45245) exp=(1532, 382, 45245) hash_match=True units/wt/y/yl=True/True/True/True
+[DS03] counts=(2202, 550, 70418) exp=(2202, 550, 70418) hash_match=True units/wt/y/yl=True/True/True/True
+[DS04] counts=(2089, 520, 59697) exp=(2089, 520, 59697) hash_match=True units/wt/y/yl=True/True/True/True
+[DS05] counts=(1594, 398, 42371) exp=(1594, 398, 42371) hash_match=True units/wt/y/yl=True/True/True/True
+[DS06] counts=(1594, 398, 41716) exp=(1594, 398, 41716) hash_match=True units/wt/y/yl=True/True/True/True
+[DS07] counts=(1594, 398, 47484) exp=(1594, 398, 47484) hash_match=True units/wt/y/yl=True/True/True/True
+[DS08a] counts=(2115, 527, 61663) exp=(2115, 527, 61663) hash_match=True units/wt/y/yl=True/True/True/True
+[DS08c] counts=(2089, 522, 35057) exp=(2089, 522, 35057) hash_match=True units/wt/y/yl=True/True/True/True
+[ALL] train/val/test=(1665, 458, 216902) hash_match=True units/wt/y/yl=True/True/True/True
+[HPC] train/val/test=(1673, 454, 208923) hash_match=True units/wt/y/yl=True/True/True/True
+[HPT] train/val/test=(1670, 454, 181970) hash_match=True units/wt/y/yl=True/True/True/True
+[HPTLPT] train/val/test=(1669, 457, 194143) hash_match=True units/wt/y/yl=True/True/True/True
+[LPCHPC] train/val/test=(1670, 457, 229675) hash_match=True units/wt/y/yl=True/True/True/True
+DONE items=13 failures=0 precheck_only=False

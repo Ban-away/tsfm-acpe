@@ -1,0 +1,23 @@
+{
+ "arm": "ols",
+ "item": "DS04",
+ "seed": 42,
+ "deterministic": true,
+ "strict_stats": {
+  "n_train_windows": 2089,
+  "n_sample_points": 125340,
+  "accum_dtype": "float64",
+  "std_definition": "population(ddof=0)+1e-6",
+  "stats_sha256": "3152ad0dbc51cc6e16a2d9e7af9e01e062a66836628b775b3b5e503599598fcc",
+  "health_criterion": "cyc<3",
+  "fit_after_split": true,
+  "noncross_flight": true
+ },
+ "threshold_p99": 0.9384258958627705,
+ "percentile_method": "linear",
+ "protocol": "noncross_strict_valP99",
+ "coef_shape": [
+  5,
+  14
+ ]
+}
