@@ -1,1 +1,14 @@
-REJECTED seed=789: 仅首种子42，须CODEX_RELEASED按task/seeds/variants/arms范围明确放行+captain reassign
+滚动容量门控通过: free=85.21GiB>=在途4×0.95+下一项0.95+安全1=5.75GiB
+HPT KEY_CHECK no_cross_partition_move=True n_train=1670 n_val=454
+HPT: dev=42 test=18 orig_healthy=138828 downsampled=2142 train_win=1670 val_win=454
+strict-stats hash=a2fcb4ce5b107ea0 n_points=100200
+HPT: test边界核实PASS(wt+1<=len) 跨航班窗总数=0（口径：窗可跨航班边界,连续秒级采样）
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  91%|█████████ | 155/170 [00:00<00:00, 1539.51it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1515.51it/s]
+Ep50 loss=48.4230 (578s)
+Ep100 loss=38.4244 (1156s)
+Ep150 loss=34.9566 (1734s)
+Ep200 loss=28.0640 (2311s)
+Ep250 loss=16.5643 (2890s)
+Ep300 loss=12.6891 (3467s)
+t19_HPT_no_s789: composite5=0.8934742386130405 thr=0.016020 top3=0.8873034641333151 all=0.873332835823344 test=181970 (3467s)
+T19_RUN_DONE

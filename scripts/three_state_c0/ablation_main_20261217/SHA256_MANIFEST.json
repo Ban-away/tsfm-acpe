@@ -5,12 +5,12 @@
  "branch": "experiment-minimal-verify",
  "gitee_path": "scripts/three_state_c0/ablation_main_20261217",
  "policy": "大权重(*.pt>50MB)与*.npz按原仓库gitignore不入Gitee，本地完整留存；本清单路径+大小+SHA256",
- "n_files": 3486,
- "n_gitee": 2546,
- "n_local_only": 940,
+ "n_files": 3969,
+ "n_gitee": 2786,
+ "n_local_only": 1183,
  "big_weights_count": 200,
  "big_weights_bytes": 97511306906,
- "total_bytes": 101235478330,
+ "total_bytes": 124049630480,
  "files": [
   {
    "path": "G1_film_branch/README.md",
@@ -23464,15 +23464,15 @@
   },
   {
    "path": "codex_tail_20261221/dispatch_v2.py",
-   "size": 11185,
-   "sha256": "dd92f0151bdea4a4d1be5219bf1c0174d006fceed069d2bb6acc245f8877cd9f",
+   "size": 14083,
+   "sha256": "43d52702b086e0183dff4bde7dd271419a79c742c5e446521cf35207a2d03b17",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "codex_tail_20261221/events.jsonl",
-   "size": 1044,
-   "sha256": "ad966494d5b8875dca514d2c25a622860910bd7aee4fbc9f33b477505ba9712d",
+   "size": 9490,
+   "sha256": "72cab76f74805fa41e0aa61c8d4f5dac992b128267f1b25f0daad98b1c564d76",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -23569,8 +23569,8 @@
   },
   {
    "path": "codex_tail_20261221/watch_v2.log",
-   "size": 504,
-   "sha256": "673e5fe4bd098d0b5e98eaac39cf9c40829fa05f53d59d78294cbe88dd0e1ed9",
+   "size": 8304,
+   "sha256": "c7635a8f8a6e4f760f586107af867abfa660dceff63f6b254b4804d3c4eb9c03",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -23674,15 +23674,15 @@
   },
   {
    "path": "codex_tail_20261221/summary/dispatch_v2.json",
-   "size": 2010,
-   "sha256": "a8341f6668672bbc09532f01308fa10dda36bd0b3d9a91b10d7c520ebde38149",
+   "size": 1896,
+   "sha256": "6defbc7a84ef7523067c458ed3ecf1a8beff6562604f55bfcc581ac9abd30baa",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "codex_tail_20261221/summary/ds08c_manifest.json",
-   "size": 235,
-   "sha256": "f504f3c696ccdb0b6e08b31cfcb1ad460798aba3a57e1aaa98f4c6556823483b",
+   "size": 5205,
+   "sha256": "8b3dfd918384a67ef4467f5576baaee6b06a597e03a7651aa913c3edec04078e",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -23695,8 +23695,8 @@
   },
   {
    "path": "codex_tail_20261221/summary/events.jsonl.log",
-   "size": 1044,
-   "sha256": "ad966494d5b8875dca514d2c25a622860910bd7aee4fbc9f33b477505ba9712d",
+   "size": 9013,
+   "sha256": "74aa1bba010a0fb0ae4e149b836edb1e0b9cc541bbdd9fe294a357cbe80b98a6",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -23716,8 +23716,8 @@
   },
   {
    "path": "codex_tail_20261221/summary/t19_manifest.json",
-   "size": 123316,
-   "sha256": "e4a3f4ce9917d59d484d6e39c99c80823411b9430814aef7914b03c6f747bcdf",
+   "size": 209273,
+   "sha256": "2c6ae566f617cdb87d3b21cbc941cce68e8c2acfe3fa0a1fe8b3c5a199ee444d",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -23765,8 +23765,8 @@
   },
   {
    "path": "T21_noncross_round7_DS08c/first42_expected.json",
-   "size": 235,
-   "sha256": "f504f3c696ccdb0b6e08b31cfcb1ad460798aba3a57e1aaa98f4c6556823483b",
+   "size": 6862,
+   "sha256": "af2ae032b98d68cc12262482fc53341caaa64e9b585dc6471dd645c16bf81b49",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -23793,8 +23793,8 @@
   },
   {
    "path": "T19_multiseed/first42_expected.json",
-   "size": 123316,
-   "sha256": "e4a3f4ce9917d59d484d6e39c99c80823411b9430814aef7914b03c6f747bcdf",
+   "size": 209273,
+   "sha256": "2c6ae566f617cdb87d3b21cbc941cce68e8c2acfe3fa0a1fe8b3c5a199ee444d",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -23828,8 +23828,8 @@
   },
   {
    "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s2024.encoder.pt.t23part",
-   "size": 25821184,
-   "sha256": "4fe12abd9f58654dacf5154865356aa7365ad6c9561729e833a31bfb1a62040f",
+   "size": 40534016,
+   "sha256": "c1029380c2612e95d0391976f889eaf122d014e0ebb31233e32db88de32ccd33",
    "in_gitee": false,
    "storage": "local_only(gitignore)"
   },
@@ -23954,134 +23954,134 @@
   },
   {
    "path": "T19_multiseed/logs/schedule.log",
-   "size": 2153,
-   "sha256": "e8d866726905a601f27389f8aff0785cbb83ace55b676af9f890a04c06d4c9f7",
+   "size": 4196,
+   "sha256": "c0537f0b2c334edf9a6f1293e3aee72e55c34afe1d90cd0dc2beab97d5713f04",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_ALL_full_s123.outer.log",
-   "size": 116,
-   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "size": 930,
+   "sha256": "ea12e5c91b57ab0103b7fc3fee829a3eb5d82e603d3217187823bcd7bfbcff99",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_ALL_full_s2024.outer.log",
-   "size": 117,
-   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "size": 933,
+   "sha256": "ac1a6f8d49bb3e518cf7fbf15569e0001294a257052d2933e471e4757ed2979b",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_ALL_full_s456.outer.log",
-   "size": 116,
-   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "size": 933,
+   "sha256": "5554ca341c586227b2d8c12184bc36013fa1de4f47d49c5d5cbb3a73f6baec67",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_ALL_full_s789.outer.log",
-   "size": 116,
-   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "size": 931,
+   "sha256": "1038768bf8059f32e747492f10833368980ea53763d5ee8c18523b3f6e6c22eb",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_ALL_no_s123.outer.log",
-   "size": 116,
-   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "size": 845,
+   "sha256": "565e74f7a0e96588325cec0abcce6b2dc9c9708ce1ca9cc9b5a28037d3fba641",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_ALL_no_s2024.outer.log",
-   "size": 117,
-   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "size": 933,
+   "sha256": "53537956298c7aabf305fde91b5d0472f0b50320b2436affaf5cb9150dae00b0",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_ALL_no_s456.outer.log",
-   "size": 116,
-   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "size": 927,
+   "sha256": "bbee32341f40cd2e3dad8794758894a7eb95f0e608d568cee3158ffc31178f74",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_ALL_no_s789.outer.log",
-   "size": 116,
-   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "size": 928,
+   "sha256": "84f04f6b1ea59f671e5f1c9c664960fcdb74ba9cc968cbad41e0d5c3249cd0bb",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPC_full_s123.outer.log",
-   "size": 116,
-   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "size": 846,
+   "sha256": "e3ac0b5a5d33723892f95ef4c2a6a08e59811530b8660c4dd4cddf913c2942f3",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPC_full_s2024.outer.log",
-   "size": 117,
-   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "size": 846,
+   "sha256": "ac1ccff91229fd42950854a88cf65bd36f85ccd1c82e68fc77efd7c253965519",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPC_full_s456.outer.log",
-   "size": 116,
-   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "size": 935,
+   "sha256": "5499e739568d3ea303ce457faa87b7b92f3d020017a2b028c34d2316ef04a9f5",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPC_full_s789.outer.log",
-   "size": 116,
-   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "size": 936,
+   "sha256": "140acfbc3a0d1c69ccc545cb01031a9b6d1c3014a1794cd924f0c948dd161be3",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPC_no_s123.outer.log",
-   "size": 116,
-   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "size": 935,
+   "sha256": "e38a1da0a8e0d21deb90bfeff6c76d3896be67ab54b9ea6d6858524391b5a708",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPC_no_s2024.outer.log",
-   "size": 117,
-   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "size": 935,
+   "sha256": "e5681108bbdb6688e7359b765aa7186c167746bcdb22460aee69189fe788ad99",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPC_no_s456.outer.log",
-   "size": 116,
-   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "size": 846,
+   "sha256": "b014bf641957d3d38cd236dccf007d0d5219791493dd435f29b050c3639bd88c",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPC_no_s789.outer.log",
-   "size": 116,
-   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "size": 931,
+   "sha256": "2329d2ef180f3644f48593ca2b6166450056eea49d608811ce631b66c7d572d9",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPTLPT_full_s123.outer.log",
-   "size": 717,
-   "sha256": "44503db7f10a18ff39f577d17e9525e05222c2f3d0c63b327d216d3801bce8a9",
+   "size": 1094,
+   "sha256": "053148af6e2de070f9a1ed87824e487657ee27bb039496b16acf7c240d9e4433",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPTLPT_full_s2024.outer.log",
-   "size": 717,
-   "sha256": "dc2be02008adbea68bf64f8533a411cb47dbd41f95bba8b2b7a44de0b7065c4e",
+   "size": 1093,
+   "sha256": "934f3d9c6239fd96b1d17d70d5546aa782cb512fa4b56fa755730fd012e942be",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -24094,148 +24094,148 @@
   },
   {
    "path": "T19_multiseed/logs/t19_HPTLPT_full_s789.outer.log",
-   "size": 630,
-   "sha256": "8b12e860314722a56f52d18210ca2904f0e35a81f6334fb13a651990c6690f3c",
+   "size": 1007,
+   "sha256": "07980da8c6c2fa0c49a300e6fdfc82c948f523fda87bf65e10ffbec22abe6157",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPTLPT_no_s123.outer.log",
-   "size": 116,
-   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "size": 58,
+   "sha256": "c522d9debadebac76cda53f7d40686c8fe6bfaef3c1164a323457379282cb4dc",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPTLPT_no_s2024.outer.log",
-   "size": 117,
-   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "size": 59,
+   "sha256": "8f469898535e6bfa0dfac59c2b9f18767a5b092a03ad8b2723baa8c096eab944",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPTLPT_no_s456.outer.log",
-   "size": 690,
-   "sha256": "4afe1b11b9c913d8103aabc7f7e7954d971b5a0fed3f076d8626a0e4ced0af8b",
+   "size": 860,
+   "sha256": "e1f7c30350700dc2668df5cfc907728edb82283dd2b078232f0f2680525d822d",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPTLPT_no_s789.outer.log",
-   "size": 116,
-   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "size": 58,
+   "sha256": "f03b94d9e1b8dec6babc1aceb6c904081473cee47a4545f6589cb8b86ea24baa",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPT_full_s123.outer.log",
-   "size": 116,
-   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "size": 932,
+   "sha256": "e0fa4753f825bf12d55e7abd8cde7e3030adba407db37039aedfd788ae5e17ef",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPT_full_s2024.outer.log",
-   "size": 117,
-   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "size": 931,
+   "sha256": "340d6a348ed319b9022224cf97990da3a91321e897c233ac97b10c0d4081edcd",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPT_full_s456.outer.log",
-   "size": 116,
-   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "size": 142,
+   "sha256": "3a86fdf56357deffa559deb572c54cd73a8308549a765c2dc8599a1c4abd8b39",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPT_full_s789.outer.log",
-   "size": 116,
-   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "size": 935,
+   "sha256": "b06365b9715435840278e25629a80babcda3cfec12ee18eb514d003fb7511b00",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPT_no_s123.outer.log",
-   "size": 116,
-   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "size": 931,
+   "sha256": "0b82855ca4d1b96bf552f4e7d502b5949223cece9c6f28cb1f1babdb95c43983",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPT_no_s2024.outer.log",
-   "size": 117,
-   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "size": 933,
+   "sha256": "96e79ecbc30905d8c40b1c41892a070b2e5addeaf4dc7754894c5d7c93f190a2",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPT_no_s456.outer.log",
-   "size": 116,
-   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "size": 933,
+   "sha256": "e9a7173b0a5c883b3ddddd34f3b3121a19e50bb9157b770c1031cf86f3d9ed48",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_HPT_no_s789.outer.log",
-   "size": 116,
-   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "size": 932,
+   "sha256": "17fe86f5b288784058c8acf3efd397a26faf756d0ac9c028b1adad94f14ee4c3",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_LPCHPC_full_s123.outer.log",
-   "size": 116,
-   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "size": 663,
+   "sha256": "8f873d534b087b79eceb414dc5a5b51c9c9a8597a39cf7808018ed1f8fb48f41",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_LPCHPC_full_s2024.outer.log",
-   "size": 117,
-   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "size": 947,
+   "sha256": "9d3a124686f25ee3e6f7345ce8cdbde67ea1d8a9aa6ec63317b7a8f1a2cebfb0",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_LPCHPC_full_s456.outer.log",
-   "size": 116,
-   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "size": 946,
+   "sha256": "3f36c517774142f71db2363bc60b61d49a6053144459be54e9b16a14bf0d8364",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_LPCHPC_full_s789.outer.log",
-   "size": 116,
-   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "size": 861,
+   "sha256": "6a3057d84a955d9d506a5c9223422290a8490bc9ccc008bfccbbd5ba05e7e665",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_LPCHPC_no_s123.outer.log",
-   "size": 116,
-   "sha256": "e0b531dd312abdb51c0f274a597e8f263e45f05b17a19243a8af29eeb0045bd6",
+   "size": 944,
+   "sha256": "f0cd174302ef9f50d7c60a925b47f2a566c685cff5f5c1afe41473d2bdc2be32",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_LPCHPC_no_s2024.outer.log",
-   "size": 117,
-   "sha256": "5e4bbe2800cefaf47eb4e30a087f37e6e98c1af6b9ebe6b478a1a3ea63355549",
+   "size": 1103,
+   "sha256": "1207d80d105815ee5e3c0d897b921ab2aba1d9dfc4fbbfcf63e9fe8b20a34be0",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_LPCHPC_no_s456.outer.log",
-   "size": 116,
-   "sha256": "fea5c049ce74a4214a11825dd65e6e067b35be024380ad33ccac068ec72b9680",
+   "size": 947,
+   "sha256": "c4f6893699d70b9ea54d7875223c225d9cb0894537dc00b303df00635f42c361",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T19_multiseed/logs/t19_LPCHPC_no_s789.outer.log",
-   "size": 116,
-   "sha256": "6228cdc7896142f610e0e563e0d3f341216afab78563be0d039f3cc159395b5a",
+   "size": 947,
+   "sha256": "b813b0262fd49404c5b8bcef38a03db72b95c740751514db39f0bc93c4331c3c",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -24388,15 +24388,15 @@
   },
   {
    "path": "T11_delivery_prep/t11_addendum_20261221_night.md",
-   "size": 5039,
-   "sha256": "c17d7c5cfa36b0a5b60cb62b6bd69b2eb16c401e54b7f7852555aaf1a3d3ce47",
+   "size": 8075,
+   "sha256": "61f690d176987c287e8e372588816e817c77b9cafe5a58388b94dedd2f01ee49",
    "in_gitee": true,
    "storage": "gitee+local"
   },
   {
    "path": "T11_delivery_prep/codex_tail_archive_evidence.json",
-   "size": 11336,
-   "sha256": "66d0b6052f6a172786215ee5a840c6f8a811d90a03b3e578c707a061f5620c1d",
+   "size": 33713,
+   "sha256": "33609ec29fe2f14c579bcf3cbd5ba2ed22e2386026d2a5fca80b1f45419d8208",
    "in_gitee": true,
    "storage": "gitee+local"
   },
@@ -24411,6 +24411,3387 @@
    "path": "T11_delivery_prep/full_integrity_reverify.json",
    "size": 2588,
    "sha256": "e054c889eb6c1b4c2f345a5e7594932062ddb8c942e85f150f0aa114e8b97533",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/diagnostic_policy.lock",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/diagnostic_policy.log",
+   "size": 646,
+   "sha256": "1839f780d5183229309e10bf06d8f7f195cd7f1ca28260bed61da13a663ddc14",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/dispatch_v2.py.before_idle_20261222",
+   "size": 11185,
+   "sha256": "dd92f0151bdea4a4d1be5219bf1c0174d006fceed069d2bb6acc245f8877cd9f",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/nc_DS08c_full_s123.1797889058238752213.json",
+   "size": 66,
+   "sha256": "31b48ba965184c76665d3e5df4d8d0dc79744dee8d4bd33c97a989938cdb8fbc",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/nc_DS08c_full_s2024.1797892467991915961.json",
+   "size": 67,
+   "sha256": "c36a188fa913b87dbf8cff01c138ec555d41da7b5b02cbb3fca46462e908ca4f",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/nc_DS08c_full_s456.1797888228766599103.json",
+   "size": 67,
+   "sha256": "dd23e62ecae0b43a50d24ddd013a2fecc84089ecae6c05d3a0ed7f7476ef53d6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/nc_DS08c_full_s789.1797892576055275198.json",
+   "size": 67,
+   "sha256": "b3f05df1aacdafa2cdab11649fbb27f3aeaaf49c321ce0605111919b900ebfb1",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/nc_DS08c_no_s123.1797893530947755463.json",
+   "size": 64,
+   "sha256": "dcb4e2beee058cb962e1f5d3b0c80ff60ee4414e7f03cbd95637f4d63c737a78",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/nc_DS08c_no_s2024.1797896895111995191.json",
+   "size": 66,
+   "sha256": "73e47a1b68ed69e51bbca24717f7ad2b146df2821a978a10a4d3a1ac49c46778",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/nc_DS08c_no_s456.1797892625631918071.json",
+   "size": 65,
+   "sha256": "fcb26bc1b5091fd629702a1cd8a6f1261470f722bbb233a7efe81e2a5312f840",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/nc_DS08c_no_s789.1797897011636610628.json",
+   "size": 64,
+   "sha256": "ac7b3e3eeb83592f5b9ff2763a07095117735d2b85cfa1a92f5fbbaf9f297722",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/replay123.1797898327808966036.json",
+   "size": 57,
+   "sha256": "acd91b58584751d882c5d9e1e6944af8895cf08c49e2012957071db5ea6b9601",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/t19_HPTLPT_no_s123.1797885015453734653.json",
+   "size": 67,
+   "sha256": "d9420d71110d979147daea3bfd996ee8db20377e3b6e7d97df21d4db6add8c48",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/t19_HPTLPT_no_s2024.1797888460943855691.json",
+   "size": 68,
+   "sha256": "1d11bd15b85ad36db7f30b8b49a4a9c57af30c6e3d401ae1b5a7d3099ca3a515",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/t19_HPTLPT_no_s789.1797888568760675113.json",
+   "size": 67,
+   "sha256": "e8db027687b3d483ad07094ec7c2f558e0ac2dbad0f623baa90241f8a2dc7fae",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/t19_HPT_full_s456.1797884279049522584.json",
+   "size": 66,
+   "sha256": "de9fd90f2cdb22dfac35d3467611f62b6fdcf702c131a07616204071c3343163",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/attempts/trace42.1797898301901893157.json",
+   "size": 56,
+   "sha256": "bf721b39ae902e07263df885ee7e59fff4c39cf4078016a1dab06a935093f25a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/replay123/outcome.json",
+   "size": 40,
+   "sha256": "8d970c3e1f277ee5e158d5759333e92f15b665834793824ceaae778c878ba58b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/replay123/replay.json",
+   "size": 723,
+   "sha256": "f2b99e6bf6c818dd22e342a7052de4382577e68c0d9e830ec08de9fe5fbd68d6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/replay123/run.log",
+   "size": 1789,
+   "sha256": "29f570576ca5f80ba21afd9b4bf560e8e60c745f6441242972db51daf55242ed",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/replay123/checkpoints/t19_HPTLPT_full_s123_partition_keys.npz",
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "codex_tail_20261221/replay123/checkpoints/t19_HPTLPT_full_s123_test_keys.npz",
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "codex_tail_20261221/replay123/checkpoints/t19_HPTLPT_full_s123_window_indices.npz",
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "codex_tail_20261221/summary/replay123.json",
+   "size": 723,
+   "sha256": "f2b99e6bf6c818dd22e342a7052de4382577e68c0d9e830ec08de9fe5fbd68d6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/replay123.run.log",
+   "size": 1789,
+   "sha256": "29f570576ca5f80ba21afd9b4bf560e8e60c745f6441242972db51daf55242ed",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/trace42.batches.jsonl.log",
+   "size": 60551761,
+   "sha256": "8f7413fb468ee3297231e9158859749cc9cdf2a6a0d89f8c41a3041bd67bc267",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/summary/trace42.run.log",
+   "size": 1462,
+   "sha256": "7d082ed8c26ba913e394a47c57959a5c47f35e84cd3c05fed021fce3269137ce",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/trace42/batches.jsonl",
+   "size": 60551761,
+   "sha256": "8f7413fb468ee3297231e9158859749cc9cdf2a6a0d89f8c41a3041bd67bc267",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/trace42/outcome.json",
+   "size": 44,
+   "sha256": "f0645441a849134a5b0f6339b894690c06d6823bf6dc1677c4717bfe8fea589d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "codex_tail_20261221/trace42/run.log",
+   "size": 1462,
+   "sha256": "7d082ed8c26ba913e394a47c57959a5c47f35e84cd3c05fed021fce3269137ce",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/first42_expected.round1.json",
+   "size": 235,
+   "sha256": "f504f3c696ccdb0b6e08b31cfcb1ad460798aba3a57e1aaa98f4c6556823483b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_full_s123.ckpt_archived",
+   "size": 44,
+   "sha256": "809eb1ad4cf9ff3cbae0a8e97d9bb2be56ef04c7058b377e7288a7c14b37a197",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_full_s123.encoder.pt",
+   "size": 477991419,
+   "sha256": "0db695a26d4afa0a6ed5afc369d94cd8a0a031893d4e3506f1fd09db82597b5c",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_full_s123.head.pt",
+   "size": 8493829,
+   "sha256": "07b7681a1353f37ee49454e1c4d14286514f8706e2e0170e6f71e6ee9dc4ce3f",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_full_s2024.ckpt_archived",
+   "size": 44,
+   "sha256": "1fe1979208972c9eae508e684380e693909d358d3bb1003ccf5a897e0ab6cdb7",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_full_s2024.encoder.pt",
+   "size": 477991595,
+   "sha256": "0d40bc0269d517af7ee9f060647442fd77ff14bf463706ff8a33ef051b2d104a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_full_s2024.head.pt",
+   "size": 8493845,
+   "sha256": "eec61dc8136d7657fd525d41e99e129f61c162315107f710f445890819d92d3b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_full_s456.ckpt_archived",
+   "size": 44,
+   "sha256": "96a97715c4d075cf2fe8444118bff8a7b727dfbc2e82a823ced7bd1b0e056981",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_full_s456.encoder.pt",
+   "size": 477991419,
+   "sha256": "7766040b418f95e1be34ae3401ae0c4db643299172a8a8311f1d1edcfddf5269",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_full_s456.head.pt",
+   "size": 8493829,
+   "sha256": "6ae97c117c51919baef8e6e051f181a21e720c3171042249f4e2180e9eeceb6c",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_full_s789.ckpt_archived",
+   "size": 44,
+   "sha256": "f76564eb6e55172ad140bed13e7f361aa9d6dabad32b564304467effb035285e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_full_s789.encoder.pt",
+   "size": 477991419,
+   "sha256": "08a8e405ab9b2ccedb00f99c2d64e9e2b53456fd71176d2963435b0c769671f9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_full_s789.head.pt",
+   "size": 8493829,
+   "sha256": "604079fc765aef1aa2dd8373d4dab54d68e2272d407786bc68c308fc35198d3d",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_no_s123.ckpt_archived",
+   "size": 44,
+   "sha256": "77e610caee4d0e8865fb676b698716c676ebeff0960fda2abf17b5cd4767adba",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_no_s123.encoder.pt",
+   "size": 477991067,
+   "sha256": "81ed5516c1174320f059f5299d82f31452cb6124c5cbf729448bca89ce56d6cf",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_no_s123.head.pt",
+   "size": 8493669,
+   "sha256": "63ac6b9139fd5c604be698f0e7c13f8163992df2067f4ad6c3053e6bfcc3f633",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_no_s2024.ckpt_archived",
+   "size": 44,
+   "sha256": "69a8c839916e3a9fcd4bb3bca5d641527c72a6388629552448adf6627364efff",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_no_s2024.encoder.pt",
+   "size": 477991243,
+   "sha256": "ca92ba3528eb0bae8f22d05b5a4805d37f1ca367e54cca22bbc1cabe182b5050",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_no_s2024.head.pt",
+   "size": 8493749,
+   "sha256": "a2ed8f0cc78a94d77ca5d300db995f31b461470523de8b4b56103b86ed747879",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_no_s456.ckpt_archived",
+   "size": 44,
+   "sha256": "eebb008e835d705c61031fcccde6780af36ce196967a8fef4b6f7cce52afcd2e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_no_s456.encoder.pt",
+   "size": 477991067,
+   "sha256": "ffc8321ee52bfc9376ffc90db9331ab5db64b8b17019691b1798c158e0da3b63",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_no_s456.head.pt",
+   "size": 8493669,
+   "sha256": "e322064bded20b5e896edbd9be282e9f6ec3b665a2ce2e288a7934ad8e0dca04",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_no_s789.head.pt",
+   "size": 8493669,
+   "sha256": "70623fbc24eff567b028a372ed81d4a060c666b07a69f106e51d2b47c7b9a170",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/configs/nc_DS08c_full_s123.json",
+   "size": 74880,
+   "sha256": "436239bd1cd996bdfc858e385c067bae664e2944fee4141e3337f99842be40e4",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/configs/nc_DS08c_full_s2024.json",
+   "size": 74833,
+   "sha256": "0fe9f63d9c3818f9bc8fec141612ee0e40be88984f96c3d81a644977b7ea5c58",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/configs/nc_DS08c_full_s456.json",
+   "size": 74827,
+   "sha256": "d035df7b97ad6cb603d7f403866ac77275c8c561e508bbfba15783ce31cdced7",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/configs/nc_DS08c_full_s789.json",
+   "size": 74857,
+   "sha256": "a9a5a1c5302dcc997d1e19db7c09fdc7d51d963a7ebb7f6d367137ac3e2abac5",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/configs/nc_DS08c_no_s123.json",
+   "size": 74878,
+   "sha256": "a2fa51319789d49fc7088e56e46ec0a2f0349056d7aaa78743b62ea2b63e7c39",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/configs/nc_DS08c_no_s2024.json",
+   "size": 74830,
+   "sha256": "9b19d70f7fab5a9aa88d9d1a6dd13f6a33eb354b002bc6a3eadbed09e4aa3cb6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/configs/nc_DS08c_no_s456.json",
+   "size": 74824,
+   "sha256": "b825b223361617b08f4c46cbed513bc6ca4c77bead6008c8d156f1ea7cb30ad5",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/configs/nc_DS08c_no_s789.json",
+   "size": 74854,
+   "sha256": "ed2f3b4cbdad594c18e5626054ce4d5d3efbb607dd90ee11d12e05316d1e0912",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_full_s123.codex_resume.log",
+   "size": 148,
+   "sha256": "dd7b6131041df74c6d10deca5b43690266d40c411c3e19b2a255156f4a12f2a6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_full_s123.log",
+   "size": 1467,
+   "sha256": "8c204174bdc29bcef71d50e1bae39e0e517b04fab79605aed3b4ad0d754e3617",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_full_s2024.codex_resume.log",
+   "size": 150,
+   "sha256": "318e9758cce913919dd9608a0ad36a30375136e20f700b1871061df0895d05e1",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_full_s2024.log",
+   "size": 1471,
+   "sha256": "9561f4d712642fd961a87061c18f9d1eeddb0c970abfd6132a2418e76e3b81f9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_full_s456.codex_resume.log",
+   "size": 148,
+   "sha256": "b8f57cf0d2cbd51cf6eebc3df909ea000d10290ee39daa800cdde3bf5da68ad2",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_full_s456.log",
+   "size": 1468,
+   "sha256": "6b36ebffeddaccb3395a351a794fa178a1008339acdec50fbe0974e110388ef8",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_full_s789.codex_resume.log",
+   "size": 148,
+   "sha256": "e59681ed6e370c535cdcfc10ddbbf57161f6af911a1d626cb311f383e6b2ca72",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_full_s789.log",
+   "size": 1380,
+   "sha256": "5c7bfabfad1075c66c10090778afee509703fe96c57e2e448b0605a91e470133",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_no_s123.codex_resume.log",
+   "size": 144,
+   "sha256": "66a2279177c6331bc3b0628d6485a3f5b95997db7556679ba44ad3d93eac670d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_no_s123.log",
+   "size": 1471,
+   "sha256": "67f0a0ae93b62c617b3578201f8eab304f32bf6882a157a8052e253e0110b491",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_no_s2024.codex_resume.log",
+   "size": 146,
+   "sha256": "87d80152dab54f61369e37bc78573ac7b47e1f25cf9b8e018414826d70906474",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_no_s2024.log",
+   "size": 1474,
+   "sha256": "05981ac832619824a25fb3d8e3de850b84c9cd74549ab63744f7319d6c3bf3cf",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_no_s456.codex_resume.log",
+   "size": 144,
+   "sha256": "5c8ec11af23a285a98ecbb6ec394bd9d56218566443cebc24232a47e207399b7",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_no_s456.log",
+   "size": 1471,
+   "sha256": "5331c50a5021efdc85e85ce99a5338779c3af5e5455a8e3b12f8b2bf498fe13a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_no_s789.codex_resume.log",
+   "size": 144,
+   "sha256": "1affc9eeaded062f91b0ad0c965667d2f6f3d7e015613cdabd0c6032ba3e8963",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/logs/nc_DS08c_no_s789.log",
+   "size": 1473,
+   "sha256": "86cb35226cef79e22caf627c50af414c0fac4b00e6e7f872cf1ae5c33ecc8648",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_full_s123.json",
+   "size": 20701,
+   "sha256": "b121da9bc18887b6c0ad35e96d2393d39a6684d950c30f1d0b013ff1ac725656",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_full_s123.p1a_eval.json",
+   "size": 3387,
+   "sha256": "f6556e3e8e4c781983fb9d970710a7666f09846954b848690f8ed01edf528fc9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_full_s2024.json",
+   "size": 20659,
+   "sha256": "cc646a7cc2328455ee9869ab9b68e1878a4f9f56bd80b67664fd44356636ff75",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_full_s2024.p1a_eval.json",
+   "size": 3385,
+   "sha256": "bc017c91f17c168a132d2c4ad9064131964fc1fa3f6befe0e97a1d50dd2cd8e3",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_full_s456.json",
+   "size": 20645,
+   "sha256": "887cf3534eb44bae8b03aefe0b6ecdf3915ba69bed5a517103199a443deefff2",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_full_s456.p1a_eval.json",
+   "size": 3391,
+   "sha256": "d1c0925cde8cdea810b2a0e26e721e096ef278d2a5a269b44af44c8faf02c680",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_full_s789.json",
+   "size": 20559,
+   "sha256": "3e1f385ea12068871f346aee980de060e2cdc4cb6660fb4dcae128f728416383",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_full_s789.p1a_eval.json",
+   "size": 3385,
+   "sha256": "62ad79334ccef35791ca1967aa4b73add510bfeb5e01804a28fda3c3b8335b83",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_no_s123.json",
+   "size": 20585,
+   "sha256": "9a1744ea8b317f856d714434a6f5b2a98fdffc898fe5890c7cb662904b575710",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_no_s123.p1a_eval.json",
+   "size": 3388,
+   "sha256": "3ad7d6954c292641e0b1e28311e622c0eff2a8edc7b98c2f13fa36255d08c62a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_no_s2024.json",
+   "size": 20467,
+   "sha256": "0c2a0c446e89de01a7896140f483e69ead3c24159b4dcb606d4d9b97840b9d99",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_no_s2024.p1a_eval.json",
+   "size": 3386,
+   "sha256": "77a829a48a3b7ffc2b3e7ad4a0cacdcaa0c3ac9bba9162ace36bad8f11bde49e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_no_s456.json",
+   "size": 20535,
+   "sha256": "dc927242a087174a56e9b442d8bc28e229b5cc5b33d4832fa2d65d3deea02ed5",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_no_s456.p1a_eval.json",
+   "size": 3392,
+   "sha256": "2f0fe4ca7f5e2d9473a9597ef7287a4f4e3e6ce263fb8d84cf446e9b764d0e50",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_no_s789.json",
+   "size": 20611,
+   "sha256": "30c02a121a5cbe718f5eedbe437754faec757e1132ef510f47c7f17cfbb842e9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/per_seed/nc_DS08c_no_s789.p1a_eval.json",
+   "size": 3389,
+   "sha256": "6069ba67624c1e6a1c15ddffd3685ee3e2acfec357989af0ebd2d186f329256e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/raw_scores/nc_DS08c_full_s123.npz",
+   "size": 3876258,
+   "sha256": "5cbbb6556a3b7f83ce53cdecc7ad781cfa96778902c89104aadb43f207ed83cb",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/raw_scores/nc_DS08c_full_s2024.npz",
+   "size": 3871963,
+   "sha256": "0987716b5327b2a6ac47b66f9cc122d306a78941c6d69d16ec8aff832b4d0cc0",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/raw_scores/nc_DS08c_full_s456.npz",
+   "size": 3874923,
+   "sha256": "947e4548238755bafe28b1e79b4a29431de8b6cb56cb3333374fe5ce594e722f",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/raw_scores/nc_DS08c_full_s789.npz",
+   "size": 3882675,
+   "sha256": "90c20fe97e476527028a5fd53e0a0f5255fb8139bcb8767bd3fb192dd9faefd3",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/raw_scores/nc_DS08c_no_s123.npz",
+   "size": 3852689,
+   "sha256": "6f19e3ea29c42bfcce1f241d415ece5c1145c8bf057a51693aaa3ebe354e4b16",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/raw_scores/nc_DS08c_no_s2024.npz",
+   "size": 3840241,
+   "sha256": "a25c06ac2cfc65e546dea80bf8e93837ccbf212e5a741f543c65321986d2dfa1",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/raw_scores/nc_DS08c_no_s456.npz",
+   "size": 3856067,
+   "sha256": "b3f13ff6291ea092dfdd81c53e014651725bb24c9f2cfe935852c66305b27f2c",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T21_noncross_round7_DS08c/raw_scores/nc_DS08c_no_s789.npz",
+   "size": 3860116,
+   "sha256": "9d8ce2c3c508f900630e9e31ba84261d5991da7dba12721ecc5d4d507dfb8b20",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/first42_expected.json.bak_before_items_repair",
+   "size": 3482,
+   "sha256": "ea8fb95afced414bfdec27007f8007e68b695f257ce8a60542ca8b4c18a5c756",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/first42_expected.round1.json",
+   "size": 3482,
+   "sha256": "ea8fb95afced414bfdec27007f8007e68b695f257ce8a60542ca8b4c18a5c756",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/resume_state.json",
+   "size": 2330,
+   "sha256": "09ed205dc8cb25df7b85b14338b581f93578b1e5bf3b320b1e8c484b43f90932",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s123.ckpt_archived",
+   "size": 44,
+   "sha256": "9683077e5fdd385dbce3c6e428ae5aa74030645bf79bd52daa6141d43c687db9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s123.encoder.pt",
+   "size": 477991243,
+   "sha256": "08d3c1d8e1bfc8071e212bcb26f4ea98f23d1f64d2e6221d2a069dc8c8892403",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s123.head.pt",
+   "size": 8511477,
+   "sha256": "ebeea708c8668ca86301699fda03d5005d55f7aa6fe2441548c1516d4ee9b978",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s123_partition_keys.npz",
+   "size": 28477,
+   "sha256": "78bc683e8f71e5991213c81dfb5c5622ad7c08d7f5ec2935e559a1b1f27130d8",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s123_test_keys.npz",
+   "size": 1480722,
+   "sha256": "ec885ea6bda52c26356e72d044865296bf838947804c55f195dcf0fafbe6f3a9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s123_window_indices.npz",
+   "size": 1149070,
+   "sha256": "b38ef0c81f2a35a7e38ef8273fe9f5405bd350d3e28faceca2d388e2f20ffcf7",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s2024.ckpt_archived",
+   "size": 44,
+   "sha256": "3a6919c9710643da06a64b62935e3c20f89e72ab53bbbdb8c29b93c92cf97ab5",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s2024.encoder.pt",
+   "size": 477991419,
+   "sha256": "5206fd353beabd3caa270ac26d22de493ad41185432aa52057cd2608dadbdb99",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s2024.head.pt",
+   "size": 8511621,
+   "sha256": "5f243650544b17f615d1a090cfc0cc7afd94ab527d53d6dd1022a834380aca5a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s2024_partition_keys.npz",
+   "size": 28477,
+   "sha256": "78bc683e8f71e5991213c81dfb5c5622ad7c08d7f5ec2935e559a1b1f27130d8",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s2024_test_keys.npz",
+   "size": 1480722,
+   "sha256": "ec885ea6bda52c26356e72d044865296bf838947804c55f195dcf0fafbe6f3a9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s2024_window_indices.npz",
+   "size": 1149070,
+   "sha256": "b38ef0c81f2a35a7e38ef8273fe9f5405bd350d3e28faceca2d388e2f20ffcf7",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s456.ckpt_archived",
+   "size": 44,
+   "sha256": "06157a628d547b580027918eca32a4a7b5fe5cee3b0242aabb829d231839b31b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s456.encoder.pt",
+   "size": 477991243,
+   "sha256": "d96ec934aaa77b9f1b2da91861b6ba555352561d558601606fce7eb990754f1a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s456.head.pt",
+   "size": 8511477,
+   "sha256": "8b3f089a65c59850cc6a4891da933f44293f9373b2199940cb9f646c932097ae",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s456_partition_keys.npz",
+   "size": 28477,
+   "sha256": "78bc683e8f71e5991213c81dfb5c5622ad7c08d7f5ec2935e559a1b1f27130d8",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s456_test_keys.npz",
+   "size": 1480722,
+   "sha256": "ec885ea6bda52c26356e72d044865296bf838947804c55f195dcf0fafbe6f3a9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s456_window_indices.npz",
+   "size": 1149070,
+   "sha256": "b38ef0c81f2a35a7e38ef8273fe9f5405bd350d3e28faceca2d388e2f20ffcf7",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s789.ckpt_archived",
+   "size": 44,
+   "sha256": "bad6e789e57778d1190bdda19c36cc4ee0888ade88865abca82a01ed42f26953",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s789.encoder.pt",
+   "size": 477991243,
+   "sha256": "fc65316f05ce81756776f30d413e84362fa3f2810526c2d495ead3a1118912ea",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s789.head.pt",
+   "size": 8511477,
+   "sha256": "e52640f7d34930374e9e2c6f4621213cbc377d999d96c699f0e56b1d77255aad",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s789_partition_keys.npz",
+   "size": 28477,
+   "sha256": "78bc683e8f71e5991213c81dfb5c5622ad7c08d7f5ec2935e559a1b1f27130d8",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s789_test_keys.npz",
+   "size": 1480722,
+   "sha256": "ec885ea6bda52c26356e72d044865296bf838947804c55f195dcf0fafbe6f3a9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_full_s789_window_indices.npz",
+   "size": 1149070,
+   "sha256": "b38ef0c81f2a35a7e38ef8273fe9f5405bd350d3e28faceca2d388e2f20ffcf7",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s123.ckpt_archived",
+   "size": 44,
+   "sha256": "fc8d21dc2610588a39a33deffbaf7db25b7dac10618f610cd883f854e9f82f58",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s123.encoder.pt",
+   "size": 477990891,
+   "sha256": "1e27551dac089db828d4127eea82692d09ebebb76f8269c7d52a5c465aadfced",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s123.head.pt",
+   "size": 8511381,
+   "sha256": "8c3ad27d9ad77f2c0dacf29421c49e4a5741767439f4f7f146323b0f1bc812d3",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s123_partition_keys.npz",
+   "size": 28477,
+   "sha256": "78bc683e8f71e5991213c81dfb5c5622ad7c08d7f5ec2935e559a1b1f27130d8",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s123_test_keys.npz",
+   "size": 1480722,
+   "sha256": "ec885ea6bda52c26356e72d044865296bf838947804c55f195dcf0fafbe6f3a9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s123_window_indices.npz",
+   "size": 1149070,
+   "sha256": "b38ef0c81f2a35a7e38ef8273fe9f5405bd350d3e28faceca2d388e2f20ffcf7",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s2024.ckpt_archived",
+   "size": 44,
+   "sha256": "c2b931243d4fdd4d697bcc4243baa99db731f4ca87a3167d7f764915950c3dc3",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s2024.encoder.pt",
+   "size": 477991067,
+   "sha256": "b59f7b2c0ba64409de9818d3f3f29d7e7c57321e14d79364ed5ac39dcc2ad3a6",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s2024.head.pt",
+   "size": 8511461,
+   "sha256": "86b196dfed74ed1ebbab08e63cecde957d1d2c5b766a8c51288ee12fb63f5c13",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s2024_partition_keys.npz",
+   "size": 28477,
+   "sha256": "78bc683e8f71e5991213c81dfb5c5622ad7c08d7f5ec2935e559a1b1f27130d8",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s2024_test_keys.npz",
+   "size": 1480722,
+   "sha256": "ec885ea6bda52c26356e72d044865296bf838947804c55f195dcf0fafbe6f3a9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s2024_window_indices.npz",
+   "size": 1149070,
+   "sha256": "b38ef0c81f2a35a7e38ef8273fe9f5405bd350d3e28faceca2d388e2f20ffcf7",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s456.ckpt_archived",
+   "size": 44,
+   "sha256": "57010267ad0bf6031ed1029cf64d273f8890cb18e8739222806763298df200a8",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s456.encoder.pt",
+   "size": 477990891,
+   "sha256": "93f78fe6c3de3519f2b15ef74ed25a13e9d16e1e5d359fd04d2d9ede3eaaf514",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s456.head.pt",
+   "size": 8511317,
+   "sha256": "46268fe97374b11b178ee87511316ce219318c2ec7550f27c81ef75e52a56a67",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s456_partition_keys.npz",
+   "size": 28477,
+   "sha256": "78bc683e8f71e5991213c81dfb5c5622ad7c08d7f5ec2935e559a1b1f27130d8",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s456_test_keys.npz",
+   "size": 1480722,
+   "sha256": "ec885ea6bda52c26356e72d044865296bf838947804c55f195dcf0fafbe6f3a9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s456_window_indices.npz",
+   "size": 1149070,
+   "sha256": "b38ef0c81f2a35a7e38ef8273fe9f5405bd350d3e28faceca2d388e2f20ffcf7",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s789.ckpt_archived",
+   "size": 44,
+   "sha256": "0bc3c19c5643c60962a5b6b48780dfd2d1284a9becea3e2977e4604c801c5ed8",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s789.encoder.pt",
+   "size": 477990891,
+   "sha256": "834349de4ae65659d6ed9ac527f048de351c163b65bcb953331a33f448a9979b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s789.head.pt",
+   "size": 8511381,
+   "sha256": "17ff46414aa6c3cfc2e36e35b52d470928ed43c17d5e59539b547e765eaddaae",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s789_partition_keys.npz",
+   "size": 28477,
+   "sha256": "78bc683e8f71e5991213c81dfb5c5622ad7c08d7f5ec2935e559a1b1f27130d8",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s789_test_keys.npz",
+   "size": 1480722,
+   "sha256": "ec885ea6bda52c26356e72d044865296bf838947804c55f195dcf0fafbe6f3a9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_ALL_no_s789_window_indices.npz",
+   "size": 1149070,
+   "sha256": "b38ef0c81f2a35a7e38ef8273fe9f5405bd350d3e28faceca2d388e2f20ffcf7",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s123.ckpt_archived",
+   "size": 44,
+   "sha256": "06958a740a1ac6f0a50c0e74db5de2875745641512f06a4edf806e7ca9f356ae",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s123.encoder.pt",
+   "size": 477991243,
+   "sha256": "f76790aeb229099bad0f9b7a3f9c42db3a039f1c2c73f644daef93d7bfd306dd",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s123.head.pt",
+   "size": 8511477,
+   "sha256": "d3b82651e7e5053d7c2719a10f12ce1aca639748689f0dfac7ed4ca1ee37ec43",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s123_partition_keys.npz",
+   "size": 28437,
+   "sha256": "1a467ba6e4f6d4cdb025d8200589619c11728b458028e5ccb278ed22acecc256",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s123_test_keys.npz",
+   "size": 1424844,
+   "sha256": "783ac4af39eeb451c37abdcf4c11a0dec6d750f714aae38f4c2cec7a374e3495",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s123_window_indices.npz",
+   "size": 1116206,
+   "sha256": "2c18fb5478be802ca11a4770ec7673d2e68820d10b0b2dc019ee58f65203d17b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s2024.ckpt_archived",
+   "size": 44,
+   "sha256": "9593468582c17cc85de1cb69daeeb2be17f8cd93958e74388695fe483c13e458",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s2024.encoder.pt",
+   "size": 477991419,
+   "sha256": "397b50dcd535a42b563816ef22d8a63f00e177c4eecde39637536b790c187986",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s2024.head.pt",
+   "size": 8511557,
+   "sha256": "33671295352200b8eb5042fec0dadba548693da20f7a55ed4ed2cd9b2dbccf2c",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s2024_partition_keys.npz",
+   "size": 28437,
+   "sha256": "1a467ba6e4f6d4cdb025d8200589619c11728b458028e5ccb278ed22acecc256",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s2024_test_keys.npz",
+   "size": 1424844,
+   "sha256": "783ac4af39eeb451c37abdcf4c11a0dec6d750f714aae38f4c2cec7a374e3495",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s2024_window_indices.npz",
+   "size": 1116206,
+   "sha256": "2c18fb5478be802ca11a4770ec7673d2e68820d10b0b2dc019ee58f65203d17b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s456.ckpt_archived",
+   "size": 44,
+   "sha256": "ca9bd4be56b3c96faff390e3d5ca6693a290a8862a73d748fab497616b9dffa0",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s456.encoder.pt",
+   "size": 477991243,
+   "sha256": "c451ba1b20e32fb62b332315c27ea1613bbe6a903565a92208d138ce3c4bd00a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s456.head.pt",
+   "size": 8511477,
+   "sha256": "7d62bcc1eec60c3de0c47b7250a859addf509660acc810768d0351c07e982d73",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s456_partition_keys.npz",
+   "size": 28437,
+   "sha256": "1a467ba6e4f6d4cdb025d8200589619c11728b458028e5ccb278ed22acecc256",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s456_test_keys.npz",
+   "size": 1424844,
+   "sha256": "783ac4af39eeb451c37abdcf4c11a0dec6d750f714aae38f4c2cec7a374e3495",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s456_window_indices.npz",
+   "size": 1116206,
+   "sha256": "2c18fb5478be802ca11a4770ec7673d2e68820d10b0b2dc019ee58f65203d17b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s789.ckpt_archived",
+   "size": 44,
+   "sha256": "d3d3bdb61c84622118bf79c50cd14489ab61d7f4aa864814f3af9d7cda4aa61d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s789.encoder.pt",
+   "size": 477991243,
+   "sha256": "d7c793b903f153c8da75a95033cd70d62d87febe9fd77dfcfd2f2ba5269c9c6e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s789.head.pt",
+   "size": 8511541,
+   "sha256": "ef958ba820ca18efc4577aaa39bf610f7d3353efe0081f75638c8575ecfe356f",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s789_partition_keys.npz",
+   "size": 28437,
+   "sha256": "1a467ba6e4f6d4cdb025d8200589619c11728b458028e5ccb278ed22acecc256",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s789_test_keys.npz",
+   "size": 1424844,
+   "sha256": "783ac4af39eeb451c37abdcf4c11a0dec6d750f714aae38f4c2cec7a374e3495",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_full_s789_window_indices.npz",
+   "size": 1116206,
+   "sha256": "2c18fb5478be802ca11a4770ec7673d2e68820d10b0b2dc019ee58f65203d17b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s123.ckpt_archived",
+   "size": 44,
+   "sha256": "2433df5d628aae82f96bb945e4b75326f9a67cc96bb1ab266d55a6474f47f179",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s123.encoder.pt",
+   "size": 477990891,
+   "sha256": "4bc7f6beb5141b75ee6fdbc9f061437251e756d8cafd4b25a3bb167c4003099d",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s123.head.pt",
+   "size": 8511381,
+   "sha256": "ed2cb5918d82ad72a1b38cecbb54b25ed7d40eb8ad8d6225940bdc11a9292586",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s123_partition_keys.npz",
+   "size": 28437,
+   "sha256": "1a467ba6e4f6d4cdb025d8200589619c11728b458028e5ccb278ed22acecc256",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s123_test_keys.npz",
+   "size": 1424844,
+   "sha256": "783ac4af39eeb451c37abdcf4c11a0dec6d750f714aae38f4c2cec7a374e3495",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s123_window_indices.npz",
+   "size": 1116206,
+   "sha256": "2c18fb5478be802ca11a4770ec7673d2e68820d10b0b2dc019ee58f65203d17b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s2024.ckpt_archived",
+   "size": 44,
+   "sha256": "c484ccdad3c0962ff22738c3bfa9f734f7f836cd0169f50b115ffbd840f7060f",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s2024.encoder.pt",
+   "size": 477991067,
+   "sha256": "aa2ee92b7fff9bfad4917181fc4eb37d1546cf00e9cb90f86f706b8c04f0f7ab",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s2024.head.pt",
+   "size": 8511397,
+   "sha256": "4ec113407130f3fdfe426dbc0c509a6d2aadd4505b44f187cd2ad383704de950",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s2024_partition_keys.npz",
+   "size": 28437,
+   "sha256": "1a467ba6e4f6d4cdb025d8200589619c11728b458028e5ccb278ed22acecc256",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s2024_test_keys.npz",
+   "size": 1424844,
+   "sha256": "783ac4af39eeb451c37abdcf4c11a0dec6d750f714aae38f4c2cec7a374e3495",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s2024_window_indices.npz",
+   "size": 1116206,
+   "sha256": "2c18fb5478be802ca11a4770ec7673d2e68820d10b0b2dc019ee58f65203d17b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s456.ckpt_archived",
+   "size": 44,
+   "sha256": "0317a504611fc897099d44d5c0bd872471fdc7fe9c46679ee96a82a4be7f7269",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s456.encoder.pt",
+   "size": 477990891,
+   "sha256": "2569f1cd860287dfe9b775a48af740495270b1e00d2959ab160c81bae78c8bb1",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s456.head.pt",
+   "size": 8511381,
+   "sha256": "7559568f86fb27872d6d6d6014df8a10cf651e0495e7cf5275d99b301d83969c",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s456_partition_keys.npz",
+   "size": 28437,
+   "sha256": "1a467ba6e4f6d4cdb025d8200589619c11728b458028e5ccb278ed22acecc256",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s456_test_keys.npz",
+   "size": 1424844,
+   "sha256": "783ac4af39eeb451c37abdcf4c11a0dec6d750f714aae38f4c2cec7a374e3495",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s456_window_indices.npz",
+   "size": 1116206,
+   "sha256": "2c18fb5478be802ca11a4770ec7673d2e68820d10b0b2dc019ee58f65203d17b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s789.ckpt_archived",
+   "size": 44,
+   "sha256": "6ad63eb09c88a525e5ee2f1541f8422b9eec3789803e8775d957a2e71ea117c7",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s789.encoder.pt",
+   "size": 477990891,
+   "sha256": "eedeb773927693ef0279af0a9bde1f1836f630bd507db650696faa4f69d78eab",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s789.head.pt",
+   "size": 8511445,
+   "sha256": "231ca76bc77c0546151f152a15cecd4df0a1b4399aa5114a2eb40150eab46cb4",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s789_partition_keys.npz",
+   "size": 28437,
+   "sha256": "1a467ba6e4f6d4cdb025d8200589619c11728b458028e5ccb278ed22acecc256",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s789_test_keys.npz",
+   "size": 1424844,
+   "sha256": "783ac4af39eeb451c37abdcf4c11a0dec6d750f714aae38f4c2cec7a374e3495",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPC_no_s789_window_indices.npz",
+   "size": 1116206,
+   "sha256": "2c18fb5478be802ca11a4770ec7673d2e68820d10b0b2dc019ee58f65203d17b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s123.ckpt_archived",
+   "size": 44,
+   "sha256": "a49583e35e8b86fd1242c44176e15bf9c65d702e661e97e456811087e90642fe",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s123.encoder.pt",
+   "size": 477991771,
+   "sha256": "50987322dfc3ca10589b64355c94e4bd04e6c1d4bc9c49c1e661e9a437fd967e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s2024.ckpt_archived",
+   "size": 44,
+   "sha256": "2f2cb688e77b6d0203fb29da9b8e043bcf28fe705c6cdd03eb0d89e415d0c60b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s2024.encoder.pt",
+   "size": 477991947,
+   "sha256": "696a8b21f555e5858b4ac03864679c6cb5c827d44b8bc6de8e4014423a741fdb",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s2024.head.pt",
+   "size": 8511605,
+   "sha256": "1ac172d93a66f2994e0cd05d1a0c621757c8e7ebd82ab617b6dffc90b83487a7",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s789.ckpt_archived",
+   "size": 44,
+   "sha256": "8aaf921e0e21356563414c2fb7b34c7908cfbbd73b13ab8c439765521234e01c",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s789.encoder.pt",
+   "size": 477991771,
+   "sha256": "5d01abe00b3ba445f6282919f48dd519dbf89a26615afb21797f8f70038c9872",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_full_s789.head.pt",
+   "size": 8511589,
+   "sha256": "4f45cf3a8c2cba7aaa61cd3ece153017369bf11d8c008c313e04025c72aaef2c",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s123.ckpt_archived",
+   "size": 44,
+   "sha256": "f65e244e03dada44a262f2c35cabc64915bbad5ac5cda6fb7f9ce86581e8734c",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s123.encoder.pt",
+   "size": 477991419,
+   "sha256": "8de3d28c3f067912452d7bf0c07878987247f4997d4e2aaeba9bbd2a428706ab",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s123.head.pt",
+   "size": 8511621,
+   "sha256": "619aced60da4e9d336ad55ccab740699284e14a688964fd5331da96daae647ff",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s123_partition_keys.npz",
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s123_test_keys.npz",
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s123_window_indices.npz",
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s2024.ckpt_archived",
+   "size": 44,
+   "sha256": "d7ac7da482da0445fc99ab8a510020f7b0432a3af3884428f2cdf58a5342a676",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s2024.encoder.pt",
+   "size": 477991595,
+   "sha256": "9dea9021b96ff464fba2fc3ebf5064b2663a7be6f3e80008c4c19a1d8e324bdb",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s2024.head.pt",
+   "size": 8511573,
+   "sha256": "63889022034abe3deb0490b16ab848c29f71d050be7be33d8fc65995af66ef4e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s2024_partition_keys.npz",
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s2024_test_keys.npz",
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s2024_window_indices.npz",
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s456.ckpt_archived",
+   "size": 44,
+   "sha256": "047d5ff195f762ff2eb011e5b4b5c170a4df9c326e596fe37d3920c6ca610431",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s456.encoder.pt",
+   "size": 477991419,
+   "sha256": "5890493b76d4c78d747b2339b2ac9ecdc7a3aaeea0d761940a06991f7ef537eb",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s456.head.pt",
+   "size": 8511621,
+   "sha256": "36fe4b7e4371fb7cbe759938d67f9468135f9f48d807c0ba309333a46cb5c11d",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s789.ckpt_archived",
+   "size": 44,
+   "sha256": "1b91832d67b4033df665955643f4d437785e2f6860ebbc150a1ac84b293e5cc6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s789.encoder.pt",
+   "size": 477991419,
+   "sha256": "41e4913b74849da0980ec9c84b771a2bbf3871cf62585c34b5325d084ad2627c",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s789.head.pt",
+   "size": 8511557,
+   "sha256": "9a49ea525830f760e8a8a457600352052b2dfe54dd1e9c6eb536be794ffda525",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s789_partition_keys.npz",
+   "size": 28648,
+   "sha256": "c2c6e30ea3a5b992f2ea0f9af6e05a5f23d8f5c7e7882ff6b28db7d99efdde1a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s789_test_keys.npz",
+   "size": 1321303,
+   "sha256": "27ecc929e94027f81fbb7d991924fb4a66510e3320ad6d6d52ead463998ba767",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPTLPT_no_s789_window_indices.npz",
+   "size": 1152766,
+   "sha256": "6b8a496f6ed04fa3e32930c7932dd1c399e45d8ab9093bcffeaaf24324cabad5",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s123.ckpt_archived",
+   "size": 44,
+   "sha256": "90e896802cbd8390ffc7492165d58486b5b8b3c54bef5bfa62bd101490416ad9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s123.encoder.pt",
+   "size": 477991243,
+   "sha256": "c62c8a1bde5a3bd1afe15c4703f6eb2652efb738c8e64eea83c831542b553068",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s123.head.pt",
+   "size": 8511541,
+   "sha256": "91c4cf527ad41c16e1e010ee43c0aa476f7561be9da05550792744e25a2398ed",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s123_partition_keys.npz",
+   "size": 28598,
+   "sha256": "fbb357d9e600f49e96b7e03317acd8a7a91e0849c10bccf9761acebcccb1fab0",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s123_test_keys.npz",
+   "size": 1236028,
+   "sha256": "9df30b8b96c2abfed1ddec6d2455bf50907fff73cae7d600dd39f659d62edea9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s123_window_indices.npz",
+   "size": 1148426,
+   "sha256": "91455cb8581a72657fe0a3a9e4b228619ffc2d2f7546c78f55954e3dadc5dccb",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s2024.ckpt_archived",
+   "size": 44,
+   "sha256": "56c1f098f3dadf0df61362699c561a90e461b28979b09616db4898fc15e849ed",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s2024.encoder.pt",
+   "size": 477991419,
+   "sha256": "099e1c441220b2a27660a28e21a8ab40d2d07aa2da7e613b606dceeddecbefc7",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s2024.head.pt",
+   "size": 8511557,
+   "sha256": "7c0e41e790f54fb63ada0dc89343d3193b99337cefdd200cb5dbd1a0f17b4796",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s2024_partition_keys.npz",
+   "size": 28598,
+   "sha256": "fbb357d9e600f49e96b7e03317acd8a7a91e0849c10bccf9761acebcccb1fab0",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s2024_test_keys.npz",
+   "size": 1236028,
+   "sha256": "9df30b8b96c2abfed1ddec6d2455bf50907fff73cae7d600dd39f659d62edea9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s2024_window_indices.npz",
+   "size": 1148426,
+   "sha256": "91455cb8581a72657fe0a3a9e4b228619ffc2d2f7546c78f55954e3dadc5dccb",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s456.ckpt_archived",
+   "size": 44,
+   "sha256": "c35481432812005e7f579c86890ed236205c5ca24988d5b3af9feaa06f58f3b0",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s456.encoder.pt",
+   "size": 477991243,
+   "sha256": "64d090660f8c4182750141751004e08ab827dc19886578b96e18cb3b5b14fdb9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s456.head.pt",
+   "size": 8511413,
+   "sha256": "91f3d37467fad557e7fb08d2a080a3ce80737c3f6221c0289644b9be5e91f15f",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s456_partition_keys.npz",
+   "size": 28598,
+   "sha256": "fbb357d9e600f49e96b7e03317acd8a7a91e0849c10bccf9761acebcccb1fab0",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s456_test_keys.npz",
+   "size": 1236028,
+   "sha256": "9df30b8b96c2abfed1ddec6d2455bf50907fff73cae7d600dd39f659d62edea9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s456_window_indices.npz",
+   "size": 1148426,
+   "sha256": "91455cb8581a72657fe0a3a9e4b228619ffc2d2f7546c78f55954e3dadc5dccb",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s789.ckpt_archived",
+   "size": 44,
+   "sha256": "eb1ed4959ab1a9d5a303460080e92dbfecdf9f46cd6fee460ea4d0feaf235124",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s789.encoder.pt",
+   "size": 477991243,
+   "sha256": "324a52d9adcb1fe8bd41623fabd49d4c12bcfaa59279d4033b87df30bdc5224f",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s789.head.pt",
+   "size": 8511541,
+   "sha256": "0dce4d9d1dbdb870e47d344b52bec76ac94d5d5f8f6d36daef9f19feef1c0c0c",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s789_partition_keys.npz",
+   "size": 28598,
+   "sha256": "fbb357d9e600f49e96b7e03317acd8a7a91e0849c10bccf9761acebcccb1fab0",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s789_test_keys.npz",
+   "size": 1236028,
+   "sha256": "9df30b8b96c2abfed1ddec6d2455bf50907fff73cae7d600dd39f659d62edea9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_full_s789_window_indices.npz",
+   "size": 1148426,
+   "sha256": "91455cb8581a72657fe0a3a9e4b228619ffc2d2f7546c78f55954e3dadc5dccb",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s123.ckpt_archived",
+   "size": 44,
+   "sha256": "f7be6281633cacdc07ef06afccb1b6f3bf86f548e7944d97c4cbe382aee42753",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s123.encoder.pt",
+   "size": 477990891,
+   "sha256": "525ba04cab81ad121b606dc6c67c9545f745130725680610b276e50a4929677e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s123.head.pt",
+   "size": 8511445,
+   "sha256": "2564a4078d050b12d76ec453da5b28a970a9650ebf45d6a6a94eb5804817bbad",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s123_partition_keys.npz",
+   "size": 28598,
+   "sha256": "fbb357d9e600f49e96b7e03317acd8a7a91e0849c10bccf9761acebcccb1fab0",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s123_test_keys.npz",
+   "size": 1236028,
+   "sha256": "9df30b8b96c2abfed1ddec6d2455bf50907fff73cae7d600dd39f659d62edea9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s123_window_indices.npz",
+   "size": 1148426,
+   "sha256": "91455cb8581a72657fe0a3a9e4b228619ffc2d2f7546c78f55954e3dadc5dccb",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s2024.ckpt_archived",
+   "size": 44,
+   "sha256": "3c943fc98b447738833529664d63fb18a4e10d730cebd72859e08a57c4ea9ecf",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s2024.encoder.pt",
+   "size": 477991067,
+   "sha256": "3e44933d2d79db926ee5f48842d600986e7397f62aacf8be3ad3fee570d98a31",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s2024.head.pt",
+   "size": 8511333,
+   "sha256": "3b27ef8720bea7886ed48023ed10445ddfebe1c0b9916e9865bdb5b5722a1cf5",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s2024_partition_keys.npz",
+   "size": 28598,
+   "sha256": "fbb357d9e600f49e96b7e03317acd8a7a91e0849c10bccf9761acebcccb1fab0",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s2024_test_keys.npz",
+   "size": 1236028,
+   "sha256": "9df30b8b96c2abfed1ddec6d2455bf50907fff73cae7d600dd39f659d62edea9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s2024_window_indices.npz",
+   "size": 1148426,
+   "sha256": "91455cb8581a72657fe0a3a9e4b228619ffc2d2f7546c78f55954e3dadc5dccb",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s456.ckpt_archived",
+   "size": 44,
+   "sha256": "f1e5f537f7799bb05893109d8aff53090567251c9cf4c3667ee3f4540ae152ba",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s456.encoder.pt",
+   "size": 477990891,
+   "sha256": "51d9ba38f284297fa00a019032ace9151f9f33cdbb9c86831902858ce257a53d",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s456.head.pt",
+   "size": 8511317,
+   "sha256": "9b7b8526c98c65503eee5a005e77a3cbf60c5089d74b3f6d8ff1bc31ee2197dd",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s456_partition_keys.npz",
+   "size": 28598,
+   "sha256": "fbb357d9e600f49e96b7e03317acd8a7a91e0849c10bccf9761acebcccb1fab0",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s456_test_keys.npz",
+   "size": 1236028,
+   "sha256": "9df30b8b96c2abfed1ddec6d2455bf50907fff73cae7d600dd39f659d62edea9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s456_window_indices.npz",
+   "size": 1148426,
+   "sha256": "91455cb8581a72657fe0a3a9e4b228619ffc2d2f7546c78f55954e3dadc5dccb",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s789.ckpt_archived",
+   "size": 44,
+   "sha256": "8b1dc053fb37a7ea9710032829af3f01683564388dd5bb25deb61abc48b14f7b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s789.encoder.pt",
+   "size": 477990891,
+   "sha256": "f8cfe113d2ff473f95e014ecc35ba9afce89e933464c5a75843cc2640b02e5c0",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s789.head.pt",
+   "size": 8511317,
+   "sha256": "89049576655a93c3386f0340ff2414f75e5b7d1baa3f7385ada4baae702d68e4",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s789_partition_keys.npz",
+   "size": 28598,
+   "sha256": "fbb357d9e600f49e96b7e03317acd8a7a91e0849c10bccf9761acebcccb1fab0",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s789_test_keys.npz",
+   "size": 1236028,
+   "sha256": "9df30b8b96c2abfed1ddec6d2455bf50907fff73cae7d600dd39f659d62edea9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_HPT_no_s789_window_indices.npz",
+   "size": 1148426,
+   "sha256": "91455cb8581a72657fe0a3a9e4b228619ffc2d2f7546c78f55954e3dadc5dccb",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s123_partition_keys.npz",
+   "size": 28321,
+   "sha256": "f431a87fc5e8a3d366a0d8f26ce608949b4957d088d754442f65b6cb997e1a23",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s123_test_keys.npz",
+   "size": 1570214,
+   "sha256": "f270180f634b23d8d291863c9841d4ac23705d4e05bf1d51da8b60415ca9006e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s123_window_indices.npz",
+   "size": 1107498,
+   "sha256": "2f2c70d156bb5fd97adee4305393033f8e67f8b23f7c9ce509bb409501ffb56b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s2024.ckpt_archived",
+   "size": 44,
+   "sha256": "db4f715f1d8e58e4be3636a55a03195f594d3847ae1ff56fb2430c3f92ee19f2",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s2024.encoder.pt",
+   "size": 477991947,
+   "sha256": "ecfd68d17ae7874598fc06c190bc3c7e64b5f59e37f6c823cb9daf2022d16b77",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s2024.head.pt",
+   "size": 8511605,
+   "sha256": "5c7408f5cb807490a79f4b52242acc1dc657bcfb55e66ae6c2a1130e5c18fa36",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s2024_partition_keys.npz",
+   "size": 28321,
+   "sha256": "f431a87fc5e8a3d366a0d8f26ce608949b4957d088d754442f65b6cb997e1a23",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s2024_test_keys.npz",
+   "size": 1570214,
+   "sha256": "f270180f634b23d8d291863c9841d4ac23705d4e05bf1d51da8b60415ca9006e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s2024_window_indices.npz",
+   "size": 1107498,
+   "sha256": "2f2c70d156bb5fd97adee4305393033f8e67f8b23f7c9ce509bb409501ffb56b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s456.ckpt_archived",
+   "size": 44,
+   "sha256": "02769fc5188398a46d248534a071ede78664fad09270ad0977904b8d845474e9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s456.encoder.pt",
+   "size": 477991771,
+   "sha256": "1c19eaf612196aed3c1fc6e87273e0df821e811d13296d5177b5ee126491096b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s456.head.pt",
+   "size": 8511589,
+   "sha256": "cbdc93415d966bcfc24fab979483c241538fac4511e979cf9e6368b3b025d642",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s456_partition_keys.npz",
+   "size": 28321,
+   "sha256": "f431a87fc5e8a3d366a0d8f26ce608949b4957d088d754442f65b6cb997e1a23",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s456_test_keys.npz",
+   "size": 1570214,
+   "sha256": "f270180f634b23d8d291863c9841d4ac23705d4e05bf1d51da8b60415ca9006e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s456_window_indices.npz",
+   "size": 1107498,
+   "sha256": "2f2c70d156bb5fd97adee4305393033f8e67f8b23f7c9ce509bb409501ffb56b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s789.ckpt_archived",
+   "size": 44,
+   "sha256": "79099852fe92968d6f72360a00dae1fbb4676daa9b3f450dddc228c187d42176",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s789.encoder.pt",
+   "size": 477991771,
+   "sha256": "826b3b85584257ed64d771d50b1c9db14b7f64d4028969afb1f4a9ae6f0fa191",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s789.head.pt",
+   "size": 8511653,
+   "sha256": "de8fe8125fdd5fc40f959f94d7a00bd62e121a15f1de686aabfde30228629584",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s789_partition_keys.npz",
+   "size": 28321,
+   "sha256": "f431a87fc5e8a3d366a0d8f26ce608949b4957d088d754442f65b6cb997e1a23",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s789_test_keys.npz",
+   "size": 1570214,
+   "sha256": "f270180f634b23d8d291863c9841d4ac23705d4e05bf1d51da8b60415ca9006e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_full_s789_window_indices.npz",
+   "size": 1107498,
+   "sha256": "2f2c70d156bb5fd97adee4305393033f8e67f8b23f7c9ce509bb409501ffb56b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s123.ckpt_archived",
+   "size": 44,
+   "sha256": "351a1fbb2114cf47a1751c5656e637787080d4ef69e2de28b06c02a689bcb175",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s123.encoder.pt",
+   "size": 477991419,
+   "sha256": "6923956485a0bc3791ecbd0fe9ff71c8a63ecef8b9e75668ac623c67f1243476",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s123.head.pt",
+   "size": 8511621,
+   "sha256": "a7f9297db9f7d1d35016c3c60d4c335612a35c5de9979ada4798ff09b1fcacea",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s123_partition_keys.npz",
+   "size": 28321,
+   "sha256": "f431a87fc5e8a3d366a0d8f26ce608949b4957d088d754442f65b6cb997e1a23",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s123_test_keys.npz",
+   "size": 1570214,
+   "sha256": "f270180f634b23d8d291863c9841d4ac23705d4e05bf1d51da8b60415ca9006e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s123_window_indices.npz",
+   "size": 1107498,
+   "sha256": "2f2c70d156bb5fd97adee4305393033f8e67f8b23f7c9ce509bb409501ffb56b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s2024.ckpt_archived",
+   "size": 44,
+   "sha256": "6f182b792f7964ffd4f3cb1c5f3a15d42914673d0816121f832c0398fcff7c8b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s2024.encoder.pt",
+   "size": 477991595,
+   "sha256": "4e2469bec8175a083ab6c4b87ab1b76cde324f6c57440734dc1649cf495ad6f8",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s2024.head.pt",
+   "size": 8511573,
+   "sha256": "c8ccb6985dca66fd225277404c1f61503093680116913123df314924aff53dc7",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s2024_partition_keys.npz",
+   "size": 28321,
+   "sha256": "f431a87fc5e8a3d366a0d8f26ce608949b4957d088d754442f65b6cb997e1a23",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s2024_test_keys.npz",
+   "size": 1570214,
+   "sha256": "f270180f634b23d8d291863c9841d4ac23705d4e05bf1d51da8b60415ca9006e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s2024_window_indices.npz",
+   "size": 1107498,
+   "sha256": "2f2c70d156bb5fd97adee4305393033f8e67f8b23f7c9ce509bb409501ffb56b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s456.ckpt_archived",
+   "size": 44,
+   "sha256": "37cebae27cf92826986091b3489fdd52d0fc845b2f63fa3c839f8cfc54cbfa2d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s456.encoder.pt",
+   "size": 477991419,
+   "sha256": "328a3bcdd65d349696e995b50eab1d392ecb5342f20e7247696d37979571bb4f",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s456.head.pt",
+   "size": 8511493,
+   "sha256": "33035b591e2ac86aa3691423b88808f0c899b87408e25b028947ca112ae361b0",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s456_partition_keys.npz",
+   "size": 28321,
+   "sha256": "f431a87fc5e8a3d366a0d8f26ce608949b4957d088d754442f65b6cb997e1a23",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s456_test_keys.npz",
+   "size": 1570214,
+   "sha256": "f270180f634b23d8d291863c9841d4ac23705d4e05bf1d51da8b60415ca9006e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s456_window_indices.npz",
+   "size": 1107498,
+   "sha256": "2f2c70d156bb5fd97adee4305393033f8e67f8b23f7c9ce509bb409501ffb56b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s789.ckpt_archived",
+   "size": 44,
+   "sha256": "d814250afc1c11d04d145be44036d81eaf78c55331626b4a65ca37012b6991a1",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s789.encoder.pt",
+   "size": 477991419,
+   "sha256": "4261e4b0d50a94d30e87a1dde8dd20647d5988e7e4b49ba2813416b625568a46",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s789.head.pt",
+   "size": 8511493,
+   "sha256": "9ed1a50ec6496ab32bf2349d36e4cbbfc350303fc7992aaac34c3a58711eb859",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s789_partition_keys.npz",
+   "size": 28321,
+   "sha256": "f431a87fc5e8a3d366a0d8f26ce608949b4957d088d754442f65b6cb997e1a23",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s789_test_keys.npz",
+   "size": 1570214,
+   "sha256": "f270180f634b23d8d291863c9841d4ac23705d4e05bf1d51da8b60415ca9006e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/checkpoints/t19_LPCHPC_no_s789_window_indices.npz",
+   "size": 1107498,
+   "sha256": "2f2c70d156bb5fd97adee4305393033f8e67f8b23f7c9ce509bb409501ffb56b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_ALL_full_s123.json",
+   "size": 3264,
+   "sha256": "f946d6b95add490b563e5a335a65c2f6c672b541c7e1324bde9360c37a5d2842",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_ALL_full_s2024.json",
+   "size": 3270,
+   "sha256": "62d7e14ee2e74d0afeeb045bc1756e4aacfb9481719530026fc1286c7bf82f64",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_ALL_full_s456.json",
+   "size": 3268,
+   "sha256": "c5c94ee1a765bdd740250b8f194a137f04aa5600628ae53433cf836fcf63aa77",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_ALL_full_s789.json",
+   "size": 3267,
+   "sha256": "37e6f34629e3a86be3b5b4b328c939fcd31eea3eb9e14a468de5b532e0e194a8",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_ALL_no_s123.json",
+   "size": 3261,
+   "sha256": "879ca59f1abc4f91641b19f4cb4169be88ba5bc1cf75e7a48f9e4491e7a5bf54",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_ALL_no_s2024.json",
+   "size": 3264,
+   "sha256": "4cfca3d24d55a45f0df07c370521f9b5e0ceed20a6045ec124a92c4220042c04",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_ALL_no_s456.json",
+   "size": 3261,
+   "sha256": "458f3b19010e9cc67bdd3be454e7b50a2f1d459aca0c58c1c7bbc9a6cb3251ca",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_ALL_no_s789.json",
+   "size": 3261,
+   "sha256": "06921a1dbc8b001f2ad8be33f4a491e990736fa012d15669a31220d6fef2840b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPC_full_s123.json",
+   "size": 3264,
+   "sha256": "d5ad6e3d618e762fda89495051f98b8cc5e1e4ed8b803855f3ccbc6472ef293b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPC_full_s2024.json",
+   "size": 3268,
+   "sha256": "5f139f1288408facc7732854ab9112362d4bc2bb78f348c5feba59d98f80f7a4",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPC_full_s456.json",
+   "size": 3265,
+   "sha256": "dad2d16df29110bf1a365bd90529a6ff4e6ddc97b49dd944a9a94b7ccffd766e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPC_full_s789.json",
+   "size": 3261,
+   "sha256": "747926e48e26fcecd360b6b8a8e61e8a961426bb459f0b8ec06a1f6debda9ae3",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPC_no_s123.json",
+   "size": 3259,
+   "sha256": "7d3e7a39cbc0a936ff9b4f941df7fb4e8f89bc1a1c300e658995bddf50c0bf17",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPC_no_s2024.json",
+   "size": 3263,
+   "sha256": "eb11e90d9d81d7b8017c7d001288b28dad151368ee32a0c754abfe3bb592ccda",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPC_no_s456.json",
+   "size": 3258,
+   "sha256": "bcf58adb26a83c3cf3c169eb372fdc5f08fe968627badb0df7949913fac8e84e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPC_no_s789.json",
+   "size": 3259,
+   "sha256": "b3063a88e67b8723e3ad1aaadb4df40e2251ca5e0cbd4762f7afa21f175fd8f3",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPTLPT_full_s2024.json",
+   "size": 3283,
+   "sha256": "a65c23a17d8544e0aeb8ac5f89b9f5604c0da949614aa34598c356953408a3dc",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPTLPT_full_s789.json",
+   "size": 3279,
+   "sha256": "91d0c8aad22cc11ffecf0585ddedf26b2f2d048886598906bf66057b4bce05c5",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPTLPT_no_s123.json",
+   "size": 3275,
+   "sha256": "f14874f58f901926fa4397f71d846b2d864919dab0ec2a04fd59791f2dcd1cf3",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPTLPT_no_s2024.json",
+   "size": 3278,
+   "sha256": "3615f53b86e8246886290e367fcea58f2c9bccc2e7fe33288df3fd6d6ce4301b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPTLPT_no_s456.json",
+   "size": 3275,
+   "sha256": "bf9a673f12699f0d7c2fc26cf65ca16fc6d6fff05cb1f4d3ac3e2a9b01ff47bc",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPTLPT_no_s789.json",
+   "size": 3274,
+   "sha256": "ac644b4318a071b5022e571e6a49f5558bbe919e8741ac0ef65cc3d45f1662f7",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPT_full_s123.json",
+   "size": 3268,
+   "sha256": "32ff61d921a4efec5a886a9b81bcd0bb424eacef6f35269bf014b2c7d7c8ba96",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPT_full_s2024.json",
+   "size": 3270,
+   "sha256": "3feb66f19ab0e3c5348be6fc8c3f0fa65d332470d3205e83eeb4255be221757d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPT_full_s456.json",
+   "size": 3266,
+   "sha256": "9ab2b71f9b2939a7926e357c470bf94da768cc17555548504e42a16bfd01bbe8",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPT_full_s789.json",
+   "size": 3268,
+   "sha256": "e490e27abb21295a5e33c5011f99d7382f4e60b965e10e0161ff3bea96ef7eed",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPT_no_s123.json",
+   "size": 3263,
+   "sha256": "a6f1e7a944143dfe10ababb3535fec61b8f60853594872e2a0691ec0d0f4313d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPT_no_s2024.json",
+   "size": 3264,
+   "sha256": "3ee8ddbe3970168f53cc9a0b53f6b3e70f23b0653e3f8a9476874e61da4da036",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPT_no_s456.json",
+   "size": 3263,
+   "sha256": "6b70423f4b7bc5025c10fe12b686b067b9d37669f67c7c3201451953d7b63b79",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_HPT_no_s789.json",
+   "size": 3259,
+   "sha256": "c5cfbcca669c20c4734b3e705f1db29fcd0a2ce05ebcbe9bfc32cd95d4842d43",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_LPCHPC_full_s2024.json",
+   "size": 3280,
+   "sha256": "de44a55738eac38475ecb732d1f05caaa86de75e0211bd192b4a004b116afbd1",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_LPCHPC_full_s456.json",
+   "size": 3278,
+   "sha256": "b52ec09ba74795a7dc4abb213012ec0bb9b04c4f94974ac284d9d48dc4422e5a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_LPCHPC_full_s789.json",
+   "size": 3274,
+   "sha256": "f7afc2cf8954663e161c7739f1bc1304a14f1cec2bd84ead568be0926045292f",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_LPCHPC_no_s123.json",
+   "size": 3273,
+   "sha256": "b794b725de1e482f41fc85c68e04cb91727d27e85ad6887b32beb0d7805cb4a8",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_LPCHPC_no_s2024.json",
+   "size": 3274,
+   "sha256": "313d9098838290177538a1d685867bbba9c90a7655fa33572b12d8ece8b220e9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_LPCHPC_no_s456.json",
+   "size": 3271,
+   "sha256": "034bfb4a1ad041faccdba3ea35d1a4c6eb49f29c49111d1602203e38e5678521",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/configs/t19_LPCHPC_no_s789.json",
+   "size": 3271,
+   "sha256": "de428395fe910743c2b3a3366ea0d9f0e81994c325d246c46edadbdd6cf4a47c",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/chain_gpu0.resume.log",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/chain_gpu1.resume.log",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/chain_gpu2.resume.log",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/chain_gpu3.resume.log",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/no3_recover.log",
+   "size": 94,
+   "sha256": "844b0e188df078269762444909724f6e88f439b17ad7dc7b6aadcc55017dca7e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPTLPT_no_s123.codex_resume.log",
+   "size": 773,
+   "sha256": "c4204924e4fdba3acb74f1ae082660329e7abd9acd4cd181dadc431c66bd0303",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPTLPT_no_s2024.codex_resume.log",
+   "size": 862,
+   "sha256": "67c0258c05b0fb71e7a09bafcb096d5a91d6e0883ac3588d7b4ae582f9c661ad",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPTLPT_no_s789.codex_resume.log",
+   "size": 862,
+   "sha256": "760d41f694d74a57986fcbf7af939383cff83490d554f9df4ac38b75a2a59a60",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/logs/t19_HPT_full_s456.codex_resume.log",
+   "size": 936,
+   "sha256": "218c8ce0902cd9a015374064414e80f9cfb7d95475afeeadeba94d9f25ac6477",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_full_s123.json",
+   "size": 67859,
+   "sha256": "a218736a8e66fb146932f222013dc513382e3c25c9cbdc56e41864ffc7a6f261",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_full_s123.p1a_eval.json",
+   "size": 11598,
+   "sha256": "750228b43ec90e62ada72245056eb51d4a9d9b2a62ffe8846ed3a43fcee5b5d5",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_full_s2024.json",
+   "size": 67782,
+   "sha256": "b52316a9dfe19402e12c7c524534a5cd2b072248ad0d493e49ea54667945c3a7",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_full_s2024.p1a_eval.json",
+   "size": 11621,
+   "sha256": "4620be4b19eae7be480401792d5ed6a129751b8a0206e28b49ae9d287b8a664e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_full_s456.json",
+   "size": 67870,
+   "sha256": "61815974c1cb86b1fad17dca4d972789fdaf0f72783d2528204fa44244e574eb",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_full_s456.p1a_eval.json",
+   "size": 11606,
+   "sha256": "e5f66e41dff1e112d787e390d0fb30dfee30b2c051972ec99fe8bb76bb450862",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_full_s789.json",
+   "size": 67816,
+   "sha256": "95e034a8d7c1980d4fd10faadb40233837e830cee237aa58ce6b44c8567294cd",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_full_s789.p1a_eval.json",
+   "size": 11593,
+   "sha256": "7dd85b30e112b0453cca17360cd102228e4baac8be5c624d2e22baad692f8d38",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_no_s123.json",
+   "size": 67907,
+   "sha256": "a4db8f7e8adfa10061de2b0f655b9ec3e5cb0e028dc91081ae3cbfd18b19e42a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_no_s123.p1a_eval.json",
+   "size": 11638,
+   "sha256": "e8ba43903a5c9e3b5c667c9799ce5a9972e36b22eca1cbd1ac90bdb5c6ad3286",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_no_s2024.json",
+   "size": 67822,
+   "sha256": "6fb570d2d335565d26573876bd64ab4b454a9009737bfc18f98e3bdc5acb9e7f",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_no_s2024.p1a_eval.json",
+   "size": 11625,
+   "sha256": "2d0f3feef892c2cc7b5096ef04d7ca198e52465e1880cabd52dea45a7aac4e8d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_no_s456.json",
+   "size": 67824,
+   "sha256": "fbf1ed4a0211c8ce30fc3bc021c662b7861fd1167fb2f7689a044d8f20bfe106",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_no_s456.p1a_eval.json",
+   "size": 11622,
+   "sha256": "349e894b37cfca938ce4a45dc61383d353e70376ff63d8604701b987aec5646e",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_no_s789.json",
+   "size": 67855,
+   "sha256": "c3e3f4a4b98c670143500a851830d95e16fdc3fb62ac9dfccbdf821554d60e72",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_ALL_no_s789.p1a_eval.json",
+   "size": 11625,
+   "sha256": "06a426c6ed7b28e98398d8136dcbc86b72fc686ea489aee2c5570f3237633ab2",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_full_s123.json",
+   "size": 67894,
+   "sha256": "28e26506f014998855f82d7d312af97f78653507a147172018789691e371e0ce",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_full_s123.p1a_eval.json",
+   "size": 11631,
+   "sha256": "f0c229317ff8d32606f031da01ed726308e485205bb873118b99709e5b6eb082",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_full_s2024.json",
+   "size": 67842,
+   "sha256": "ea7d05498109c56d5dfdefb875cf75ba17a6b61e1126d50152267fec6c6b83f1",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_full_s2024.p1a_eval.json",
+   "size": 11616,
+   "sha256": "75a7d0f796cfdd6c361a873beaf8e6893856a632df8527caff78f28a4825c11c",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_full_s456.json",
+   "size": 67805,
+   "sha256": "2911e94854b959098a0be0e7244b181b04f45a3c3028fd9ef910f0ce0e5ece6b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_full_s456.p1a_eval.json",
+   "size": 11612,
+   "sha256": "6ac712c80f165b901622d75bcea339f0e0ff34ef15749472ae53c6a690ee58c1",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_full_s789.json",
+   "size": 67927,
+   "sha256": "f3c19944f344a909c1c60c5be20096732b943aca202dc34b5b29407c5ddc6f46",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_full_s789.p1a_eval.json",
+   "size": 11625,
+   "sha256": "da1d302f294384c7a5d64343258866317569b0fcb3bcf2ab0038ce951d49d794",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_no_s123.json",
+   "size": 67888,
+   "sha256": "5dc726dfd542b48b7c9f221be8c8d1c52b8fdb79f201dc6a9964a360b095b2d1",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_no_s123.p1a_eval.json",
+   "size": 11645,
+   "sha256": "39446a200f427ad90c53555669128913508279dc758b58736af92337c328daa9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_no_s2024.json",
+   "size": 67785,
+   "sha256": "26b9cf9e00f82a0b8acf505c603482d8ae4f18b9954917d7d23dd56fed2430e1",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_no_s2024.p1a_eval.json",
+   "size": 11634,
+   "sha256": "34d72cb2cae3064ee2452d3a1b8c33c37e5c300221bc975a34836e7e6e9fa9d4",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_no_s456.json",
+   "size": 67739,
+   "sha256": "c326a8e15970bdae5f81db70a3ba580afe79dc21e58673116f59c6ddf1b9aa7d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_no_s456.p1a_eval.json",
+   "size": 11628,
+   "sha256": "c3fb68cb9e2aabb28f433b6e2a93917073402b81c11d073c4ac894c28e60e5dd",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_no_s789.json",
+   "size": 67746,
+   "sha256": "6c4544a4c246646c0903171d93f2674aae201c7f417d733926dd11bd24d497dd",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPC_no_s789.p1a_eval.json",
+   "size": 11635,
+   "sha256": "d49c62d51d29af30b5496721b7a13107d093d3bc958fc794d96d6be49859b528",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_full_s123.p1a_eval.json",
+   "size": 11610,
+   "sha256": "badaaad9110f07186ea4eeb787216a904dcc80de0eccacd6a2167b5b03bc4a02",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_full_s2024.json",
+   "size": 67815,
+   "sha256": "04f3df7c9bf90467d688e78ea19d897e568a479bb78d7c36766a1eb253ab38a8",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_full_s2024.p1a_eval.json",
+   "size": 11604,
+   "sha256": "7c80f60999431f053ffcc76723007f29a122eea89d75b2731f730fa817436041",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_full_s789.json",
+   "size": 67785,
+   "sha256": "2c82c387b781c839caebd484e8699bd5ce268c926e5ffd10c76d4992a4218371",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_full_s789.p1a_eval.json",
+   "size": 11592,
+   "sha256": "250bb5abd4ebe03e508452a2fce9405377992a6f7bbe05c1702107e378266a7a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_no_s123.json",
+   "size": 67708,
+   "sha256": "6ffdb178630a7fbaab2008c2e07e3e41c3e9088ec0d43553460e97e64cacfb2f",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_no_s123.p1a_eval.json",
+   "size": 11613,
+   "sha256": "704b3b5ffb130863ef8aed442d4f466f4faaeb8d3678d06129929a0898c972de",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_no_s2024.json",
+   "size": 67700,
+   "sha256": "4d1d7965b1c926e57b57c36e93c3186deecf26f3d7f619a7b92d76feff9b834b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_no_s2024.p1a_eval.json",
+   "size": 11627,
+   "sha256": "db521f345c0f946b73bd1c41ad6b41550554498619c58d4a0191f5b18e6db566",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_no_s456.json",
+   "size": 67702,
+   "sha256": "505f9eac4d35182ec1562f4da9924a3ddbc21230e71808a2386d45356b2ecd4b",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_no_s456.p1a_eval.json",
+   "size": 11626,
+   "sha256": "25706c26fe13932e71376fcedef0ad543f129b673084944f6ffdc0295f79775a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_no_s789.json",
+   "size": 67766,
+   "sha256": "21a37317f136cb8741e9aaf4ee2b2e30d9c128cedc58ddc33962348ca29b5667",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPTLPT_no_s789.p1a_eval.json",
+   "size": 11615,
+   "sha256": "fa51cc7719f0f914bd1332592279216b9272f43302f9ffd6708c59c76a3d35d6",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_full_s123.json",
+   "size": 67820,
+   "sha256": "7950a8072217ee0849307430c56adb3484e88c07f8a623f0ca535880c267773d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_full_s123.p1a_eval.json",
+   "size": 11609,
+   "sha256": "6703f74bc877a66a673b98866c8099e3f341f4ada8f8b92c5276163bd0d207f3",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_full_s2024.json",
+   "size": 67749,
+   "sha256": "89686927beebf4b52cf5873b18e03cfb875cd0f7eb2130590d3a5b42cdbb3811",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_full_s2024.p1a_eval.json",
+   "size": 11603,
+   "sha256": "4e536a7b2b8b154d1a43c9f0e1883f1246daefbd91be7f8991c215bdba9cb040",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_full_s456.json",
+   "size": 67748,
+   "sha256": "5aaae9bb80e7ca001da7c8143d054bc7a4047bf4cdc82bcb770fc41ac75c95ee",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_full_s456.p1a_eval.json",
+   "size": 11591,
+   "sha256": "12f13eb23516bcb1416b4dc41d16d26a7dc6b8a78a4b34f7201607dd58aef0ed",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_full_s789.json",
+   "size": 67791,
+   "sha256": "a79ca2c27f048c21634c1e1cbc66fedbe9f3c08c31a9a799fc7c5e3786206f0a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_full_s789.p1a_eval.json",
+   "size": 11597,
+   "sha256": "0a51093c184387bcec628a8d48ceca80b0025c4730404759126681a909e3176a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_no_s123.json",
+   "size": 67735,
+   "sha256": "e1c91bde8205b6119f4bddb01911e0befe15a6422e7cdcfa8191b92f2bf8815f",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_no_s123.p1a_eval.json",
+   "size": 11599,
+   "sha256": "5ea2458e02a3bd08144ae41b83531808038b944d85dbbee46262aec28de9a455",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_no_s2024.json",
+   "size": 67514,
+   "sha256": "ae118caf016675d99df6d27a66d23458da4b43d1c048132c2e57387f5ed37dbf",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_no_s2024.p1a_eval.json",
+   "size": 11607,
+   "sha256": "851607ddf30e519f3c6037dc0d9bacbbd34957123f051944bc7cb6f87778e8b1",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_no_s456.json",
+   "size": 67572,
+   "sha256": "a08a66f1700d029654784493bb7dfa5e1fa528bbc2240c4b60d431c58090c2f4",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_no_s456.p1a_eval.json",
+   "size": 11598,
+   "sha256": "59181832b0967a080d15c5aa56899abc5e50994ab399aae74b283dce4811f3e0",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_no_s789.json",
+   "size": 67755,
+   "sha256": "3be1c7fb6cc96279054c0f478d03add6874b11fc15d7c5f33b4190a20c9e0ee9",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_HPT_no_s789.p1a_eval.json",
+   "size": 11615,
+   "sha256": "826d9f78579b94c910ae1bfe18afc428bf5315184fe6810c7e7d6cad1d660a93",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_full_s123.FAILED.json",
+   "size": 586,
+   "sha256": "bd19b6172e90268105ad0db24cc7e43f3edc58de81d16180ac0cde59f82e35de",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_full_s2024.json",
+   "size": 67882,
+   "sha256": "0fac7f71178407277707036cff28f34483fc2ce5a31b39c2ab3f48cb0e7bc650",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_full_s2024.p1a_eval.json",
+   "size": 11617,
+   "sha256": "f5d58692607455af254723cfb154e456f754945f1761b2253e4288b2ded0efe2",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_full_s456.json",
+   "size": 67868,
+   "sha256": "b5994220b21376874dda5e58042be99d101516ac996199a300eb3740a42bbccc",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_full_s456.p1a_eval.json",
+   "size": 11611,
+   "sha256": "4cf889fcdcda437559845c667475a1b36419257bb748b02716e5785136c5225d",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_full_s789.json",
+   "size": 67780,
+   "sha256": "01b57b2d5be04564e820eae1f5d5853b99bbffe04fb3dcdfcc40b2af250e2bfd",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_full_s789.p1a_eval.json",
+   "size": 11607,
+   "sha256": "4bdfc8728f5e4540eae16976d08186f41395e1e9a50df33d89d39993892b5d79",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_no_s123.json",
+   "size": 67796,
+   "sha256": "bdea18aae3b33e9747bf282c012306bc4a308029b754a5fa47c92c96cc4dd9ef",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_no_s123.p1a_eval.json",
+   "size": 11617,
+   "sha256": "f13237cc680bfb2bd9bb39e3066e53aa6ab7c179fad033dd0086f724d29a0b89",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_no_s2024.json",
+   "size": 67882,
+   "sha256": "d4e9dadac5ad600ff1a94279aeaf895510039c41a807a71b9ed767c5f45522ce",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_no_s2024.p1a_eval.json",
+   "size": 11641,
+   "sha256": "fbd902ee676d519b1e56b7966b107acbd57905b744935210da5269bb13e204fc",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_no_s456.json",
+   "size": 67749,
+   "sha256": "8b7337c30441d13c49f363f4e7580a5bc4356dd27609789fafd4a9247ea5e79a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_no_s456.p1a_eval.json",
+   "size": 11661,
+   "sha256": "293d22d6ca16508b08236e100721b2a7107c0a9143eaa229cf7c8835fe25a41a",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_no_s789.json",
+   "size": 67991,
+   "sha256": "ec46e47b7ebe1a4d03a49cc1e9a9d1d6dc410a86f0699a70d94a6e2d6ecaf282",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/per_seed/t19_LPCHPC_no_s789.p1a_eval.json",
+   "size": 11659,
+   "sha256": "f7358cff896d8f34e03a545437f8ffe88da004b3670ba5e7460e3748580df9ab",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_ALL_full_s123.npz",
+   "size": 18687692,
+   "sha256": "773871995f57262cd2de98bdbd1429fd0f09db26cdf333d52e26413897250ad3",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_ALL_full_s2024.npz",
+   "size": 18687692,
+   "sha256": "b7834321981070f9f7c07538aa629b17208cbdab73a3b772900a3d98b0562555",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_ALL_full_s456.npz",
+   "size": 18687692,
+   "sha256": "2f0bf941a09a01ce5f05dc7e2ef82bd43ff607855a270de2197200fa27c7169e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_ALL_full_s789.npz",
+   "size": 18687692,
+   "sha256": "d86392f76811a21d11b8f7ddc5d9d63c9990232cd9ab5342f79ed2b77bfe6051",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_ALL_no_s123.npz",
+   "size": 18687692,
+   "sha256": "c3bbdf056c6cd2e81ac369fba08b5356407544492b57d37bfe44c04bf14f2a89",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_ALL_no_s2024.npz",
+   "size": 18687692,
+   "sha256": "6e06ad1125a31b556aa56fb32bd124d66c52351b4f8b44b599f1f5ee1abedb83",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_ALL_no_s456.npz",
+   "size": 18687692,
+   "sha256": "283c40ee388f0b052e32257beb7c980a5b28827cd00f4e74e9b9cbcec9d562c9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_ALL_no_s789.npz",
+   "size": 18687692,
+   "sha256": "324f332092a63e9c26884caa6c5f09d180c5ca17eaa9d3d3ee333716e5c811e8",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPC_full_s123.npz",
+   "size": 18001226,
+   "sha256": "1700aead64e33727e2b8f772bd95fabe6313985db56fdaf842cdff4dee2dea34",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPC_full_s2024.npz",
+   "size": 18001226,
+   "sha256": "d520aecb44f930d58c41b3be898c84fa207cff07cf998e2d2952149be0703b9e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPC_full_s456.npz",
+   "size": 18001226,
+   "sha256": "c7ce46ee5f688065e372cfd2f5283d39968b7b9eb904052caa69270fd2dcf02a",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPC_full_s789.npz",
+   "size": 18001226,
+   "sha256": "8f11e7c2e816325a92a07d23379f712ecb9c62240cef351e107f48406f0bce8e",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPC_no_s123.npz",
+   "size": 18001226,
+   "sha256": "13c06477a161ae3093ea62540bda8997cbcd2a1d803c5b457bc8e53941db7e38",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPC_no_s2024.npz",
+   "size": 18001226,
+   "sha256": "a7ff74f7198fcca36192db6ee3ac791e5319c6243682f6ee244b3524160b2973",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPC_no_s456.npz",
+   "size": 18001226,
+   "sha256": "2ba44544c0fc56d590b2909f703b24c458aa3ec16e5eac7e9e070a35bd5a02b9",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPC_no_s789.npz",
+   "size": 18001226,
+   "sha256": "3f38baaf50b97230e544f8ba53971566c15e0dc5e7b453139e9968a8a89a1ecf",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPTLPT_full_s2024.npz",
+   "size": 16730350,
+   "sha256": "5e4ec39860c4ce5cacd4e75e2c32cfa6408029734eab8f6bbfc3c2b12492da6b",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPTLPT_full_s789.npz",
+   "size": 16730350,
+   "sha256": "117114a50b9e4c6b8e3f5e429d79fded19d27e308dd52bad7deb1db870efdca7",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPTLPT_no_s123.npz",
+   "size": 16730350,
+   "sha256": "851ed8721e5d95cba544b19c41a10d00477cd053d3c20c81496f1fecd39a65e6",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPTLPT_no_s2024.npz",
+   "size": 16730350,
+   "sha256": "71883f1948738e8c5aa67efbe7608d6b816009b62bdb14e28d585ff06b24cef4",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPTLPT_no_s456.npz",
+   "size": 16730350,
+   "sha256": "6d67d30ab40c78fa4a758ceacda69cd5f69e55a6a8aa90f026adfedd1187f000",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPTLPT_no_s789.npz",
+   "size": 16730350,
+   "sha256": "25f532161a1670f5d220d5cdcc7b67adbe650aee2974560b5ca1b3509caaf9d2",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPT_full_s123.npz",
+   "size": 15683268,
+   "sha256": "5be33656673a852ab4c2ec52c3b93c1cac7526a600f09a1ede8ead30ad2c6bd4",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPT_full_s2024.npz",
+   "size": 15683268,
+   "sha256": "84c9c28e5b7d6e3545f6cf37c4152816f975b5f922270b7b74344091f9a64426",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPT_full_s456.npz",
+   "size": 15683268,
+   "sha256": "efcaa0aa82a91a14b626f2a9690d9ac07dbe6b9f206404d91fb251786c6ef28d",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPT_full_s789.npz",
+   "size": 15683268,
+   "sha256": "113adc5f402f4b594ce0ed50e31ad843caec20b541bae4061514211d0faccfb6",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPT_no_s123.npz",
+   "size": 15683268,
+   "sha256": "c9e47f1a6f9664c09fe469dcd5495eea8cb5cddce8ee0c57d7ba5701acb410fa",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPT_no_s2024.npz",
+   "size": 15683268,
+   "sha256": "18b1d0416325085a89dde52a12c1f612fa66712983e57e5c3074a8e45c7bab07",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPT_no_s456.npz",
+   "size": 15683268,
+   "sha256": "a497cd03d31aa69a1b15bc048705f32e8d506529c866e302ae547ccc48281711",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_HPT_no_s789.npz",
+   "size": 15683268,
+   "sha256": "430cbc6646cd51171532bf821baf2b2c1198fd3c4f3e75c38378f527f5648c01",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_LPCHPC_full_s2024.npz",
+   "size": 19786102,
+   "sha256": "575c5ddbcde7ba5359000058d160c657eb91af323682307b2960c5a0b5a7b2af",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_LPCHPC_full_s456.npz",
+   "size": 19786102,
+   "sha256": "60c82359b289b0a1beb380da9408379d2e3cd5e8abd0a7c5a4fdd6c2ed513788",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_LPCHPC_full_s789.npz",
+   "size": 19786102,
+   "sha256": "e332f61b0098b4a1aa89cb5e42c163ca8f42cd6cd098fe2d988236e4535e660f",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_LPCHPC_no_s123.npz",
+   "size": 19786102,
+   "sha256": "704296bfe0c0675753b93fb527fe718ce6bd3c04320fd695eba28955180b2eff",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_LPCHPC_no_s2024.npz",
+   "size": 19786102,
+   "sha256": "ba6697a7addb5b5e71de674c53fcd6d78341a9d3496c040f25184ded86819737",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_LPCHPC_no_s456.npz",
+   "size": 19786102,
+   "sha256": "b08c54e977925cdc3318017120be47757c1c83095adcb68f3e49c90840e03a2d",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/raw_scores/t19_LPCHPC_no_s789.npz",
+   "size": 19786102,
+   "sha256": "66c01aa084a5bec028987b1f67eef4eba7d7b2e6a06fa5d6858efe19188a2f1d",
+   "in_gitee": false,
+   "storage": "local_only(gitignore)"
+  },
+  {
+   "path": "T19_multiseed/_history/USER_AUTHORIZED_RESERVE.superseded",
+   "size": 883,
+   "sha256": "791c422416933a75954639f9267024c4a039cde4f5e31dcf242224b48c9aab54",
+   "in_gitee": true,
+   "storage": "gitee+local"
+  },
+  {
+   "path": "T11_delivery_prep/t19_multiseed_urgent_evidence.json",
+   "size": 113398,
+   "sha256": "5f2860a5b2b9478b4c15bb1a0adef8028c7fc5213701e04ce38533ca8a492170",
    "in_gitee": true,
    "storage": "gitee+local"
   }

@@ -1,1 +1,2 @@
-REJECTED seed=456: 仅首种子42，须CODEX_RELEASED按task/seeds/variants/arms范围明确放行+captain reassign
+滚动容量门控通过: free=86.62GiB>=在途4×0.95+下一项0.95+安全1=5.75GiB
+[t19_HPT_full_s456] 锁存在（重入防护），退出

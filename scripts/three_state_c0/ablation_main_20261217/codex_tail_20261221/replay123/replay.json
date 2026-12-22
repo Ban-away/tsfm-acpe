@@ -1,0 +1,50 @@
+{
+  "scores": {
+    "exact": true,
+    "max_delta": 0.0
+  },
+  "val_scores": {
+    "exact": true,
+    "max_delta": 0.0
+  },
+  "channel_residual": {
+    "exact": true,
+    "max_delta": 0.0
+  },
+  "val_channel": {
+    "exact": true,
+    "max_delta": 0.0
+  },
+  "units": {
+    "exact": true,
+    "max_delta": 0.0
+  },
+  "wt": {
+    "exact": true,
+    "max_delta": 0.0
+  },
+  "y": {
+    "exact": true,
+    "max_delta": 0.0
+  },
+  "yl": {
+    "exact": true,
+    "max_delta": 0.0
+  },
+  "test_top3": {
+    "exact": true,
+    "max_delta": 0.0
+  },
+  "val_top3": {
+    "exact": true,
+    "max_delta": 0.0
+  },
+  "test_all": {
+    "exact": true,
+    "max_delta": 0.0
+  },
+  "val_all": {
+    "exact": true,
+    "max_delta": 0.0
+  }
+}

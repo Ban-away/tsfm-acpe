@@ -10,3 +10,78 @@
 {"tag": "t19_HPTLPT_full_s789", "status": "success", "time": "2026-12-21 20:53:50"}
 {"tag": "t19_HPTLPT_full_s2024", "status": "success", "time": "2026-12-21 20:53:50"}
 {"tag": "t19_HPTLPT_no_s456", "status": "success", "time": "2026-12-21 20:53:50"}
+{"tag": "t19_HPT_no_s456", "status": "success", "time": "2026-12-21 21:36:34"}
+{"tag": "t19_HPT_full_s789", "status": "success", "time": "2026-12-21 21:37:14"}
+{"tag": "t19_HPT_full_s2024", "status": "success", "time": "2026-12-21 21:37:14"}
+{"tag": "t19_HPT_full_s123", "status": "success", "time": "2026-12-21 21:37:47"}
+{"tag": "t19_HPT_no_s2024", "status": "success", "time": "2026-12-21 22:42:55"}
+{"tag": "t19_HPT_no_s789", "status": "success", "time": "2026-12-21 22:43:11"}
+{"tag": "t19_LPCHPC_full_s456", "status": "success", "time": "2026-12-21 22:43:44"}
+{"tag": "t19_HPT_no_s123", "status": "success", "time": "2026-12-21 22:44:25"}
+{"tag": "t19_LPCHPC_full_s123", "status": "diverged", "time": "2026-12-21 22:49:53"}
+{"tag": "t19_LPCHPC_full_s2024", "status": "success", "time": "2026-12-21 23:50:36"}
+{"tag": "t19_LPCHPC_no_s456", "status": "success", "time": "2026-12-21 23:51:00"}
+{"tag": "t19_LPCHPC_full_s789", "status": "success", "time": "2026-12-21 23:51:09"}
+{"tag": "t19_LPCHPC_no_s123", "status": "success", "time": "2026-12-21 23:58:17"}
+{"tag": "t19_HPC_full_s456", "status": "success", "time": "2026-12-22 00:57:32"}
+{"tag": "t19_LPCHPC_no_s2024", "status": "success", "time": "2026-12-22 00:58:46"}
+{"tag": "t19_LPCHPC_no_s789", "status": "success", "time": "2026-12-22 00:59:19"}
+{"tag": "t19_HPC_full_s123", "status": "success", "time": "2026-12-22 01:06:03"}
+{"tag": "t19_HPC_no_s456", "status": "success", "time": "2026-12-22 02:04:01"}
+{"tag": "t19_HPC_full_s2024", "status": "success", "time": "2026-12-22 02:05:40"}
+{"tag": "t19_HPC_full_s789", "status": "success", "time": "2026-12-22 02:06:38"}
+{"tag": "t19_HPC_no_s123", "status": "success", "time": "2026-12-22 02:13:47"}
+{"tag": "t19_ALL_full_s456", "status": "success", "time": "2026-12-22 03:11:01"}
+{"tag": "t19_HPC_no_s2024", "status": "success", "time": "2026-12-22 03:12:40"}
+{"tag": "t19_HPC_no_s789", "status": "success", "time": "2026-12-22 03:13:54"}
+{"tag": "t19_ALL_full_s123", "status": "success", "time": "2026-12-22 03:21:53"}
+{"tag": "t19_ALL_no_s456", "status": "success", "time": "2026-12-22 04:17:50"}
+{"tag": "t19_HPT_full_s456", "status": "started", "time": "2026-12-22 04:17:59", "gpu": 1, "pid": 32363, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/T19_multiseed/logs/t19_HPT_full_s456.codex_resume.log"}
+{"tag": "t19_ALL_full_s2024", "status": "success", "time": "2026-12-22 04:20:02"}
+{"tag": "t19_ALL_full_s789", "status": "success", "time": "2026-12-22 04:21:42"}
+{"tag": "t19_ALL_no_s123", "status": "success", "time": "2026-12-22 04:30:07"}
+{"tag": "t19_HPTLPT_no_s123", "status": "started", "time": "2026-12-22 04:30:15", "gpu": 0, "pid": 33569, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/T19_multiseed/logs/t19_HPTLPT_no_s123.codex_resume.log"}
+{"tag": "t19_HPT_full_s456", "status": "returned", "time": "2026-12-22 05:23:40", "rc": 0, "gpu": 1}
+{"tag": "t19_HPT_full_s456", "status": "success", "time": "2026-12-22 05:23:40"}
+{"tag": "nc_DS08c_full_s456", "status": "started", "time": "2026-12-22 05:23:48", "gpu": 1, "pid": 36786, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/T21_noncross_round7_DS08c/logs/nc_DS08c_full_s456.codex_resume.log"}
+{"tag": "t19_ALL_no_s2024", "status": "success", "time": "2026-12-22 05:27:32"}
+{"tag": "t19_HPTLPT_no_s2024", "status": "started", "time": "2026-12-22 05:27:40", "gpu": 3, "pid": 37172, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/T19_multiseed/logs/t19_HPTLPT_no_s2024.codex_resume.log"}
+{"tag": "t19_ALL_no_s789", "status": "success", "time": "2026-12-22 05:29:20"}
+{"tag": "t19_HPTLPT_no_s789", "status": "started", "time": "2026-12-22 05:29:28", "gpu": 2, "pid": 37396, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/T19_multiseed/logs/t19_HPTLPT_no_s789.codex_resume.log"}
+{"tag": "t19_HPTLPT_no_s123", "status": "returned", "time": "2026-12-22 05:37:21", "rc": 0, "gpu": 0}
+{"tag": "t19_HPTLPT_no_s123", "status": "success", "time": "2026-12-22 05:37:21"}
+{"tag": "nc_DS08c_full_s123", "status": "started", "time": "2026-12-22 05:37:38", "gpu": 0, "pid": 38125, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/T21_noncross_round7_DS08c/logs/nc_DS08c_full_s123.codex_resume.log"}
+{"tag": "t19_HPTLPT_no_s2024", "status": "returned", "time": "2026-12-22 06:34:19", "rc": 0, "gpu": 3}
+{"tag": "t19_HPTLPT_no_s2024", "status": "success", "time": "2026-12-22 06:34:19"}
+{"tag": "nc_DS08c_full_s2024", "status": "started", "time": "2026-12-22 06:34:27", "gpu": 3, "pid": 41612, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/T21_noncross_round7_DS08c/logs/nc_DS08c_full_s2024.codex_resume.log"}
+{"tag": "t19_HPTLPT_no_s789", "status": "returned", "time": "2026-12-22 06:36:07", "rc": 0, "gpu": 2}
+{"tag": "t19_HPTLPT_no_s789", "status": "success", "time": "2026-12-22 06:36:07"}
+{"tag": "nc_DS08c_full_s789", "status": "started", "time": "2026-12-22 06:36:16", "gpu": 2, "pid": 41903, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/T21_noncross_round7_DS08c/logs/nc_DS08c_full_s789.codex_resume.log"}
+{"tag": "nc_DS08c_full_s456", "status": "returned", "time": "2026-12-22 06:36:56", "rc": 0, "gpu": 1}
+{"tag": "nc_DS08c_full_s456", "status": "success", "time": "2026-12-22 06:36:57"}
+{"tag": "nc_DS08c_no_s456", "status": "started", "time": "2026-12-22 06:37:05", "gpu": 1, "pid": 42150, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/T21_noncross_round7_DS08c/logs/nc_DS08c_no_s456.codex_resume.log"}
+{"tag": "nc_DS08c_full_s123", "status": "returned", "time": "2026-12-22 06:52:02", "rc": 0, "gpu": 0}
+{"tag": "nc_DS08c_full_s123", "status": "success", "time": "2026-12-22 06:52:02"}
+{"tag": "nc_DS08c_no_s123", "status": "started", "time": "2026-12-22 06:52:10", "gpu": 0, "pid": 43261, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/T21_noncross_round7_DS08c/logs/nc_DS08c_no_s123.codex_resume.log"}
+{"tag": "nc_DS08c_full_s2024", "status": "returned", "time": "2026-12-22 07:48:06", "rc": 0, "gpu": 3}
+{"tag": "nc_DS08c_full_s2024", "status": "success", "time": "2026-12-22 07:48:06"}
+{"tag": "nc_DS08c_no_s2024", "status": "started", "time": "2026-12-22 07:48:15", "gpu": 3, "pid": 47003, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/T21_noncross_round7_DS08c/logs/nc_DS08c_no_s2024.codex_resume.log"}
+{"tag": "nc_DS08c_no_s456", "status": "returned", "time": "2026-12-22 07:50:02", "rc": 0, "gpu": 1}
+{"tag": "nc_DS08c_no_s456", "status": "success", "time": "2026-12-22 07:50:03"}
+{"tag": "nc_DS08c_full_s789", "status": "returned", "time": "2026-12-22 07:50:11", "rc": 0, "gpu": 2}
+{"tag": "nc_DS08c_full_s789", "status": "success", "time": "2026-12-22 07:50:11"}
+{"tag": "nc_DS08c_no_s789", "status": "started", "time": "2026-12-22 07:50:11", "gpu": 1, "pid": 47302, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/T21_noncross_round7_DS08c/logs/nc_DS08c_no_s789.codex_resume.log"}
+{"tag": "nc_DS08c_no_s123", "status": "returned", "time": "2026-12-22 08:06:32", "rc": 0, "gpu": 0}
+{"tag": "nc_DS08c_no_s123", "status": "success", "time": "2026-12-22 08:06:32"}
+{"tag": "trace42", "status": "diagnostic_started", "time": "2026-12-22 08:11:41", "gpu": 2, "pid": 48938, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/codex_tail_20261221/trace42/run.log"}
+{"tag": "replay123", "status": "diagnostic_started", "time": "2026-12-22 08:12:07", "gpu": 0, "pid": 49023, "log": "/root/autodl-tmp/code/runs/ablation_main_20261217/codex_tail_20261221/replay123/run.log"}
+{"tag": "replay123", "status": "diagnostic_exit", "time": "2026-12-22 08:20:54", "rc": 0, "outcome": "bitwise_match"}
+{"tag": "replay123", "status": "bitwise_match", "time": "2026-12-22 08:20:56"}
+{"tag": "trace42", "status": "review_diagnostic", "time": "2026-12-22 08:28:58"}
+{"tag": "trace42", "status": "diagnostic_exit", "time": "2026-12-22 08:28:59", "rc": 3, "outcome": "nonfinite_located"}
+{"tag": "trace42", "status": "nonfinite_located", "time": "2026-12-22 08:29:07"}
+{"tag": "nc_DS08c_no_s2024", "status": "returned", "time": "2026-12-22 09:02:05", "rc": 0, "gpu": 3}
+{"tag": "nc_DS08c_no_s2024", "status": "success", "time": "2026-12-22 09:02:05"}
+{"tag": "nc_DS08c_no_s789", "status": "returned", "time": "2026-12-22 09:03:20", "rc": 0, "gpu": 1}
+{"tag": "nc_DS08c_no_s789", "status": "success", "time": "2026-12-22 09:03:20"}
+{"tag": "dispatch", "status": "complete", "time": "2026-12-22 09:03:20", "counts": {"success": 46, "diverged": 2}}

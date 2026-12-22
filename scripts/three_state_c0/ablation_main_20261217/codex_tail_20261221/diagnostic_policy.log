@@ -1,0 +1,4 @@
+{'tag': 'trace42', 'status': 'diagnostic_started', 'time': '2026-12-22 08:11:41', 'gpu': 2, 'pid': 48938, 'log': '/root/autodl-tmp/code/runs/ablation_main_20261217/codex_tail_20261221/trace42/run.log'}
+{'tag': 'replay123', 'status': 'diagnostic_started', 'time': '2026-12-22 08:12:07', 'gpu': 0, 'pid': 49023, 'log': '/root/autodl-tmp/code/runs/ablation_main_20261217/codex_tail_20261221/replay123/run.log'}
+{'tag': 'replay123', 'status': 'diagnostic_exit', 'time': '2026-12-22 08:20:54', 'rc': 0, 'outcome': 'bitwise_match'}
+{'tag': 'trace42', 'status': 'diagnostic_exit', 'time': '2026-12-22 08:28:59', 'rc': 3, 'outcome': 'nonfinite_located'}

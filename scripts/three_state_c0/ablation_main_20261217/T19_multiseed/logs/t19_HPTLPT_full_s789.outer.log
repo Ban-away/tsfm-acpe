@@ -9,3 +9,9 @@ Ep150 loss=18.9989 (1738s)
 Ep200 loss=13.5304 (2317s)
 Ep250 loss=15.4832 (2897s)
 Ep300 loss=11.4229 (3476s)
+t19_HPTLPT_full_s789: composite5=0.9357607235507981 thr=0.034839 top3=0.9098957421733751 all=0.8665219446277652 test=194143 (3476s)
+Traceback (most recent call last):
+  File "/root/autodl-tmp/code/scripts/three_state_c0/t19_runner.py", line 375, in <module>
+    "n_windows": int(len(test_y)), "status": "converged", "composite5": EV["composite5"],
+^^^^^^^^^^
+KeyError: 'items'

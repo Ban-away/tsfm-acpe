@@ -1,0 +1,25 @@
+labels v2 official_check: {'applicable': False, 'reason': '无 DS08c 官方表记录（阶段0补录后启用）'}
+official-split DS08c: dev=[1, 2, 3, 4, 5, 6] test=[7, 8, 9, 10]
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+strict-stats: n_points=125340 hash=ada5e9dc56f91139
+训练窗:2089 验证窗:522
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1810.07it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=23.5687 (723s)
+  Ep 100: loss=12.3524 (1446s)
+  Ep 150: loss=11.0726 (2169s)
+  Ep 200: loss=7.4289 (2892s)
+  Ep 250: loss=5.0441 (3615s)
+  Ep 300: loss=4.5808 (4338s)
+开始评测...
+P1A eval: composite5=0.9329628667937051 thr=0.002968 det1%=0.6734630419331912 det5%=0.876776830135039
+警告: full编码器ckpt约477MB/run，注意磁盘
+新协议输出完成: /root/autodl-tmp/code/runs/ablation_main_20261217/T21_noncross_round7_DS08c (thr_P99=0.002968)
+
+=> finetune_c0:
+   8指标: max_P97(val) 综合=0.8816 F1=0.8738 FPR=0.1578 AUC_l=0.9836 AUC_f=0.9161 acc=0.8435
+   5指标: max_P97(val) 综合=0.8918 F1=0.8738 FPR=0.1578 AUC_l=0.9836
+   TP=19004 FP=1980 FN=3508 TN=10565 n_pos=22512 n_neg=12545 (4415s)
+DONE

@@ -1,0 +1,96 @@
+{
+ "record_time": "2026-12-21 20:26:25",
+ "reason": "用户关机扩容,在训中断",
+ "completed_converged": [
+  {
+   "tag": "t19_HPTLPT_full_s123",
+   "composite5": 0.9471683372383846
+  },
+  {
+   "tag": "t19_HPTLPT_full_s789",
+   "composite5": 0.9357607235507981
+  },
+  {
+   "tag": "t19_HPTLPT_full_s2024",
+   "composite5": 0.92060442567342
+  }
+ ],
+ "failed_preserved": [
+  "t19_HPTLPT_full_s456"
+ ],
+ "in_training_will_interrupt": [
+  "t19_HPTLPT_no_s123",
+  "t19_HPTLPT_no_s456",
+  "t19_HPTLPT_no_s789",
+  "t19_HPTLPT_no_s2024"
+ ],
+ "pending_other_variants": [
+  "t19_HPT_full_s123",
+  "t19_HPT_full_s456",
+  "t19_HPT_full_s789",
+  "t19_HPT_full_s2024",
+  "t19_HPT_no_s123",
+  "t19_HPT_no_s456",
+  "t19_HPT_no_s789",
+  "t19_HPT_no_s2024",
+  "t19_LPCHPC_full_s123",
+  "t19_LPCHPC_full_s456",
+  "t19_LPCHPC_full_s789",
+  "t19_LPCHPC_full_s2024",
+  "t19_LPCHPC_no_s123",
+  "t19_LPCHPC_no_s456",
+  "t19_LPCHPC_no_s789",
+  "t19_LPCHPC_no_s2024",
+  "t19_HPC_full_s123",
+  "t19_HPC_full_s456",
+  "t19_HPC_full_s789",
+  "t19_HPC_full_s2024",
+  "t19_HPC_no_s123",
+  "t19_HPC_no_s456",
+  "t19_HPC_no_s789",
+  "t19_HPC_no_s2024",
+  "t19_ALL_full_s123",
+  "t19_ALL_full_s456",
+  "t19_ALL_full_s789",
+  "t19_ALL_full_s2024",
+  "t19_ALL_no_s123",
+  "t19_ALL_no_s456",
+  "t19_ALL_no_s789",
+  "t19_ALL_no_s2024"
+ ],
+ "chain_pids": [
+  "178990",
+  "178991",
+  "178992",
+  "178993"
+ ],
+ "runner_procs": [
+  {
+   "pid": "180060",
+   "tag": "?"
+  },
+  {
+   "pid": "182963",
+   "tag": "?"
+  },
+  {
+   "pid": "183145",
+   "tag": "?"
+  },
+  {
+   "pid": "183357",
+   "tag": "?"
+  }
+ ],
+ "codex_released_valid": true,
+ "hold_removed": true,
+ "manifest_tags": 40,
+ "resume_plan": {
+  "trigger": "扩容开机后新SSH连接",
+  "command": "bash /root/autodl-tmp/code/scripts/three_state_c0/launch_t19_ms.sh",
+  "mechanism": "重启4卡链,CODEX_RELEASED task=t19仍有效,run_chain跳过per_seed json/FAILED已存项（full 3收敛+full456 FAILED不补种）,重跑HPTLPT no 4项（中断无json从头ep300）+接续其他变体32位置（滚动门控os.statvfs在途+下一项+安全,原子预留锁）",
+  "no_resume_checkpoint": "T19训练ep300无checkpoint resume,中断项从头重跑",
+  "rolling_gate": "非HPTLPT变体滚动容量门控（在途×0.95+下一项0.95+安全1GiB）,HPTLPT bypass",
+  "gpu_no_idle": "4卡并行,GPU不空转"
+ }
+}

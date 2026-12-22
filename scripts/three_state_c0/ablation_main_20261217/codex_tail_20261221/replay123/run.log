@@ -1,0 +1,8 @@
+HPTLPT KEY_CHECK no_cross_partition_move=True n_train=1669 n_val=457
+HPTLPT: dev=42 test=18 orig_healthy=139370 downsampled=2142 train_win=1669 val_win=457
+strict-stats hash=ecc31466966ce5b5 n_points=100140
+HPTLPT: test边界核实PASS(wt+1<=len) 跨航班窗总数=0（口径：窗可跨航班边界,连续秒级采样）
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1886.09it/s]
+/root/autodl-tmp/code/runs/ablation_main_20261217/codex_tail_20261221/replay123.py:273: DeprecationWarning: numpy.core is deprecated and has been renamed to numpy._core. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.multiarray.
+  with torch.serialization.safe_globals([np.core.multiarray._reconstruct,np.ndarray,np.dtype,type(np.dtype('float64')),type(np.dtype('float32')),np.core.multiarray.scalar]):
+{'scores': {'exact': True, 'max_delta': 0.0}, 'val_scores': {'exact': True, 'max_delta': 0.0}, 'channel_residual': {'exact': True, 'max_delta': 0.0}, 'val_channel': {'exact': True, 'max_delta': 0.0}, 'units': {'exact': True, 'max_delta': 0.0}, 'wt': {'exact': True, 'max_delta': 0.0}, 'y': {'exact': True, 'max_delta': 0.0}, 'yl': {'exact': True, 'max_delta': 0.0}, 'test_top3': {'exact': True, 'max_delta': 0.0}, 'val_top3': {'exact': True, 'max_delta': 0.0}, 'test_all': {'exact': True, 'max_delta': 0.0}, 'val_all': {'exact': True, 'max_delta': 0.0}}

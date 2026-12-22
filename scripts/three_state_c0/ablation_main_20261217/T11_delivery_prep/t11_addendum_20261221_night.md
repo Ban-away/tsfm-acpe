@@ -53,3 +53,40 @@ v27 mtime 20:10:40 < 进程启动时间，新版已加载生效。87G 充足，*
 新增文本（codex_tail 脚本/events/manifests/中文说明 + T33 codex_raw 文本 + round7 放行件 + T19_multiseed 新增文本）
 同步 tsfm-acpe experiment-minimal-verify（排除 _archive_cleanup/patch/roll_archive.py；大权重仅 SHA256_MANIFEST）。
 提交哈希见本轮回报（T19 增量补齐完成后一次提交）。
+
+---
+
+# 最终收尾（2026-12-22 09:0x，dispatch complete 09:03:20）
+
+## ⑦ 全量终态（48 项 = success 46 + diverged 2，核 per_seed 主 json + 产物齐备，非 exit0）
+
+- **T19_multiseed 40 位置**：38 成功 + 2 发散（HPTLPT_full_s456 **ep56** / LPCHPC_full_s123 **ep19**，FAILED 保留禁扩种）。
+  变体合计 HPTLPT 7 / HPT 8 / LPCHPC 7 / HPC 8 / ALL 8；**no 臂 20 全收敛，full 臂 18 成功 + 2 FAILED**。
+  臂均值（composite5，描述性）：full 0.9285（n18）/ no 0.8419（n20）；逐变体×臂 mean/std 见 full_integration/t11_full_stats_aggregate.json。
+  正式配对 Holm 族待 Codex 定义放行后按预注册执行（本汇总不擅自定义检验族）。
+- **round7 DS08c 8/8 全收敛**（no_s789/2024 收敛未发散）：full 0.8556±0.0526 / no 0.7835±0.0350（n4 each）；no_s42 ep69 失败保留不替换。
+- **归档完整性**：T19_multiseed 服务器 450 件逐件双端 SHA256 全通过（43 件本轮补齐含 resume_state/first42_expected 修复版/.bak_before_items_repair/_history）；
+  **38/38 权重可加载**（encoder 170 键 + head 10 键 + mx/sx/mw/sw/三规则阈值/eval_rng）；**38/38 raw_scores npz 可加载**且
+  scores/y/yl/units/wt/channel_residual/val_channel/test_top3/test_all/val_top3/val_all/val_scores 键齐全，n 逐变体核对一致。
+  round7 74 件 + codex_tail 71 件（含诊断）+ T33 16 件全 SHA 通过。
+- **runner KeyError:'items' 已修**（first42_expected.json.bak_before_items_repair 在案，修复版 209273B 已归档）。
+
+## ⑧ 诊断终态（replay123 / trace42）
+
+- **replay123：outcome.json status=bitwise_match（rc=0）** —— T19 通道修复逐位复现验证通过，**可称 bitwise**（replay.json/run.log/checkpoints 在案）。
+- **trace42：outcome.json status=nonfinite_located（rc=3）** —— 复现 DS08c no42 **ep69 batch24 forward exp_lv 溢出**：
+  lv=286.77081298828125 → exp_lv=Infinity → kl/loss=Infinity（batches.jsonl 6802 行留证，含 window_indices）；根因定位完成。
+  **trace42 为 review_diagnostic，待 Codex 审核**；非正式结果不替换。
+- 42 旧通道隔离仅主分口径延续（T19_unit_holdout channel_recovery reproduce_allclose=False + rules 未独立标定）。
+
+## ⑨ 待 Codex 项（最终标注）
+
+1. T19 多种子 40 位置结果放行/检验族定义（Codex 边界）；42 旧通道隔离仅主分。
+2. trace42 review_diagnostic 待 Codex 审核（exp_lv 溢出根因已定位留证）。
+3. T33 原表留负荷可分性（CF 1.0/TE 0.8571/CFTF 0.7857/CFTE 0.75）非模型推理，不宣称跨域准确率；旧映射 ISOLATED 不入正式结论。
+4. T20 留负荷 pending_review 延续。
+
+## ⑩ 收尾状态
+
+全部 GPU 实验结束（服务器训练进程 0，GPU 空闲）；本地归档全量 SHA 核验通过；Gitee 最终同步哈希见回报。
+请 captain 核验结果齐全 → 报告最终总结 → **提示用户在 AutoDL 控制台关机**（captain 不执行 shutdown）→ 关机后删除巡检。

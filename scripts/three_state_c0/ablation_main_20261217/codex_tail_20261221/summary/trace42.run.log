@@ -1,0 +1,11 @@
+labels v2 official_check: {'applicable': False, 'reason': '无 DS08c 官方表记录（阶段0补录后启用）'}
+official-split DS08c: dev=[1, 2, 3, 4, 5, 6] test=[7, 8, 9, 10]
+N-CMAPSS DS02: N_CH=14, N_W=4, exp=finetune
+strict-stats: n_points=125340 hash=ada5e9dc56f91139
+训练窗:2089 验证窗:522
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  96%|█████████▋| 164/170 [00:00<00:00, 1610.45it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1639.65it/s]
+InstanceNorm已移除
+encode成功: N_S=14, D_M=768
+head参数量=2122044 film支路参数量=640 film_mode=full vae_mode=legacy kl_weight=0.001 input_norm=global mod_position=latent extra_params=0
+  Ep 50: loss=30.7317 (739s)
+{'epoch': 69, 'batch': 24, 'stage': 'forward', 'absmax': {'x': 4.015389442443848, 'cond': 2.2496771812438965, 'h': 6.873886585235596, 'mu': 347.83935546875, 'lv': 286.77081298828125, 'exp_lv': inf, 'xh': 9.728932760961994e+20, 'recon': 1.2463675939950829e+22, 'kl': inf, 'loss': inf}, 'window_indices': [1643, 262, 1084, 823, 1671, 420, 2002, 111, 617, 501, 1585, 961, 149, 650, 1568, 1394, 1399, 743, 1595, 2026, 2051, 1508, 850, 462, 1837, 1163, 546, 744, 1470, 1532, 1269, 1733, 1092, 1882, 1478, 1756, 1653, 1133, 252, 1550, 1777, 1063, 181, 1640, 82, 2042, 656, 1387, 2084, 1512, 372, 334, 239, 1210, 633, 1418, 1586, 1996, 731, 1229, 1208, 870, 231, 446], 'bad': ['exp_lv', 'kl', 'loss']}

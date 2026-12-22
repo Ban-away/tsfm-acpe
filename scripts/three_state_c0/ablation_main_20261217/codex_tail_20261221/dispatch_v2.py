@@ -103,13 +103,49 @@ def attempts(t):
 def reserve(t,g):
     f=Q/'attempts'/(t+'.'+str(time.time_ns())+'.json')
     with f.open('x') as out:json.dump(dict(tag=t,gpu=g,time=time.time()),out)
+DIAGNOSTIC_IDLE_SECONDS = 20
+
+def assigned(rows, chains):
+    return not chains and all(rows[t] in ('success', 'diverged', 'active') for t in jobs)
+
+def compute_cards():
+    # A CUDA context can be idle while holding a card.
+    def query(args):
+        return sp.check_output(['nvidia-smi', args, '--format=csv,noheader,nounits'],
+                               text=True, timeout=10).splitlines()
+    uuids = {}
+    for line in query('--query-gpu=index,uuid'):
+        index, uuid = line.split(',')
+        uuids[uuid.strip()] = int(index)
+    return {uuids[line.strip()] for line in query('--query-compute-apps=gpu_uuid') if line.strip()}
+
+def diagnostic_target(rows, ready):
+    if rows['trace42'] == 'pending':
+        return ('trace42', 2) if 2 in ready else None
+    if rows['replay123'] != 'pending' or not ready:
+        return None
+    # Confirm the first diagnostic has actually reached the training loop.
+    if rows['trace42'] == 'active':
+        progress = Q/'trace42'/'batches.jsonl'
+        if not progress.exists() or not progress.stat().st_size:
+            return None
+    elif not (Q/'trace42'/'outcome.json').exists():
+        return None
+    return 'replay123', ready[0]
+
 def start(t,g):
     verify()
     chains,cards,active=live()
     if g in cards or t in active or g not in available():return
     env=dict(os.environ,PYTHONPATH='/root/autodl-tmp/code/src',CUDA_VISIBLE_DEVICES=str(g))
     if t in diag:
-        if chains or any(k in jobs for k in active):return
+        if not assigned(snapshot(active), chains) or g in compute_cards():
+            return
+        if t == 'trace42' and g != 2:
+            return
+        if attempts(t) or (Q/t/'outcome.json').exists():
+            return
+        env.update(OMP_NUM_THREADS='2', MKL_NUM_THREADS='2', OPENBLAS_NUM_THREADS='2')
         d=Q/t;log=d/'run.log'
         if log.exists():return
         args=(' --exp finetune --ep 300 --dataset DS08c --noncross-flight --strict-stats --p1a --seed 42 --tag diagnostic_DS08c_no42 --save-ckpt full --official-split --no-film' if t=='trace42' else '--variant HPTLPT --arm full --seed 123 --unit-holdout --noncross-flight').split()
@@ -154,7 +190,8 @@ def finish_diag(t,rc):
     record(t,'diagnostic_exit',rc=rc,outcome=status)
 def read_last(p):
     with p.open() as f:return json.loads(collections.deque(f,maxlen=1)[0])
-def monitor(test=False):
+def monitor(test=False, diagnostics_only=False):
+    idle_since = {}
     children={};prev=set();prior={}
     while True:
         try:
@@ -181,30 +218,61 @@ def monitor(test=False):
             if test:
                 print({k:v for k,v in snap.items() if k!='rows'})
                 print('eligible',eligible(rows,chains));return
-            write(state,snap)
-            for t,v in rows.items():
-                if prior.get(t)!=v and v not in ('active','pending'):record(t,v)
-            prior=rows.copy()
-            formal=bool(chains or any(rows[t] in ('pending','active') for t in jobs))
-            if not formal and all(rows[t] not in ('pending','active') for t in diag):
-                record('dispatch','complete',counts=snap['counts']);return
-            if shutil.disk_usage(R).free>=5*1024**3:
+            if not diagnostics_only:
+                write(state,snap)
+                for t,v in rows.items():
+                    if prior.get(t)!=v and v not in ('active','pending'):
+                        record(t,v)
+                prior=rows.copy()
+            formal = bool(chains or any(rows[t] in ('pending','active') for t in jobs))
+            diag_done = all(rows[t] not in ('pending','active') for t in diag)
+            if diag_done and (diagnostics_only or not formal):
+                if not diagnostics_only:
+                    record('dispatch','complete',counts=snap['counts'])
+                return
+            # This mode coexists with an already running v2 parent. It has no
+            # authority to launch formal jobs or write the parent's heartbeat.
+            if diagnostics_only and not children and not any(rows[t]=='pending' for t in diag):
+                return
+            has_space = shutil.disk_usage(R).free >= 5*1024**3
+            if has_space and not diagnostics_only:
                 for g in ready:
-                    t=choose(rows,chains,g) if formal else next((k for k in diag if rows[k]=='pending'),None)
-                    if not t or t in children:continue
-                    try:
-                        p=start(t,g)
-                        if p is not None:
-                            children[t]=(g,p);rows[t]='active';prev.discard(g)
-                    except Exception:
-                        record(t,'launch_exception',detail=traceback.format_exc())
+                    t=choose(rows,chains,g)
+                    if not t or t in children:
+                        continue
+                    p=start(t,g)
+                    if p is not None:
+                        children[t]=(g,p)
+                        rows[t]='active'
+                        prev.discard(g)
+                        free.discard(g)
+            if has_space and assigned(rows, chains) and not diag_done:
+                now = time.monotonic()
+                idle_since = {g: idle_since.get(g, now) for g in free - compute_cards()}
+                sustained = sorted((g for g in idle_since if now-idle_since[g]>=DIAGNOSTIC_IDLE_SECONDS),
+                                   key=lambda g: (idle_since[g],g))
+                target = diagnostic_target(rows, sustained)
+                if target:
+                    t,g = target
+                    p = start(t,g)
+                    if p is not None:
+                        children[t]=(g,p)
+                        idle_since.pop(g,None)
+            else:
+                idle_since.clear()
             time.sleep(8)
         except Exception:
             if test:raise
+            idle_since.clear()
             record('dispatch','monitor_error',detail=traceback.format_exc())
             time.sleep(20)
 if __name__=='__main__':
     if sys.argv[1]=='audit':monitor(True)
+    elif sys.argv[1]=='diagnostics-only':
+        with (Q/'diagnostic_policy.lock').open('a') as policy_lock:
+            fcntl.flock(policy_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            verify()
+            monitor(diagnostics_only=True)
     elif sys.argv[1]=='run':
         verify()
         locks=[]
