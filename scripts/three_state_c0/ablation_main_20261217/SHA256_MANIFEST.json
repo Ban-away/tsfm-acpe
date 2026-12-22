@@ -24409,8 +24409,8 @@
   },
   {
    "path": "T11_delivery_prep/full_integrity_reverify.json",
-   "size": 2588,
-   "sha256": "e054c889eb6c1b4c2f345a5e7594932062ddb8c942e85f150f0aa114e8b97533",
+   "size": 299,
+   "sha256": "3a0555c461132d0c6b056f3f1895f4e7bbe4acdf100ddcceb846cfceeaa3398d",
    "in_gitee": true,
    "storage": "gitee+local"
   },
