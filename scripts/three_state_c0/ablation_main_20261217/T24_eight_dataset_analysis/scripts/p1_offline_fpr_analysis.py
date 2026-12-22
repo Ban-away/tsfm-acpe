@@ -14,13 +14,15 @@ ABL = os.path.join(RES, "主配置消融_20261217")
 FPRS = [0.01, 0.02, 0.03, 0.04, 0.05]
 TEST = {"DS04": [7, 8, 9, 10], "DS07": [7, 8, 9, 10], "DS02": [11, 14, 15, 20],
         "DS03": [10, 11, 12, 13, 14, 15], "DS05": [7, 8, 9, 10],
-        "DS06": [7, 8, 9, 10], "DS08a": [10, 11, 12, 13, 14, 15], "DS01": [7, 8, 9, 10]}
-ALL_DS = ["DS04", "DS07", "DS02", "DS03", "DS05", "DS06", "DS08a", "DS01"]
+        "DS06": [7, 8, 9, 10], "DS08a": [10, 11, 12, 13, 14, 15], "DS01": [7, 8, 9, 10],
+        "DS08c": [7, 8, 9, 10]}
+ALL_DS = ["DS04", "DS07", "DS02", "DS03", "DS05", "DS06", "DS08a", "DS01", "DS08c"]
 
 def pairs(ds):
     out = {}
     for rd in ["T21_noncross_round1", "T21_noncross_round2", "T21_noncross_round3_DS02",
-               "T21_noncross_round4_N1", "T21_noncross_round5_DS01", "T21_noncross_round6_N1"]:
+               "T21_noncross_round4_N1", "T21_noncross_round5_DS01", "T21_noncross_round6_N1",
+               "T21_noncross_round7_DS08c"]:
         rp = os.path.join(ABL, rd, "raw_scores")
         for f in sorted(glob.glob(os.path.join(rp, f"nc_{ds}_full_s*.npz"))):
             s = int(os.path.basename(f).split("_s")[1].split(".")[0])
@@ -452,6 +454,28 @@ ds08v["all_match"] = (all(x["comp5_match"] and x["confusion_match"] and x["thr_m
 json.dump(ds08v, open(os.path.join(BASE, "verification_ds08a.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 print("DS08a verification: n_pairs", ds08v["n_pairs"], "all_match", ds08v["all_match"],
       "3pct_full", {k: round(v["recomputed"], 3) for k, v in ds08v["codex_3pct_full"].items()})
+# ---- DS08c round7四对独立校验（123/456/789/2024；42不配对no42 ep69失败保留）----
+ds08cv = {"n_pairs": summ.get("DS08c", {}).get("n_pairs"), "seeds": summ.get("DS08c", {}).get("seeds"),
+          "per_seed": [], "no42_failed_excluded": True}
+for seed in [123, 456, 789, 2024]:
+    rd = "T21_noncross_round7_DS08c"
+    for arm in ["full", "no"]:
+        z = np.load(os.path.join(ABL, rd, "raw_scores", "nc_DS08c_%s_s%d.npz" % (arm, seed)))
+        r = p99_metrics(z)
+        ej = os.path.join(ABL, rd, "per_seed", "nc_DS08c_%s_s%d.p1a_eval.json" % (arm, seed))
+        ee = json.load(open(ej, encoding="utf-8")) if os.path.exists(ej) else {}
+        pj = json.load(open(os.path.join(ABL, rd, "per_seed", "nc_DS08c_%s_s%d.json" % (arm, seed)), encoding="utf-8"))
+        pm = pj.get("primary_metrics", {})
+        ds08cv["per_seed"].append({
+            "seed": seed, "arm": arm, "composite5_recomputed": r["composite5"],
+            "comp5_match": abs(r["composite5"] - ee.get("composite5", r["composite5"])) < 1e-6,
+            "confusion_match": (r["TP"], r["FP"], r["FN"], r["TN"]) == (pm.get("TP"), pm.get("FP"), pm.get("FN"), pm.get("TN")),
+            "thr_match": abs(r["thr"] - pj.get("threshold_p99_value", r["thr"])) < 1e-9,
+            "finite": bool(np.isfinite(z["scores"]).all()), "n": int(len(z["scores"])),
+            "units": sorted(set(z["units"].tolist()))})
+ds08cv["all_match"] = all(x["comp5_match"] and x["confusion_match"] and x["thr_match"] and x["finite"] for x in ds08cv["per_seed"])
+json.dump(ds08cv, open(os.path.join(BASE, "verification_ds08c.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+print("DS08c verification: n_pairs", ds08cv["n_pairs"], "all_match", ds08cv["all_match"], "seeds", ds08cv["seeds"])
 print("ROW COUNTS: fixed_fpr=%d p99=%d gains=%d" % (len(fpr), len(p99), len(gains)))
 print("DS04 summary:", json.dumps(ds4, ensure_ascii=False)[:900])
 print("verification:", len(chk), "checks, all_match:", all(c["match"] for c in chk))

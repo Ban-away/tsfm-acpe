@@ -90,3 +90,42 @@ v27 mtime 20:10:40 < 进程启动时间，新版已加载生效。87G 充足，*
 
 全部 GPU 实验结束（服务器训练进程 0，GPU 空闲）；本地归档全量 SHA 核验通过；Gitee 最终同步哈希见回报。
 请 captain 核验结果齐全 → 报告最终总结 → **提示用户在 AutoDL 控制台关机**（captain 不执行 shutdown）→ 关机后删除巡检。
+
+---
+
+# Codex 10:09 归档补正（2026-12-22，本地完成，禁发车/重跑/关机/改论文）
+
+## ⑪ 补正三项（ALL_OK）
+
+1. **SHA256_MANIFEST 补列** nc_DS08c_no_s789.encoder.pt（SHA256=4e7ea0a4bbd6a11d…，477991067B，本地/服务器已核一致）。
+   **46 对权重反向覆盖核验 92/92 通过**（T19ms 38 对 + round7 8 对 encoder+head：本地 SHA==服务器源 SHA + manifest 全覆盖无漏）。
+   **根因**：漏列系 t11_lightweight_gitee.py 的 .pt/.npz mtime<180s 新鲜度守卫在最终同步时跳过仍在归档写入的该件且无补录 pass；
+   roll_archive.py v29 GROUPS 含 round7、权重取回+md5 校验逻辑正常（ckpt_archived 标记在案），**非 roll_archive 遗漏**。生成器守卫已修（记录跳过件强制补录）。
+2. **ds08c_manifest 刷新至 8 项**（权威 round7/first42_expected.json；旧 6 项版 .bak_6items 留存；本地+Gitee 镜像同步）；
+   8 项 composite5 与 per_seed 逐一核对一致、events round7 success 8、dispatch complete 在案。
+   **mirror.py 结束条件修正**（本地副本，.bak_diagonly 留存）：旧条件仅两诊断 diagnostic_exit 即退出（早于 dispatch complete 09:03:20，
+   致镜像停在 6 项缺 no_s789/no_s2024）；新条件 = dispatch complete（正式队列全终态）+ 诊断完成，且终态后追加一次同步。
+3. **最终状态更新**：46 成功 + 2 发散 / 122 组指标重算一致（Codex 已核）；
+   **trace42 最终 nonfinite_located**（ep69 batch24 前向 exp(lv)/KL/loss 非有限，286.77 为 lv absmax，review_diagnostic 仅瞬时）；
+   **replay123 bitwise_match 仅限 HPTLPT full s123**（12 数组逐字节一致，不外推）；
+   待核标注 codex_pending_markers.md §6 更新（旧版 .bak_pre_1009 留存）。
+   任务板 t32（8/8 实际全收敛）/t33（原口径作废、Codex 原表分析替代）处置已报 captain（integrator 不代改他人任务）。
+
+证据：codex_1009_correction_evidence.json（92/92 覆盖 + 8 项核对 + 诊断 outcome + 根因）。
+重新验收（46 对反向覆盖 + 8 项 ds08c_manifest + 全量完整性复验）后仅提交相关轻量文件至 Gitee 原分支（提交号见回报）。
+
+## ⑫ T19_multiseed 统计修正（Codex 10:2x，旧版 .bak_pre_t19fix 留存）
+
+- **旧错误**：n_configs=38 / completion_rate=1.0（分母只含成功配置）。
+- **修正**：**计划 40 / 终态 40 / 收敛 38/40 = 95% / 真实失败 2**（HPTLPT_full_s456 ep56、LPCHPC_full_s123 ep19，FAILED 保留禁扩种）；
+  **双臂有效配对 18/20**（full 臂 18 成功 + 2 FAILED，no 臂 20 全成功，同种子有效配对 18 对）。
+- **同种子配对差值（full−no，18 对，描述性）**：均值 **+0.083723**，std(ddof1) 0.040800，**18/18 全为正**；
+  逐对：ALL +0.0954/+0.0473/+0.0636/+0.0943（s123/456/789/2024）；HPC +0.0972/+0.0967/+0.0934/+0.1495；
+  HPT +0.0439/+0.0594/+0.0297/+0.0288；HPTLPT +0.0411(s123)/+0.1095(s789)/+0.0496(s2024)；
+  LPCHPC +0.1608(s456)/+0.1041(s789)/+0.1425(s2024)。
+- **口径标注**：full n18 / no n20 各自均值为描述性（0.9285/0.8419），**不同分母不可直接比较均值差**；
+  上述配对差值为同种子描述性汇总，**非配对检验**；正式配对 Holm 族待 Codex 定义，不擅自。
+  逐变体×臂 mean/std 保留并标注分母（sub_stats_descriptive）。全组 completion_rate_planned=收敛/计划(configs+FAILED) 统一修正。
+- **T24 增量**：Codex 10:14 更新分析包至 **9 数据集（+DS08c round7）**，fixed_fpr/gains/p99 CSV 扩容 + verification_ds08c.json 新增，随本次轻量同步入库。
+- **镜像修复跟进**：本地 summary/ds08c_manifest.json = 8 项最新版 SHA **af2ae032…**（==服务器==round7 权威清单）；
+  mirror.py = Codex 修好版 SHA **4524f401…**（==服务器，结束条件=dispatch complete+诊断完成）；旧 6 项版与旧 mirror .bak 留存。

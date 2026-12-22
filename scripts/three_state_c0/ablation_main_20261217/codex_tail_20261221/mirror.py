@@ -25,13 +25,19 @@ def sync():
         tmp.write_bytes(b)
         tmp.replace(d)
     events=[json.loads(line) for line in (Q/'events.jsonl').read_text().splitlines() if line.endswith('}')]
-    return len({e['tag'] for e in events if e['status']=='diagnostic_exit'})==2
+    diag_done=len({e['tag'] for e in events if e['status']=='diagnostic_exit'})==2
+    # Codex10:09修正：须正式队列全终态(dispatch complete事件，含48项success/diverged)+诊断完成，
+    # 而非仅两诊断退出（旧条件致ds08c_manifest停在6项缺no_s789/no_s2024）
+    dispatch_done=any(e.get('tag')=='dispatch' and e.get('status')=='complete' for e in events)
+    return diag_done and dispatch_done
 if __name__=='__main__':
     with (Q/'mirror.lock').open('a') as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         for i in range(2880):
             try:
-                if sync():break
+                done=sync()
+                if done:
+                    sync();break  # 终态后再同步一次确保末批产物入镜像
             except Exception: traceback.print_exc()
             time.sleep(60)
 

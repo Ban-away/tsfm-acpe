@@ -35,3 +35,18 @@
 - **trace42 = review_diagnostic 待 Codex 审核**：no42 ep69 batch24 exp_lv 溢出根因已定位（lv 286.77→inf，batches.jsonl 6802 行留证）；非正式不替换结果。
 - **T19 多种子 40 位置**（38成功+2发散 HPTLPT_full_s456 ep56 / LPCHPC_full_s123 ep19）：结果与检验族放行属 Codex 边界；42 旧通道隔离仅主分口径延续。
 - **round7 DS08c 8/8 全收敛**（no_s42 ep69 失败保留不替换）；T33 非模型推理不宣称跨域；T20 留负荷 pending_review 延续。
+
+## 6. Codex 10:09 补正后最终标注（2026-12-22）
+
+- **trace42 最终状态 = nonfinite_located**（非仅 review_diagnostic）：ep69 batch24 前向 exp(lv)/KL/loss 非有限已定位复现；
+  286.77 为 lv 的 absmax；review_diagnostic 仅瞬时口径。根因留证 batches.jsonl 6802 行 + outcome.json。
+- **replay123 bitwise_match 范围限定：仅 HPTLPT full s123**（12 数组逐字节一致）；不外推其他位置/变体。
+- **46 成功 + 2 发散 / 122 组指标重算一致**（Codex 已核）；T19ms 38 成功 + HPTLPT_full_s456 ep56 / LPCHPC_full_s123 ep19 发散保留。
+- **归档补正完成**：SHA256_MANIFEST 补列 nc_DS08c_no_s789.encoder.pt（4e7ea0a4…，477991067B）；
+  46 对权重（T19ms38+round7 8）92/92 反向覆盖核验通过（本地 SHA==服务器源 + manifest 全覆盖无漏）；
+  漏列根因 = 轻量同步 mtime 新鲜度守卫跳过在写件且无补录 pass（非 roll_archive 遗漏，其 GROUPS 含 round7、取回+md5 校验正常），生成器已修。
+- **ds08c_manifest 刷新至 8 项**（以 round7/first42_expected.json 为权威，旧 6 项版 .bak 留存）；
+  mirror.py 结束条件修正为 dispatch complete（正式队列全终态）+ 诊断完成（旧版 .bak 留存），终态后追加一次同步。
+- **任务板**：t32（DS08c 8 位置）实际 8/8 全收敛待 runner/captain 关闭；t33（T20 留负荷冻结模型推理）原口径已作废隔离，
+  Codex 以原表最近中心留负荷分析替代（T33_MUSE留负荷/codex_raw_20261221），t33 处置待 captain 决定——integrator 不代改他人任务。
+- 42 旧通道隔离仅主分、T33 非模型推理不宣称跨域、T20 留负荷 pending_review 延续不变。

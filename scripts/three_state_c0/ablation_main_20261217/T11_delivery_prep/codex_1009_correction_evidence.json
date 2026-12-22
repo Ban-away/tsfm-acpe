@@ -1,0 +1,95 @@
+{
+ "task": "Codex10:09归档补正",
+ "at": "2026-12-22 10:11:51",
+ "issues": [],
+ "missing_entry_added": "T21_noncross_round7_DS08c/checkpoints/nc_DS08c_no_s789.encoder.pt",
+ "weight_reverse_coverage": {
+  "pairs": 46,
+  "ok": 92,
+  "bad": []
+ },
+ "ds08c_manifest_items": 8,
+ "ds08c_per_seed_xcheck": {
+  "nc_DS08c_full_s456": {
+   "manifest_c5": 0.8408539491320856,
+   "per_seed_c5": 0.8408539491320856,
+   "match": true,
+   "status": "converged",
+   "converged": true
+  },
+  "nc_DS08c_full_s123": {
+   "manifest_c5": 0.8326741728040679,
+   "per_seed_c5": 0.8326741728040679,
+   "match": true,
+   "status": "converged",
+   "converged": true
+  },
+  "nc_DS08c_full_s2024": {
+   "manifest_c5": 0.815762670363487,
+   "per_seed_c5": 0.815762670363487,
+   "match": true,
+   "status": "converged",
+   "converged": true
+  },
+  "nc_DS08c_no_s456": {
+   "manifest_c5": 0.8140579494776761,
+   "per_seed_c5": 0.8140579494776761,
+   "match": true,
+   "status": "converged",
+   "converged": true
+  },
+  "nc_DS08c_full_s789": {
+   "manifest_c5": 0.9329628667937051,
+   "per_seed_c5": 0.9329628667937051,
+   "match": true,
+   "status": "converged",
+   "converged": true
+  },
+  "nc_DS08c_no_s123": {
+   "manifest_c5": 0.7951070655493151,
+   "per_seed_c5": 0.7951070655493151,
+   "match": true,
+   "status": "converged",
+   "converged": true
+  },
+  "nc_DS08c_no_s2024": {
+   "manifest_c5": 0.7330973368969992,
+   "per_seed_c5": 0.7330973368969992,
+   "match": true,
+   "status": "converged",
+   "converged": true
+  },
+  "nc_DS08c_no_s789": {
+   "manifest_c5": 0.7918799823773264,
+   "per_seed_c5": 0.7918799823773264,
+   "match": true,
+   "status": "converged",
+   "converged": true
+  }
+ },
+ "events_round7_success": [
+  "nc_DS08c_full_s123",
+  "nc_DS08c_full_s2024",
+  "nc_DS08c_full_s456",
+  "nc_DS08c_full_s789",
+  "nc_DS08c_no_s123",
+  "nc_DS08c_no_s2024",
+  "nc_DS08c_no_s456",
+  "nc_DS08c_no_s789"
+ ],
+ "dispatch_complete": true,
+ "diag_outcomes": {
+  "trace42": {
+   "status": "nonfinite_located",
+   "rc": 3
+  },
+  "replay123": {
+   "status": "bitwise_match",
+   "rc": 0
+  }
+ },
+ "mirror_py_fixed": true,
+ "generator_guard_fixed": true,
+ "root_cause": "SHA256_MANIFEST漏列根因=t11_lightweight_gitee.py的.pt/.npz mtime<180s新鲜度守卫在最终同步时跳过仍在归档写入的no_s789.encoder.pt且无后续补录pass；roll_archive.py v29 GROUPS含round7且权重取回+md5校验逻辑正常（本地件SHA与服务器一致、ckpt_archived标记在案），非其遗漏。ds08c_manifest 6项根因=mirror.py仅以两诊断diagnostic_exit为结束条件，早于dispatch complete(09:03:20)退出，未及同步8项终版first42_expected.json。",
+ "all_ok": true
+}

@@ -153,6 +153,33 @@ for g in GROUPS:
              "sub_stats_descriptive": sub_stats if sub_stats else None,
              "official_summary_ref": SUMMARY_REF.get(g),
              "supplement_eval": supp if supp else None}
+    # Codex10:2x修正：分母=计划数(configs+FAILED)，非仅成功配置；终态=收敛+失败
+    n_conv = entry["n_converged_runs"]
+    planned = n_cfg + len(failed)
+    entry["planned"] = planned
+    entry["terminal"] = n_conv + len(failed)
+    entry["completion_rate_planned"] = (n_conv / planned) if planned else None
+    entry["denominator_note"] = "completion_rate_planned=收敛/计划(configs+FAILED)；旧completion_rate分母仅configs，T19ms等含FAILED组以planned为准"
+    entry["arm_stats_note"] = "臂均值为描述性（各自分母n），full与no分母不同时不可直接比较均值差；非配对检验；正式配对Holm族待Codex定义"
+    # T19_multiseed 同种子 full-no 配对差（描述性，18对）
+    if g == "T19_multiseed":
+        import re
+        by = {}
+        for r in runs:
+            if not r["converged"] or r["value"] is None: continue
+            mm = re.match(r"t19_([A-Za-z]+)_(full|no)_s(\d+)", r["tag"])
+            if mm: by[(mm.group(1), int(mm.group(3)), mm.group(2))] = r["value"]
+        pairs = []
+        for (v, s, a) in sorted(by):
+            if a == "full" and (v, s, "no") in by:
+                pairs.append({"variant": v, "seed": s, "full": by[(v, s, "full")], "no": by[(v, s, "no")],
+                              "diff_full_minus_no": by[(v, s, "full")] - by[(v, s, "no")]})
+        dv = np.array([p["diff_full_minus_no"] for p in pairs], float)
+        entry["paired_full_no_same_seed_descriptive"] = {
+            "n_pairs": len(pairs), "per_pair": pairs,
+            "mean_diff": float(dv.mean()) if len(dv) else None,
+            "std_diff_ddof1": float(dv.std(ddof=1)) if len(dv) > 1 else None,
+            "note": "同种子有效配对18对（full臂18成功+2FAILED，no臂20全成功）；描述性差值非配对检验；正式Holm族待Codex定义不擅自"}
     agg["groups"][g] = entry
 
 # T24 包引用
