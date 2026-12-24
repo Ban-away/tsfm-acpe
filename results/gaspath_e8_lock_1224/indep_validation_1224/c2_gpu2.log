@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  51%|█████     | 87/170 [00:00<00:00, 866.72it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 867.73it/s]
+DS05 cache ready
+DS05.c2_42 ep 8 val 0.56573 sec 16.4
+DS05.c2_123 ep 8 val 0.55941 sec 16.3
+DS05.c2_789 ep 8 val 0.54999 sec 16.4
+DS05 cache deleted (disk)
+QUEUE3_DONE

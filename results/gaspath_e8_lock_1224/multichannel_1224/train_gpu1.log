@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 98/170 [00:00<00:00, 978.93it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 964.04it/s]
+claimed DS02.c_42
+claimed DS02.c_123
+DS02.c_789 ep 5 val 0.57873 sec 60.1
+claimed DS04.c_42
+claimed DS04.c_123
+DS04.c_789 ep 8 val 0.6602 sec 88.3
+skip DS02.a_42
+skip DS02.a_123
+skip DS02.a_789
+skip DS04.a_42
+skip DS04.a_123
+skip DS04.a_789
+skip DS02.b_42
+skip DS02.b_123
+skip DS02.b_789
+skip DS04.b_42
+skip DS04.b_123
+claimed DS04.b_789
+claimed DS02.d_42
+claimed DS02.d_123
+DS02.d_789 ep 6 val 0.59998 sec 12.8
+claimed DS04.d_42
+claimed DS04.d_123
+claimed DS04.d_789
+QUEUE_DONE

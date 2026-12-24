@@ -1,0 +1,6 @@
+2026-12-25 01:45:16 CMD /root/miniconda3/bin/python -u e8_train_indep.py --family LPCHPC --seed 42 --gpu 1 --ep 5
+2026-12-25 01:45:24 LPCHPC seed 42 gpu 1 n_train 128948 n_val 3148 n_test 228735 EP 5
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 89/170 [00:00<00:00, 887.46it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 867.27it/s]
+2026-12-25 01:45:25 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-25 01:57:03 Ep 1/5 recon=59.36468 kl=241.23889 (698s)
+2026-12-25 02:50:22 DONE LPCHPC.e8_42 train_s 3487.5 eval_s 408.0 val_mae 0.035768

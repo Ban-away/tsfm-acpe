@@ -1,0 +1,31 @@
+{
+  "task": "t11 independent validation 9 subsets",
+  "families": [
+    "DS01",
+    "DS03",
+    "DS05",
+    "DS06",
+    "DS08a",
+    "DS08c",
+    "HPT",
+    "LPCHPC",
+    "ALL"
+  ],
+  "schemes": {
+    "c2": "W4+X_s14 masked reconstruction (current)",
+    "e8": "Chronos-2 full finetune VAE+FiLM+decoder (original)"
+  },
+  "seeds": [
+    42,
+    123,
+    789
+  ],
+  "unit_split": "dev sorted last->val rest->train; test partition->test (verified reproduces DS04.json exact)",
+  "forbidden_inputs": "X_v14/T10 (t9); permissible W4+X_s14; target 5 responses",
+  "protocol": "frozen measures.score P99 healthy-val + consecutive-3 same-flight + flight reset + 6000/100h + seed->unit equal weight",
+  "c2_train": "8ep AdamW .003/.001 BS384 L1 clip1 1200val rng42; shared E1 4-cond Chronos cache",
+  "e8_train": "8100 steps BS64 lr_enc1e-3/head5e-3 WD1e-3 cosine enc-clip1.0 final-epoch; recon score",
+  "no_reverse_tuning": true,
+  "scope": "application exploration / full characterization, NOT early-detection superiority claim",
+  "n_failed": 0
+}

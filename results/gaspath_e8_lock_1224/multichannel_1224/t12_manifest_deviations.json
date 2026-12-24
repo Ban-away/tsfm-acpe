@@ -1,0 +1,32 @@
+{
+ "frozen_manifest_check": {
+  "total": 82,
+  "ok": 77,
+  "missing": [
+   "DS02.S.npy",
+   "DS02.cache4",
+   "DS04.S.npy",
+   "DS04.cache4"
+  ],
+  "changed": [
+   "mc_train.py"
+  ]
+ },
+ "missing_derived_caches": {
+  "files": [
+   "DS02.S.npy",
+   "DS02.cache4",
+   "DS04.S.npy",
+   "DS04.cache4"
+  ],
+  "note": "S.npy(传感器历史矩阵)与cache4(4工况Chronos缓存DS02 3.0GB/DS04 4.96GB)为可再生派生缓存，训练后为磁盘空间清理；可由prep_sensors.py/mc_cache.py从源h5+冻结协议再生；非证据损失（权重/残差/指标/日志全在）"
+ },
+ "changed_after_freeze": {
+  "files": [
+   "mc_train.py"
+  ],
+  "mc_train.py_current_sha256": "2eb699bc9be2b039660df2f664bfbb683dde10004c2a6821bd422e296d69c0bd",
+  "mc_train.py_frozen_sha256": "1da1014a2a022d03b9978ef9cfc5686213f29b1bc1dbed65379f39c141d6d90e",
+  "note": "mc_train.py在冻结清单后更新以支持X_s-only修订臂(b2/c2/d2，遵守t9禁X_v裁定)；修订18run结果见mc_methods_xs.csv/mc_unit_xs.csv；当前版本随归档"
+ }
+}

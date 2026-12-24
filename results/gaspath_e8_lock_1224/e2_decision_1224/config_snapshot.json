@@ -80,5 +80,17 @@
    "方案决策文件_20261224.md": "780d7d9a5ccee8ebcd812c4fdc6fa66c9daf3ff31dfc69d7fbaaf42aec034ca8",
    "lock_conditions.json": "31652e73a33ad27df9513670cc95183100579e48d7afa2aecb6c9f9ff0b04f25"
   }
+ },
+ "full_data_finalization": {
+  "finalized_by": "integrator (t12)",
+  "date": "2026-12-25",
+  "main_contribution": "运行条件引导的健康基准建模 + 动态响应校正 + 晚段（已建立退化）检测",
+  "early_detection": "诚实data-inherent局限（非主要贡献）",
+  "independent_validation_early_formal": "STOPPED",
+  "t11_extension": "用户明确授权应用探索/全面表征（非早期检测验证）",
+  "documents": {
+   "方案决策文件_全数据定稿_20261225.md": "0fc682db9db6f16e8d14dc7530b20c11bdfb21e03ed93b08c24937eaf52e1b87",
+   "full_data_final.json": "13363414bc47115f97f6302a458ddcd73f5b4e3d91888447d12b612b9a3e47e1"
+  }
  }
 }

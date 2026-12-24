@@ -1,0 +1,16 @@
+t10 multichannel_1224 progress.log
+2026-12-24 21:58:03.256140 attempt3 modeler
+CPU precheck PASS (DS02 12569/3194/33258, DS04 17593/3716/59489; X/Y/info regen exact; stride60/first127/no-cross-flight/units-disjoint/train-val-healthy)
+4-cond Chronos cache re-encoded DS02(3.0GB)/DS04(4.96GB) on GPU0/GPU2
+24 runs (a/b/c/d x DS02/DS04 x 42/123/789) trained on GPU0/1/2/4 queue, all QUEUE_DONE
+arm a reproduces E1 both architecture; eval verified vs frozen (fp100 1.1368/by10 .25/clean10 0)
+eval: mc_eval.py (early/late/full AUC + relaxed e02/e03 + seed->unit aggregation + e1 reference)
+age negative control: mc_age.py (replicates conclude.py; e1 DS04 early -.1774 == reported -.177)
+exploratory trend: mc_trend.py (causal cummean early AUC DS02 .64->.78, DS04 .50->.57)
+archive: 24 weights + 24 residuals verified finite/shape; SHA256SUMS 82 entries; failed_tasks.csv empty
+conclusion: multichannel improves health baseline err ~13% + late AUC + by10/clean10, but NOT early AUC (data-inherent weak), increases fp100, does NOT reduce DS04 age confounding
+
+[t12 consolidation 2026-12-25 integrator]
+全量证据同步本地(880578560字节tar组件,整包SHA 44f2a2a5...);冻结清单77/82 OK+5项偏差留痕(t12_manifest_deviations.json:4派生缓存清理+mc_train.py修订更新)
+独立重算mc_methods==mc_unit与xs版全过;metrics.csv/unit_metrics.csv生成;SHA256SUMS_FULL全量清单
+X_s-only修订18run(b2/c2/d2)遵守t9禁X_v;c2最优:DS04 dynerr.006847零误报优于E1.009063,DS02 dynerr.008259(fp100权衡4.79)

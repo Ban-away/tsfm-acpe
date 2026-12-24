@@ -1,0 +1,8 @@
+2026-12-25 00:11:31 CMD /root/miniconda3/bin/python -u e8_train_indep.py --family DS08a --seed 123 --gpu 4 --ep 23
+2026-12-25 00:11:37 DS08a seed 123 gpu 4 n_train 23101 n_val 2035 n_test 61443 EP 23
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  54%|█████▎    | 91/170 [00:00<00:00, 893.56it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 973.65it/s]
+2026-12-25 00:11:37 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-25 00:13:45 Ep 1/23 recon=101.06048 kl=226.83324 (127s)
+2026-12-25 00:32:56 Ep 10/23 recon=28.52595 kl=257.23660 (1279s)
+2026-12-25 00:54:17 Ep 20/23 recon=19.94305 kl=235.06271 (2559s)
+2026-12-25 01:02:37 DONE DS08a.e8_123 train_s 2943.7 eval_s 114.8 val_mae 0.059215

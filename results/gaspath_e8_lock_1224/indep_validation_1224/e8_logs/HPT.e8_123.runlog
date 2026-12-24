@@ -1,0 +1,6 @@
+2026-12-25 01:28:09 EXTRA CMD /root/miniconda3/bin/python -u e8_train_indep.py --family HPT --seed 123 --gpu 3 --ep 4
+2026-12-25 01:28:16 HPT seed 123 gpu 3 n_train 132657 n_val 4515 n_test 181151 EP 4
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 90/170 [00:00<00:00, 875.00it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 862.87it/s]
+2026-12-25 01:28:17 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-25 01:39:56 Ep 1/4 recon=57.49088 kl=241.80757 (699s)
+2026-12-25 02:20:14 DONE HPT.e8_123 train_s 2797.2 eval_s 317.6 val_mae 0.042244

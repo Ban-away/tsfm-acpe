@@ -37,3 +37,9 @@
 - 新增 `e8_sens_1224/`（t5 E8基线steelman 3×算力敏感性：6run+三方对比+独立核实；权重/残差仅MANIFEST）。
 - `e2_decision_1224/` 增补 方案决策文件_路径A定稿_20261224.md + routeA_final.json：**独立验证STOPPED**，早期检测降为应用探索/案例分析，主贡献固定，七项主成果。
 - 总清单见 `ARCHIVE_MANIFEST_FINAL_20261224.md`。
+
+## t12 全数据阶段最终（2026-12-25）
+
+- 新增 `gaspath_audit_features/`（t8全通道特征文本；npz 6.4GB服务器保留）、`multichannel_1224/`（t10多通道24run+X_s-only修订18run文本；权重/残差仅MANIFEST）、`indep_validation_1224/`（t11扩展验证54run文本；残差/权重仅MANIFEST）。
+- `e2_decision_1224/` 增补 方案决策文件_全数据定稿_20261225.md + full_data_final.json：主贡献=健康基准建模+动态响应校正+晚段检测（c2 DS04零误报+.0068）；早期检测=诚实data-inherent局限；X_v泄漏裁定；题目保留检测贡献诚实定位。
+- 总清单见 `ARCHIVE_MANIFEST_FULLDATA_20261225.md`。全阶段t1-t11 COMPLETE。

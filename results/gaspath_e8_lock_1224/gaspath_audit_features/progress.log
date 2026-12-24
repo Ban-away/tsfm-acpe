@@ -1,0 +1,9 @@
+# gaspath_audit_features / t8 全通道特征 阶段 progress.log（t12归档整合索引）
+# 原始运行记录原样保留：gaspath_progress.log / gaspath_scheduler.log（冻结后append-only增长，当前SHA入全量清单）。
+
+[t8] 14子集×42通道×143组合=2002组合行；GPU0/1/2/4并行，14/14 done无FAILED，aggregate exit0
+[完备] 适用通道nan/inf=0；AGTF30 W31/W32结构性不适用；T健康参数故障模式特异性恒零
+[发现] N-CMAPSS早期近随机（任意组合.48-.54）；AGTF30 X_v14=1.0为健康衍生泄漏；可用通道SmHPC/T50/SmLPC/phi/SmFan/T48
+[t12] 文本证据同步本地（1064960字节tar组件）；服务器冻结清单本地核验67项逐位+14npz服务器保留+2日志增长留痕
+      六件补齐：metrics.csv(14子集key_findings)/unit_metrics.csv(588通道行)/config_snapshot.json/progress.log/failed_tasks.csv(空)/SHA256SUMS.txt
+[状态] COMPLETE（供t9审计/t10臂d；不训模型不调参）

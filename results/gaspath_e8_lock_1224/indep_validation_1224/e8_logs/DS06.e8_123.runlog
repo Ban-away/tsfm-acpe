@@ -1,0 +1,11 @@
+2026-12-24 22:28:19 CMD /root/miniconda3/bin/python -u e8_train_indep.py --family DS06 --seed 123 --gpu 4 --ep 35
+2026-12-24 22:28:24 CLAIM exists, another worker owns this task; exit
+2026-12-25 00:07:26 CMD /root/miniconda3/bin/python -u e8_train_indep.py --family DS06 --seed 123 --gpu 0 --ep 35
+2026-12-25 00:07:31 DS06 seed 123 gpu 0 n_train 15169 n_val 3785 n_test 41522 EP 35
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  50%|█████     | 85/170 [00:00<00:00, 847.67it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 893.76it/s]
+2026-12-25 00:07:32 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-25 00:08:54 Ep 1/35 recon=261.10216 kl=5607.67054 (82s)
+2026-12-25 00:21:10 Ep 10/35 recon=20.55056 kl=247.80762 (818s)
+2026-12-25 00:34:47 Ep 20/35 recon=11.38102 kl=251.78503 (1635s)
+2026-12-25 00:48:23 Ep 30/35 recon=7.20765 kl=267.20602 (2450s)
+2026-12-25 00:56:33 DONE DS06.e8_123 train_s 2859.4 eval_s 79.3 val_mae 0.00892

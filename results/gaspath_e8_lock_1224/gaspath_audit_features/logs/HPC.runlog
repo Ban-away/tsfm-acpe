@@ -1,0 +1,6 @@
+2026-12-24 21:31:43 CMD /root/miniconda3/bin/python -u gaspath_features.py HPC 1
+21:33:34 HPC rows 40810910 flights 4657 windows 672701 deg 479386 early 47897 load_s 109.1
+21:33:43 HPC combinations 143
+21:35:47 HPC DONE windows 672701 combos 143 sec 241.7
+21:35:47 HPC TOP early combos (|age|<0.5): [['X_v14', 1.0, 0.017677176892301107], ['all42', 1.0, 0.017677176892301107], ['X_s+X_v28', 1.0, 0.017677176892301107], ['W4+X_v18', 1.0, 0.017677176892301107], ['W4+grp_flow', 1.0, 0.017677176892301107], ['W4+all38', 1.0, 0.017677176892301107]]
+21:35:47 HPC TOP single deg-sensitive low-age: [('LPT_eff_mod', 1.0, -0.483, 0.391), ('LPC_eff_mod', 1.0, -0.511, 0.371), ('LPC_flow_mod', 1.0, -0.656, 0.293), ('HPT_flow_mod', 1.0, 0.662, 0.699), ('HPT_eff_mod', 1.0, -0.677, 0.29), ('SmHPC', 0.432, 0.278, 0.469), ('fan_eff_mod', 1.0, -0.713, 0.267), ('fan_flow_mod', 1.0, -0.739, 0.231)]

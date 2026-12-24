@@ -1,0 +1,193 @@
+{
+ "tasks": {
+  "DS01.e8_42": {
+   "family": "DS01",
+   "seed": 42,
+   "status": "done",
+   "gpu": 0,
+   "pid": 32749
+  },
+  "DS01.e8_123": {
+   "family": "DS01",
+   "seed": 123,
+   "status": "done",
+   "gpu": 1,
+   "pid": 32750
+  },
+  "DS01.e8_789": {
+   "family": "DS01",
+   "seed": 789,
+   "status": "done",
+   "gpu": 2,
+   "pid": 32751
+  },
+  "DS03.e8_42": {
+   "family": "DS03",
+   "seed": 42,
+   "status": "done",
+   "gpu": 4,
+   "pid": 32752
+  },
+  "DS03.e8_123": {
+   "family": "DS03",
+   "seed": 123,
+   "status": "done",
+   "gpu": "3",
+   "pid": null
+  },
+  "DS03.e8_789": {
+   "family": "DS03",
+   "seed": 789,
+   "status": "done",
+   "gpu": 1,
+   "pid": 34856
+  },
+  "DS05.e8_42": {
+   "family": "DS05",
+   "seed": 42,
+   "status": "done",
+   "gpu": 0,
+   "pid": 34865
+  },
+  "DS05.e8_123": {
+   "family": "DS05",
+   "seed": 123,
+   "status": "done",
+   "gpu": 2,
+   "pid": 34896
+  },
+  "DS05.e8_789": {
+   "family": "DS05",
+   "seed": 789,
+   "status": "done",
+   "gpu": 4,
+   "pid": 34962
+  },
+  "DS06.e8_42": {
+   "family": "DS06",
+   "seed": 42,
+   "status": "done",
+   "gpu": "3",
+   "pid": null
+  },
+  "DS06.e8_123": {
+   "family": "DS06",
+   "seed": 123,
+   "status": "done",
+   "gpu": 0,
+   "pid": 36158
+  },
+  "DS06.e8_789": {
+   "family": "DS06",
+   "seed": 789,
+   "status": "done",
+   "gpu": 1,
+   "pid": 36188
+  },
+  "DS08a.e8_42": {
+   "family": "DS08a",
+   "seed": 42,
+   "status": "done",
+   "gpu": 2,
+   "pid": 36214
+  },
+  "DS08a.e8_123": {
+   "family": "DS08a",
+   "seed": 123,
+   "status": "done",
+   "gpu": 4,
+   "pid": 36292
+  },
+  "DS08a.e8_789": {
+   "family": "DS08a",
+   "seed": 789,
+   "status": "done",
+   "gpu": "3",
+   "pid": null
+  },
+  "DS08c.e8_42": {
+   "family": "DS08c",
+   "seed": 42,
+   "status": "done",
+   "gpu": 0,
+   "pid": 37480
+  },
+  "DS08c.e8_123": {
+   "family": "DS08c",
+   "seed": 123,
+   "status": "done",
+   "gpu": 1,
+   "pid": 37510
+  },
+  "DS08c.e8_789": {
+   "family": "DS08c",
+   "seed": 789,
+   "status": "done",
+   "gpu": 2,
+   "pid": 37566
+  },
+  "HPT.e8_42": {
+   "family": "HPT",
+   "seed": 42,
+   "status": "done",
+   "gpu": 4,
+   "pid": 37685
+  },
+  "HPT.e8_123": {
+   "family": "HPT",
+   "seed": 123,
+   "status": "done",
+   "gpu": "3",
+   "pid": null
+  },
+  "HPT.e8_789": {
+   "family": "HPT",
+   "seed": 789,
+   "status": "done",
+   "gpu": 0,
+   "pid": 38759
+  },
+  "LPCHPC.e8_42": {
+   "family": "LPCHPC",
+   "seed": 42,
+   "status": "done",
+   "gpu": 1,
+   "pid": 38812
+  },
+  "LPCHPC.e8_123": {
+   "family": "LPCHPC",
+   "seed": 123,
+   "status": "done",
+   "gpu": 2,
+   "pid": 38894
+  },
+  "LPCHPC.e8_789": {
+   "family": "LPCHPC",
+   "seed": 789,
+   "status": "done",
+   "gpu": 4,
+   "pid": 39128
+  },
+  "ALL.e8_42": {
+   "family": "ALL",
+   "seed": 42,
+   "status": "done",
+   "gpu": "3",
+   "pid": null
+  },
+  "ALL.e8_123": {
+   "family": "ALL",
+   "seed": 123,
+   "status": "done",
+   "gpu": 0,
+   "pid": 40194
+  },
+  "ALL.e8_789": {
+   "family": "ALL",
+   "seed": 789,
+   "status": "done",
+   "gpu": 1,
+   "pid": 40529
+  }
+ }
+}

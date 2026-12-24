@@ -1,0 +1,6 @@
+2026-12-25 01:44:30 CMD /root/miniconda3/bin/python -u e8_train_indep.py --family HPT --seed 789 --gpu 0 --ep 4
+2026-12-25 01:44:38 HPT seed 789 gpu 0 n_train 132657 n_val 4515 n_test 181151 EP 4
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  54%|█████▎    | 91/170 [00:00<00:00, 898.48it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 926.21it/s]
+2026-12-25 01:44:38 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-25 01:56:35 Ep 1/4 recon=82.99914 kl=263.30181 (716s)
+2026-12-25 02:37:52 DONE HPT.e8_789 train_s 2865.5 eval_s 326.1 val_mae 0.035824

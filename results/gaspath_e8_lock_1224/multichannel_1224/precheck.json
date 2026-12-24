@@ -1,0 +1,203 @@
+{
+  "DS02": {
+    "h5": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS02-006.h5",
+    "n_total": 49021,
+    "n_train": 12569,
+    "n_val": 3194,
+    "n_test": 33258,
+    "train_units": [
+      2,
+      5,
+      10,
+      16
+    ],
+    "val_units": [
+      18
+    ],
+    "test_units": [
+      11,
+      14,
+      15,
+      20
+    ],
+    "X_regen_exact": true,
+    "Y_regen_exact": true,
+    "info_regen_exact": true,
+    "S_shape": [
+      49021,
+      28,
+      128
+    ],
+    "F_shape": [
+      49021,
+      28,
+      8
+    ],
+    "S_finite": true,
+    "F_finite": true,
+    "all_train_val_healthy": true,
+    "units_disjoint": true,
+    "stride60": true,
+    "first127": true,
+    "no_cross_flight": true,
+    "channels": [
+      "T24",
+      "T30",
+      "T48",
+      "T50",
+      "P15",
+      "P2",
+      "P21",
+      "P24",
+      "Ps30",
+      "P40",
+      "P50",
+      "Nf",
+      "Nc",
+      "Wf",
+      "T40",
+      "P30",
+      "P45",
+      "W21",
+      "W22",
+      "W25",
+      "W31",
+      "W32",
+      "W48",
+      "W50",
+      "SmFan",
+      "SmLPC",
+      "SmHPC",
+      "phi"
+    ],
+    "resp_pos": [
+      13,
+      3,
+      1,
+      8,
+      11
+    ],
+    "proxy_groups": {
+      "Wf": [
+        "Wf"
+      ],
+      "T50": [
+        "T50"
+      ],
+      "T30": [
+        "T30"
+      ],
+      "Ps30": [
+        "Ps30",
+        "P40",
+        "P30"
+      ],
+      "Nf": [
+        "Nf"
+      ]
+    },
+    "S_sha256": "1479de26e143c6c2cab4620a649f92023a93b1f941b3bf7a8caae3a402dd88e0",
+    "F_sha256": "b3fd52a510921fd0170a8356169afaf569d756e45e1ed10197b1aefd01fd43a6"
+  },
+  "DS04": {
+    "h5": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS04.h5",
+    "n_total": 80798,
+    "n_train": 17593,
+    "n_val": 3716,
+    "n_test": 59489,
+    "train_units": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "val_units": [
+      6
+    ],
+    "test_units": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "X_regen_exact": true,
+    "Y_regen_exact": true,
+    "info_regen_exact": true,
+    "S_shape": [
+      80798,
+      28,
+      128
+    ],
+    "F_shape": [
+      80798,
+      28,
+      8
+    ],
+    "S_finite": true,
+    "F_finite": true,
+    "all_train_val_healthy": true,
+    "units_disjoint": true,
+    "stride60": true,
+    "first127": true,
+    "no_cross_flight": true,
+    "channels": [
+      "T24",
+      "T30",
+      "T48",
+      "T50",
+      "P15",
+      "P2",
+      "P21",
+      "P24",
+      "Ps30",
+      "P40",
+      "P50",
+      "Nf",
+      "Nc",
+      "Wf",
+      "T40",
+      "P30",
+      "P45",
+      "W21",
+      "W22",
+      "W25",
+      "W31",
+      "W32",
+      "W48",
+      "W50",
+      "SmFan",
+      "SmLPC",
+      "SmHPC",
+      "phi"
+    ],
+    "resp_pos": [
+      13,
+      3,
+      1,
+      8,
+      11
+    ],
+    "proxy_groups": {
+      "Wf": [
+        "Wf"
+      ],
+      "T50": [
+        "T50"
+      ],
+      "T30": [
+        "T30"
+      ],
+      "Ps30": [
+        "Ps30",
+        "P40",
+        "P30"
+      ],
+      "Nf": [
+        "Nf"
+      ]
+    },
+    "S_sha256": "1764a00bb1f463adef69039c71ca3acb686f7fee22a98eda8552db0f9bac95f9",
+    "F_sha256": "de470218ce40ae77ba9d2e51c51c156a8212553692dd2460d08fe9ac1d33915f"
+  }
+}

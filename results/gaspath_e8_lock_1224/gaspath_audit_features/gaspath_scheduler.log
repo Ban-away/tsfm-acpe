@@ -1,0 +1,65 @@
+2026-12-24 21:31:43 ENV {"python": "3.12.3", "torch": "2.8.0+cu128", "gpus": [0, 1, 2, 4], "disk_free_gib": 44.5162353515625, "time": "2026-12-24 21:31:43"}
+2026-12-24 21:31:43 QUEUE {'DS02': 'done_verified', 'DS04': 'pending', 'HPC': 'pending', 'HPTLPT': 'pending', 'DS01': 'pending', 'DS03': 'pending', 'DS05': 'pending', 'DS06': 'pending', 'DS07': 'pending', 'DS08a': 'pending', 'DS08c': 'pending', 'HPT': 'pending', 'LPCHPC': 'pending', 'ALL': 'pending'}
+2026-12-24 21:31:43 GPU0 START DS04 pid=28393
+2026-12-24 21:31:43 GPU1 START HPC pid=28394
+2026-12-24 21:31:43 GPU2 START HPTLPT pid=28395
+2026-12-24 21:31:43 GPU4 START DS01 pid=28396
+2026-12-24 21:31:57 GPU4 END DS01 exit=0
+2026-12-24 21:31:57 GPU4 START DS03 pid=28418
+2026-12-24 21:32:00 GPU0 END DS04 exit=0
+2026-12-24 21:32:00 GPU0 START DS05 pid=28427
+2026-12-24 21:32:12 GPU4 END DS03 exit=0
+2026-12-24 21:32:12 GPU4 START DS06 pid=28473
+2026-12-24 21:32:13 GPU0 END DS05 exit=0
+2026-12-24 21:32:13 GPU0 START DS07 pid=28477
+2026-12-24 21:32:25 GPU4 END DS06 exit=0
+2026-12-24 21:32:25 GPU4 START DS08a pid=28523
+2026-12-24 21:32:26 GPU0 END DS07 exit=0
+2026-12-24 21:32:26 GPU0 START DS08c pid=28525
+2026-12-24 21:32:37 GPU0 END DS08c exit=0
+2026-12-24 21:32:37 GPU0 START HPT pid=28553
+2026-12-24 21:32:39 GPU4 END DS08a exit=0
+2026-12-24 21:32:39 GPU4 START LPCHPC pid=28557
+2026-12-24 21:35:32 GPU2 END HPTLPT exit=0
+2026-12-24 21:35:32 GPU2 START ALL pid=28743
+2026-12-24 21:35:48 GPU1 END HPC exit=0
+2026-12-24 21:35:48 GPU1 no pending, exit
+2026-12-24 21:36:30 GPU0 END HPT exit=0
+2026-12-24 21:36:30 GPU0 no pending, exit
+2026-12-24 21:37:14 GPU4 END LPCHPC exit=0
+2026-12-24 21:37:14 GPU4 no pending, exit
+2026-12-24 21:39:49 GPU2 END ALL exit=0
+2026-12-24 21:39:49 GPU2 no pending, exit
+2026-12-24 21:39:49 ALL_14_DONE, aggregating
+AGGREGATE_DONE subsets 14 channel_rows 588 combo_rows 2002
+--- cross-dataset top deg-sensitive low-age channels ---
+     channel group  spearman_T_max  spearman_hours  early_auc    snr  partial  deg_low_age_score
+LPT_flow_mod     T          1.0000          0.0887     0.5913 1.1685   0.2057             0.9113
+HPT_flow_mod     T          1.0000          0.2048     0.5688 0.7905   0.4088             0.7952
+HPC_flow_mod     T          1.0000         -0.3765     0.4167 0.6256   0.2049             0.6235
+ LPC_eff_mod     T          1.0000         -0.3827     0.3976 0.7589   0.2479             0.6173
+LPC_flow_mod     T          1.0000         -0.4149     0.3729 0.8846   0.1987             0.5851
+ LPT_eff_mod     T          1.0000         -0.4275     0.3840 0.8191   0.0964             0.5725
+ fan_eff_mod     T          1.0000         -0.4276     0.3579 0.9009   0.2390             0.5724
+fan_flow_mod     T          1.0000         -0.4427     0.3363 0.9821   0.2345             0.5573
+ HPC_eff_mod     T          1.0000         -0.4884     0.3370 1.0313   0.1315             0.5116
+ HPT_eff_mod     T          1.0000         -0.5685     0.3238 1.1132   0.1227             0.4315
+       SmHPC   X_v          0.1526         -0.0154     0.4768 0.1598   0.0313             0.1502
+         T50   X_s          0.1354          0.0065     0.4887 0.1062   0.0547             0.1345
+--- per-dataset best combo vs current ---
+        best_combo best_early_auc_max  best_age current_W4+5resp_early_auc full32_early_auc
+DS01      rand6_k8           0.515313  0.011969                   0.518135          0.51983
+DS02     rand5_k14           0.498613 -0.002903                   0.494543         0.498382
+DS03      grp_temp           0.493848   0.00134                   0.501388         0.497231
+DS04     rand22_k7           0.509904  0.002832                   0.496841         0.491105
+DS05      grp_temp           0.507347 -0.003836                   0.511571          0.50884
+DS06      grp_temp            0.51422 -0.000057                   0.521686         0.515509
+DS07    rand11_k13           0.526299  0.025017                   0.539931         0.535936
+DS08a     grp_temp           0.481132  0.001531                   0.481668         0.478766
+DS08c      grp_phi           0.493845  0.002468                   0.498145         0.506521
+HPC          X_v14                1.0  0.017677                   0.507692              1.0
+HPT          X_v14                1.0   -0.0037                   0.496341              1.0
+HPTLPT       X_v14                1.0  0.028554                   0.497559              1.0
+LPCHPC       X_v14                1.0  0.063019                   0.494402              1.0
+ALL          X_v14                1.0   0.06742                   0.494652              1.0
+2026-12-24 21:40:05 AGGREGATE exit 0

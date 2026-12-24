@@ -22,3 +22,11 @@
 - 原 方案决策文件_20261224.md（t3含t5附记）与 lock_conditions.json 为历史冻结记录，不反向修改。
 - t5附记已在原决策文件第六节/第七节条件3（auditor append-only）；t7定稿为最终整合。
 - SHA256SUMS.txt 重生成覆盖定稿新增件；config_snapshot.json 增补定稿引用与SHA。
+
+[t12全数据定稿（2026-12-25，integrator）]
+- 新增 方案决策文件_全数据定稿_20261225.md + full_data_final.json：主贡献=运行条件引导健康基准建模+动态响应校正+晚段检测
+  （c2多通道DS04零误报+dynerr.006847优于E1.009063；晚段AUC0.91-0.98全面优于原方案；9独立子集c2 dynerr低6-22倍/晚段+.05-.13）。
+- 早期检测=诚实data-inherent局限（特征级t8/t9+模型级t10/t11近随机+机龄混淆未解+3×算力确证结构优势）；AGTF30 X_v泄漏裁定维持；题目保留检测贡献诚实定位。
+- t11扩展授权链：captain自主决策+用户明确授权（应用探索/全面表征，非早期检测验证）；早期检测标的正式独立验证仍STOPPED（t7）。
+- 全阶段t1-t11 COMPLETE；独立重算mc/mc_xs/indep共24组全过。
+- 原冻结记录（t3含t5附记/t7路径A定稿/lock_conditions.json）不反向修改；SHA256SUMS重生成覆盖新增件。

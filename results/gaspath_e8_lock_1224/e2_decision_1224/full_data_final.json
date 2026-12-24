@@ -1,0 +1,65 @@
+{
+  "decision_date": "2026-12-25",
+  "finalized_by": "integrator (t12)",
+  "stage": "全数据阶段最终定稿（t1-t11 consolidation）",
+  "authority_chain": [
+    "t1冻结协议+72检查审计",
+    "t2 E8严格复现（8100步预注册）",
+    "t3 E2公平比较+HOLD",
+    "t5 steelman 3×算力裁定（auditor独立核实，追上判据双False）",
+    "t6固定协议门控 gate_passed=false",
+    "用户/Codex路径A裁定（t7定稿：停止早期检测标的的54任务独立验证）",
+    "t8/t9审计：早期NOT_SUFFICIENT，X_v/T禁输入",
+    "t10多通道24run+X_s-only修订18run",
+    "captain自主决策+用户明确授权t11扩展（应用探索/全面表征，非早期检测验证）",
+    "t12本定稿"
+  ],
+  "main_contribution": "运行条件引导的健康基准建模 + 动态响应校正 + 晚段（已建立退化）检测",
+  "main_contribution_evidence": {
+    "c2_DS04": {"dynerr": 0.006847219, "fp100": 0.0, "by10": 0.16666666666666666, "clean10": 0.16666666666666666, "earlyauc": 0.5050560943406218, "lateauc": 0.7602907737563819, "vs_e1_dynerr": 0.009063319, "improvement_pct": 24.5},
+    "c2_DS02": {"dynerr": 0.008258963, "fp100": 4.785004586284512, "by10": 0.5, "clean10": 0.25, "earlyauc": 0.6446820958147254, "lateauc": 0.9345556887068421, "vs_e1_dynerr": 0.008919759, "fp_tradeoff_note": "误报权衡如实标注"},
+    "dev_late_auc_joint_vs_e8": {"DS02": [0.9136, 0.8573], "DS04": [0.7605, 0.6667], "HPC": [0.9625, 0.8420], "HPTLPT": [0.9842, 0.8954]},
+    "indep_9subsets_c2_vs_e8": {"dynerr_ratio_range": "6-22x lower", "late_auc_advantage": "+0.05-+0.13 all 9", "full_auc_advantage": "+0.05-+0.13 all 9"}
+  },
+  "early_detection": {
+    "positioning": "诚实data-inherent局限；开放挑战/待验证应用结果；非主要贡献；不宣称优于原方案",
+    "feature_level": "t8/t9：可容许通道全14子集早期AUC<0.60近随机",
+    "model_level": "t10/t11：多通道各臂早期无显著改善（DS02 .634-.645，DS04 .497-.505，9子集.45-.64）",
+    "age_confounding": "未解：DS04早期扣时间项joint-.177/多通道-.32/-.31；9子集混合-.21-+.10；受控配对DS04=0",
+    "compute_control": "t5：3×算力原方案仍err 3.62x/3.82x、by10=0→结构优势确证，非欠训",
+    "clean10": "开放挑战：DS02=0；9子集c2 0-.19/E8 0-.11"
+  },
+  "agtf30_xv_ruling": "X_v14/full32早期AUC=1.0为健康衍生虚拟量（喘振裕度）标签泄漏式循环论证，不可作独立早期检测证据；X_v14/T10禁作检测输入；t10修订与t11全部遵守（仅W4+X_s14）",
+  "title_decision": "保留检测贡献诚实定位：时序大模型驱动题名可保留（Chronos-2骨干+E8严格复现对照成立）；检测贡献限定晚段/已建立退化+健康基准建模；早期检测一律标注开放挑战/data-inherent局限",
+  "independent_validation_status": {
+    "early_detection_formal": "STOPPED（t7用户裁定，门控未通过，LOCK_RELEASED未签发）",
+    "t11_extension": "经captain自主决策+用户明确授权的应用探索/全面表征（非早期检测验证、非LOCK_RELEASED放行）；固定预注册严禁反向调参；54run 0失败",
+    "restart_requirements": ["书面授权（路径B）", "补齐labels", "新预注册证据（独立早期实测/DS04超机龄受控配对）", "captain写入LOCK_RELEASED"]
+  },
+  "scope_limit": "全部结论限于公开仿真数据，不外推实机",
+  "honest_limitations": [
+    "早期检测data-inherent弱（特征级+模型级近随机）",
+    "机龄混淆未解（富通道不能替代受控设计）",
+    "误报-检出权衡（c2 fp100上升；DS02健康期误报未解clean10=0）",
+    "每组N-CMAPSS仅1台健康验证机组，P99标定不稳定，机组为统计单位",
+    "AGTF30 X_v完美早期分离=泄漏已排除",
+    "公开仿真数据不外推实机；t11为授权应用探索非正式独立验证",
+    "探索性趋势累计非冻结规则需另行标定不作结论"
+  ],
+  "stages_t1_t11": {
+    "t1": "COMPLETE E1复核+冻结+审计72检查0失败",
+    "t2": "COMPLETE E8严格复现12run 8100步",
+    "t3": "COMPLETE E2公平比较+HOLD（诚实负面）",
+    "t4": "COMPLETE 归档+统计52项+Gitee",
+    "t5": "COMPLETE steelman 3×算力追上双False",
+    "t6": "COMPLETE 路径A门控false+晚段正面",
+    "t7": "COMPLETE 路径A定稿STOPPED+Gitee ab51a24",
+    "t8": "COMPLETE 全通道特征14×42×143",
+    "t9": "COMPLETE 完备PASS/早期NOT_SUFFICIENT",
+    "t10": "COMPLETE 多通道24+18run c2最优",
+    "t11": "COMPLETE 9子集54run授权应用探索",
+    "t12": "COMPLETE 全数据最终归档+Gitee合并定稿"
+  },
+  "relation_to_prior": "方案决策文件_20261224.md（t3含t5附记）与方案决策文件_路径A定稿_20261224.md（t7）为历史冻结记录，不反向修改",
+  "evidence_dirs": ["joint_1224", "e8_1224", "e2_decision_1224", "e8_sens_1224", "detection_appexplor_1224", "gaspath_audit_features", "gaspath_data_audit", "multichannel_1224", "indep_validation_1224"]
+}

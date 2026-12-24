@@ -1,0 +1,6 @@
+2026-12-24 21:31:57 CMD /root/miniconda3/bin/python -u gaspath_features.py DS03 4
+21:32:07 DS03 rows 9822837 flights 1101 windows 161941 deg 110160 early 11010 load_s 8.4
+21:32:10 DS03 combinations 143
+21:32:11 DS03 DONE windows 161941 combos 143 sec 12.3
+21:32:11 DS03 TOP early combos (|age|<0.5): [['rand7_k8', 0.5301196503172789, 0.1148293151132073], ['rand23_k4', 0.523098766882764, 0.08928430158229242], ['grp_pressure', 0.5225954796243194, 0.09079100326019664], ['grp_flow', 0.5201714835804765, 0.08197733675557632], ['W4+lowAge_topDeg5', 0.5174076550404475, 0.14183903789466998], ['W4+lowAge_topDeg3', 0.5174076550404475, 0.14183903789466998]]
+21:32:11 DS03 TOP single deg-sensitive low-age: [('LPC_flow_mod', 1.0, 0.178, 0.5), ('HPT_flow_mod', 1.0, 0.178, 0.5), ('HPC_flow_mod', 1.0, 0.178, 0.5), ('HPC_eff_mod', 1.0, 0.178, 0.5), ('fan_flow_mod', 1.0, 0.178, 0.5), ('LPC_eff_mod', 1.0, 0.178, 0.5), ('fan_eff_mod', 1.0, 0.178, 0.5), ('HPT_eff_mod', 1.0, -0.827, 0.289)]

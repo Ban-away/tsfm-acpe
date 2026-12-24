@@ -1,0 +1,9 @@
+DS03 PREP_OK train 27818 val 2624 test 70154 proxy {'Wf': ['Wf'], 'T50': ['T50'], 'T30': ['T30'], 'Ps30': ['Ps30', 'P40'], 'Nf': ['Nf']}
+DS05 PREP_OK train 16478 val 3955 test 42174 proxy {'Wf': ['Wf'], 'T50': ['T50'], 'T30': ['T30'], 'Ps30': ['Ps30', 'P40'], 'Nf': ['Nf']}
+DS06 PREP_OK train 15169 val 3785 test 41522 proxy {'Wf': ['Wf'], 'T50': ['T50'], 'T30': ['T30'], 'Ps30': ['Ps30', 'P40'], 'Nf': ['Nf']}
+DS08a PREP_OK train 23101 val 2035 test 61443 proxy {'Wf': ['Wf'], 'T50': ['T50'], 'T30': ['T30'], 'Ps30': ['Ps30', 'P40'], 'Nf': ['Nf']}
+DS08c PREP_OK train 19243 val 3093 test 34914 proxy {'Wf': ['Wf'], 'T50': ['T50'], 'T30': ['T30'], 'Ps30': ['Ps30', 'P40'], 'Nf': ['Nf']}
+HPT PREP_OK train 132657 val 4515 test 181151 proxy {'Wf': ['Wf'], 'T50': ['T50'], 'T30': ['T30'], 'Ps30': ['Ps30', 'P40'], 'Nf': ['Nf']}
+LPCHPC PREP_OK train 128948 val 3148 test 228735 proxy {'Wf': ['Wf'], 'T50': ['T50'], 'T30': ['T30'], 'Ps30': ['Ps30', 'P40'], 'Nf': ['Nf']}
+ALL PREP_OK train 135291 val 1966 test 216018 proxy {'Wf': ['Wf'], 'T50': ['T50'], 'T30': ['T30'], 'Ps30': ['Ps30', 'P40'], 'Nf': ['Nf']}
+T11_PREP_DONE

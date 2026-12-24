@@ -1,0 +1,12 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 82/170 [00:00<00:00, 811.78it/s]Loading weights:  96%|█████████▋| 164/170 [00:00<00:00, 789.77it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 797.65it/s]
+DS01 cache ready
+DS01.c2_42 ep 7 val 0.58927 sec 16.9
+DS01.c2_123 ep 8 val 0.58076 sec 16.9
+DS01.c2_789 ep 7 val 0.58899 sec 17.0
+DS01 cache deleted (disk)
+DS08a cache ready
+DS08a.c2_42 ep 8 val 0.50582 sec 22.6
+DS08a.c2_123 ep 8 val 0.5327 sec 22.7
+DS08a.c2_789 ep 8 val 0.5367 sec 22.6
+DS08a cache deleted (disk)
+QUEUE3_DONE
