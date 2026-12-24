@@ -67,5 +67,18 @@
    "note": "未触碰独立子集；LOCK_RELEASED absent全部拒发；0/9 ready缺labels"
   }
  },
- "evidence_manifest": "SHA256SUMS.txt"
+ "evidence_manifest": "SHA256SUMS.txt",
+ "pathA_finalization": {
+  "finalized_by": "integrator (t7)",
+  "date": "2026-12-24",
+  "independent_validation": "STOPPED",
+  "documents": {
+   "方案决策文件_路径A定稿_20261224.md": "07696b19552a8062008db588f16aba83cbe63b8cd4ded4afe039914366513fa0",
+   "routeA_final.json": "5bb9954f95a29f0b0e9747c7d8902d5725090389f3fc5e6d8ba877bbaf40acc1"
+  },
+  "original_frozen_unchanged": {
+   "方案决策文件_20261224.md": "780d7d9a5ccee8ebcd812c4fdc6fa66c9daf3ff31dfc69d7fbaaf42aec034ca8",
+   "lock_conditions.json": "31652e73a33ad27df9513670cc95183100579e48d7afa2aecb6c9f9ff0b04f25"
+  }
+ }
 }

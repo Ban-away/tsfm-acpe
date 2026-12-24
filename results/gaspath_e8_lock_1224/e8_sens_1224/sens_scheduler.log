@@ -1,0 +1,33 @@
+2026-12-24 17:54:21 ENV {"python": "3.12.3", "torch": "2.8.0+cu128", "cuda": "12.8", "gpus_used": [0, 1, 2, 3, 4], "disk_free_gib": 24.69710922241211, "host": "autodl-container-6d25459816-f48891eb", "time": "2026-12-24 17:54:21", "step_budget": 24300}
+2026-12-24 17:54:21 SENS_QUEUE {'DS04.e8sens_42': 'pending', 'DS04.e8sens_123': 'pending', 'DS04.e8sens_789': 'pending', 'DS02.e8sens_42': 'pending', 'DS02.e8sens_123': 'pending', 'DS02.e8sens_789': 'pending'}
+2026-12-24 17:54:21 GPU0 START DS04.e8sens_42 ep=89 pid=20942
+2026-12-24 17:54:21 GPU1 START DS04.e8sens_123 ep=89 pid=20943
+2026-12-24 17:54:21 GPU2 START DS04.e8sens_789 ep=89 pid=20944
+2026-12-24 17:54:21 GPU3 START DS02.e8sens_42 ep=124 pid=20945
+2026-12-24 17:54:21 GPU4 START DS02.e8sens_123 ep=124 pid=20946
+2026-12-24 20:12:31 GPU3 END DS02.e8sens_42 exit=0 verified=True
+2026-12-24 20:12:31 GPU3 START DS02.e8sens_789 ep=124 pid=25569
+2026-12-24 20:17:04 GPU0 END DS04.e8sens_42 exit=0 verified=True
+2026-12-24 20:17:04 GPU0 no pending, exit
+2026-12-24 20:17:15 GPU1 END DS04.e8sens_123 exit=0 verified=True
+2026-12-24 20:17:15 GPU1 no pending, exit
+2026-12-24 20:18:47 GPU4 END DS02.e8sens_123 exit=0 verified=True
+2026-12-24 20:18:47 GPU4 no pending, exit
+2026-12-24 20:19:04 GPU2 END DS04.e8sens_789 exit=0 verified=True
+2026-12-24 20:19:04 GPU2 no pending, exit
+2026-12-24 22:30:19 GPU3 END DS02.e8sens_789 exit=0 verified=True
+2026-12-24 22:30:19 GPU3 no pending, exit
+2026-12-24 22:30:19 ALL_6_VERIFIED, running e8_sens_eval.py
+--- three-way comparison (seed->unit equal weight) ---
+family         model     err  dynerr  earlyauc   fp100  by10    by20  clean10
+  DS02 e1_joint_both 0.00689 0.00892   0.63743 1.13682  0.25 0.50000     0.00
+  DS02  e8_main_8100 0.03170 0.07664   0.55440 1.08670  0.00 0.33333     0.00
+  DS02 e8_sens_24300 0.02496 0.05941   0.55348 1.79797  0.00 0.50000     0.00
+  DS04 e1_joint_both 0.00778 0.00906   0.49542 0.00000  0.25 0.25000     0.25
+  DS04  e8_main_8100 0.03040 0.07663   0.48954 0.15418  0.00 0.16667     0.00
+  DS04 e8_sens_24300 0.02970 0.07601   0.49035 0.46253  0.00 0.08333     0.00
+--- caught-up assessment ---
+DS02 sens_err 0.02496 e1_err 0.00689 sens_by10 0.0 e1_by10 0.25 sens_earlyauc 0.5535 e1_earlyauc 0.6374 CAUGHT_UP False
+DS04 sens_err 0.0297 e1_err 0.00778 sens_by10 0.0 e1_by10 0.25 sens_earlyauc 0.4904 e1_earlyauc 0.4954 CAUGHT_UP False
+SENS_EVAL_DONE
+2026-12-24 22:30:20 SENS_EVAL exit 0

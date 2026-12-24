@@ -1,0 +1,89 @@
+{
+ "tasks": {
+  "DS04.e8sens_42": {
+   "family": "DS04",
+   "seed": 42,
+   "ep": 89,
+   "steps_per_ep": 275,
+   "status": "assigned",
+   "gpu": 0,
+   "pid": 20023,
+   "cmd": "/root/miniconda3/bin/python -u e8_sens_train.py --family DS04 --seed 42 --gpu 0 --ep 89",
+   "start": "2026-12-24 17:39:35",
+   "end": null,
+   "exit": null
+  },
+  "DS04.e8sens_123": {
+   "family": "DS04",
+   "seed": 123,
+   "ep": 89,
+   "steps_per_ep": 275,
+   "status": "assigned",
+   "gpu": 2,
+   "pid": 20024,
+   "cmd": "/root/miniconda3/bin/python -u e8_sens_train.py --family DS04 --seed 123 --gpu 2 --ep 89",
+   "start": "2026-12-24 17:39:35",
+   "end": null,
+   "exit": null
+  },
+  "DS04.e8sens_789": {
+   "family": "DS04",
+   "seed": 789,
+   "ep": 89,
+   "steps_per_ep": 275,
+   "status": "assigned",
+   "gpu": 4,
+   "pid": 20025,
+   "cmd": "/root/miniconda3/bin/python -u e8_sens_train.py --family DS04 --seed 789 --gpu 4 --ep 89",
+   "start": "2026-12-24 17:39:35",
+   "end": null,
+   "exit": null
+  },
+  "DS02.e8sens_42": {
+   "family": "DS02",
+   "seed": 42,
+   "ep": 124,
+   "steps_per_ep": 197,
+   "status": "pending",
+   "gpu": null,
+   "pid": null,
+   "cmd": null,
+   "start": null,
+   "end": null,
+   "exit": null
+  },
+  "DS02.e8sens_123": {
+   "family": "DS02",
+   "seed": 123,
+   "ep": 124,
+   "steps_per_ep": 197,
+   "status": "pending",
+   "gpu": null,
+   "pid": null,
+   "cmd": null,
+   "start": null,
+   "end": null,
+   "exit": null
+  },
+  "DS02.e8sens_789": {
+   "family": "DS02",
+   "seed": 789,
+   "ep": 124,
+   "steps_per_ep": 197,
+   "status": "pending",
+   "gpu": null,
+   "pid": null,
+   "cmd": null,
+   "start": null,
+   "end": null,
+   "exit": null
+  }
+ },
+ "step_budget": 24300,
+ "gpus": [
+  0,
+  2,
+  4
+ ],
+ "created": "2026-12-24 17:39:35"
+}

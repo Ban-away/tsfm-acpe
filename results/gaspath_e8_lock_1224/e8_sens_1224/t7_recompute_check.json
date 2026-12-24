@@ -1,0 +1,186 @@
+{
+ "checks": [
+  {
+   "model": "e8sens",
+   "type": "mean",
+   "ok": true,
+   "max_abs_diff": 6.666666720889225e-07,
+   "worst_col": "thr"
+  },
+  {
+   "model": "e8sens",
+   "type": "ensemble",
+   "ok": true,
+   "max_abs_diff": 3.999999997894577e-09,
+   "worst_col": "dynerr"
+  },
+  {
+   "model": "e8sensorig",
+   "type": "mean",
+   "ok": true,
+   "max_abs_diff": 6.666666678256661e-06,
+   "worst_col": "thr"
+  },
+  {
+   "model": "e8sensorig",
+   "type": "ensemble",
+   "ok": true,
+   "max_abs_diff": 2.500000007357728e-10,
+   "worst_col": "dynerr"
+  },
+  {
+   "model": "e8senswin",
+   "type": "mean",
+   "ok": true,
+   "max_abs_diff": 6.666666649834951e-07,
+   "worst_col": "thr"
+  },
+  {
+   "model": "e8senswin",
+   "type": "ensemble",
+   "ok": true,
+   "max_abs_diff": 6.249999996710276e-10,
+   "worst_col": "lowerr"
+  }
+ ],
+ "caught_up": [
+  {
+   "family": "DS02",
+   "sens_err": 0.0249552521854639,
+   "e1_err": 0.0068912446,
+   "main_err": 0.031697836,
+   "sens_err_over_e1": 3.621298275418044,
+   "sens_by10": 0.0,
+   "e1_by10": 0.25,
+   "sens_earlyauc": 0.5534817524979256,
+   "e1_earlyauc": 0.637434214505396,
+   "sens_dynerr": 0.0594088472425937,
+   "e1_dynerr": 0.008919759,
+   "caught_up": false
+  },
+  {
+   "family": "DS04",
+   "sens_err": 0.0296974387019872,
+   "e1_err": 0.007777454,
+   "main_err": 0.030398438,
+   "sens_err_over_e1": 3.818401073408762,
+   "sens_by10": 0.0,
+   "e1_by10": 0.25,
+   "sens_earlyauc": 0.4903540000437961,
+   "e1_earlyauc": 0.4954174565610165,
+   "sens_dynerr": 0.0760085880756378,
+   "e1_dynerr": 0.009063319,
+   "caught_up": false
+  }
+ ],
+ "auditor_verification": {
+  "sha256_match": 46,
+  "sha256_mismatch": [],
+  "sha256_not_in_manifest": 0,
+  "sens_methods_recomputed_match": true,
+  "comparison_recomputed_match": true,
+  "budget_matches_prereg": true,
+  "caught_up_any": false,
+  "verdict": "SENS_STILL_WORSE_STRENGTHENS_STRUCTURE_CONCLUSION",
+  "caught_up_detail": [
+   {
+    "family": "DS02",
+    "sens_err": 0.024955252185463905,
+    "e1_err": 0.0068912446,
+    "main_err": 0.031697836,
+    "sens_err_over_e1": 3.621298275418044,
+    "sens_by10": 0.0,
+    "e1_by10": 0.25,
+    "sens_earlyauc": 0.5534817524979256,
+    "e1_earlyauc": 0.637434214505396,
+    "sens_dynerr": 0.059408847242593765,
+    "e1_dynerr": 0.008919759,
+    "caught_up": false
+   },
+   {
+    "family": "DS04",
+    "sens_err": 0.029697438701987267,
+    "e1_err": 0.007777454,
+    "main_err": 0.030398438,
+    "sens_err_over_e1": 3.818401073408762,
+    "sens_by10": 0.0,
+    "e1_by10": 0.25,
+    "sens_earlyauc": 0.4903540000437961,
+    "e1_earlyauc": 0.4954174565610165,
+    "sens_dynerr": 0.07600858807563782,
+    "e1_dynerr": 0.009063319,
+    "caught_up": false
+   }
+  ],
+  "comparison": [
+   [
+    "DS02",
+    "e1_joint_both",
+    0.0068912446,
+    0.008919759,
+    0.637434214505396,
+    1.1368249660199143,
+    0.25,
+    0.5,
+    0.0
+   ],
+   [
+    "DS02",
+    "e8_main_8100",
+    0.031697836,
+    0.07663601,
+    0.5544028624466212,
+    1.0866953590218211,
+    0.0,
+    0.3333333333333333,
+    0.0
+   ],
+   [
+    "DS02",
+    "e8_sens_24300",
+    0.024955252185463905,
+    0.059408847242593765,
+    0.5534817524979256,
+    1.7979735443689744,
+    0.0,
+    0.5,
+    0.0
+   ],
+   [
+    "DS04",
+    "e1_joint_both",
+    0.007777454,
+    0.009063319,
+    0.4954174565610165,
+    0.0,
+    0.25,
+    0.25,
+    0.25
+   ],
+   [
+    "DS04",
+    "e8_main_8100",
+    0.030398438,
+    0.076631784,
+    0.4895439565478722,
+    0.1541782300339192,
+    0.0,
+    0.1666666666666666,
+    0.0
+   ],
+   [
+    "DS04",
+    "e8_sens_24300",
+    0.029697438701987267,
+    0.07600858807563782,
+    0.4903540000437961,
+    0.4625346901017576,
+    0.0,
+    0.08333333333333333,
+    0.0
+   ]
+  ],
+  "criterion": "sens_err <= E1_err*1.10 AND sens_by10 >= E1_by10 (descriptive; captain/auditor final)",
+  "note": "independent CPU recompute from synced residuals via measures.score verbatim; no tuning/retrain"
+ }
+}

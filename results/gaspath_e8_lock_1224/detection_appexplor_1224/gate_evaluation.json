@@ -1,0 +1,14 @@
+{
+ "protocol": "frozen point-level (measures.score verbatim): P99-higher healthy-val + 3-consecutive same-flight + flight reset + 6000/100h",
+ "arm": "joint_1224 both (fixed residuals, no retrain, no tuning)",
+ "positioning": "application exploration (NOT a main contribution)",
+ "DS02_clean10_family_mean": 0.0,
+ "DS02_gate_clean10_gt0": false,
+ "DS04_timeonly_by10_drift_hours": 1.0,
+ "DS04_early_adjusted_corr_joint": -0.1774,
+ "DS04_early_adjusted_corr_external": -0.2896,
+ "DS04_age_confounding_resolved": false,
+ "gate_passed": false,
+ "decision": "STOP early-detection optimization; demote to case study + limitations discussion",
+ "no_tuning_declaration": "未调阈值/平滑系数/机龄校正；未重训；未启动独立子集；time-only 对照套用同一固定规则"
+}

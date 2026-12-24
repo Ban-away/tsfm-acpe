@@ -1,0 +1,17 @@
+# detection_appexplor_1224 / t6 路径A检测应用探索 阶段 progress.log
+# 性质：t7归档整合索引（2026-12-24，integrator）。t6原始运行记录原样保留（detection_recompute_console.log / late_auc_recompute_console.log）。
+
+[t6] CPU重算，固定joint both既有残差+measures.score原样（P99-higher健康验证+连续三次同航班+航班清零+6000点/百小时）
+     不调阈值/平滑/机龄校正、不重训、不启动独立子集
+[一致性] both逐机组×种子32行与t1 final_unit.csv逐列一致（rtol1e-6,atol1e-8）
+[DS02] 11号fp100 2.27/9.69h及时但clean10=0；14号零误报11.50h(by20=1)；15号1.65/39.04h；20号0.63/83.42h
+       族clean10=0/4、by10=1/4、初期AUC.637
+[DS04] 7/8/9号零误报但47-77h晚报警(by10=0)；10号零误报3.69h clean10=1
+       族by10=1/4、clean10=1/4、初期AUC≈.495近随机
+[负对照] drift hours DS04 4/4 clean/cycle 3/4/AUC1.0（探索性航班级协议）；age_control早期扣时间项DS04联合−.177/外接−.290
+         冻结点级time-only：DS04 by10/clean10与模型持平(均1/4)、全段AUC.938>>模型.724；DS02 by10.5>模型.25
+         诚实披露robust+abs对单调时间V形适配问题；公平signed对照以age/drift为准
+[晚段正面] joint both vs E8晚段AUC .9136/.7605/.9625/.9842，优势+0.056/+0.094/+0.121/+0.089四数据集全面领先（24数值独立重算一致）
+[门控] gate_passed=false（DS02 clean10=0✗ + DS04机龄混淆未排除✗）→停止早期检测优化，降为案例分析与局限性讨论
+[t7] 阶段六件补齐：metrics.csv(族级等权重算,与主报告族值核对一致)/unit_metrics.csv/config_snapshot.json/progress.log/failed_tasks.csv(空)/SHA256SUMS.txt
+[状态] COMPLETE（应用探索定位，非主要贡献）

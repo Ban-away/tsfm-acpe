@@ -1,0 +1,14 @@
+# e8_sens_1224 / t5 E8基线steelman敏感性 阶段 progress.log
+# 性质：t7归档整合索引（2026-12-24，integrator）。t5原始运行记录原样保留（sens_progress.log/sens_scheduler.log/logs/）。
+
+[t5-runner] 6run（DS02/DS04×42/123/789）3×算力=24300步（EP DS02=124/24428、DS04=89/24475），全exit0无FAILED
+            协议与主E8逐位一致（逐行diff仅差预算/目录/tag/范围/数据复用）；主E8保留不动
+[t5-auditor] 从同步18残差用measures.score独立重算：sens_methods与sens_eval一致（12行rtol1e-6）、三方对比复算一致、
+             46文件SHA256相符0不符、预算核验通过 → sens_verification.json
+[三方对比] DS02 E1联合err.00689/dynerr.00892/earlyauc.637/by10.25 vs 主E8.0317/.554/0 vs sens.02496/.05941/.553/0
+           DS04 E1.00778/.00906/.495/.25 vs 主E8.0304/.490/0 vs sens.02970/.07601/.490/0
+[追上判据] sens_err≤E1_err×1.10且sens_by10≥E1_by10：DS02 False(3.62×,by10 0<.25)、DS04 False(3.82×,by10 0<.25)
+[裁定] 3×算力原方案仍追不上E1联合→原方案非欠训，改进来自新任务/新结构非训练预算；强化锁定条件3与归因；不改变HOLD方向
+[t7] 全量证据同步本地（6权重2.89GB+18残差+日志配置），双端SHA256：服务器69项冻结清单+同步前本地清单（69项，与服务器一致）本地逐一相符；
+     独立重算sens_unit→族级==sens_methods（thr存储舍入容差2e-5，余<1e-6）；阶段六件补齐；SHA256SUMS_FULL全量清单
+[状态] COMPLETE（敏感性补充，主E8不动）

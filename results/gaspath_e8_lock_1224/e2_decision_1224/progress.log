@@ -15,3 +15,10 @@
 
 == e2_summary_console.log 关键行（原文摘录）==
 
+
+[t7路径A定稿（2026-12-24，integrator）]
+- 新增 方案决策文件_路径A定稿_20261224.md + routeA_final.json：独立验证STOPPED（用户/Codex路径A裁定+t6 gate_passed=false+t5追上判据False+t9 NOT_SUFFICIENT）；
+  早期检测降为应用探索/案例分析；主贡献固定=运行条件引导健康基准建模与动态响应校正；七项主成果；锁定条件最终状态（六条形式满足但STOPPED）。
+- 原 方案决策文件_20261224.md（t3含t5附记）与 lock_conditions.json 为历史冻结记录，不反向修改。
+- t5附记已在原决策文件第六节/第七节条件3（auditor append-only）；t7定稿为最终整合。
+- SHA256SUMS.txt 重生成覆盖定稿新增件；config_snapshot.json 增补定稿引用与SHA。

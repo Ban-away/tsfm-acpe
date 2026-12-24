@@ -1,0 +1,21 @@
+2026-12-24 17:54:21 ENV {"python": "3.12.3", "torch": "2.8.0+cu128", "cuda": "12.8", "gpus_used": [0, 1, 2, 3, 4], "disk_free_gib": 24.69710922241211, "host": "autodl-container-6d25459816-f48891eb", "time": "2026-12-24 17:54:21", "step_budget": 24300}
+2026-12-24 17:54:21 SENS_QUEUE {'DS04.e8sens_42': 'pending', 'DS04.e8sens_123': 'pending', 'DS04.e8sens_789': 'pending', 'DS02.e8sens_42': 'pending', 'DS02.e8sens_123': 'pending', 'DS02.e8sens_789': 'pending'}
+2026-12-24 17:54:21 GPU0 START DS04.e8sens_42 ep=89 pid=20942
+2026-12-24 17:54:21 GPU1 START DS04.e8sens_123 ep=89 pid=20943
+2026-12-24 17:54:21 GPU2 START DS04.e8sens_789 ep=89 pid=20944
+2026-12-24 17:54:21 GPU3 START DS02.e8sens_42 ep=124 pid=20945
+2026-12-24 17:54:21 GPU4 START DS02.e8sens_123 ep=124 pid=20946
+2026-12-24 20:12:31 GPU3 END DS02.e8sens_42 exit=0 verified=True
+2026-12-24 20:12:31 GPU3 START DS02.e8sens_789 ep=124 pid=25569
+2026-12-24 20:17:04 GPU0 END DS04.e8sens_42 exit=0 verified=True
+2026-12-24 20:17:04 GPU0 no pending, exit
+2026-12-24 20:17:15 GPU1 END DS04.e8sens_123 exit=0 verified=True
+2026-12-24 20:17:15 GPU1 no pending, exit
+2026-12-24 20:18:47 GPU4 END DS02.e8sens_123 exit=0 verified=True
+2026-12-24 20:18:47 GPU4 no pending, exit
+2026-12-24 20:19:04 GPU2 END DS04.e8sens_789 exit=0 verified=True
+2026-12-24 20:19:04 GPU2 no pending, exit
+2026-12-24 22:30:19 GPU3 END DS02.e8sens_789 exit=0 verified=True
+2026-12-24 22:30:19 GPU3 no pending, exit
+2026-12-24 22:30:19 ALL_6_VERIFIED, running e8_sens_eval.py
+2026-12-24 22:30:20 SENS_EVAL exit 0

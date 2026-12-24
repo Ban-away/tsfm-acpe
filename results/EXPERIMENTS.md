@@ -17,3 +17,4 @@
 | MIN-S4-M1-20261029 | 2026-10-29 | nogit | `configs/m1.yaml` | - | G1✗,G1b✗,G2✓,G3✗,G4✓,G5✓ | PARTIAL | `runs/MIN-S4-M1-20261029/metrics.json` | - |
 | ARCHIVE-gaspath-e8-lock-1224-20261224 | 2026-12-24 | (本提交) | E8_PROTOCOL.md + frozen_protocol.json | SHA256SUMS: E8 141项冻结/全量184+归档件, joint 201项 | 六锁定条件形式满足; E2无达标优胜结构; age门控未满足 | HOLD-不放行 | results/gaspath_e8_lock_1224/ | labels 0/9 ready; t5 steelman补充待附记 |
 | AUDIT-gaspath-data-audit-1224-20261224 | 2026-12-24 | (本提交) | t9判据audit_verdict.json | t8 SHA256SUMS 67/83逐位+14npz服务器端+2日志增长 | 完整性PASS; 早期检测充分性NOT_SUFFICIENT | NOT_RELEASED-早期检测/有条件-富通道基准 | results/gaspath_data_audit_1224/ | 独立HOLD不变; labels 0/9 |
+| FINAL-gaspath-e8-lock-1224-路径A定稿-20261224 | 2026-12-24 | (本提交) | 路径A定稿routeA_final.json | t5 69项+t6 19项+e2 14项SHA256 | 六条件形式满足; 独立验证STOPPED; 早期检测降应用探索 | FINAL-路径A定稿 | results/gaspath_e8_lock_1224/ | 用户裁定停止54任务; labels 0/9 |

@@ -1,0 +1,91 @@
+{
+ "tasks": {
+  "DS04.e8sens_42": {
+   "family": "DS04",
+   "seed": 42,
+   "ep": 89,
+   "steps_per_ep": 275,
+   "status": "done",
+   "gpu": 0,
+   "pid": 20942,
+   "cmd": "/root/miniconda3/bin/python -u e8_sens_train.py --family DS04 --seed 42 --gpu 0 --ep 89",
+   "start": "2026-12-24 17:54:21",
+   "end": "2026-12-24 20:17:02",
+   "exit": 0
+  },
+  "DS04.e8sens_123": {
+   "family": "DS04",
+   "seed": 123,
+   "ep": 89,
+   "steps_per_ep": 275,
+   "status": "done",
+   "gpu": 1,
+   "pid": 20943,
+   "cmd": "/root/miniconda3/bin/python -u e8_sens_train.py --family DS04 --seed 123 --gpu 1 --ep 89",
+   "start": "2026-12-24 17:54:21",
+   "end": "2026-12-24 20:17:14",
+   "exit": 0
+  },
+  "DS04.e8sens_789": {
+   "family": "DS04",
+   "seed": 789,
+   "ep": 89,
+   "steps_per_ep": 275,
+   "status": "done",
+   "gpu": 2,
+   "pid": 20944,
+   "cmd": "/root/miniconda3/bin/python -u e8_sens_train.py --family DS04 --seed 789 --gpu 2 --ep 89",
+   "start": "2026-12-24 17:54:21",
+   "end": "2026-12-24 20:19:03",
+   "exit": 0
+  },
+  "DS02.e8sens_42": {
+   "family": "DS02",
+   "seed": 42,
+   "ep": 124,
+   "steps_per_ep": 197,
+   "status": "done",
+   "gpu": 3,
+   "pid": 20945,
+   "cmd": "/root/miniconda3/bin/python -u e8_sens_train.py --family DS02 --seed 42 --gpu 3 --ep 124",
+   "start": "2026-12-24 17:54:21",
+   "end": "2026-12-24 20:12:30",
+   "exit": 0
+  },
+  "DS02.e8sens_123": {
+   "family": "DS02",
+   "seed": 123,
+   "ep": 124,
+   "steps_per_ep": 197,
+   "status": "done",
+   "gpu": 4,
+   "pid": 20946,
+   "cmd": "/root/miniconda3/bin/python -u e8_sens_train.py --family DS02 --seed 123 --gpu 4 --ep 124",
+   "start": "2026-12-24 17:54:21",
+   "end": "2026-12-24 20:18:46",
+   "exit": 0
+  },
+  "DS02.e8sens_789": {
+   "family": "DS02",
+   "seed": 789,
+   "ep": 124,
+   "steps_per_ep": 197,
+   "status": "done",
+   "gpu": 3,
+   "pid": 25569,
+   "cmd": "/root/miniconda3/bin/python -u e8_sens_train.py --family DS02 --seed 789 --gpu 3 --ep 124",
+   "start": "2026-12-24 20:12:31",
+   "end": "2026-12-24 22:30:18",
+   "exit": 0
+  }
+ },
+ "step_budget": 24300,
+ "gpus": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "created": "2026-12-24 17:54:21"
+}

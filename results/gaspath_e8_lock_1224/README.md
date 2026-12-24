@@ -30,3 +30,10 @@
 ## 校验注意
 
 本目录 .gitattributes 设 `* -text`（禁CRLF转换）：SHA256SUMS 按 LF 原始字节计算，克隆后请直接校验，勿做行尾转换。
+
+## t7 最终定稿（2026-12-24）
+
+- 新增 `detection_appexplor_1224/`（t6 路径A固定协议检测应用探索：逐机组DS02/DS04+负对照+gate_passed=false+晚段正面结果）。
+- 新增 `e8_sens_1224/`（t5 E8基线steelman 3×算力敏感性：6run+三方对比+独立核实；权重/残差仅MANIFEST）。
+- `e2_decision_1224/` 增补 方案决策文件_路径A定稿_20261224.md + routeA_final.json：**独立验证STOPPED**，早期检测降为应用探索/案例分析，主贡献固定，七项主成果。
+- 总清单见 `ARCHIVE_MANIFEST_FINAL_20261224.md`。

@@ -1,0 +1,5 @@
+2026-12-24 17:39:35 CMD /root/miniconda3/bin/python -u e8_sens_train.py --family DS04 --seed 123 --gpu 2 --ep 89 CUDA_VISIBLE_DEVICES=2
+2026-12-24 17:39:41 DS04 seed 123 gpu 2 n_train 17593 n_val 3716 n_test 59489 EP 89 SENSITIVITY budget 24300
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  54%|█████▎    | 91/170 [00:00<00:00, 888.75it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 903.69it/s]
+2026-12-24 17:39:41 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-24 17:41:16 Ep 1/89 recon=147.34239 kl=302.31009 (94s)

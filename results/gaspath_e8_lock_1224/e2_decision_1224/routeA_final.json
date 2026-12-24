@@ -1,0 +1,60 @@
+{
+  "decision_date": "2026-12-24",
+  "finalized_by": "integrator (t7)",
+  "authority": [
+    "用户/Codex 路径A裁定（t6报告记录）：锁定健康基准建模方案，停止54任务独立验证，早期检测降为应用探索",
+    "t6 gate_evaluation.json: gate_passed=false",
+    "t5 sens_caught_up.csv: DS02/DS04 追上判据均False（auditor独立核实+裁定）",
+    "t9 audit_verdict.json: 早期检测充分性NOT_SUFFICIENT",
+    "captain t7 指令定稿"
+  ],
+  "relation_to_original": "方案决策文件_20261224.md（t3含t5附记）为历史冻结记录继续有效；本定稿为最终整合，不反向修改原冻结文件",
+  "independent_validation": "STOPPED",
+  "lock_released": false,
+  "lock_released_will_issue_under_current_ruling": false,
+  "early_detection_positioning": "应用探索/案例分析/开放挑战（非主要贡献，不宣称早期检测优势，不再追加调参/重训/新规则）",
+  "main_contribution": "运行条件引导的健康基准建模与动态响应校正",
+  "detection_chapter": "正面结果（晚段AUC .91-.98四数据集全面优于原方案+0.056~+0.121）+ 诚实局限（早期未过预注册门控：DS02 clean10=0/4、DS04初期AUC≈.495近随机且机龄混淆未排除）并列",
+  "title_decision": "时序大模型驱动去留暂不据此改（原方案已复现，独立验证停止未做）",
+  "scope_limit": "全部结论限于公开仿真数据，不外推实机",
+  "seven_main_results": [
+    {"id": 1, "result": "健康基准建模主贡献成立", "evidence": "联合both dynerr .0085-.0091，优于base降幅8.28/4.22/17.17/19.36%，较E8低3-10×（t1/t3验证）"},
+    {"id": 2, "result": "晚段/已建立退化检测全面优于原方案", "evidence": "晚段AUC .9136/.7605/.9625/.9842，joint-E8 +0.056/+0.094/+0.121/+0.089，HPTLPT≈原论文.98（t6独立重算24数值一致）"},
+    {"id": 3, "result": "E1核心结构全量复核与审计通过", "evidence": "48 runs，72检查0失败，7表重算一致，协议冻结v1.0（t1）"},
+    {"id": 4, "result": "E2公平比较诚实负面结果", "evidence": "联合vs外接full-zero互不支配，无达标优胜结构；联合vs base全达标；外接臂更正full-zero；同预算无需补训（t3）"},
+    {"id": 5, "result": "E8严格复现+3×算力steelman归因稳健", "evidence": "12run 8100步+6run 24300步；3×算力仍err 3.62×/3.82×、by10=0→非欠训，改进来自新任务/新结构（t2/t5）"},
+    {"id": 6, "result": "机龄混淆诚实报告+早期门控失败", "evidence": "DS04早期扣时间项-.177/-.290，time-only 4/4，受控配对DS04=0，DS02 clean10=0/4，gate_passed=false→停止早期检测优化（t6/age）"},
+    {"id": 7, "result": "气路数据完备性+充分性审计", "evidence": "完整性PASS；早期检测信息NOT_SUFFICIENT（可容许通道全14子集早期AUC<0.60；AGTF30 X_v=1.0健康衍生泄漏）→不放行早期检测多通道实验（t9）"}
+  ],
+  "six_lock_conditions_formally_met": true,
+  "six_conditions_note": "条件3经t5 steelman强化（非欠训归因稳健）；形式满足非放行充分条件",
+  "stop_reasons": [
+    "E2预注册选择标准无达标优胜结构（锁定任一构成事后选择）",
+    "路径A证据路径经t6补充分析耗尽：gate_passed=false（DS02 clean10=0/4 + DS04机龄混淆未排除）",
+    "用户/Codex裁定停止54任务独立验证",
+    "独立子集labels前置0/9 ready"
+  ],
+  "restart_requirements": [
+    "明确书面授权（路径B：captain/用户书面豁免E2不劣于外接判据与age门控）",
+    "补齐9独立子集labels（label-builder，绝不补造）",
+    "新预注册证据（如独立早期退化实测、DS04超机龄受控配对）",
+    "captain写入LOCK_RELEASED(all_lock_conditions_met=true+captain_authorized=true)；审计方不自行放宽"
+  ],
+  "channel_constraints": {
+    "admissible_inputs": "W4工况 + X_s14物理传感器",
+    "targets": ["Wf", "T50", "T30", "Ps30", "Nf"],
+    "forbidden_inputs": "X_v14健康衍生虚拟量（含喘振裕度）+ T10健康参数（标签）",
+    "rich_channel_baseline_modeling": "有条件放行新预注册臂（不宣称早期检测，冻结评估协议不变，以冻结E1(W4)为参照）",
+    "early_detection_multichannel_experiments": "NOT_RELEASED"
+  },
+  "gate_evaluation_t6": {
+    "DS02_clean10_family_mean": 0.0,
+    "DS04_early_adjusted_corr_joint": -0.1774,
+    "DS04_early_adjusted_corr_external": -0.2896,
+    "DS04_age_confounding_resolved": false,
+    "gate_passed": false
+  },
+  "sens_caught_up_t5": {"DS02": false, "DS04": false, "criterion": "sens_err<=E1_err*1.10 且 sens_by10>=E1_by10", "DS02_err_ratio": 3.62, "DS04_err_ratio": 3.82},
+  "t9_audit": {"completeness": "PASS", "early_detection_sufficiency": "NOT_SUFFICIENT", "release_early_detection": "NOT_RELEASED"},
+  "evidence_dirs": ["joint_1224", "e8_1224", "e8_sens_1224", "detection_appexplor_1224", "e2_decision_1224", "gaspath_data_audit", "stage5_1224", "age_1224", "dyn_1360226"]
+}

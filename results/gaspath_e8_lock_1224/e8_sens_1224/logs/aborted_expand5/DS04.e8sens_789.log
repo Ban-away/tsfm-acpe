@@ -1,0 +1,3 @@
+2026-12-24 17:39:41 DS04 seed 789 gpu 4 n_train 17593 n_val 3716 n_test 59489 EP 89 SENSITIVITY budget 24300
+2026-12-24 17:39:41 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-24 17:41:15 Ep 1/89 recon=114.46625 kl=258.36781 (94s)
