@@ -1,0 +1,7 @@
+candidate,control,c1_error_not_worse_x4,c2_improved_ge2,c3_fp100_DS02_DS04_not_increased,c4_clean10_up_NC_and_AG,all_pass
+joint_both,external_fullzero,False,False,True,True,False
+external_fullzero,joint_both,True,True,False,False,False
+joint_both,e1_base,True,True,True,True,True
+external_fullzero,e1_base,True,True,False,False,False
+joint_both,original_e8,True,True,False,True,False
+external_fullzero,original_e8,True,True,False,False,False

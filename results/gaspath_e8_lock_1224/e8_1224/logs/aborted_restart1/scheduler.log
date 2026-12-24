@@ -1,0 +1,6 @@
+2026-12-24 14:42:18 ENV {"python": "3.12.3", "torch": "2.8.0+cu128", "cuda": "12.8", "ngpu": 5, "gpu_names": ["NVIDIA GeForce RTX 2080 Ti", "NVIDIA GeForce RTX 2080 Ti", "NVIDIA GeForce RTX 2080 Ti", "NVIDIA GeForce RTX 2080 Ti", "NVIDIA GeForce RTX 2080 Ti"], "code_commit": "5f7c72a497b670d354c66438eedcc45de47376b5", "disk_free_gib": 52.23036193847656, "host": "autodl-container-6d25459816-f48891eb", "time": "2026-12-24 14:42:15", "chronos": "2.3.3.dev0", "chronos_path": "/root/autodl-tmp/chronos-src/src/chronos/__init__.py"}
+2026-12-24 14:42:18 QUEUE {'HPC.e8_42': 'pending', 'HPC.e8_123': 'pending', 'HPC.e8_789': 'pending', 'HPTLPT.e8_42': 'pending', 'HPTLPT.e8_123': 'pending', 'HPTLPT.e8_789': 'pending', 'DS04.e8_42': 'pending', 'DS04.e8_123': 'pending', 'DS04.e8_789': 'pending', 'DS02.e8_42': 'pending', 'DS02.e8_123': 'pending', 'DS02.e8_789': 'pending'}
+2026-12-24 14:42:18 GPU0 START HPC.e8_42 ep=5 pid=14928
+2026-12-24 14:42:18 GPU2 START HPC.e8_42 ep=5 pid=14929
+2026-12-24 14:42:24 GPU0 END HPC.e8_42 exit=0 verified=False
+2026-12-24 14:42:24 GPU0 START HPC.e8_789 ep=5 pid=14936

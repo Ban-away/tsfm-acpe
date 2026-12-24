@@ -1,0 +1,17 @@
+# e2_decision_1224 / E2公平比较+方案决策 阶段 progress.log
+# 性质：t4归档整合索引（2026-12-24，integrator）。原始控制台记录 e2_summary_console.log 原样保留。
+# 阶段：E2公平比较汇总 + 方案决策文件 + 锁定条件评估（t3 auditor）
+
+[t3] e2_summary.py（CPU，只读归档）：统一冻结协议 measures.score 先种子后机组等权
+     输入：joint_1224/final.csv(mean) + stage5_1224/methods.csv + e8_1224/e8_methods.csv(e8/e8orig,mean) + age_1224/summary.csv等
+     交叉核对：stage5 vs final.csv full-zero/full-scale 最大差 6.9e-10
+     E8完整性：methods(mean)==unit三种子等权聚合、ensemble单独核对、summary.json一致、9文件SHA256复核
+     产出：e2_comparison.csv e2_criteria.csv e2_age_protocol.csv lock_conditions.json 方案决策文件_20261224.md
+[决策] 独立验证 HOLD（不放行54任务）；六条锁定条件形式均满足但结构固定被E2选择标准+age预注册门控阻塞；labels前置0/9 ready
+[更正记录] 外接臂实为full-zero（任务文本chronos-fixed误标）；任务书§一外接DS02/DS04误差混用age-ensemble口径，统一为mean口径
+[t4] 独立重算（t4_stats.py）：E2 comparison==重构（差0）、criteria矩阵一致、lock main_metrics一致（差0）、
+     四方案unit_metrics等权==metrics（NaN-free列）；metrics.csv / unit_metrics.csv 生成
+[状态] COMPLETE。failed_tasks.csv 空（e2_summary.py全部断言通过，无失败任务）。
+
+== e2_summary_console.log 关键行（原文摘录）==
+

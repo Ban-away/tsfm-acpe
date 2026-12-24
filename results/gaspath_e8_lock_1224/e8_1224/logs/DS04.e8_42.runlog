@@ -1,0 +1,9 @@
+2026-12-24 15:39:25 CMD /root/miniconda3/bin/python -u e8_train.py --family DS04 --seed 42 --gpu 1 --ep 30 CUDA_VISIBLE_DEVICES=1
+2026-12-24 15:39:31 DS04 seed 42 gpu 1 n_train 17593 n_val 3716 n_test 59489 EP 30
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  51%|█████     | 86/170 [00:00<00:00, 834.55it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 843.58it/s]
+2026-12-24 15:39:31 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-24 15:41:06 Ep 1/30 recon=155.86271 kl=252.20817 (95s)
+2026-12-24 15:55:20 Ep 10/30 recon=30.30801 kl=260.52439 (948s)
+2026-12-24 16:11:11 Ep 20/30 recon=22.09434 kl=284.13874 (1900s)
+2026-12-24 16:27:04 Ep 30/30 recon=17.64174 kl=255.85409 (2853s)
+2026-12-24 16:28:56 DONE DS04.e8_42 train_s 2852.7 eval_s 110.9 val_mae 0.040189

@@ -1,0 +1,48 @@
+2026-12-24 14:45:24 ENV {"python": "3.12.3", "torch": "2.8.0+cu128", "cuda": "12.8", "ngpu": 5, "gpu_names": ["NVIDIA GeForce RTX 2080 Ti", "NVIDIA GeForce RTX 2080 Ti", "NVIDIA GeForce RTX 2080 Ti", "NVIDIA GeForce RTX 2080 Ti", "NVIDIA GeForce RTX 2080 Ti"], "code_commit": "5f7c72a497b670d354c66438eedcc45de47376b5", "disk_free_gib": 52.23031997680664, "host": "autodl-container-6d25459816-f48891eb", "time": "2026-12-24 14:45:21", "chronos": "2.3.3.dev0", "chronos_path": "/root/autodl-tmp/chronos-src/src/chronos/__init__.py"}
+2026-12-24 14:45:24 QUEUE {'HPC.e8_42': 'pending', 'HPC.e8_123': 'pending', 'HPC.e8_789': 'pending', 'HPTLPT.e8_42': 'pending', 'HPTLPT.e8_123': 'pending', 'HPTLPT.e8_789': 'pending', 'DS04.e8_42': 'pending', 'DS04.e8_123': 'pending', 'DS04.e8_789': 'pending', 'DS02.e8_42': 'pending', 'DS02.e8_123': 'pending', 'DS02.e8_789': 'pending'}
+2026-12-24 14:45:24 GPU0 START HPC.e8_42 ep=5 pid=15125
+2026-12-24 14:45:24 GPU1 START HPC.e8_123 ep=5 pid=15126
+2026-12-24 14:45:24 GPU2 START HPC.e8_789 ep=5 pid=15127
+2026-12-24 14:45:24 GPU3 START HPTLPT.e8_42 ep=5 pid=15128
+2026-12-24 14:45:24 GPU4 START HPTLPT.e8_123 ep=5 pid=15129
+2026-12-24 15:39:19 GPU0 END HPC.e8_42 exit=0 verified=True
+2026-12-24 15:39:19 GPU0 START HPTLPT.e8_789 ep=5 pid=16643
+2026-12-24 15:39:25 GPU1 END HPC.e8_123 exit=0 verified=True
+2026-12-24 15:39:25 GPU1 START DS04.e8_42 ep=30 pid=16649
+2026-12-24 15:39:39 GPU3 END HPTLPT.e8_42 exit=0 verified=True
+2026-12-24 15:39:39 GPU3 START DS04.e8_123 ep=30 pid=16675
+2026-12-24 15:40:18 GPU2 END HPC.e8_789 exit=0 verified=True
+2026-12-24 15:40:18 GPU2 START DS04.e8_789 ep=30 pid=16703
+2026-12-24 15:42:15 GPU4 END HPTLPT.e8_123 exit=0 verified=True
+2026-12-24 15:42:15 GPU4 START DS02.e8_42 ep=42 pid=16763
+2026-12-24 16:27:58 GPU3 END DS04.e8_123 exit=0 verified=True
+2026-12-24 16:27:58 GPU3 START DS02.e8_123 ep=42 pid=17902
+2026-12-24 16:28:59 GPU1 END DS04.e8_42 exit=0 verified=True
+2026-12-24 16:28:59 GPU1 START DS02.e8_789 ep=42 pid=17938
+2026-12-24 16:30:31 GPU2 END DS04.e8_789 exit=0 verified=True
+2026-12-24 16:30:31 GPU2 no pending tasks, worker exit
+2026-12-24 16:32:08 GPU4 END DS02.e8_42 exit=0 verified=True
+2026-12-24 16:32:08 GPU4 no pending tasks, worker exit
+2026-12-24 16:34:20 GPU0 END HPTLPT.e8_789 exit=0 verified=True
+2026-12-24 16:34:20 GPU0 no pending tasks, worker exit
+2026-12-24 17:15:26 GPU3 END DS02.e8_123 exit=0 verified=True
+2026-12-24 17:15:26 GPU3 no pending tasks, worker exit
+2026-12-24 17:17:26 GPU1 END DS02.e8_789 exit=0 verified=True
+2026-12-24 17:17:26 GPU1 no pending tasks, worker exit
+2026-12-24 17:17:26 ALL_12_VERIFIED, running e8_eval.py
+                   err   dynerr  nearerr      auc  earlyauc     fp100     by10     by20  clean10
+family model                                                                                    
+DS02   e8      0.03170  0.07664  0.00946  0.82795   0.55440   1.08670  0.00000  0.33333  0.00000
+       e8orig  0.00394  0.01045  0.00025  0.89114   0.64380   6.73080  0.41667  1.00000  0.00000
+       e8win   0.01917  0.03878  0.00683  0.89329   0.63500  13.03191  0.00000  0.83333  0.00000
+DS04   e8      0.03040  0.07663  0.01012  0.64180   0.48954   0.15418  0.00000  0.16667  0.00000
+       e8orig  0.00279  0.00791  0.00024  0.64753   0.50561   4.20808  0.16667  0.50000  0.08333
+       e8win   0.02022  0.04081  0.00841  0.68146   0.50544   3.44292  0.00000  0.33333  0.00000
+HPC    e8      0.03129  0.07903  0.01112  0.80147   0.51774   0.00000  0.00000  0.00000  0.00000
+       e8orig  0.00223  0.00614  0.00033  0.85955   0.50834   2.58427  0.33333  0.51852  0.03704
+       e8win   0.01920  0.03589  0.00950  0.86520   0.51085   1.07800  0.22222  0.31481  0.07407
+HPTLPT e8      0.03624  0.09336  0.01213  0.85464   0.54441   0.02970  0.00000  0.00000  0.00000
+       e8orig  0.00344  0.00985  0.00037  0.90434   0.53271   1.47644  0.07407  0.35185  0.01852
+       e8win   0.02308  0.04589  0.00997  0.90104   0.55476   1.69264  0.01852  0.18519  0.00000
+E8_EVAL_DONE
+2026-12-24 17:17:30 E8_EVAL exit 0

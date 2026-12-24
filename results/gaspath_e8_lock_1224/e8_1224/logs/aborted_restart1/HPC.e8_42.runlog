@@ -1,0 +1,8 @@
+2026-12-24 14:42:18 CMD /root/miniconda3/bin/python -u e8_train.py --family HPC --seed 42 --gpu 0 --ep 5 CUDA_VISIBLE_DEVICES=0
+2026-12-24 14:42:18 CMD /root/miniconda3/bin/python -u e8_train.py --family HPC --seed 42 --gpu 2 --ep 5 CUDA_VISIBLE_DEVICES=2
+2026-12-24 14:42:18 CMD /root/miniconda3/bin/python -u e8_train.py --family HPC --seed 42 --gpu 1 --ep 5 CUDA_VISIBLE_DEVICES=1
+2026-12-24 14:42:23 CLAIM exists, another worker owns this task; exit2026-12-24 14:42:23 CLAIM exists, another worker owns this task; exit
+
+2026-12-24 14:42:25 HPC seed 42 gpu 2 n_train 104625 n_val 28579 n_test 208043 EP 5
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 90/170 [00:00<00:00, 875.90it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 863.19it/s]
+2026-12-24 14:42:25 DM 768 head_params 840320 enc_params 119477664 film_params 640

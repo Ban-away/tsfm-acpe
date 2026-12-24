@@ -1,0 +1,96 @@
+{
+ "note": "E2重算所需小型参照输入（服务器权威字节）。大文件（权重/残差/npz/h5/tgz）仅SHA256清单，见各阶段SHA256SUMS。",
+ "server_root": "/root/autodl-tmp",
+ "server": "connect.nmb1.seetacloud.com:33261",
+ "files": {
+  "stage5_methods.csv": {
+   "source": "stage5_1224/methods.csv",
+   "sha256": "9e85712297f9decda6137d87a2158629a0577cca2cc58268fe11141187a4c836"
+  },
+  "stage5_units.csv": {
+   "source": "stage5_1224/units.csv",
+   "sha256": "f44d9708cbf59eff869f959d1397aac12b007dc18b180443f474a28041d8433b"
+  },
+  "age_summary.csv": {
+   "source": "age_1224/summary.csv",
+   "sha256": "e06d0373d3f3698549493f26be70a70080c4e851d714bafaf4afa4098adde7b8"
+  },
+  "age_noise_summary.csv": {
+   "source": "age_1224/noise_summary.csv",
+   "sha256": "2d273323218cb64274375ed1b7c247691313463cb64f057a083d9bb96a084d73"
+  },
+  "age_status.json": {
+   "source": "age_1224/status.json",
+   "sha256": "3c8662b16e6f6170c8e177755be3af142defcd26a4c711c7e2d11b5709ed9d58"
+  },
+  "age_control.csv": {
+   "source": "age_1224/age_control.csv",
+   "sha256": "b53db64afc1fe81169cfb940eb0d513e17b06f641e620706d320122eb1420333"
+  },
+  "age_matched.csv": {
+   "source": "age_1224/matched.csv",
+   "sha256": "8b31ef0fa4c3c084fc1a572432f072e2562f2431200279807c790b47e2cb8c50"
+  },
+  "age_paired.csv": {
+   "source": "age_1224/paired.csv",
+   "sha256": "554a03722bf44380b20cffdc128b5923d00bef80090969362b80d434cf9d795a"
+  },
+  "dyn_prep.py": {
+   "source": "dyn_1360226/prep.py",
+   "sha256": "ee6c95f4bb22f364c0bfb6740a70b85cbb553c77043a9fb7cfd7a4ea1720c6d8"
+  },
+  "dyn_DS02.json": {
+   "source": "dyn_1360226/DS02.json",
+   "sha256": "af340766de593f854e9245f4cb9906dac1415bc5d8273c345972eeac1c75c76e"
+  },
+  "dyn_DS04.json": {
+   "source": "dyn_1360226/DS04.json",
+   "sha256": "3503348a173a9cf12ecb0fe3e6f11fff4b0fd4433b6142122446f5de0f714351"
+  },
+  "dyn_HPC.json": {
+   "source": "dyn_1360226/HPC.json",
+   "sha256": "d2cb4172168e41242a2dd382f5e38e4fd73f2c709dde76c1a05ecab3fbe9f65d"
+  },
+  "dyn_HPTLPT.json": {
+   "source": "dyn_1360226/HPTLPT.json",
+   "sha256": "daf44d89383b08ec0be9c6a1051591e0241323ee54b765ce20099b67a6d49ff8"
+  },
+  "dyn_coverage.csv": {
+   "source": "dyn_1360226/coverage.csv",
+   "sha256": "732d8944724ffb7b8121cd3f473fee72187df3c803bdc86a57df3e4239a1f143"
+  },
+  "dyn_engines.csv": {
+   "source": "dyn_1360226/engines.csv",
+   "sha256": "2d872ebf03c64baebd94e26dc7fd3b78ff6be2cdce8d25a58750c38adfba92b7"
+  },
+  "dyn_event_units.csv": {
+   "source": "dyn_1360226/event_units.csv",
+   "sha256": "3300da3513843ecd3c00458c6fad645ee8fa1eb05b68180afb72e1606c72f7fe"
+  },
+  "dyn_events.csv": {
+   "source": "dyn_1360226/events.csv",
+   "sha256": "ada029b0b10889c727f19bb7acd7b0f37d107808db1f0ab5b166ae130d29f84a"
+  },
+  "dyn_metrics.csv": {
+   "source": "dyn_1360226/metrics.csv",
+   "sha256": "8af1fb76c6c0dd0e552f43f6ca815afac66519088bf3e76fcb22b16aeafb05b5"
+  },
+  "dyn_paired.csv": {
+   "source": "dyn_1360226/paired.csv",
+   "sha256": "f16e7f1860ccda4fc42f9c40fb796b02628e01e6eefd83ad127390f0e89c9854"
+  },
+  "dyn_strat.csv": {
+   "source": "dyn_1360226/strat.csv",
+   "sha256": "242796d1818e4b066113b5e1a7fe3bd9c6fa4159b2da690d0848ffeb31dfa330"
+  },
+  "dyn_strat_units.csv": {
+   "source": "dyn_1360226/strat_units.csv",
+   "sha256": "9a28e558f4ff3c1779017d23b8fdc708674f02b7f8ede9ac2767b4706f79c317"
+  }
+ },
+ "large_files_manifest_only": {
+  "e8_1224": "SHA256SUMS.txt(141项冻结)+SHA256SUMS_FULL.txt(全量)；.pt/.npy/.npz不上传",
+  "joint_1224": "SHA256SUMS.txt；.pt/.npy/.npz/.tgz不上传",
+  "dyn_1360226": "{DS02,DS04,HPC,HPTLPT}.npz共1.7GB保留服务器；SHA256见PROVENANCE_LARGE.json"
+ }
+}

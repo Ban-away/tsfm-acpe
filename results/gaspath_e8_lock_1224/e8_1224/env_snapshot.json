@@ -1,0 +1,19 @@
+{
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "ngpu": 5,
+  "gpu_names": [
+    "NVIDIA GeForce RTX 2080 Ti",
+    "NVIDIA GeForce RTX 2080 Ti",
+    "NVIDIA GeForce RTX 2080 Ti",
+    "NVIDIA GeForce RTX 2080 Ti",
+    "NVIDIA GeForce RTX 2080 Ti"
+  ],
+  "code_commit": "5f7c72a497b670d354c66438eedcc45de47376b5",
+  "disk_free_gib": 52.23031997680664,
+  "host": "autodl-container-6d25459816-f48891eb",
+  "time": "2026-12-24 14:45:21",
+  "chronos": "2.3.3.dev0",
+  "chronos_path": "/root/autodl-tmp/chronos-src/src/chronos/__init__.py"
+}

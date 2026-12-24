@@ -1,0 +1,33 @@
+2026-12-24 14:45:24 ENV {"python": "3.12.3", "torch": "2.8.0+cu128", "cuda": "12.8", "ngpu": 5, "gpu_names": ["NVIDIA GeForce RTX 2080 Ti", "NVIDIA GeForce RTX 2080 Ti", "NVIDIA GeForce RTX 2080 Ti", "NVIDIA GeForce RTX 2080 Ti", "NVIDIA GeForce RTX 2080 Ti"], "code_commit": "5f7c72a497b670d354c66438eedcc45de47376b5", "disk_free_gib": 52.23031997680664, "host": "autodl-container-6d25459816-f48891eb", "time": "2026-12-24 14:45:21", "chronos": "2.3.3.dev0", "chronos_path": "/root/autodl-tmp/chronos-src/src/chronos/__init__.py"}
+2026-12-24 14:45:24 QUEUE {'HPC.e8_42': 'pending', 'HPC.e8_123': 'pending', 'HPC.e8_789': 'pending', 'HPTLPT.e8_42': 'pending', 'HPTLPT.e8_123': 'pending', 'HPTLPT.e8_789': 'pending', 'DS04.e8_42': 'pending', 'DS04.e8_123': 'pending', 'DS04.e8_789': 'pending', 'DS02.e8_42': 'pending', 'DS02.e8_123': 'pending', 'DS02.e8_789': 'pending'}
+2026-12-24 14:45:24 GPU0 START HPC.e8_42 ep=5 pid=15125
+2026-12-24 14:45:24 GPU1 START HPC.e8_123 ep=5 pid=15126
+2026-12-24 14:45:24 GPU2 START HPC.e8_789 ep=5 pid=15127
+2026-12-24 14:45:24 GPU3 START HPTLPT.e8_42 ep=5 pid=15128
+2026-12-24 14:45:24 GPU4 START HPTLPT.e8_123 ep=5 pid=15129
+2026-12-24 15:39:19 GPU0 END HPC.e8_42 exit=0 verified=True
+2026-12-24 15:39:19 GPU0 START HPTLPT.e8_789 ep=5 pid=16643
+2026-12-24 15:39:25 GPU1 END HPC.e8_123 exit=0 verified=True
+2026-12-24 15:39:25 GPU1 START DS04.e8_42 ep=30 pid=16649
+2026-12-24 15:39:39 GPU3 END HPTLPT.e8_42 exit=0 verified=True
+2026-12-24 15:39:39 GPU3 START DS04.e8_123 ep=30 pid=16675
+2026-12-24 15:40:18 GPU2 END HPC.e8_789 exit=0 verified=True
+2026-12-24 15:40:18 GPU2 START DS04.e8_789 ep=30 pid=16703
+2026-12-24 15:42:15 GPU4 END HPTLPT.e8_123 exit=0 verified=True
+2026-12-24 15:42:15 GPU4 START DS02.e8_42 ep=42 pid=16763
+2026-12-24 16:27:58 GPU3 END DS04.e8_123 exit=0 verified=True
+2026-12-24 16:27:58 GPU3 START DS02.e8_123 ep=42 pid=17902
+2026-12-24 16:28:59 GPU1 END DS04.e8_42 exit=0 verified=True
+2026-12-24 16:28:59 GPU1 START DS02.e8_789 ep=42 pid=17938
+2026-12-24 16:30:31 GPU2 END DS04.e8_789 exit=0 verified=True
+2026-12-24 16:30:31 GPU2 no pending tasks, worker exit
+2026-12-24 16:32:08 GPU4 END DS02.e8_42 exit=0 verified=True
+2026-12-24 16:32:08 GPU4 no pending tasks, worker exit
+2026-12-24 16:34:20 GPU0 END HPTLPT.e8_789 exit=0 verified=True
+2026-12-24 16:34:20 GPU0 no pending tasks, worker exit
+2026-12-24 17:15:26 GPU3 END DS02.e8_123 exit=0 verified=True
+2026-12-24 17:15:26 GPU3 no pending tasks, worker exit
+2026-12-24 17:17:26 GPU1 END DS02.e8_789 exit=0 verified=True
+2026-12-24 17:17:26 GPU1 no pending tasks, worker exit
+2026-12-24 17:17:26 ALL_12_VERIFIED, running e8_eval.py
+2026-12-24 17:17:30 E8_EVAL exit 0

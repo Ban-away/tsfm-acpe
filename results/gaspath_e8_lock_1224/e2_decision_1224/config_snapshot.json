@@ -1,0 +1,71 @@
+{
+ "stage": "E2公平比较汇总+方案决策+锁定条件评估（e2_decision_1224）",
+ "generated_by": "integrator (t4)",
+ "generated_date": "2026-12-24",
+ "decision": {
+  "date": "2026-12-24",
+  "independent_validation": "HOLD",
+  "lock_released_recommended": false,
+  "formally_all_six_met": true,
+  "hold_reasons": [
+   "E2预注册选择标准：联合vs外接互不支配，无任何结构全达标（e2_criteria.csv）；锁定任一结构构成事后选择",
+   "age_1224预注册门控未满足：alarm_candidates=[]，DS04超机龄受控配对=0（DS02仅2对），protocol.md明文未满足不启用其他子集",
+   "独立子集labels数据前置缺失（0/9 ready），须先经label-builder生成，绝不补造"
+  ],
+  "unlock_paths": {
+   "A_evidence": "开发集补充预注册实验使某候选同时满足E2选择标准与age门控，再修订决策文件放行",
+   "B_authorization": "captain/用户书面裁定锁定joint both为正式配置并显式豁免E2不劣于外接判据与age门控（早期检测标注待验证/探索性），补齐9子集labels后由captain写LOCK_RELEASED(all_lock_conditions_met=true+captain_authorized=true)；审计方不自行放宽预注册规则"
+  }
+ },
+ "criteria_definitions": {
+  "c1": "四组dynerr不劣于对照（<= +1e-9）",
+  "c2": "至少两组dynerr改善（< -1e-9）",
+  "c3": "DS02和DS04 fp100不增加",
+  "c4": "至少一组N-CMAPSS和一组AGTF30 clean10提高"
+ },
+ "aggregation": "冻结evaljoint口径：groupby(family,model,type).mean(skipna)；先种子后机组等权（NaN-free列两序等价）；hours参考only（混合检出按已检出(unit,seed)行均值）",
+ "input_sha256": {
+  "joint_1224/final.csv": "a7bc40d11b30ee5fbb02dfdbbb0b27efec60bfbb5dd0fa5d70c2075dda7c147d",
+  "joint_1224/final_unit.csv": "d56dfe4fa83ccfb32fd1994db2ace9516fe094634935610932c10ad521113dd9",
+  "joint_1224/frozen_protocol.json": "40b5cf6ffb82e0daf0c3bd4ab0cc54912ffbaede8444bf08a3a7b2be3c591072",
+  "joint_1224/measures.py": "f47c34eff43502a79c867cc0bc955e1759ee7f3824a992cf033abd770a9555cd",
+  "joint_1224/evaljoint.py": "4fe5d0b9e10e5354ae2e4a7004a86eb70fe6f4b4c18eed109358bdb022925f85",
+  "stage5_1224/methods.csv": "9e85712297f9decda6137d87a2158629a0577cca2cc58268fe11141187a4c836",
+  "stage5_1224/units.csv": "f44d9708cbf59eff869f959d1397aac12b007dc18b180443f474a28041d8433b",
+  "e8_1224/e8_methods.csv": "80599f82593c67f9738258de4bb115d6cdf63c9f270bd8efe427bf9236766e19",
+  "e8_1224/e8_unit.csv": "874fab6a4bad7e4c3278bb000daed219f7a9418971847e7a5fac0afc3f8473f2",
+  "e8_1224/e8_summary.json": "e9c4279422546da637f99f1f15cca7f9f285fbc92c1170c15208b566bb40f0bb",
+  "e8_1224/E8_PROTOCOL.md": "f1c3883a24b624f9aa079fe7fa1d02d53f3ba6910eb6d5c1c93823638f3cc1b5",
+  "age_1224/summary.csv": "e06d0373d3f3698549493f26be70a70080c4e851d714bafaf4afa4098adde7b8",
+  "age_1224/noise_summary.csv": "2d273323218cb64274375ed1b7c247691313463cb64f057a083d9bb96a084d73",
+  "age_1224/status.json": "3c8662b16e6f6170c8e177755be3af142defcd26a4c711c7e2d11b5709ed9d58",
+  "e2_decision_1224/e2_summary.py": "8634de7ee6e6bb4ed4b51d6dc95853cd11e7cbbad86bac8a0d41d66c2629f1a8"
+ },
+ "six_conditions": {
+  "1_DS02_DS04_fair_comparison": {
+   "met": true,
+   "note": "比较已完成（统一冻结协议+同预算核查）；选择标准在联合vs外接指定对比中无任何结构全达标，负面结果如实记录"
+  },
+  "2_age_negative_control_reported": {
+   "met": true,
+   "note": "age_1224报告+age_control.csv；DS04早期扣时间项相关联合−.177/外接−.290，时间-only对照4/4，混淆未排除"
+  },
+  "3_original_scheme_strict_replication": {
+   "met": true,
+   "note": "t2 12run exit0+SHA256+预注册8100步；captain裁定(a)维持现E8（全微调原生范式，8ep/1200选轮平价仅适用联合vs外接）；t5 steelman 3×算力补充中"
+  },
+  "4_alarm_rule_frozen": {
+   "met": true,
+   "note": "点级P99(higher)+连续三次同航班+航班边界清零+6000点/百小时；探索性航班级/校准规则明确排除"
+  },
+  "5_weights_and_result_scripts_verified": {
+   "met": true,
+   "note": "t1 72检查0失败+7表重算一致；t2 SHA256+e8_eval字节一致；t3 E8聚合/summary/9文件SHA256复核+stage5交叉核对<1e-9"
+  },
+  "6_no_reverse_modification_from_independent": {
+   "met": true,
+   "note": "未触碰独立子集；LOCK_RELEASED absent全部拒发；0/9 ready缺labels"
+  }
+ },
+ "evidence_manifest": "SHA256SUMS.txt"
+}

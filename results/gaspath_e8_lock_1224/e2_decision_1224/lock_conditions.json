@@ -1,0 +1,322 @@
+{
+ "decision_date": "2026-12-24",
+ "decided_by": "auditor (t3), captain ruling (a) on E8 budget scope",
+ "authority": "实验任务总清单_联合模型与独立验证.md §4",
+ "normative_protocol": "joint_1224/frozen_protocol.json (t1 frozen; uploaded to server)",
+ "independent_validation": "HOLD",
+ "lock_released_recommended": false,
+ "six_conditions": {
+  "1_DS02_DS04_fair_comparison": {
+   "met": true,
+   "note": "比较已完成（统一冻结协议+同预算核查）；选择标准在联合vs外接指定对比中无任何结构全达标，负面结果如实记录"
+  },
+  "2_age_negative_control_reported": {
+   "met": true,
+   "note": "age_1224报告+age_control.csv；DS04早期扣时间项相关联合−.177/外接−.290，时间-only对照4/4，混淆未排除"
+  },
+  "3_original_scheme_strict_replication": {
+   "met": true,
+   "note": "t2 12run exit0+SHA256+预注册8100步；captain裁定(a)维持现E8（全微调原生范式，8ep/1200选轮平价仅适用联合vs外接）；t5 steelman 3×算力补充中"
+  },
+  "4_alarm_rule_frozen": {
+   "met": true,
+   "note": "点级P99(higher)+连续三次同航班+航班边界清零+6000点/百小时；探索性航班级/校准规则明确排除"
+  },
+  "5_weights_and_result_scripts_verified": {
+   "met": true,
+   "note": "t1 72检查0失败+7表重算一致；t2 SHA256+e8_eval字节一致；t3 E8聚合/summary/9文件SHA256复核+stage5交叉核对<1e-9"
+  },
+  "6_no_reverse_modification_from_independent": {
+   "met": true,
+   "note": "未触碰独立子集；LOCK_RELEASED absent全部拒发；0/9 ready缺labels"
+  }
+ },
+ "formally_all_six_met": true,
+ "hold_reasons": [
+  "E2预注册选择标准：联合vs外接互不支配，无任何结构全达标（e2_criteria.csv）；锁定任一结构构成事后选择",
+  "age_1224预注册门控未满足：alarm_candidates=[]，DS04超机龄受控配对=0（DS02仅2对），protocol.md明文未满足不启用其他子集",
+  "独立子集labels数据前置缺失（0/9 ready），须先经label-builder生成，绝不补造"
+ ],
+ "e2_criteria_matrix": [
+  {
+   "candidate": "joint_both",
+   "control": "external_fullzero",
+   "c1_error_not_worse_x4": false,
+   "c2_improved_ge2": false,
+   "c3_fp100_DS02_DS04_not_increased": true,
+   "c4_clean10_up_NC_and_AG": true,
+   "all_pass": false
+  },
+  {
+   "candidate": "external_fullzero",
+   "control": "joint_both",
+   "c1_error_not_worse_x4": true,
+   "c2_improved_ge2": true,
+   "c3_fp100_DS02_DS04_not_increased": false,
+   "c4_clean10_up_NC_and_AG": false,
+   "all_pass": false
+  },
+  {
+   "candidate": "joint_both",
+   "control": "e1_base",
+   "c1_error_not_worse_x4": true,
+   "c2_improved_ge2": true,
+   "c3_fp100_DS02_DS04_not_increased": true,
+   "c4_clean10_up_NC_and_AG": true,
+   "all_pass": true
+  },
+  {
+   "candidate": "external_fullzero",
+   "control": "e1_base",
+   "c1_error_not_worse_x4": true,
+   "c2_improved_ge2": true,
+   "c3_fp100_DS02_DS04_not_increased": false,
+   "c4_clean10_up_NC_and_AG": false,
+   "all_pass": false
+  },
+  {
+   "candidate": "joint_both",
+   "control": "original_e8",
+   "c1_error_not_worse_x4": true,
+   "c2_improved_ge2": true,
+   "c3_fp100_DS02_DS04_not_increased": false,
+   "c4_clean10_up_NC_and_AG": true,
+   "all_pass": false
+  },
+  {
+   "candidate": "external_fullzero",
+   "control": "original_e8",
+   "c1_error_not_worse_x4": true,
+   "c2_improved_ge2": true,
+   "c3_fp100_DS02_DS04_not_increased": false,
+   "c4_clean10_up_NC_and_AG": false,
+   "all_pass": false
+  }
+ ],
+ "age_gate_status": {
+  "development_only": true,
+  "joint_age_pairs": {
+   "DS02": 2,
+   "DS04": 0
+  },
+  "alarm_candidates": [],
+  "independent_validation": "HOLD"
+ },
+ "candidate_registry": {
+  "primary_development_candidate": "joint_1224 both（唯一相对E1 base全达标；DS04零误报；clean10在3/4族优于外接；误差高于外接如实标注）",
+  "retained_error_side_controls": [
+   "stage5_1224 full-zero",
+   "stage5_1224 full-scale"
+  ],
+  "original_scheme_baseline": "e8_1224（8100步预算，captain裁定(a)）",
+  "external_arm_label_correction": "任务文本chronos-fixed为误标；实际外接恒定参照=full-zero（age/E1代码核实）"
+ },
+ "main_metrics": {
+  "joint_both": {
+   "DS02": {
+    "dynerr": 0.008919759,
+    "err": 0.0068912446,
+    "fp100": 1.1368249660199143,
+    "alarms": 0.5833333333333334,
+    "clean10": 0.0,
+    "by10": 0.25,
+    "by20": 0.5,
+    "hours": 35.90965277777778,
+    "earlyauc": 0.637434214505396,
+    "auc": 0.896243996211782
+   },
+   "DS04": {
+    "dynerr": 0.009063319,
+    "err": 0.007777454,
+    "fp100": 0.0,
+    "alarms": 0.0,
+    "clean10": 0.25,
+    "by10": 0.25,
+    "by20": 0.25,
+    "hours": 47.14856481481482,
+    "earlyauc": 0.4954174565610165,
+    "auc": 0.7241793844913444
+   },
+   "HPC": {
+    "dynerr": 0.0088293515,
+    "err": 0.0085904235,
+    "fp100": 1.3241574803104696,
+    "alarms": 0.8333333333333334,
+    "clean10": 0.2592592592592592,
+    "by10": 0.3888888888888889,
+    "by20": 0.6296296296296297,
+    "hours": 20.751224279835387,
+    "earlyauc": 0.6114819828899516,
+    "auc": 0.932755602148607
+   },
+   "HPTLPT": {
+    "dynerr": 0.008514552,
+    "err": 0.008217383,
+    "fp100": 0.932053118089758,
+    "alarms": 0.5740740740740741,
+    "clean10": 0.2962962962962963,
+    "by10": 0.3518518518518518,
+    "by20": 0.7592592592592593,
+    "hours": 14.19639403292181,
+    "earlyauc": 0.6330677845615879,
+    "auc": 0.9504576655010069
+   }
+  },
+  "external_fullzero": {
+   "DS02": {
+    "dynerr": 0.008642697,
+    "err": 0.0065673753,
+    "fp100": 1.2075150240584591,
+    "alarms": 0.6666666666666666,
+    "clean10": 0.0,
+    "by10": 0.0,
+    "by20": 0.4166666666666667,
+    "hours": 31.066875,
+    "earlyauc": 0.6429757595080073,
+    "auc": 0.8950769200821099
+   },
+   "DS04": {
+    "dynerr": 0.00855786,
+    "err": 0.007147645,
+    "fp100": 2.6644226033171767,
+    "alarms": 1.4166666666666667,
+    "clean10": 0.0,
+    "by10": 0.0,
+    "by20": 0.0833333333333333,
+    "hours": 51.34842592592593,
+    "earlyauc": 0.4960183257073106,
+    "auc": 0.7308947842241102
+   },
+   "HPC": {
+    "dynerr": 0.008312347,
+    "err": 0.008073542,
+    "fp100": 1.0619459961996602,
+    "alarms": 0.6851851851851852,
+    "clean10": 0.2407407407407407,
+    "by10": 0.3703703703703703,
+    "by20": 0.6111111111111112,
+    "hours": 21.077788065843624,
+    "earlyauc": 0.6330565975597605,
+    "auc": 0.9393944442027982
+   },
+   "HPTLPT": {
+    "dynerr": 0.0082044955,
+    "err": 0.007883786,
+    "fp100": 0.6440320040987786,
+    "alarms": 0.3888888888888889,
+    "clean10": 0.2592592592592592,
+    "by10": 0.2962962962962963,
+    "by20": 0.7222222222222222,
+    "hours": 15.67218621399177,
+    "earlyauc": 0.6565587719230266,
+    "auc": 0.9560914969377058
+   }
+  },
+  "original_e8": {
+   "DS02": {
+    "dynerr": 0.07663601,
+    "err": 0.031697836,
+    "fp100": 1.0866953590218211,
+    "alarms": 0.5833333333333334,
+    "clean10": 0.0,
+    "by10": 0.0,
+    "by20": 0.3333333333333333,
+    "hours": 57.58588383838384,
+    "earlyauc": 0.5544028624466212,
+    "auc": 0.8279480976928318
+   },
+   "DS04": {
+    "dynerr": 0.076631784,
+    "err": 0.030398438,
+    "fp100": 0.1541782300339192,
+    "alarms": 0.0833333333333333,
+    "clean10": 0.0,
+    "by10": 0.0,
+    "by20": 0.1666666666666666,
+    "hours": 123.84436507936508,
+    "earlyauc": 0.4895439565478722,
+    "auc": 0.6418019329214756
+   },
+   "HPC": {
+    "dynerr": 0.079034865,
+    "err": 0.03128901,
+    "fp100": 0.0,
+    "alarms": 0.0,
+    "clean10": 0.0,
+    "by10": 0.0,
+    "by20": 0.0,
+    "hours": 144.41979629629628,
+    "earlyauc": 0.5177386895179266,
+    "auc": 0.801471860589221
+   },
+   "HPTLPT": {
+    "dynerr": 0.093360566,
+    "err": 0.036235273,
+    "fp100": 0.0297009118179928,
+    "alarms": 0.0185185185185185,
+    "clean10": 0.0,
+    "by10": 0.0,
+    "by20": 0.0,
+    "hours": 101.12437134502925,
+    "earlyauc": 0.544411292963577,
+    "auc": 0.8546422347178029
+   }
+  },
+  "e1_base": {
+   "DS02": {
+    "dynerr": 0.009724596,
+    "err": 0.0076117595,
+    "fp100": 2.509281461274415,
+    "alarms": 1.25,
+    "clean10": 0.1666666666666666,
+    "by10": 0.4166666666666667,
+    "by20": 0.5,
+    "hours": 28.96296296296296,
+    "earlyauc": 0.6353754545397079,
+    "auc": 0.9000389449992662
+   },
+   "DS04": {
+    "dynerr": 0.009462937,
+    "err": 0.007943028,
+    "fp100": 0.0,
+    "alarms": 0.0,
+    "clean10": 0.0,
+    "by10": 0.0,
+    "by20": 0.0,
+    "hours": 76.27229166666667,
+    "earlyauc": 0.4954309782453026,
+    "auc": 0.7256172784725777
+   },
+   "HPC": {
+    "dynerr": 0.010660051,
+    "err": 0.00974691,
+    "fp100": 2.430573554302782,
+    "alarms": 1.5,
+    "clean10": 0.1666666666666666,
+    "by10": 0.2962962962962963,
+    "by20": 0.6851851851851852,
+    "hours": 19.89406378600823,
+    "earlyauc": 0.5876124392985501,
+    "auc": 0.923447167803055
+   },
+   "HPTLPT": {
+    "dynerr": 0.010558547,
+    "err": 0.009504105,
+    "fp100": 1.6836056036908886,
+    "alarms": 0.9444444444444444,
+    "clean10": 0.1666666666666666,
+    "by10": 0.2962962962962963,
+    "by20": 0.6851851851851852,
+    "hours": 15.70415637860082,
+    "earlyauc": 0.6052435581066719,
+    "auc": 0.941751610625562
+   }
+  }
+ },
+ "unlock_paths": {
+  "A_evidence": "开发集补充预注册实验使某候选同时满足E2选择标准与age门控，再修订决策文件放行",
+  "B_authorization": "captain/用户书面裁定锁定joint both为正式配置并显式豁免E2不劣于外接判据与age门控（早期检测标注待验证/探索性），补齐9子集labels后由captain写LOCK_RELEASED(all_lock_conditions_met=true+captain_authorized=true)；审计方不自行放宽预注册规则"
+ },
+ "contribution_statement": "主贡献=运行条件引导的健康基准建模与动态响应校正；早期退化检测=待验证应用结果；DS04必须随机龄混淆一并报告；结论限于公开仿真数据",
+ "pending_supplement": "t5基线steelman（原方案3×算力DS02/DS04×3种子）完成后以补充证据附记，不改变HOLD方向"
+}

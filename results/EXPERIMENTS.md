@@ -15,3 +15,4 @@
 | MIN-S2-m0-20261029 | 2026-10-29 | nogit | `configs/m0.yaml` | - | G1✗,G1b✗,G2✗,G3✓,G4✓,G5✓ | PARTIAL | `runs/MIN-S2-m0-20261029/metrics.json` | - |
 | MIN-S4-M1-20261029 | 2026-10-29 | nogit | `configs/m1.yaml` | - | G1✗,G1b✗,G2✗,G3✓,G4✓,G5✓ | PARTIAL | `runs/MIN-S4-M1-20261029/metrics.json` | - |
 | MIN-S4-M1-20261029 | 2026-10-29 | nogit | `configs/m1.yaml` | - | G1✗,G1b✗,G2✓,G3✗,G4✓,G5✓ | PARTIAL | `runs/MIN-S4-M1-20261029/metrics.json` | - |
+| ARCHIVE-gaspath-e8-lock-1224-20261224 | 2026-12-24 | (本提交) | E8_PROTOCOL.md + frozen_protocol.json | SHA256SUMS: E8 141项冻结/全量184+归档件, joint 201项 | 六锁定条件形式满足; E2无达标优胜结构; age门控未满足 | HOLD-不放行 | results/gaspath_e8_lock_1224/ | labels 0/9 ready; t5 steelman补充待附记 |

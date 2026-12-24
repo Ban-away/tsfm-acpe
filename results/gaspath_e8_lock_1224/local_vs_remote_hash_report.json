@@ -1,0 +1,70 @@
+{
+ "joint_1224": {
+  "manifest_entries": 201,
+  "ok": 185,
+  "mismatch": [],
+  "missing_local": [
+   "DS02.123.claim",
+   "DS02.42.claim",
+   "DS02.789.claim",
+   "DS04.123.claim",
+   "DS04.42.claim",
+   "DS04.789.claim",
+   "HPC.123.claim",
+   "HPC.42.claim",
+   "HPC.789.claim",
+   "HPTLPT.123.claim",
+   "HPTLPT.42.claim",
+   "HPTLPT.789.claim",
+   "split.base.claim",
+   "split.both.claim",
+   "split.c.claim",
+   "split.q.claim"
+  ],
+  "local_extra_not_in_remote_manifest": [
+   "DS02.tgz.sha256",
+   "DS04.tgz.sha256",
+   "E1_audit_results.json",
+   "E1_verification.md",
+   "HPC.tgz.sha256",
+   "HPTLPT.tgz.sha256",
+   "audit_e1.py",
+   "audit_e1_console.log",
+   "delay.pdf",
+   "delay.png",
+   "plot.py",
+   "preview.png",
+   "results.tgz.sha256",
+   "verification.txt",
+   "verify.py",
+   "联合模型与早期退化检出复核.md"
+  ]
+ },
+ "stage5_1224": {
+  "manifest_entries": 7,
+  "ok": 7,
+  "mismatch": [],
+  "missing_local": []
+ },
+ "age_1224": {
+  "manifest_entries": 15,
+  "ok": 15,
+  "mismatch": [],
+  "missing_local": []
+ },
+ "dyn_1360226": {
+  "manifest_entries": 12,
+  "ok": 4,
+  "mismatch": [
+   "coverage.csv",
+   "engines.csv",
+   "event_units.csv",
+   "events.csv",
+   "metrics.csv",
+   "paired.csv",
+   "strat.csv",
+   "strat_units.csv"
+  ],
+  "missing_local": []
+ }
+}

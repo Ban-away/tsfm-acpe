@@ -1,0 +1,19 @@
+{
+ "dyn_1360226/DS02.npz": {
+  "bytes": 103729166,
+  "sha256": "7c32ec23c41f0027c13fbbf60303e8376812af83f03531cd699b3ec3c13a5c6d"
+ },
+ "dyn_1360226/DS04.npz": {
+  "bytes": 170969298,
+  "sha256": "d6457ab29c9bdb2d77ccd366e2e75ec1397a7ce14d34b0481cab443d53f91270"
+ },
+ "dyn_1360226/HPC.npz": {
+  "bytes": 722079382,
+  "sha256": "a6a35bc738716528dcce734e5782c5838d601a4e9e6dc32877a2299625f1353e"
+ },
+ "dyn_1360226/HPTLPT.npz": {
+  "bytes": 700540618,
+  "sha256": "b2fd039c3c2d4a8bdf5d070bc6a8fa6b6acb210b600de2116766c290183546c9"
+ },
+ "note": "服务器权威SHA256（2026-12-24 t4采集）；大npz保留服务器/root/autodl-tmp/dyn_1360226，不上传Gitee"
+}

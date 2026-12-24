@@ -1,0 +1,511 @@
+{
+ "stage": "E1复核验证（joint_1224）",
+ "generated_by": "integrator (t4)",
+ "generated_date": "2026-12-24",
+ "nature": "归档配置快照：冻结协议全文 + 关键脚本/证据SHA256；不改动任何原始证据",
+ "frozen_protocol_sha256": "40b5cf6ffb82e0daf0c3bd4ab0cc54912ffbaede8444bf08a3a7b2be3c591072",
+ "frozen_protocol": {
+  "protocol_name": "gaspath_degradation_frozen_protocol",
+  "version": "1.0",
+  "frozen_date": "2026-12-24",
+  "frozen_by": "auditor (team gaspath-e8-lock-1224, task t1)",
+  "purpose": "E1已验证协议的形式化冻结，供E8原方案严格复现与E2公平比较复用。E8必须复用本文件的数据/训练/阈值/报警/汇总协议，仅替换模型结构（VAE+FiLM+解码器重构+原始异常分数）。",
+  "source_documents": [
+   "实验任务总清单_联合模型与独立验证.md",
+   "dyn_1360226/动态健康基准验证报告.md",
+   "joint_1224/联合模型与早期退化检出复核.md"
+  ],
+  "provenance_sha256": {
+   "joint_1224/DS02.tgz": "16c8ac17a6a12292c05b42d2f0c7eb469ffefae5c0a978526f84d7d47cade386",
+   "joint_1224/DS04.tgz": "cc2c1ac8869bc4357b8084a8062abb1b91224de6a2352ce29775e00fb1e48f06",
+   "joint_1224/HPC.tgz": "095ed634a99f28f6d89fbed3f685768c78d119a2aa0b5a248bfa0a5a94b9ccb1",
+   "joint_1224/HPTLPT.tgz": "e90a8e790846cf372595e074c32d44353061b92a83a6803d92a590039832ef49",
+   "joint_1224/results.tgz": "2738936b2d34374cb4fd4522920707e65cbb4a5068b87d3b5d0e98a48da7eee6"
+  },
+  "datasets": {
+   "development": [
+    "DS02",
+    "DS04",
+    "HPC",
+    "HPTLPT"
+   ],
+   "independent_HOLD": [
+    "DS01",
+    "DS03",
+    "DS05",
+    "DS06",
+    "DS08a",
+    "DS08c",
+    "HPT",
+    "LPCHPC",
+    "ALL"
+   ],
+   "independent_status": "HOLD：任务书§4六条锁定条件未全部满足前禁止启动（见lock_conditions）"
+  },
+  "unit_split": {
+   "authority": "dyn_1360226/{f}.json 航班清单（与 role_pilot_0040422/{f}.json 逐字节一致，已核对）；prep.py 按 part 字段划分；机组互斥已验证",
+   "DS02": {
+    "train": [
+     2,
+     5,
+     10,
+     16
+    ],
+    "val": [
+     18
+    ],
+    "test": [
+     11,
+     14,
+     15,
+     20
+    ]
+   },
+   "DS04": {
+    "train": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "val": [
+     6
+    ],
+    "test": [
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "HPC": {
+    "train": [
+     12,
+     15,
+     17,
+     18,
+     19,
+     21,
+     23,
+     25,
+     26,
+     27,
+     28,
+     29,
+     31,
+     32,
+     33,
+     34,
+     36,
+     37,
+     38,
+     39,
+     42,
+     43,
+     44,
+     46,
+     47,
+     49,
+     50,
+     51,
+     52,
+     54,
+     56,
+     58,
+     59
+    ],
+    "val": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     13
+    ],
+    "test": [
+     1,
+     10,
+     11,
+     14,
+     16,
+     20,
+     22,
+     24,
+     30,
+     35,
+     40,
+     41,
+     45,
+     48,
+     53,
+     55,
+     57,
+     60
+    ]
+   },
+   "HPTLPT": {
+    "train": [
+     17,
+     19,
+     20,
+     22,
+     24,
+     26,
+     27,
+     28,
+     31,
+     32,
+     33,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     57,
+     58
+    ],
+    "val": [
+     5,
+     6,
+     7,
+     8,
+     13,
+     14,
+     15,
+     16,
+     18
+    ],
+    "test": [
+     1,
+     2,
+     3,
+     4,
+     9,
+     10,
+     11,
+     12,
+     21,
+     23,
+     25,
+     29,
+     30,
+     34,
+     55,
+     56,
+     59,
+     60
+    ]
+   }
+  },
+  "window_protocol": {
+   "sampling_rate_hz": 1,
+   "context_length_points": 128,
+   "decision_interval_seconds": 60,
+   "window_ends": "每航班从第128个采样点(索引127)起，每60点取一个窗口末端：ends=arange(b+127, b+n, 60)；尾部不足一个间隔舍弃",
+   "no_cross_flight": true,
+   "decision_point": "窗口末端（最后一个观测点），不使用未来量测",
+   "train_windows": "训练机组全部健康标签航班的健康窗口（全量，不抽样）",
+   "val_windows": "验证机组全部健康窗口",
+   "test_windows": "测试机组完整健康→退化过程全部窗口",
+   "window_counts": {
+    "DS02": {
+     "train": 12569,
+     "val": 3194,
+     "test": 33258,
+     "flights_train_val_test": [
+      63,
+      16,
+      268
+     ]
+    },
+    "DS04": {
+     "train": 17593,
+     "val": 3716,
+     "test": 59489,
+     "flights_train_val_test": [
+      89,
+      16,
+      344
+     ]
+    },
+    "HPC": {
+     "train": 104625,
+     "val": 28579,
+     "test": 208043,
+     "flights_train_val_test": [
+      794,
+      218,
+      1417
+     ]
+    },
+    "HPTLPT": {
+     "train": 108523,
+     "val": 29218,
+     "test": 193327,
+     "flights_train_val_test": [
+      808,
+      223,
+      1340
+     ]
+    }
+   },
+   "info_columns": [
+    "part(0train/1val/2test)",
+    "unit",
+    "cycle(航班序号)",
+    "hs(1健康/0退化)",
+    "elapsed(健康=-1；退化=占总退化历时比例0→1)",
+    "end_offset(窗末端在航班内偏移)"
+   ]
+  },
+  "variables": {
+   "inputs_operating_conditions": [
+    "高度 alt",
+    "马赫数 Mach",
+    "进口总温 T2",
+    "N-CMAPSS: TRA；AGTF30: N1_target(修正风扇转速请求)"
+   ],
+   "input_channel_order": [
+    "alt",
+    "Mach",
+    "T2",
+    "TRA或N1_target"
+   ],
+   "healthy_responses": [
+    "Wf(燃油流量)",
+    "T50(低压涡轮出口总温)",
+    "T30(高压压气机出口总温)",
+    "Ps30(高压压气机出口静压)",
+    "Nf(风扇物理转速)"
+   ],
+   "response_source_indices_X_s": [
+    13,
+    3,
+    1,
+    8,
+    11
+   ],
+   "forbidden_inputs": [
+    "退化标签/hs",
+    "部件效率与流量修正量",
+    "HI/RUL",
+    "参考性能裕度(margin_T45等)",
+    "当前及历史实测响应(Wf/T50/T30/Ps30/Nf)不得进入健康基准模型输入"
+   ],
+   "note": "N1_target是控制请求，Nf是实测转速，二者不是同一量；TRA/N1_target来自来源记录，不能视为随机独立干预"
+  },
+  "normalization_and_static_baseline": {
+   "authority": "dyn_1360226/{f}.meta.npz（E8必须直接复用，不得重新拟合）",
+   "response_normalization": "y=(Y-ym)/sy，ym/sy为健康训练集响应均值/标准差",
+   "sy": {
+    "DS02": [
+     0.5524,
+     50.3722,
+     55.7251,
+     43.004,
+     140.6772
+    ],
+    "DS04": [
+     0.7285,
+     60.1594,
+     66.642,
+     55.6627,
+     183.9541
+    ],
+    "HPC": [
+     0.2599,
+     61.8164,
+     75.3702,
+     81.0958,
+     181.5932
+    ],
+    "HPTLPT": [
+     0.2617,
+     62.4349,
+     75.8896,
+     81.8532,
+     183.2443
+    ]
+   },
+   "input_normalization": "x=(x-center)/sd（健康训练窗统计）",
+   "static_baseline": "仅当前4项条件的三次完全多项式岭回归（正则0.001，含截距与全部1/2/3次组合项），在全部健康训练窗拟合；beta存于meta；残差res=y-poly@beta",
+   "training_target_scale": "meta['scale']=健康训练静态残差逐通道标准差；训练目标=res/scale",
+   "scale": {
+    "DS02": [
+     0.00749,
+     0.02856,
+     0.00864,
+     0.00511,
+     0.00642
+    ],
+    "DS04": [
+     0.00723,
+     0.024,
+     0.01397,
+     0.00574,
+     0.00807
+    ],
+    "HPC": [
+     0.01388,
+     0.02983,
+     0.02059,
+     0.01408,
+     0.01607
+    ],
+    "HPTLPT": [
+     0.01393,
+     0.03023,
+     0.02036,
+     0.01401,
+     0.01595
+    ]
+   },
+   "dynamic_grouping": "大幅调节组=窗口最近60秒操纵量(TRA/N1_target)极差严格高于健康训练点该极差的P75界限cut；其余为低幅组。cut: DS02=1.6699104, DS04=1.8456879, HPC=21.29309, HPTLPT=20.998596（原始量纲）。meta['dyn']为逐验证/测试窗布尔标记。低幅组不保证热力稳态。"
+  },
+  "e1_reference_training_protocol": {
+   "note": "E1神经头训练细节（供复现核对；E8替换结构但数据/种子/轮数/验证选轮协议必须一致）",
+   "backbone": "Chronos-2前11层冻结（fp16编码缓存），第12层汇总标记(REG)注意力+新增查询投影与响应头",
+   "head_features": "末端4项条件 + 7组滞后差(滞后1/2/4/8/16/32/64秒，即索引126/125/123/119/111/95/63)共32维",
+   "arms": {
+    "base": "基础",
+    "q": "条件查询(4项条件投影加到时间注意力查询)",
+    "c": "恒定历史参照扣除(全零标准化窗口编码为参照，滞后差置零)",
+    "both": "q+c联合"
+   },
+   "seeds": [
+    42,
+    123,
+    789
+   ],
+   "optimizer": "AdamW lr=0.003 weight_decay=0.001",
+   "batch_size": 384,
+   "epochs": 8,
+   "loss": "L1(mean|pred-res/scale|)，梯度裁剪1.0(error_if_nonfinite)",
+   "epoch_selection": "固定1200个健康验证窗（np.random.default_rng(42).choice(len(va),1200,replace=False)，与训练种子无关）上L1最小者保存",
+   "both_sanity": "恒定参照+滞后差置零时输出恒为0（断言<1e-6）",
+   "mutual_exclusion": "joint.py按(数据集,种子).claim、split.py按split.<mode>.claim互斥领取；输出已存在则跳过；每卡一任务",
+   "train_window_counts_verified": {
+    "DS02": 12569,
+    "DS04": 17593,
+    "HPC": 104625,
+    "HPTLPT": 108523
+   }
+  },
+  "scoring_and_threshold_protocol": {
+   "authority": "joint_1224/measures.py（E8必须逐式复用）",
+   "score": "s=max_c |e_c - median(e_c[健康验证窗])| / max(median(|e_c-median|)[健康验证窗], 1e-7)，c遍历5个响应通道；e为原始残差（sy归一量纲）",
+   "threshold": "thr=健康验证机组分数的P99（np.quantile(s[va],0.99,method='higher')）；阈值只能由健康验证机组确定，禁止用测试或退化数据",
+   "alarm_rule": "连续三个判断点越限(s>thr)且三点同航班(cycle相同)触发；同一连续越限段只计一次事件（上升沿）；航班边界清零",
+   "fp100": "健康期事件数/健康有效判断点数×6000（每百小时6000点：60秒间隔×100小时）",
+   "early_stage": "退化窗且elapsed<0.1（退化总运行历时前10%）",
+   "detection_metrics": "by10/by20=首次退化后报警时刻≤10/20运行小时；clean10=by10且健康期零报警事件；hours=首次报警运行小时；hit=全程是否检出",
+   "auc": "逐机组计算后等权平均；earlyauc=健康窗vs初期退化窗；dynauc仅大幅调节组内部",
+   "error_metrics": "err=健康窗平均绝对残差(5通道等权,sy归一)；dynerr=大幅调节组健康误差；lowerr=低幅组；nearerr=close(range.npz strength==0)组"
+  },
+  "aggregation_protocol": {
+   "primary": "先按种子汇总，再按测试机组等权汇总（evaljoint.py type='mean'：逐(种子,机组)行等权平均，各种子机组齐全时等价于种子→机组两级等权）",
+   "ensemble_variant": "type='ensemble'：先平均三种子残差再评价（与多数投票不同，须分别标注）",
+   "unit_level_tables": "final_unit.csv/AGunit.csv/NCunit.csv保留逐机组结果",
+   "statistical_caution": "同机组窗口时间相关，不能把判断点当独立样本；机组才是统计单位"
+  },
+  "exploratory_flight_level_rule_NOT_frozen": {
+   "note": "AG.csv/NC.csv所用detect.py航班级规则属于探索性分析（个人前五航班校正、0.4指数平滑、收缩协方差、每6000健康点1次预算阈值、连续两航班越限航班末报警），在多种规则中筛得，不得作为E8/独立验证的冻结报警规则；冻结规则为上文点级P99+连续三次+航班边界清零",
+   "ag_models": [
+    "reg",
+    "full-zero",
+    "full-scale",
+    "base",
+    "q",
+    "c",
+    "both"
+   ],
+   "nc_extra_models": [
+    "env",
+    "sensor",
+    "oracle",
+    "both+sensor",
+    "full-zero+sensor",
+    "reg+sensor"
+   ]
+  },
+  "e8_reuse_requirements": [
+   "复用dyn_1360226/{f}.npz窗口与meta.npz静态基准/归一化（本地归档缺原始窗口npz，须在服务器原目录或按prep.py+航班JSON重建并核对meta）",
+   "相同机组划分、相同全量健康训练窗、相同1200健康验证窗选轮、相同种子42/123/789、相同8轮预算",
+   "相同阈值协议（仅健康验证机组P99）与点级连续三次报警规则、航班边界清零、每百小时6000点折算",
+   "记录参数量、训练成本、健康误差、误报率、早期检出率；保存配置/命令/环境/日志/权重/逐点残差/指标表/SHA256",
+   "互斥领取，每卡一任务，启动前检查输出存在且校验通过，禁重复启动",
+   "原方案VAE/FiLM/解码器可见当前响应，与仅工况输入的健康基准不可直接比误差，须按E2主指标（健康误报事件数、无误报且10h内检出率、首次报警时间、大幅调节健康误差）公平比较并注明输入差异"
+  ],
+  "known_caveats": {
+   "DS04_age_confounding": "仅累计运行时间对照在DS04达4/4无误报及时检出（航班序号3/4）；DS04健康期→退化后10h扣除时间一次/二次项后Spearman相关：联合−.177、外接−.290（age_1224/机龄与误报验证报告.md）。不得把DS04高检出率写成气路识别能力。",
+   "DS02_healthy_false_alarms": "DS02健康期误报未解决（神经投票1次误报航班；温压路径3次）；要求零误报时DS02仅1/4及时检出。",
+   "early_detection_status": "初期AUC：DS02≈.637、DS04≈.495(近随机)、HPC≈.611、HPTLPT≈.633；早期退化检测只能作为待验证应用结果，主要贡献表述为运行条件引导的健康基准建模与动态响应校正。",
+   "external_reference": "上轮外接恒定参照(full-zero/full-scale, stage5_1224)健康误差仍低于本轮联合模型，最终结构未锁定，待E2/E8。"
+  },
+  "lock_conditions_status": {
+   "authority": "实验任务总清单_联合模型与独立验证.md §4",
+   "1_DS02_DS04_fair_comparison": "未完成（E2待汇总）",
+   "2_age_negative_control_reported": "已完成（age_1224 E3-E7 COMPLETE，机龄混淆已如实报告）",
+   "3_original_scheme_strict_replication": "未完成（E8待执行）",
+   "4_alarm_rule_frozen": "本文件冻结点级主规则（P99+连续三次+航班边界清零）；航班级探索规则明确排除",
+   "5_weights_and_result_script_verified": "已完成（本任务t1：48权重+48残差有限、SHA256通过、7张结果表全部由残差重算一致，见E1_verification.md）",
+   "6_no_reverse_modification_from_independent": "持续遵守（未载入任何独立子集）",
+   "independent_validation": "HOLD（条件1、3未满足）"
+  }
+ },
+ "models": [
+  "base",
+  "q",
+  "c",
+  "both",
+  "jointReg(ensemble-only)"
+ ],
+ "seeds": [
+  42,
+  123,
+  789
+ ],
+ "key_script_sha256": {
+  "measures.py": "f47c34eff43502a79c867cc0bc955e1759ee7f3824a992cf033abd770a9555cd",
+  "evaljoint.py": "4fe5d0b9e10e5354ae2e4a7004a86eb70fe6f4b4c18eed109358bdb022925f85",
+  "joint.py": "66d6e2c2a213225ee99a8af9c3e978ac51647e2aaee8413bfdf39bc4a65ea68b",
+  "feat.py": "47e32bc68478de0c72e19dbd29b3194e4f68a3a0cb68e3c2abf8d7e72daf99f2",
+  "audit_e1.py": "75671d5ed3506750ae1199f8dc750e279ffab33e2b7c2a9ffdf714aa08ecca52",
+  "verify.py": "8712890eadec1c86cc28c4ff5408030fb85c908e67e25e9f1293f1849ae0bd83"
+ },
+ "audit": {
+  "n_checks": 72,
+  "failed": [],
+  "recomputed_csvs": [
+   "final_unit.csv",
+   "final.csv",
+   "AGunit.csv",
+   "AG.csv",
+   "NCunit.csv",
+   "NC.csv",
+   "combination.csv"
+  ],
+  "audit_results_sha256": "ab6791054b93b88334322ea91de1389d64acbcb203000c7007eb9b260172fadd"
+ },
+ "aggregation": "evaljoint.py groupby(family,model,type).mean(skipna)；先种子后机组等权（NaN-free列两序等价）；hours参考only",
+ "evidence_manifest": "SHA256SUMS.txt（201项与服务器逐一相符 + t1本地审计产物 + t4归档件）"
+}

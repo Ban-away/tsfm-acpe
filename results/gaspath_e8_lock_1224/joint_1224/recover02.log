@@ -1,0 +1,14 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 82/170 [00:00<00:00, 812.77it/s]Loading weights:  96%|█████████▋| 164/170 [00:00<00:00, 779.89it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 778.03it/s]
+DS02.base_42 replay 0.0
+DS02.q_42 replay 0.0
+DS02.c_42 replay 0.0
+DS02.both_42 replay 0.0
+DS02.base_123 replay 0.0
+DS02.q_123 replay 0.0
+DS02.c_123 replay 0.0
+DS02.both_123 replay 0.0
+DS02.base_789 replay 0.0
+DS02.q_789 replay 0.0
+DS02.c_789 replay 0.0
+DS02.both_789 replay 0.0
+DONE

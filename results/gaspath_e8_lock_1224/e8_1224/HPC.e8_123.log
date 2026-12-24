@@ -1,0 +1,4 @@
+2026-12-24 14:45:32 HPC seed 123 gpu 1 n_train 104625 n_val 28579 n_test 208043 EP 5
+2026-12-24 14:45:32 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-24 14:54:55 Ep 1/5 recon=46.67851 kl=274.94369 (562s)
+2026-12-24 15:39:23 DONE HPC.e8_123 train_s 2814.3 eval_s 414.3 val_mae 0.019366

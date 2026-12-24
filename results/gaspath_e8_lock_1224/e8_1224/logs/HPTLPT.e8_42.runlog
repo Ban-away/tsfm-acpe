@@ -1,0 +1,6 @@
+2026-12-24 14:45:24 CMD /root/miniconda3/bin/python -u e8_train.py --family HPTLPT --seed 42 --gpu 3 --ep 5 CUDA_VISIBLE_DEVICES=3
+2026-12-24 14:45:32 HPTLPT seed 42 gpu 3 n_train 108523 n_val 29218 n_test 193327 EP 5
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  54%|█████▎    | 91/170 [00:00<00:00, 880.79it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 884.33it/s]
+2026-12-24 14:45:32 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-24 14:55:02 Ep 1/5 recon=62.24646 kl=249.43429 (570s)
+2026-12-24 15:39:37 DONE HPTLPT.e8_42 train_s 2860.9 eval_s 382.1 val_mae 0.056787

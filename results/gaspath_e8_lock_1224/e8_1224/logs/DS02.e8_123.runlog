@@ -1,0 +1,10 @@
+2026-12-24 16:27:58 CMD /root/miniconda3/bin/python -u e8_train.py --family DS02 --seed 123 --gpu 3 --ep 42 CUDA_VISIBLE_DEVICES=3
+2026-12-24 16:28:04 DS02 seed 123 gpu 3 n_train 12569 n_val 3194 n_test 33258 EP 42
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 88/170 [00:00<00:00, 878.32it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 871.18it/s]
+2026-12-24 16:28:04 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-24 16:29:11 Ep 1/42 recon=128.80373 kl=243.82299 (66s)
+2026-12-24 16:39:06 Ep 10/42 recon=17.14248 kl=249.99503 (661s)
+2026-12-24 16:50:06 Ep 20/42 recon=11.48327 kl=241.56507 (1322s)
+2026-12-24 17:01:07 Ep 30/42 recon=8.35892 kl=244.80480 (1983s)
+2026-12-24 17:12:07 Ep 40/42 recon=7.00054 kl=243.60431 (2643s)
+2026-12-24 17:15:24 DONE DS02.e8_123 train_s 2775.2 eval_s 62.3 val_mae 0.015576

@@ -1,0 +1,4 @@
+2026-12-24 14:42:23 CLAIM exists, another worker owns this task; exit
+2026-12-24 14:42:23 CLAIM exists, another worker owns this task; exit
+2026-12-24 14:42:25 HPC seed 42 gpu 2 n_train 104625 n_val 28579 n_test 208043 EP 5
+2026-12-24 14:42:25 DM 768 head_params 840320 enc_params 119477664 film_params 640

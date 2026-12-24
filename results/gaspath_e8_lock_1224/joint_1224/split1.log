@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  46%|████▌     | 78/170 [00:00<00:00, 756.79it/s]Loading weights:  91%|█████████ | 155/170 [00:00<00:00, 759.13it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 767.31it/s]
+start HPTLPT 789 108523
+HPTLPT.c_789 8 0.43815502524375916 75.5
+DONE

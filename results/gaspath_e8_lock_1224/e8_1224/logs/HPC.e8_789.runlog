@@ -1,0 +1,6 @@
+2026-12-24 14:45:24 CMD /root/miniconda3/bin/python -u e8_train.py --family HPC --seed 789 --gpu 2 --ep 5 CUDA_VISIBLE_DEVICES=2
+2026-12-24 14:45:32 HPC seed 789 gpu 2 n_train 104625 n_val 28579 n_test 208043 EP 5
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  55%|█████▌    | 94/170 [00:00<00:00, 939.60it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 915.82it/s]
+2026-12-24 14:45:33 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-24 14:55:03 Ep 1/5 recon=51.74035 kl=270.78169 (570s)
+2026-12-24 15:40:16 DONE HPC.e8_789 train_s 2857.9 eval_s 423.9 val_mae 0.0229

@@ -1,0 +1,31 @@
+# t4 integrator: inspect unit-level + protocol + audit structures (read-only).
+import pandas as pd, json
+from pathlib import Path
+ROOT = Path(r"D:\Personal\wxw\西北工业大学\学习\0-毕业论文\方案与实验\03_评审与修订\燃机退化研究路线论证_20261223\公开数据与模型设计")
+
+fu = pd.read_csv(ROOT/'joint_1224'/'final_unit.csv')
+print('== joint final_unit:', fu.shape)
+print('cols:', list(fu.columns))
+print('models:', sorted(fu.model.unique()) if 'model' in fu.columns else '?')
+print('seeds:', sorted(fu.seed.unique()) if 'seed' in fu.columns else '?')
+print(fu.head(3).to_string(index=False)[:900])
+print()
+fin = pd.read_csv(ROOT/'joint_1224'/'final.csv')
+print('final.csv models:', sorted(fin.model.unique()), 'types:', sorted(fin.type.unique()))
+print(fin.groupby(['model','type']).size().to_string())
+print()
+s5u = pd.read_csv(ROOT/'stage5_1224'/'units.csv')
+print('== stage5 units:', s5u.shape, 'cols:', list(s5u.columns))
+print('models:', sorted(s5u.model.unique())[:8], '... seeds:', sorted(s5u.seed.unique()) if 'seed' in s5u.columns else '?')
+print(s5u.head(2).to_string(index=False)[:700])
+print()
+fp = json.load(open(ROOT/'joint_1224'/'frozen_protocol.json', encoding='utf-8'))
+print('== frozen_protocol.json keys:', list(fp.keys()))
+print(json.dumps(fp, ensure_ascii=False, indent=1)[:2200])
+print()
+ea = json.load(open(ROOT/'joint_1224'/'E1_audit_results.json', encoding='utf-8'))
+print('== E1_audit_results.json keys:', list(ea.keys()))
+print(json.dumps(ea, ensure_ascii=False, indent=1)[:1800])
+print()
+vt = ROOT/'joint_1224'/'verification.txt'
+print('== verification.txt =='); print(vt.read_text(encoding='utf-8', errors='replace')[:1200])

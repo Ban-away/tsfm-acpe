@@ -1,0 +1,4 @@
+2026-12-24 15:39:26 HPTLPT seed 789 gpu 0 n_train 108523 n_val 29218 n_test 193327 EP 5
+2026-12-24 15:39:26 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-24 15:49:07 Ep 1/5 recon=46.22409 kl=264.17201 (581s)
+2026-12-24 16:34:18 DONE HPTLPT.e8_789 train_s 2903.7 eval_s 386.4 val_mae 0.014017

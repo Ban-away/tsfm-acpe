@@ -1,0 +1,9 @@
+{
+  "development_only": true,
+  "joint_age_pairs": {
+    "DS02": 2,
+    "DS04": 0
+  },
+  "alarm_candidates": [],
+  "independent_validation": "HOLD"
+}

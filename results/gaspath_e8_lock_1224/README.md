@@ -1,0 +1,32 @@
+# gaspath-e8-lock-1224 归档交付（2026-12-24）
+
+燃机气路退化检测后续实验：E1复核验证 + E8原方案严格复现 + E2公平比较汇总 + 方案决策与锁定条件评估。
+团队 gaspath-e8-lock-1224；本目录由 integrator（t4）归档。完整本地归档（含大权重/残差）位于
+`方案与实验/03_评审与修订/燃机退化研究路线论证_20261223/公开数据与模型设计/`；服务器证据 `/root/autodl-tmp/`（connect.nmb1.seetacloud.com:33261）。
+
+## 决策结论
+
+**独立验证 HOLD**：六条锁定条件形式均满足，但E2选择标准无达标优胜结构 + age预注册门控未满足 + labels前置0/9 ready。
+不签发 LOCK_RELEASED，不放行54任务。详见 e2_decision_1224/方案决策文件_20261224.md 与 lock_conditions.json。
+
+## 目录
+
+- `joint_1224/` E1复核：final/final_unit + 冻结协议 + t1审计（72检查0失败）+ t4统计件 + 全量SHA256SUMS（权重仅清单）。
+- `e8_1224/` E8复现：12run（4数据集×3种子）协议/指标/配置/日志 + 冻结SHA256SUMS(141) + 全量SHA256SUMS_FULL；.pt权重/.npy残差仅清单不上传。
+- `e2_decision_1224/` E2比较+决策+锁定评估 + t4统计件。
+- `reference_inputs/` E2重算所需小型参照（stage5/age/dyn权威字节）+ 溯源SHA256。
+- `统计汇总与校验报告_20261224.md` 汇总口径、主指标、52项重算校验、双端SHA256、锁定状态。
+- `实验任务总清单_联合模型与独立验证.md` 任务书（权威依据）。
+
+## 复算
+
+本地完整归档下运行 `python e2_decision_1224/e2_summary.py`（只读）可复现E2表；`python tools/t4_stats.py` 复现全部统计校验（51项）。
+大文件（E8权重5.8GB/残差、joint权重、dyn npz）不上传Gitee，按SHA256清单向服务器或本地归档索取。
+
+## 同步范围
+
+轻量文本（py/csv/json/md/log/txt/runlog/claim/lock）。论文TeX不在本任务范围（Codex负责）。
+
+## 校验注意
+
+本目录 .gitattributes 设 `* -text`（禁CRLF转换）：SHA256SUMS 按 LF 原始字节计算，克隆后请直接校验，勿做行尾转换。

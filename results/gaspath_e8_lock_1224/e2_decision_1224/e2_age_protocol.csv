@@ -1,0 +1,9 @@
+protocol,source,family,model,variant,alarms,fp100,by10,clean10,clean20,hit,auc10
+"age_1224(ensemble,from_flight6)",age_1224/summary.csv,DS02,external,end,3,2.0462820535684365,0,0,1,4,0.7008463109086732
+"age_1224(ensemble,from_flight6)",age_1224/summary.csv,DS02,joint,end,1,0.6170300287947347,2,1,1,4,0.6768828057498756
+"age_1224(ensemble,from_flight6)",age_1224/summary.csv,DS04,external,end,3,1.8043886451039688,0,0,0,4,0.5016662593707619
+"age_1224(ensemble,from_flight6)",age_1224/summary.csv,DS04,joint,end,0,0.0,1,1,1,4,0.4965838186008087
+"age_1224(ensemble,from_flight6)",age_1224/noise_summary.csv,DS02,external,scaledEnd,1,0.6170300287947347,2,2,2,4,0.7282067564065369
+"age_1224(ensemble,from_flight6)",age_1224/noise_summary.csv,DS02,joint,scaledEnd,4,2.760908065955288,1,1,2,4,0.7255563276321303
+"age_1224(ensemble,from_flight6)",age_1224/noise_summary.csv,DS04,external,scaledEnd,2,1.319534777027031,0,0,0,4,0.5094843948302837
+"age_1224(ensemble,from_flight6)",age_1224/noise_summary.csv,DS04,joint,scaledEnd,4,2.4786330059093094,2,2,2,4,0.5126855612812959

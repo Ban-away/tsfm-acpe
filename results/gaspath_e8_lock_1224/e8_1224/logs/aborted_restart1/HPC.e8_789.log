@@ -1,0 +1,2 @@
+2026-12-24 14:42:30 HPC seed 789 gpu 0 n_train 104625 n_val 28579 n_test 208043 EP 5
+2026-12-24 14:42:31 DM 768 head_params 840320 enc_params 119477664 film_params 640

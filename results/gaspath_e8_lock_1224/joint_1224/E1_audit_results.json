@@ -1,0 +1,616 @@
+{
+ "checks": [
+  {
+   "check": "A1_inventory_48pt_48npy",
+   "ok": true,
+   "detail": "missing=[]"
+  },
+  {
+   "check": "A1_train_residuals_DS02_DS04",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A1_no_claim_tmp_leftovers",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A2_sha256_DS02",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A2_tar_consistency_DS02",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A2_no_claim_in_tar_DS02",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A2_sha256_DS04",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A2_tar_consistency_DS04",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A2_no_claim_in_tar_DS04",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A2_sha256_HPC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A2_tar_consistency_HPC",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A2_no_claim_in_tar_HPC",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A2_sha256_HPTLPT",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A2_tar_consistency_HPTLPT",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A2_no_claim_in_tar_HPTLPT",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A2_sha256_results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A2_tar_consistency_results",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A2_no_claim_in_tar_results",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A3_labels_json_identical_DS02",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_train_windows_DS02",
+   "ok": true,
+   "detail": "json=12569 expect=12569"
+  },
+  {
+   "check": "A3_test_windows_DS02",
+   "ok": true,
+   "detail": "json=33258 expect=33258"
+  },
+  {
+   "check": "A3_meta_va_te_DS02",
+   "ok": true,
+   "detail": "meta=36452 va=3194 te=33258"
+  },
+  {
+   "check": "A3_va_all_healthy_DS02",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_train_all_healthy_DS02",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_reconstruction_matches_meta_DS02",
+   "ok": true,
+   "detail": "part_blocks_grouped=True"
+  },
+  {
+   "check": "A3_units_disjoint_DS02",
+   "ok": true,
+   "detail": "train=[2, 5, 10, 16] val=[18] test=[11, 14, 15, 20]"
+  },
+  {
+   "check": "A3_residual_shapes_DS02",
+   "ok": true,
+   "detail": "expect=(36452,5) []"
+  },
+  {
+   "check": "A3_train_residual_shapes_DS02",
+   "ok": true,
+   "detail": "expect=(12569,5) []"
+  },
+  {
+   "check": "A3_env_len_DS02",
+   "ok": true,
+   "detail": "(49021, 10) vs 49021"
+  },
+  {
+   "check": "A3_sensor_len_DS02",
+   "ok": true,
+   "detail": "(49021, 10) vs 49021"
+  },
+  {
+   "check": "A3_truth_len_DS02",
+   "ok": true,
+   "detail": "(49021, 10) vs 49021"
+  },
+  {
+   "check": "A3_labels_json_identical_DS04",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_train_windows_DS04",
+   "ok": true,
+   "detail": "json=17593 expect=17593"
+  },
+  {
+   "check": "A3_test_windows_DS04",
+   "ok": true,
+   "detail": "json=59489 expect=59489"
+  },
+  {
+   "check": "A3_meta_va_te_DS04",
+   "ok": true,
+   "detail": "meta=63205 va=3716 te=59489"
+  },
+  {
+   "check": "A3_va_all_healthy_DS04",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_train_all_healthy_DS04",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_reconstruction_matches_meta_DS04",
+   "ok": true,
+   "detail": "part_blocks_grouped=True"
+  },
+  {
+   "check": "A3_units_disjoint_DS04",
+   "ok": true,
+   "detail": "train=[1, 2, 3, 4, 5] val=[6] test=[7, 8, 9, 10]"
+  },
+  {
+   "check": "A3_residual_shapes_DS04",
+   "ok": true,
+   "detail": "expect=(63205,5) []"
+  },
+  {
+   "check": "A3_train_residual_shapes_DS04",
+   "ok": true,
+   "detail": "expect=(17593,5) []"
+  },
+  {
+   "check": "A3_env_len_DS04",
+   "ok": true,
+   "detail": "(80798, 10) vs 80798"
+  },
+  {
+   "check": "A3_sensor_len_DS04",
+   "ok": true,
+   "detail": "(80798, 10) vs 80798"
+  },
+  {
+   "check": "A3_truth_len_DS04",
+   "ok": true,
+   "detail": "(80798, 10) vs 80798"
+  },
+  {
+   "check": "A3_labels_json_identical_HPC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_train_windows_HPC",
+   "ok": true,
+   "detail": "json=104625 expect=104625"
+  },
+  {
+   "check": "A3_test_windows_HPC",
+   "ok": true,
+   "detail": "json=208043 expect=208043"
+  },
+  {
+   "check": "A3_meta_va_te_HPC",
+   "ok": true,
+   "detail": "meta=236622 va=28579 te=208043"
+  },
+  {
+   "check": "A3_va_all_healthy_HPC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_train_all_healthy_HPC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_reconstruction_matches_meta_HPC",
+   "ok": true,
+   "detail": "part_blocks_grouped=False"
+  },
+  {
+   "check": "A3_units_disjoint_HPC",
+   "ok": true,
+   "detail": "train=[12, 15, 17, 18, 19, 21, 23, 25, 26, 27, 28, 29, 31, 32, 33, 34, 36, 37, 38, 39, 42, 43, 44, 46, 47, 49, 50, 51, 52, 54, 56, 58, 59] val=[2, 3, 4, 5, 6, 7, 8, 9, 13] test=[1, 10, 11, 14, 16, 20, 22, 24, 30, 35, 40, 41, 45, 48, 53, 55, 57, 60]"
+  },
+  {
+   "check": "A3_residual_shapes_HPC",
+   "ok": true,
+   "detail": "expect=(236622,5) []"
+  },
+  {
+   "check": "A3_labels_json_identical_HPTLPT",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_train_windows_HPTLPT",
+   "ok": true,
+   "detail": "json=108523 expect=108523"
+  },
+  {
+   "check": "A3_test_windows_HPTLPT",
+   "ok": true,
+   "detail": "json=193327 expect=193327"
+  },
+  {
+   "check": "A3_meta_va_te_HPTLPT",
+   "ok": true,
+   "detail": "meta=222545 va=29218 te=193327"
+  },
+  {
+   "check": "A3_va_all_healthy_HPTLPT",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_train_all_healthy_HPTLPT",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_reconstruction_matches_meta_HPTLPT",
+   "ok": true,
+   "detail": "part_blocks_grouped=False"
+  },
+  {
+   "check": "A3_units_disjoint_HPTLPT",
+   "ok": true,
+   "detail": "train=[17, 19, 20, 22, 24, 26, 27, 28, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 57, 58] val=[5, 6, 7, 8, 13, 14, 15, 16, 18] test=[1, 2, 3, 4, 9, 10, 11, 12, 21, 23, 25, 29, 30, 34, 55, 56, 59, 60]"
+  },
+  {
+   "check": "A3_residual_shapes_HPTLPT",
+   "ok": true,
+   "detail": "expect=(222545,5) []"
+  },
+  {
+   "check": "A3_log_start_window_counts",
+   "ok": true,
+   "detail": "{('DS02', 42): [12569], ('DS04', 789): [17593], ('HPC', 789): [104625], ('DS04', 123): [17593], ('HPTLPT', 42): [108523], ('DS02', 123): [12569], ('HPC', 123): [104625], ('DS04', 42): [17593], ('HPTLPT', 123): [108523], ('DS02', 789): [12569], ('HPC', 42): [104625], ('HPTLPT', 789): [108523]}"
+  },
+  {
+   "check": "A3_cache_ready_totals",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A3_replay_deltas_zero",
+   "ok": true,
+   "detail": "n=24 max=0.0"
+  },
+  {
+   "check": "A4_npy_npz_finite",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "A4_pt_weights_finite_epoch_val",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "B_recompute_final",
+   "ok": true,
+   "detail": "evaljoint.py final DS02 DS04 HPC HPTLPT"
+  },
+  {
+   "check": "B_recompute_AG",
+   "ok": true,
+   "detail": "detect.py AG HPC HPTLPT"
+  },
+  {
+   "check": "B_recompute_NC",
+   "ok": true,
+   "detail": "detect.py NC DS02 DS04"
+  },
+  {
+   "check": "B_recompute_combine",
+   "ok": true,
+   "detail": "combine.py"
+  },
+  {
+   "check": "B_all_csvs_compared",
+   "ok": true,
+   "detail": "['final_unit.csv', 'final.csv', 'AGunit.csv', 'AG.csv', 'NCunit.csv', 'NC.csv', 'combination.csv']"
+  }
+ ],
+ "failed": [],
+ "pt_summary": {
+  "DS02.base_42": {
+   "epoch": 7,
+   "val": 0.6252155900001526,
+   "n_params": 21969
+  },
+  "DS02.base_123": {
+   "epoch": 5,
+   "val": 0.6214187741279602,
+   "n_params": 21969
+  },
+  "DS02.base_789": {
+   "epoch": 6,
+   "val": 0.6254702806472778,
+   "n_params": 21969
+  },
+  "DS02.q_42": {
+   "epoch": 8,
+   "val": 0.5734058618545532,
+   "n_params": 21969
+  },
+  "DS02.q_123": {
+   "epoch": 8,
+   "val": 0.5577824711799622,
+   "n_params": 21969
+  },
+  "DS02.q_789": {
+   "epoch": 5,
+   "val": 0.5796705484390259,
+   "n_params": 21969
+  },
+  "DS02.c_42": {
+   "epoch": 6,
+   "val": 0.6068186163902283,
+   "n_params": 21969
+  },
+  "DS02.c_123": {
+   "epoch": 8,
+   "val": 0.5564412474632263,
+   "n_params": 21969
+  },
+  "DS02.c_789": {
+   "epoch": 6,
+   "val": 0.606773853302002,
+   "n_params": 21969
+  },
+  "DS02.both_42": {
+   "epoch": 8,
+   "val": 0.5331771373748779,
+   "n_params": 21969
+  },
+  "DS02.both_123": {
+   "epoch": 8,
+   "val": 0.5368461608886719,
+   "n_params": 21969
+  },
+  "DS02.both_789": {
+   "epoch": 8,
+   "val": 0.558782696723938,
+   "n_params": 21969
+  },
+  "DS04.base_42": {
+   "epoch": 8,
+   "val": 0.6913986802101135,
+   "n_params": 21969
+  },
+  "DS04.base_123": {
+   "epoch": 4,
+   "val": 0.7152968049049377,
+   "n_params": 21969
+  },
+  "DS04.base_789": {
+   "epoch": 7,
+   "val": 0.6940315961837769,
+   "n_params": 21969
+  },
+  "DS04.q_42": {
+   "epoch": 8,
+   "val": 0.678836464881897,
+   "n_params": 21969
+  },
+  "DS04.q_123": {
+   "epoch": 6,
+   "val": 0.6981114745140076,
+   "n_params": 21969
+  },
+  "DS04.q_789": {
+   "epoch": 7,
+   "val": 0.6972042322158813,
+   "n_params": 21969
+  },
+  "DS04.c_42": {
+   "epoch": 8,
+   "val": 0.6972008347511292,
+   "n_params": 21969
+  },
+  "DS04.c_123": {
+   "epoch": 6,
+   "val": 0.7059718370437622,
+   "n_params": 21969
+  },
+  "DS04.c_789": {
+   "epoch": 7,
+   "val": 0.697545051574707,
+   "n_params": 21969
+  },
+  "DS04.both_42": {
+   "epoch": 5,
+   "val": 0.6976181268692017,
+   "n_params": 21969
+  },
+  "DS04.both_123": {
+   "epoch": 5,
+   "val": 0.7077434659004211,
+   "n_params": 21969
+  },
+  "DS04.both_789": {
+   "epoch": 8,
+   "val": 0.6891455054283142,
+   "n_params": 21969
+  },
+  "HPC.base_42": {
+   "epoch": 8,
+   "val": 0.501044750213623,
+   "n_params": 21969
+  },
+  "HPC.base_123": {
+   "epoch": 7,
+   "val": 0.50528484582901,
+   "n_params": 21969
+  },
+  "HPC.base_789": {
+   "epoch": 8,
+   "val": 0.4930568039417267,
+   "n_params": 21969
+  },
+  "HPC.q_42": {
+   "epoch": 7,
+   "val": 0.4626774787902832,
+   "n_params": 21969
+  },
+  "HPC.q_123": {
+   "epoch": 7,
+   "val": 0.4681312143802643,
+   "n_params": 21969
+  },
+  "HPC.q_789": {
+   "epoch": 7,
+   "val": 0.46624690294265747,
+   "n_params": 21969
+  },
+  "HPC.c_42": {
+   "epoch": 8,
+   "val": 0.44933193922042847,
+   "n_params": 21969
+  },
+  "HPC.c_123": {
+   "epoch": 8,
+   "val": 0.45348551869392395,
+   "n_params": 21969
+  },
+  "HPC.c_789": {
+   "epoch": 8,
+   "val": 0.4506775736808777,
+   "n_params": 21969
+  },
+  "HPC.both_42": {
+   "epoch": 7,
+   "val": 0.4467433989048004,
+   "n_params": 21969
+  },
+  "HPC.both_123": {
+   "epoch": 7,
+   "val": 0.4419300854206085,
+   "n_params": 21969
+  },
+  "HPC.both_789": {
+   "epoch": 7,
+   "val": 0.4464428722858429,
+   "n_params": 21969
+  },
+  "HPTLPT.base_42": {
+   "epoch": 8,
+   "val": 0.49128514528274536,
+   "n_params": 21969
+  },
+  "HPTLPT.base_123": {
+   "epoch": 8,
+   "val": 0.49777334928512573,
+   "n_params": 21969
+  },
+  "HPTLPT.base_789": {
+   "epoch": 8,
+   "val": 0.4994767904281616,
+   "n_params": 21969
+  },
+  "HPTLPT.q_42": {
+   "epoch": 8,
+   "val": 0.4452597498893738,
+   "n_params": 21969
+  },
+  "HPTLPT.q_123": {
+   "epoch": 6,
+   "val": 0.4481993317604065,
+   "n_params": 21969
+  },
+  "HPTLPT.q_789": {
+   "epoch": 8,
+   "val": 0.4514903426170349,
+   "n_params": 21969
+  },
+  "HPTLPT.c_42": {
+   "epoch": 8,
+   "val": 0.43339836597442627,
+   "n_params": 21969
+  },
+  "HPTLPT.c_123": {
+   "epoch": 7,
+   "val": 0.44258248805999756,
+   "n_params": 21969
+  },
+  "HPTLPT.c_789": {
+   "epoch": 8,
+   "val": 0.43815502524375916,
+   "n_params": 21969
+  },
+  "HPTLPT.both_42": {
+   "epoch": 8,
+   "val": 0.41680577397346497,
+   "n_params": 21969
+  },
+  "HPTLPT.both_123": {
+   "epoch": 8,
+   "val": 0.4183811843395233,
+   "n_params": 21969
+  },
+  "HPTLPT.both_789": {
+   "epoch": 8,
+   "val": 0.4312226474285126,
+   "n_params": 21969
+  }
+ },
+ "recomputed_csvs": [
+  "final_unit.csv",
+  "final.csv",
+  "AGunit.csv",
+  "AG.csv",
+  "NCunit.csv",
+  "NC.csv",
+  "combination.csv"
+ ]
+}

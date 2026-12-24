@@ -1,0 +1,149 @@
+# joint_1224 / E1复核验证 阶段 progress.log
+# 性质：t4归档整合索引（2026-12-24，integrator）。原始运行日志原样保留于本目录，本文件不是运行时日志。
+# 阶段：E1联合模型复核验证（Codex joint_1224训练/评估）+ t1审计复核（团队 gaspath-e8-lock-1224）
+
+[训练] 48 runs = 4数据集(DS02/DS04/HPC/HPTLPT) × 4模型(base/q/c/both) × 3种子(42/123/789)
+       head-only冻结特征，8ep BS384 lr3e-3 wd1e-3 clip1.0，1200健康验证窗选轮（frozen_protocol.json e1_reference_training_protocol）
+       原始日志：run0.log run1.log run2.log run3.log run4.log（按种子）；split*.log cache*.log recover*.log
+[评估] measures.py + evaljoint.py（冻结）；final.log；final.csv 52行 / final_unit.csv 1100行
+       探索性分析（非冻结规则）：AG.csv/AGunit.csv NC.csv/NCunit.csv combination.csv drift/trend/duration等
+[t1审计] audit_e1.py → E1_audit_results.json：72项检查，failed=[]
+       7张表由残差重算一致：final_unit.csv, final.csv, AGunit.csv, AG.csv, NCunit.csv, NC.csv, combination.csv
+       48权重+48残差有限性、5归档tgz SHA256、labels.json逐字节、窗数/机组互斥/健康标签核验
+[t1文档] E1_verification.md、联合模型与早期退化检出复核.md、frozen_protocol.json（协议冻结v1.0）
+[t4统计] metrics.csv / unit_metrics.csv 由 t4_stats.py 独立重算生成（先种子后机组等权，冻结evaljoint口径）
+       E1全部重算校验通过（final(mean/ensemble)==unit重算，stage5交叉核对<1e-9）
+[状态] COMPLETE。failed_tasks.csv 空（无失败任务）。
+
+== verification.txt（原文嵌入）==
+SHA OK
+48 weights and residuals OK
+final_unit.csv 1100 ok
+final.csv 52 ok
+                    dynerr  earlyauc    fp100     by10  clean10
+family model                                                   
+DS02   base        0.00972   0.63538  2.50928  0.41667  0.16667
+       both        0.00892   0.63743  1.13682  0.25000  0.00000
+       c           0.00934   0.63879  2.25263  0.33333  0.08333
+       full-scale  0.00886   0.63316  0.77390  0.25000  0.08333
+       full-zero   0.00864   0.64298  1.20752  0.00000  0.00000
+       q           0.00938   0.62619  2.49473  0.41667  0.16667
+DS04   base        0.00946   0.49543  0.00000  0.00000  0.00000
+       both        0.00906   0.49542  0.00000  0.25000  0.25000
+       c           0.00914   0.49464  0.95839  0.00000  0.00000
+       full-scale  0.00871   0.48941  2.07447  0.08333  0.00000
+       full-zero   0.00856   0.49602  2.66442  0.00000  0.00000
+       q           0.00919   0.49223  0.15418  0.16667  0.16667
+HPC    base        0.01066   0.58761  2.43057  0.29630  0.16667
+       both        0.00883   0.61148  1.32416  0.38889  0.25926
+       c           0.00900   0.60921  1.62918  0.42593  0.29630
+       full-scale  0.00836   0.63148  1.45268  0.37037  0.18519
+       full-zero   0.00831   0.63306  1.06195  0.37037  0.24074
+       q           0.00937   0.60071  1.96293  0.40741  0.18519
+HPTLPT base        0.01056   0.60524  1.68361  0.29630  0.16667
+       both        0.00851   0.63307  0.93205  0.35185  0.29630
+       c           0.00876   0.62758  0.80118  0.31481  0.29630
+       full-scale  0.00817   0.65525  0.73946  0.35185  0.29630
+       full-zero   0.00820   0.65656  0.64403  0.29630  0.25926
+       q           0.00910   0.62394  1.28269  0.29630  0.25926
+combination.csv 56 ok
+                      false_flights  by10  clean10  clean20  hit
+family method                                                   
+DS02   cycle-aux                  3     1        1        1    1
+       cycle-either               4     2        1        1    4
+       hours-aux                  2     1        1        2    2
+       hours-either               3     2        1        2    4
+       sensor-aux                 3     3        2        2    3
+       sensor-either              4     3        1        1    4
+       vote                       1     1        0        1    4
+DS04   cycle-aux                  0     3        3        3    4
+       cycle-either               0     4        4        4    4
+       hours-aux                  0     4        4        4    4
+       hours-either               0     4        4        4    4
+       sensor-aux                 0     2        2        2    4
+       sensor-either              0     3        3        3    4
+       vote                       0     1        1        1    4
+family  unit        method  false_flights  fp100  by10  by20  clean10  clean20  hit  delay
+  DS02    11 sensor-either              1  2.455     1     1        0        0    1  7.384
+  DS02    14 sensor-either              2 12.121     0     1        0        0    1 11.462
+  DS02    15 sensor-either              0  0.000     1     1        1        1    1  3.456
+  DS02    20 sensor-either              1  2.844     1     1        0        0    1  6.148
+  DS04     7 sensor-either              0  0.000     0     0        0        0    1 37.154
+  DS04     8 sensor-either              0  0.000     1     1        1        1    1  1.929
+  DS04     9 sensor-either              0  0.000     1     1        1        1    1  2.449
+  DS04    10 sensor-either              0  0.000     1     1        1        1    1  3.686
+OK
+
+== E1_audit_results.json 检查清单（72项）==
+  [OK] A1_inventory_48pt_48npy — missing=[]
+  [OK] A1_train_residuals_DS02_DS04 — []
+  [OK] A1_no_claim_tmp_leftovers — []
+  [OK] A2_sha256_DS02
+  [OK] A2_tar_consistency_DS02 — []
+  [OK] A2_no_claim_in_tar_DS02 — []
+  [OK] A2_sha256_DS04
+  [OK] A2_tar_consistency_DS04 — []
+  [OK] A2_no_claim_in_tar_DS04 — []
+  [OK] A2_sha256_HPC
+  [OK] A2_tar_consistency_HPC — []
+  [OK] A2_no_claim_in_tar_HPC — []
+  [OK] A2_sha256_HPTLPT
+  [OK] A2_tar_consistency_HPTLPT — []
+  [OK] A2_no_claim_in_tar_HPTLPT — []
+  [OK] A2_sha256_results
+  [OK] A2_tar_consistency_results — []
+  [OK] A2_no_claim_in_tar_results — []
+  [OK] A3_labels_json_identical_DS02
+  [OK] A3_train_windows_DS02 — json=12569 expect=12569
+  [OK] A3_test_windows_DS02 — json=33258 expect=33258
+  [OK] A3_meta_va_te_DS02 — meta=36452 va=3194 te=33258
+  [OK] A3_va_all_healthy_DS02
+  [OK] A3_train_all_healthy_DS02
+  [OK] A3_reconstruction_matches_meta_DS02 — part_blocks_grouped=True
+  [OK] A3_units_disjoint_DS02 — train=[2, 5, 10, 16] val=[18] test=[11, 14, 15, 20]
+  [OK] A3_residual_shapes_DS02 — expect=(36452,5) []
+  [OK] A3_train_residual_shapes_DS02 — expect=(12569,5) []
+  [OK] A3_env_len_DS02 — (49021, 10) vs 49021
+  [OK] A3_sensor_len_DS02 — (49021, 10) vs 49021
+  [OK] A3_truth_len_DS02 — (49021, 10) vs 49021
+  [OK] A3_labels_json_identical_DS04
+  [OK] A3_train_windows_DS04 — json=17593 expect=17593
+  [OK] A3_test_windows_DS04 — json=59489 expect=59489
+  [OK] A3_meta_va_te_DS04 — meta=63205 va=3716 te=59489
+  [OK] A3_va_all_healthy_DS04
+  [OK] A3_train_all_healthy_DS04
+  [OK] A3_reconstruction_matches_meta_DS04 — part_blocks_grouped=True
+  [OK] A3_units_disjoint_DS04 — train=[1, 2, 3, 4, 5] val=[6] test=[7, 8, 9, 10]
+  [OK] A3_residual_shapes_DS04 — expect=(63205,5) []
+  [OK] A3_train_residual_shapes_DS04 — expect=(17593,5) []
+  [OK] A3_env_len_DS04 — (80798, 10) vs 80798
+  [OK] A3_sensor_len_DS04 — (80798, 10) vs 80798
+  [OK] A3_truth_len_DS04 — (80798, 10) vs 80798
+  [OK] A3_labels_json_identical_HPC
+  [OK] A3_train_windows_HPC — json=104625 expect=104625
+  [OK] A3_test_windows_HPC — json=208043 expect=208043
+  [OK] A3_meta_va_te_HPC — meta=236622 va=28579 te=208043
+  [OK] A3_va_all_healthy_HPC
+  [OK] A3_train_all_healthy_HPC
+  [OK] A3_reconstruction_matches_meta_HPC — part_blocks_grouped=False
+  [OK] A3_units_disjoint_HPC — train=[12, 15, 17, 18, 19, 21, 23, 25, 26, 27, 28, 29, 31, 32, 33, 34, 36, 37, 38, 39, 42, 43, 44, 46, 47, 49, 50, 51, 52, 54, 56, 58, 59] val=[2, 3, 4, 5, 6, 7, 8, 9, 13] test=[1, 10, 11, 14, 16, 20, 22, 24, 30, 35, 40, 41, 45, 48, 53, 55, 57, 60]
+  [OK] A3_residual_shapes_HPC — expect=(236622,5) []
+  [OK] A3_labels_json_identical_HPTLPT
+  [OK] A3_train_windows_HPTLPT — json=108523 expect=108523
+  [OK] A3_test_windows_HPTLPT — json=193327 expect=193327
+  [OK] A3_meta_va_te_HPTLPT — meta=222545 va=29218 te=193327
+  [OK] A3_va_all_healthy_HPTLPT
+  [OK] A3_train_all_healthy_HPTLPT
+  [OK] A3_reconstruction_matches_meta_HPTLPT — part_blocks_grouped=False
+  [OK] A3_units_disjoint_HPTLPT — train=[17, 19, 20, 22, 24, 26, 27, 28, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 57, 58] val=[5, 6, 7, 8, 13, 14, 15, 16, 18] test=[1, 2, 3, 4, 9, 10, 11, 12, 21, 23, 25, 29, 30, 34, 55, 56, 59, 60]
+  [OK] A3_residual_shapes_HPTLPT — expect=(222545,5) []
+  [OK] A3_log_start_window_counts — {('DS02', 42): [12569], ('DS04', 789): [17593], ('HPC', 789): [104625], ('DS04', 123): [17593], ('HPTLPT', 42): [108523], ('DS02', 123): [12569], ('HPC', 123): [104625], ('DS04', 42): [17593], ('HPTLPT', 123): [108523], ('DS02', 789): [12569], ('HPC', 42): [104625], ('HPTLPT', 789): [108523]}
+  [OK] A3_cache_ready_totals
+  [OK] A3_replay_deltas_zero — n=24 max=0.0
+  [OK] A4_npy_npz_finite — []
+  [OK] A4_pt_weights_finite_epoch_val — []
+  [OK] B_recompute_final — evaljoint.py final DS02 DS04 HPC HPTLPT
+  [OK] B_recompute_AG — detect.py AG HPC HPTLPT
+  [OK] B_recompute_NC — detect.py NC DS02 DS04
+  [OK] B_recompute_combine — combine.py
+  [OK] B_all_csvs_compared — ['final_unit.csv', 'final.csv', 'AGunit.csv', 'AG.csv', 'NCunit.csv', 'NC.csv', 'combination.csv']
