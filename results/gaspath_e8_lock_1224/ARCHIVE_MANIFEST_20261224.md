@@ -1,4 +1,4 @@
-# 归档清单（ARCHIVE_MANIFEST，t4，2026-12-24）
+﻿# 归档清单（ARCHIVE_MANIFEST，t4，2026-12-24）
 
 ## 阶段证据与清单SHA256
 
@@ -32,4 +32,4 @@ formally_all_six_met=true；independent_validation=**HOLD**；lock_released_reco
 ## Gitee
 
 repo: gitee.com/wei-xiaowei_1/tsfm-acpe 分支: experiment-minimal-verify 路径: results/gaspath_e8_lock_1224/
-提交号：以推送后Gitee HEAD为准（见队长回报与任务t4输出）。大权重/残差/npz仅SHA256清单。
+提交号：e1f5b58e9cf2805da8bf1db65a9d4c4419ef005a（归档提交，b5f4797..e1f5b58快进推送成功；本行为回执提交补记）。大权重/残差/npz仅SHA256清单。
