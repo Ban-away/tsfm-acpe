@@ -1,0 +1,782 @@
+{
+ "audit_date": "2026-12-24",
+ "audited_by": "integrator (t9)",
+ "basis": "t8 gaspath_audit_features (14 subsets x 42 channels x 143 combos)",
+ "criteria": {
+  "early_separable_single_auc": 0.6,
+  "subset_sufficient_auc": 0.7,
+  "subset_marginal_auc": 0.6,
+  "strong_deg_partial": 0.15,
+  "moderate_deg_partial": 0.08,
+  "low_age_hours": 0.25,
+  "low_age_flight": 0.25,
+  "low_age_combo": 0.3,
+  "admissible_groups": [
+   "W",
+   "X_s"
+  ],
+  "inadmissible_health_derived": [
+   "X_v"
+  ],
+  "forbidden_label": [
+   "T"
+  ]
+ },
+ "completeness": {
+  "verdict": "PASS",
+  "nan_anywhere": true,
+  "inf_anywhere": false,
+  "structural_notes": [
+   "AGTF30五子集W31/W32全NaN=该型号无此虚拟流量通道（结构性不适用，10行）",
+   "T健康参数53行恒零=各子集故障模式仅波及部分部件（结构性恒零，非缺失）；DS02为7/10",
+   "所有适用通道nan/inf=0；独立抽查DS02/DS04/HPC与t8逐位一致（差0.0）"
+  ]
+ },
+ "sufficiency": {
+  "early_detection_information": "NOT_SUFFICIENT",
+  "best_admissible_early_auc_NCMAPSS_max": 0.5592606262094214,
+  "best_admissible_early_auc_AGTF30_max": 0.5216456863790774,
+  "findings": [
+   "N-CMAPSS九子集：任意可容许通道组合（W4+X_s物理传感器）早期AUC≈0.48-0.57，近随机；最佳组合常为随机对照",
+   "AGTF30五子集：X_v14/full32早期AUC=1.0，但X_v为健康衍生虚拟量（喘振裕度SmFan/SmLPC/SmHPC等），完美分离是标签泄漏式循环论证，不可作独立早期检测证据",
+   "可容许单通道早期AUC最高≈0.57（alt/Mach工况），且与机龄/工况相关（spearman_hours≈0.19-0.23），表观分离非退化信号",
+   "X_s物理传感器单通道早期AUC≤0.533；退化偏相关（扣机龄）最高≈0.20，信号弱且早期不可分",
+   "T健康参数早期AUC高（AGTF30 0.87-0.98）但为退化真值，禁输入"
+  ]
+ },
+ "feasibility": {
+  "title_时序大模型驱动退化检测": "数据不支持以原始气路通道做早期退化检测的宣称",
+  "supported": "中晚期退化跟踪 + 运行条件引导健康基准建模/动态响应校正（E1联合earlyauc DS02/HPC/HPTLPT 0.61-0.64 > 原始端点≈0.50，建模有增益；不同协议，仅指示性）",
+  "not_supported": "N-CMAPSS早期检测（任何可容许通道近随机）；AGTF30早期检测经X_v（循环）；DS04早期检测（机龄混淆）",
+  "DS04_age_confounding_resolvable_by_rich_channels": false,
+  "DS04_best_admissible_low_age_early_auc": 0.5003584527901419,
+  "E1_joint_earlyauc_reference": {
+   "DS02": 0.637434214505396,
+   "DS04": 0.4954174565610165,
+   "HPC": 0.6114819828899516,
+   "HPTLPT": 0.6330677845615879
+  }
+ },
+ "release_decision": {
+  "multi_channel_early_detection_experiments": "NOT_RELEASED",
+  "reason": "可容许通道（W4+X_s14）在全部14子集早期AUC<0.60（最高≈0.57且工况混淆）；早期检测信息基础不满足，强行实验=胡编乱造",
+  "conditional_release": {
+   "scope": "富通道（W4+X_s14）用于健康基准/动态响应建模（非早期检测宣称），冻结评估协议不变，独立验证HOLD不变",
+   "conditions": [
+    "输入仅W4+X_s物理传感器；X_v禁作输入（健康衍生/裕度），T禁输入（标签）",
+    "目标仍为5健康响应（Wf/T50/T30/Ps30/Nf），阈值仅健康验证机组，先种子后机组等权；冻结评估协议（阈值/报警/汇总/划分）不变；输入集扩展(W4+X_s14)为新预注册实验臂，以冻结E1(W4输入)为参照",
+    "不得以早期检测AUC/检出率作为放行或论文宣称依据；DS04随机龄混淆一并报告",
+    "若未来要早期检测：需独立早期退化实测（非健康衍生）、DS04超机龄受控配对、9子集labels补齐"
+   ]
+  },
+  "t10_arm_d_guidance": "若臂d目标=早期检测→不放行；若臂d目标=富通道健康基准建模→可按上述条件放行（不宣称早期检测）"
+ },
+ "channel_recommendations": {
+  "inputs_admissible": [
+   "alt",
+   "Mach",
+   "TRA(N-CMAPSS)/N1_target(AGTF30)",
+   "T2",
+   "T24",
+   "T30",
+   "T48",
+   "T50",
+   "P15",
+   "P2",
+   "P21",
+   "P24",
+   "Ps30",
+   "P40",
+   "P50",
+   "Nf",
+   "Nc",
+   "Wf"
+  ],
+  "targets": [
+   "Wf",
+   "T50",
+   "T30",
+   "Ps30",
+   "Nf"
+  ],
+  "diagnostic_reference_only": [
+   "SmFan",
+   "SmLPC",
+   "SmHPC",
+   "phi",
+   "T40",
+   "P30",
+   "P45",
+   "W21",
+   "W22",
+   "W25",
+   "W48",
+   "W50"
+  ],
+  "forbidden": [
+   "fan_eff_mod",
+   "fan_flow_mod",
+   "LPC_eff_mod",
+   "LPC_flow_mod",
+   "HPC_eff_mod",
+   "HPC_flow_mod",
+   "HPT_eff_mod",
+   "HPT_flow_mod",
+   "LPT_eff_mod",
+   "LPT_flow_mod"
+  ],
+  "strong_deg_low_age_admissible": [
+   {
+    "dataset": "DS02",
+    "channel": "alt",
+    "partial_deg_given_hours": -0.0987,
+    "early_auc": 0.5171
+   },
+   {
+    "dataset": "DS02",
+    "channel": "Mach",
+    "partial_deg_given_hours": -0.0907,
+    "early_auc": 0.5134
+   },
+   {
+    "dataset": "DS02",
+    "channel": "T2",
+    "partial_deg_given_hours": 0.0954,
+    "early_auc": 0.4812
+   },
+   {
+    "dataset": "DS02",
+    "channel": "T50",
+    "partial_deg_given_hours": 0.0802,
+    "early_auc": 0.4908
+   },
+   {
+    "dataset": "DS02",
+    "channel": "P15",
+    "partial_deg_given_hours": 0.0961,
+    "early_auc": 0.4824
+   },
+   {
+    "dataset": "DS02",
+    "channel": "P2",
+    "partial_deg_given_hours": 0.0974,
+    "early_auc": 0.4813
+   },
+   {
+    "dataset": "DS02",
+    "channel": "P21",
+    "partial_deg_given_hours": 0.0961,
+    "early_auc": 0.4824
+   },
+   {
+    "dataset": "DS02",
+    "channel": "P24",
+    "partial_deg_given_hours": 0.0923,
+    "early_auc": 0.483
+   },
+   {
+    "dataset": "DS02",
+    "channel": "P50",
+    "partial_deg_given_hours": 0.0989,
+    "early_auc": 0.4823
+   },
+   {
+    "dataset": "DS05",
+    "channel": "alt",
+    "partial_deg_given_hours": -0.1444,
+    "early_auc": 0.536
+   },
+   {
+    "dataset": "DS05",
+    "channel": "Mach",
+    "partial_deg_given_hours": -0.1218,
+    "early_auc": 0.5383
+   },
+   {
+    "dataset": "DS05",
+    "channel": "T2",
+    "partial_deg_given_hours": 0.1613,
+    "early_auc": 0.4674
+   },
+   {
+    "dataset": "DS05",
+    "channel": "T24",
+    "partial_deg_given_hours": 0.1096,
+    "early_auc": 0.4779
+   },
+   {
+    "dataset": "DS05",
+    "channel": "P15",
+    "partial_deg_given_hours": 0.1515,
+    "early_auc": 0.4684
+   },
+   {
+    "dataset": "DS05",
+    "channel": "P2",
+    "partial_deg_given_hours": 0.1542,
+    "early_auc": 0.4657
+   },
+   {
+    "dataset": "DS05",
+    "channel": "P21",
+    "partial_deg_given_hours": 0.1515,
+    "early_auc": 0.4684
+   },
+   {
+    "dataset": "DS05",
+    "channel": "P24",
+    "partial_deg_given_hours": 0.1456,
+    "early_auc": 0.4701
+   },
+   {
+    "dataset": "DS05",
+    "channel": "Ps30",
+    "partial_deg_given_hours": 0.1038,
+    "early_auc": 0.4776
+   },
+   {
+    "dataset": "DS05",
+    "channel": "P40",
+    "partial_deg_given_hours": 0.1048,
+    "early_auc": 0.4773
+   },
+   {
+    "dataset": "DS05",
+    "channel": "P50",
+    "partial_deg_given_hours": 0.1447,
+    "early_auc": 0.466
+   },
+   {
+    "dataset": "DS06",
+    "channel": "alt",
+    "partial_deg_given_hours": -0.1429,
+    "early_auc": 0.5447
+   },
+   {
+    "dataset": "DS06",
+    "channel": "Mach",
+    "partial_deg_given_hours": -0.1218,
+    "early_auc": 0.5456
+   },
+   {
+    "dataset": "DS06",
+    "channel": "T2",
+    "partial_deg_given_hours": 0.159,
+    "early_auc": 0.4586
+   },
+   {
+    "dataset": "DS06",
+    "channel": "T24",
+    "partial_deg_given_hours": 0.0976,
+    "early_auc": 0.4687
+   },
+   {
+    "dataset": "DS06",
+    "channel": "P15",
+    "partial_deg_given_hours": 0.1488,
+    "early_auc": 0.459
+   },
+   {
+    "dataset": "DS06",
+    "channel": "P2",
+    "partial_deg_given_hours": 0.1522,
+    "early_auc": 0.457
+   },
+   {
+    "dataset": "DS06",
+    "channel": "P21",
+    "partial_deg_given_hours": 0.1488,
+    "early_auc": 0.459
+   },
+   {
+    "dataset": "DS06",
+    "channel": "P24",
+    "partial_deg_given_hours": 0.1401,
+    "early_auc": 0.4606
+   },
+   {
+    "dataset": "DS06",
+    "channel": "Ps30",
+    "partial_deg_given_hours": 0.0983,
+    "early_auc": 0.4683
+   },
+   {
+    "dataset": "DS06",
+    "channel": "P40",
+    "partial_deg_given_hours": 0.0994,
+    "early_auc": 0.468
+   },
+   {
+    "dataset": "DS06",
+    "channel": "P50",
+    "partial_deg_given_hours": 0.1424,
+    "early_auc": 0.4569
+   },
+   {
+    "dataset": "DS07",
+    "channel": "alt",
+    "partial_deg_given_hours": -0.1394,
+    "early_auc": 0.5688
+   },
+   {
+    "dataset": "DS07",
+    "channel": "Mach",
+    "partial_deg_given_hours": -0.1151,
+    "early_auc": 0.5666
+   },
+   {
+    "dataset": "DS07",
+    "channel": "T2",
+    "partial_deg_given_hours": 0.1566,
+    "early_auc": 0.4308
+   },
+   {
+    "dataset": "DS07",
+    "channel": "T24",
+    "partial_deg_given_hours": 0.1106,
+    "early_auc": 0.4468
+   },
+   {
+    "dataset": "DS07",
+    "channel": "P15",
+    "partial_deg_given_hours": 0.1473,
+    "early_auc": 0.4338
+   },
+   {
+    "dataset": "DS07",
+    "channel": "P2",
+    "partial_deg_given_hours": 0.1494,
+    "early_auc": 0.4307
+   },
+   {
+    "dataset": "DS07",
+    "channel": "P21",
+    "partial_deg_given_hours": 0.1473,
+    "early_auc": 0.4338
+   },
+   {
+    "dataset": "DS07",
+    "channel": "P24",
+    "partial_deg_given_hours": 0.1422,
+    "early_auc": 0.4358
+   },
+   {
+    "dataset": "DS07",
+    "channel": "Ps30",
+    "partial_deg_given_hours": 0.1012,
+    "early_auc": 0.449
+   },
+   {
+    "dataset": "DS07",
+    "channel": "P40",
+    "partial_deg_given_hours": 0.1022,
+    "early_auc": 0.4485
+   },
+   {
+    "dataset": "DS07",
+    "channel": "P50",
+    "partial_deg_given_hours": 0.1401,
+    "early_auc": 0.4332
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "alt",
+    "partial_deg_given_hours": -0.1954,
+    "early_auc": 0.5146
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "Mach",
+    "partial_deg_given_hours": -0.1746,
+    "early_auc": 0.5153
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "TRA",
+    "partial_deg_given_hours": -0.1077,
+    "early_auc": 0.5065
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "T2",
+    "partial_deg_given_hours": 0.2021,
+    "early_auc": 0.4857
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "T24",
+    "partial_deg_given_hours": 0.1693,
+    "early_auc": 0.4937
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "T50",
+    "partial_deg_given_hours": 0.128,
+    "early_auc": 0.5002
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "P15",
+    "partial_deg_given_hours": 0.1995,
+    "early_auc": 0.4866
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "P2",
+    "partial_deg_given_hours": 0.2003,
+    "early_auc": 0.4853
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "P21",
+    "partial_deg_given_hours": 0.1995,
+    "early_auc": 0.4866
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "P24",
+    "partial_deg_given_hours": 0.1952,
+    "early_auc": 0.488
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "Ps30",
+    "partial_deg_given_hours": 0.1667,
+    "early_auc": 0.4938
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "P40",
+    "partial_deg_given_hours": 0.1676,
+    "early_auc": 0.4936
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "P50",
+    "partial_deg_given_hours": 0.1968,
+    "early_auc": 0.4861
+   },
+   {
+    "dataset": "DS08c",
+    "channel": "Wf",
+    "partial_deg_given_hours": 0.1311,
+    "early_auc": 0.4975
+   },
+   {
+    "dataset": "HPC",
+    "channel": "alt",
+    "partial_deg_given_hours": -0.1005,
+    "early_auc": 0.5477
+   },
+   {
+    "dataset": "HPC",
+    "channel": "Mach",
+    "partial_deg_given_hours": -0.0889,
+    "early_auc": 0.5447
+   },
+   {
+    "dataset": "HPC",
+    "channel": "T2",
+    "partial_deg_given_hours": 0.1046,
+    "early_auc": 0.4507
+   },
+   {
+    "dataset": "HPC",
+    "channel": "P15",
+    "partial_deg_given_hours": 0.1038,
+    "early_auc": 0.4533
+   },
+   {
+    "dataset": "HPC",
+    "channel": "P2",
+    "partial_deg_given_hours": 0.1034,
+    "early_auc": 0.4514
+   },
+   {
+    "dataset": "HPC",
+    "channel": "P21",
+    "partial_deg_given_hours": 0.1038,
+    "early_auc": 0.4534
+   },
+   {
+    "dataset": "HPC",
+    "channel": "P24",
+    "partial_deg_given_hours": 0.09,
+    "early_auc": 0.4634
+   },
+   {
+    "dataset": "HPC",
+    "channel": "P50",
+    "partial_deg_given_hours": 0.1014,
+    "early_auc": 0.4552
+   },
+   {
+    "dataset": "HPT",
+    "channel": "T2",
+    "partial_deg_given_hours": 0.0838,
+    "early_auc": 0.466
+   },
+   {
+    "dataset": "HPT",
+    "channel": "P15",
+    "partial_deg_given_hours": 0.0828,
+    "early_auc": 0.4684
+   },
+   {
+    "dataset": "HPT",
+    "channel": "P2",
+    "partial_deg_given_hours": 0.082,
+    "early_auc": 0.4654
+   },
+   {
+    "dataset": "HPT",
+    "channel": "P21",
+    "partial_deg_given_hours": 0.0828,
+    "early_auc": 0.4686
+   },
+   {
+    "dataset": "HPT",
+    "channel": "P50",
+    "partial_deg_given_hours": 0.0802,
+    "early_auc": 0.4691
+   },
+   {
+    "dataset": "HPTLPT",
+    "channel": "alt",
+    "partial_deg_given_hours": -0.1229,
+    "early_auc": 0.5368
+   },
+   {
+    "dataset": "HPTLPT",
+    "channel": "Mach",
+    "partial_deg_given_hours": -0.1134,
+    "early_auc": 0.5377
+   },
+   {
+    "dataset": "HPTLPT",
+    "channel": "T2",
+    "partial_deg_given_hours": 0.1266,
+    "early_auc": 0.4641
+   },
+   {
+    "dataset": "HPTLPT",
+    "channel": "P15",
+    "partial_deg_given_hours": 0.1253,
+    "early_auc": 0.4664
+   },
+   {
+    "dataset": "HPTLPT",
+    "channel": "P2",
+    "partial_deg_given_hours": 0.1254,
+    "early_auc": 0.4637
+   },
+   {
+    "dataset": "HPTLPT",
+    "channel": "P21",
+    "partial_deg_given_hours": 0.1253,
+    "early_auc": 0.4665
+   },
+   {
+    "dataset": "HPTLPT",
+    "channel": "P24",
+    "partial_deg_given_hours": 0.1129,
+    "early_auc": 0.4788
+   },
+   {
+    "dataset": "HPTLPT",
+    "channel": "Ps30",
+    "partial_deg_given_hours": 0.0884,
+    "early_auc": 0.4889
+   },
+   {
+    "dataset": "HPTLPT",
+    "channel": "P40",
+    "partial_deg_given_hours": 0.089,
+    "early_auc": 0.4887
+   },
+   {
+    "dataset": "HPTLPT",
+    "channel": "P50",
+    "partial_deg_given_hours": 0.122,
+    "early_auc": 0.4674
+   },
+   {
+    "dataset": "LPCHPC",
+    "channel": "alt",
+    "partial_deg_given_hours": -0.0953,
+    "early_auc": 0.5545
+   },
+   {
+    "dataset": "LPCHPC",
+    "channel": "Mach",
+    "partial_deg_given_hours": -0.0893,
+    "early_auc": 0.5501
+   },
+   {
+    "dataset": "LPCHPC",
+    "channel": "T2",
+    "partial_deg_given_hours": 0.0975,
+    "early_auc": 0.4444
+   },
+   {
+    "dataset": "LPCHPC",
+    "channel": "P15",
+    "partial_deg_given_hours": 0.0968,
+    "early_auc": 0.4463
+   },
+   {
+    "dataset": "LPCHPC",
+    "channel": "P2",
+    "partial_deg_given_hours": 0.0968,
+    "early_auc": 0.4446
+   },
+   {
+    "dataset": "LPCHPC",
+    "channel": "P21",
+    "partial_deg_given_hours": 0.0968,
+    "early_auc": 0.4464
+   },
+   {
+    "dataset": "LPCHPC",
+    "channel": "P24",
+    "partial_deg_given_hours": 0.0884,
+    "early_auc": 0.4589
+   },
+   {
+    "dataset": "LPCHPC",
+    "channel": "P50",
+    "partial_deg_given_hours": 0.0952,
+    "early_auc": 0.4475
+   },
+   {
+    "dataset": "ALL",
+    "channel": "alt",
+    "partial_deg_given_hours": -0.0929,
+    "early_auc": 0.5499
+   },
+   {
+    "dataset": "ALL",
+    "channel": "Mach",
+    "partial_deg_given_hours": -0.0864,
+    "early_auc": 0.5474
+   },
+   {
+    "dataset": "ALL",
+    "channel": "T2",
+    "partial_deg_given_hours": 0.0971,
+    "early_auc": 0.4501
+   },
+   {
+    "dataset": "ALL",
+    "channel": "P15",
+    "partial_deg_given_hours": 0.0959,
+    "early_auc": 0.4524
+   },
+   {
+    "dataset": "ALL",
+    "channel": "P2",
+    "partial_deg_given_hours": 0.0954,
+    "early_auc": 0.4499
+   },
+   {
+    "dataset": "ALL",
+    "channel": "P21",
+    "partial_deg_given_hours": 0.0959,
+    "early_auc": 0.4525
+   },
+   {
+    "dataset": "ALL",
+    "channel": "P24",
+    "partial_deg_given_hours": 0.0877,
+    "early_auc": 0.4654
+   },
+   {
+    "dataset": "ALL",
+    "channel": "P50",
+    "partial_deg_given_hours": 0.0931,
+    "early_auc": 0.4539
+   }
+  ]
+ },
+ "gaps_to_fill": [
+  "独立早期退化实测信号（非健康衍生虚拟量）——当前气路原始端点无早期信息",
+  "DS04超机龄受控配对（当前0对）——富通道不能替代受控设计",
+  "9独立子集labels前置（0/9 ready）",
+  "早期窗覆盖（n_early占比小：DS02 8138/107557≈7.6%）与早期退化幅度标定"
+ ],
+ "evidence": {
+  "t8_manifest_exact": 67,
+  "t8_manifest_total": 83,
+  "t8_grown_logs_current_sha256": {
+   "gaspath_progress.log": "dfbf4ddcea938baa11535e0c293e04bbd7e6ee7816c3e2ff5b52f7a9ef9d36d3",
+   "gaspath_scheduler.log": "53fd96e9d196fc72f64d177ba914dfaf7cc990be1736506b6b8e8315ae193ffd"
+  },
+  "t8_server_retained_npz": [
+   "ALL.features.npz",
+   "DS01.features.npz",
+   "DS02.features.npz",
+   "DS03.features.npz",
+   "DS04.features.npz",
+   "DS05.features.npz",
+   "DS06.features.npz",
+   "DS07.features.npz",
+   "DS08a.features.npz",
+   "DS08c.features.npz",
+   "HPC.features.npz",
+   "HPT.features.npz",
+   "HPTLPT.features.npz",
+   "LPCHPC.features.npz"
+  ],
+  "spotcheck": {
+   "DS02": {
+    "meta_match": {
+     "n_rows": true,
+     "n_flights": true,
+     "n_windows": true,
+     "n_deg_windows": true,
+     "n_early": true
+    },
+    "max_abs_diff": {
+     "nan_frac": 0.0,
+     "inf_frac": 0.0,
+     "constant_frac": 0.0
+    }
+   },
+   "DS04": {
+    "meta_match": {
+     "n_rows": true,
+     "n_flights": true,
+     "n_windows": true,
+     "n_deg_windows": true,
+     "n_early": true
+    },
+    "max_abs_diff": {
+     "nan_frac": 0.0,
+     "inf_frac": 0.0,
+     "constant_frac": 0.0
+    }
+   },
+   "HPC": {
+    "meta_match": {
+     "n_rows": true,
+     "n_flights": true,
+     "n_windows": true,
+     "n_deg_windows": true,
+     "n_early": true
+    },
+    "max_abs_diff": {
+     "nan_frac": 0.0,
+     "inf_frac": 0.0,
+     "constant_frac": 0.0
+    }
+   }
+  },
+  "t8_source_sha256": {
+   "channel_features.csv": "1e958f025e7bfc129a768726bfa37855cbcd2693628e9fbdbaea524c176c1310",
+   "channel_combinations.csv": "a9dd06ffae38571e261034d2d43af9d2d4223963cd2ae76ec59b4a661c919854",
+   "key_findings.json": "b2504b86e42b5f39a52b07eed73521fcb21dfecc14ebcb07dfab05123baae4d6",
+   "SHA256SUMS.txt": "7471699f707a4aef694963a5604aa5f6f8fcff0f88d4fe8375a9fdfcc520c238"
+  }
+ },
+ "honest_verdict": "数据完整（PASS，结构性不适用/恒零已核）；早期退化检测信息充分性不满足（NOT_SUFFICIENT）；不放行以早期检测为目标的多通道实验；可有条件放行富通道健康基准建模（不宣称早期检测）。独立验证HOLD不变。"
+}

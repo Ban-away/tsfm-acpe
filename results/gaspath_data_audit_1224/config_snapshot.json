@@ -1,0 +1,47 @@
+{
+ "stage": "t9 气路数据完备性+检测充分性审计",
+ "generated_by": "integrator (t9)",
+ "generated_date": "2026-12-24",
+ "nature": "CPU审计，只读t8证据；不训模型不调参；HOLD不变",
+ "criteria": {
+  "early_separable_single_auc": 0.6,
+  "subset_sufficient_auc": 0.7,
+  "subset_marginal_auc": 0.6,
+  "strong_deg_partial": 0.15,
+  "moderate_deg_partial": 0.08,
+  "low_age_hours": 0.25,
+  "low_age_flight": 0.25,
+  "low_age_combo": 0.3,
+  "admissible_groups": [
+   "W",
+   "X_s"
+  ],
+  "inadmissible_health_derived": [
+   "X_v"
+  ],
+  "forbidden_label": [
+   "T"
+  ]
+ },
+ "inputs_sha256": {
+  "channel_features.csv": "1e958f025e7bfc129a768726bfa37855cbcd2693628e9fbdbaea524c176c1310",
+  "channel_combinations.csv": "a9dd06ffae38571e261034d2d43af9d2d4223963cd2ae76ec59b4a661c919854",
+  "key_findings.json": "b2504b86e42b5f39a52b07eed73521fcb21dfecc14ebcb07dfab05123baae4d6",
+  "SHA256SUMS.txt": "7471699f707a4aef694963a5604aa5f6f8fcff0f88d4fe8375a9fdfcc520c238"
+ },
+ "t8_manifest_check": {
+  "exact": 67,
+  "total": 83,
+  "grown_append_only": {
+   "gaspath_progress.log": "dfbf4ddcea938baa11535e0c293e04bbd7e6ee7816c3e2ff5b52f7a9ef9d36d3",
+   "gaspath_scheduler.log": "53fd96e9d196fc72f64d177ba914dfaf7cc990be1736506b6b8e8315ae193ffd"
+  }
+ },
+ "independent_spotcheck": "t9_spotcheck.json (DS02/DS04/HPC, 服务器CPU重算, 差0.0)",
+ "methodology_notes": [
+  "t8早期AUC=全机组混合池内、健康中位数/MAD鲁棒|z|、窗端点值、early=退化历时前10%；为信息含量上界式度量（无机组泛化间隙），实际检测性能≤此",
+  "组合分数=通道鲁棒|z|的mean/max；early_auc_max=max分数AUC；age_spearman=max分数与累计小时Spearman",
+  "可容许=W4工况+X_s14物理传感器；X_v健康衍生禁输入；T标签禁输入",
+  "E1联合earlyauc对比为不同协议（冻结机组划分评估 vs 池内信息度量），仅指示建模增益"
+ ]
+}

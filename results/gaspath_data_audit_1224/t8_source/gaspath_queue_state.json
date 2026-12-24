@@ -1,0 +1,93 @@
+{
+ "gpus": [
+  0,
+  1,
+  2,
+  4
+ ],
+ "tasks": {
+  "DS02": {
+   "status": "done_verified",
+   "gpu": null,
+   "pid": null
+  },
+  "DS04": {
+   "status": "done",
+   "gpu": 0,
+   "pid": 28393,
+   "exit": 0
+  },
+  "HPC": {
+   "status": "done",
+   "gpu": 1,
+   "pid": 28394,
+   "exit": 0
+  },
+  "HPTLPT": {
+   "status": "done",
+   "gpu": 2,
+   "pid": 28395,
+   "exit": 0
+  },
+  "DS01": {
+   "status": "done",
+   "gpu": 4,
+   "pid": 28396,
+   "exit": 0
+  },
+  "DS03": {
+   "status": "done",
+   "gpu": 4,
+   "pid": 28418,
+   "exit": 0
+  },
+  "DS05": {
+   "status": "done",
+   "gpu": 0,
+   "pid": 28427,
+   "exit": 0
+  },
+  "DS06": {
+   "status": "done",
+   "gpu": 4,
+   "pid": 28473,
+   "exit": 0
+  },
+  "DS07": {
+   "status": "done",
+   "gpu": 0,
+   "pid": 28477,
+   "exit": 0
+  },
+  "DS08a": {
+   "status": "done",
+   "gpu": 4,
+   "pid": 28523,
+   "exit": 0
+  },
+  "DS08c": {
+   "status": "done",
+   "gpu": 0,
+   "pid": 28525,
+   "exit": 0
+  },
+  "HPT": {
+   "status": "done",
+   "gpu": 0,
+   "pid": 28553,
+   "exit": 0
+  },
+  "LPCHPC": {
+   "status": "done",
+   "gpu": 4,
+   "pid": 28557,
+   "exit": 0
+  },
+  "ALL": {
+   "status": "done",
+   "gpu": 2,
+   "pid": 28743,
+   "exit": 0
+  }
+ }
+}

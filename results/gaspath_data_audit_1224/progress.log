@@ -1,0 +1,13 @@
+# gaspath_data_audit / t9 气路数据完备性+检测充分性审计 progress.log
+# 编制：integrator（t9），2026-12-24。CPU审计，只读t8证据。
+
+[输入] t8 gaspath_audit_features（14子集×42通道×143组合；588通道行+2002组合行）
+[核验] t8 SHA256SUMS 67/83逐位相符；2个append-only日志冻结后增长（当前SHA已录）
+[独立抽查] 服务器CPU重算DS02/DS04/HPC完整性（nan/inf/constant/窗数/早期窗数）与t8差0.0（t9_spotcheck.json）
+[完整性] 全部适用通道nan/inf=0；AGTF30 W31/W32结构性不适用（10行全NaN）；T健康参数53行结构性恒零（故障模式特异性）→ PASS
+[充分性] 可容许通道（W4+X_s14）全14子集早期AUC<0.60（N-CMAPSS最高0.5593，AGTF30最高0.5216）；
+         AGTF30 X_v14=1.0为健康衍生泄漏（循环）；alt/Mach表观0.57为工况/机龄混淆 → 早期检测信息NOT_SUFFICIENT
+[可行性] 支持中晚期退化跟踪+健康基准建模（E1联合earlyauc 0.61-0.64>原始≈0.50，指示性）；不支持早期检测宣称；DS04富通道不能解机龄混淆（最佳低机龄0.5004）
+[判定] 不放行以早期检测为目标的多通道实验；有条件放行富通道健康基准建模（X_v/T禁输入，不宣称早期检测）；独立验证HOLD不变
+[产出] channel_adequacy.csv(588) subset_summary.csv(14) audit_verdict.json 数据完备性审计报告.md metrics.csv unit_metrics.csv config_snapshot.json failed_tasks.csv(空) SHA256SUMS.txt
+[状态] COMPLETE
