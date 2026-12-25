@@ -1,0 +1,61 @@
+{
+  "task": "t12 Gemini套件最终归档双端SHA256校验",
+  "verified_at": "2026-12-26T06:35:37",
+  "server": "connect.nmb1.seetacloud.com:33261:/root/autodl-tmp/gemini_exp_1225",
+  "server_archive_tree": "_archive_t12/results",
+  "full_tar": {
+    "bytes": 6467997784,
+    "sha256": "413b10a0cd9533ccde13172fc1856a03711807be94fddd57f39ad43d8e68ae87",
+    "pieces": 8,
+    "pieces_sha256_verified": true
+  },
+  "local_full": {
+    "root": "D:\\Personal\\wxw\\西北工业大学\\学习\\0-毕业论文\\方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results",
+    "sums_entries": 10490,
+    "ok": 10490,
+    "mismatch": 0,
+    "missing": 0,
+    "verdict": "PASS"
+  },
+  "gitee_lite": {
+    "repo": "gitee.com/wei-xiaowei_1/tsfm-acpe",
+    "branch": "experiment-minimal-verify",
+    "path": "results/gemini_exp_1225",
+    "commit": "1cb27c474c9078d8c882f1f3a56fb5ff50a91590",
+    "text_ok": 6031,
+    "binaries_manifest_only": 4459,
+    "fresh_clone_verified": "PASS",
+    "verdict": "PASS"
+  },
+  "original_sums": "e0-e6/final_summary全过; e7 96/99逐跑全过+3汇总CSV t11跑后合法更新留痕(gates/archive_manifest_deviations.json)",
+  "e7_reconstruction": "144逐跑unit.csv→官方aggregate_seed_then_unit; f50子集对账max_rel_diff=2.49e-16",
+  "steps": [
+    {
+      "step": "pieces_sha256",
+      "status": "passed",
+      "count": 8
+    },
+    {
+      "step": "move_pieces",
+      "status": "passed"
+    },
+    {
+      "step": "concat_tar",
+      "status": "passed",
+      "bytes": 6467997784,
+      "sha256": "413b10a0cd9533ccde13172fc1856a03711807be94fddd57f39ad43d8e68ae87"
+    },
+    {
+      "step": "extract",
+      "status": "passed",
+      "members": 10545
+    },
+    {
+      "step": "full_tree_sha256",
+      "status": "passed",
+      "entries": 10490,
+      "ok": 10490
+    }
+  ],
+  "overall_verdict": "PASS"
+}
