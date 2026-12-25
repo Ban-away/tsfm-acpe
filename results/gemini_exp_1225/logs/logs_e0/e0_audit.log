@@ -1,0 +1,5 @@
+[DS02] PASS base=True e8=True joint=True yseq=True leak=True
+[DS04] PASS base=True e8=True joint=True yseq=True leak=True
+[HPC] PASS base=True e8=True joint=True yseq=True leak=True
+[HPTLPT] PASS base=True e8=True joint=True yseq=True leak=True
+AUDIT_ALL_PASS

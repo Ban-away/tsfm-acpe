@@ -1,0 +1,6 @@
+[  16.6s] E5b recompute 288 runs, mismatches=0, worst dynerr=0.00e+00 lateauc=1.63e-16
+[  24.7s] E5b Holm merged 96 p_holm diff 0.0 gain diff 0.0 sig agree True pb agree True
+[  24.7s] sig lateauc pretrain-better: {} random-better: {'flowstate': 6, 'tirex2': 5}
+[  24.7s] sig dynerr pretrain-better: {'flowstate': 1, 'tirex2': 1}
+[  24.7s] SHA256 4224 bad 4 miss 0 pca {'flowstate': [8], 'random_flowstate': [8], 'tirex2': [32], 'random_tirex2': [32]}
+E5B_AUDIT_COMPLETE

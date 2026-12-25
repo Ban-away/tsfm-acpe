@@ -1,0 +1,48 @@
+{
+  "tag": "DS04.c2m_42",
+  "family": "DS04",
+  "seed": 42,
+  "arm": "c2_masked",
+  "architecture": "joint-both raw768 head (verbatim joint_1224/joint.py + mc_train.Head(xw=144)); masking FIXED per t11 preregistration",
+  "masking": "per-target zeroing of self response + PROXY_GROUPS_STATIC 8-point columns (identical to c2_same_input_ridge/mlp)",
+  "input": "W4(32)+X_s14(112)=144 lag-diff features from prepared C_dyn/F_xs",
+  "epochs": 8,
+  "batch_size": 384,
+  "lr": 0.003,
+  "weight_decay": 0.001,
+  "loss": "L1",
+  "grad_clip": 1.0,
+  "val_select": "1200 healthy val rng42",
+  "best_epoch": 8,
+  "best_val": 0.679892361164093,
+  "diverged": false,
+  "n_train": 17593,
+  "n_val": 3716,
+  "n_test": 59489,
+  "train_units": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "val_units": [
+    6
+  ],
+  "test_units": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "head_params": 29077,
+  "cache": "/dev/shm/e0c2m_DS04",
+  "cache_dtype": "float16",
+  "cache_layers": "chronos2 first 11 layers + fast group attention",
+  "residual_space": "sy-normalized: e = res_sy[ev] - pred*scale",
+  "zero_assert_max": 0.0,
+  "train_seconds": 89.7,
+  "torch": "2.8.0+cu128",
+  "timestamp": "2026-12-25T18:27:36",
+  "provenance_note": "archived multichannel c2 UNMASKED (mc_train.py bug) -> excluded; this is the corrected masked rerun"
+}

@@ -1,0 +1,5 @@
+INFO:p-25159:t-140621762381632:moment.py:_validate_inputs:Setting d_model to 768
+INFO:p-25159:t-140621762381632:moment.py:_get_transformer_backbone:Initializing pre-trained transformer from google/flan-t5-base.
+[cache] DS04/moment pca_dim=32 P=16
+done DS04.moment__frac100_s123
+[E5-DS04_moment__frac100_s123] new_runs=1

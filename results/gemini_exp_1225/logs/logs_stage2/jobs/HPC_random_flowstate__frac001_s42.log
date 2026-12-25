@@ -1,0 +1,6 @@
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+INFO:p-101825:t-140407556998976:modeling_flowstate.py:__init__: Total Number of parameters: 9069.312k
+INFO:p-101825:t-140407556998976:modeling_flowstate.py:__init__:Number of decoder parameters: 1181.952k (13.03%)
+[cache] HPC/random_flowstate pca_dim=8 P=128
+done HPC.random_flowstate__frac001_s42
+[E5-HPC_random_flowstate__frac001_s42] new_runs=1

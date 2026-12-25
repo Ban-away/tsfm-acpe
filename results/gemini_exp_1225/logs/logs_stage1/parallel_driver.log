@@ -1,0 +1,27 @@
+[parallel] pending jobs=57 gpus=['0', '1', '2'] workers/gpu=5 total_workers=15
+[parallel] 5/57 e1_HPTLPT_A1_plusD_s42 gpu0 exit=0 elapsed=129s
+[parallel] 10/57 e1_HPTLPT_A0_base_s123 gpu1 exit=0 elapsed=132s
+[parallel] 15/57 e1_HPTLPT_A4_plusDQKS_s789 gpu2 exit=0 elapsed=138s
+[parallel] 20/57 e1_HPTLPT_A6_full_noTSFM_s789 gpu2 exit=0 elapsed=277s
+[parallel] 25/57 e2_HPTLPT_B2_concat_ssm_chronos2_s42 gpu0 exit=0 elapsed=286s
+[parallel] 30/57 e2_HPTLPT_B2_concat_ssm_chronos2_s789 gpu2 exit=0 elapsed=292s
+[parallel] 35/57 e2_HPTLPT_B4_hyper_ssm_attn_chronos2_s123 gpu1 exit=0 elapsed=490s
+[parallel] 40/57 e4_HPTLPT_D0_L1_no_hetero_s42 gpu0 exit=0 elapsed=518s
+[parallel] 45/57 e4_HPTLPT_D1_hetero_only_s42 gpu0 exit=0 elapsed=523s
+[parallel] 50/57 e2_HPC_B5_flagship_BAD_chronos2_s123 gpu2 exit=0 elapsed=672s
+[parallel] 55/57 e4_HPTLPT_D3_hetero_ageHSIC_s789 gpu2 exit=0 elapsed=715s
+[parallel] ALL DONE elapsed=724s failures=0
+Traceback (most recent call last):
+  File "/root/autodl-tmp/gemini_exp_1225/code/scripts/stage1_parallel.py", line 168, in <module>
+    main()
+  File "/root/autodl-tmp/gemini_exp_1225/code/scripts/stage1_parallel.py", line 161, in main
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "stage1_merge.py"),
+  File "/root/miniconda3/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/root/miniconda3/lib/python3.12/subprocess.py", line 1885, in _execute_child
+    self.pid = _fork_exec(
+               ^^^^^^^^^^^
+TypeError: expected str, bytes or os.PathLike object, not int

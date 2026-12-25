@@ -1,0 +1,7 @@
+done LPCHPC.lagInteract_ridge_s42
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5333.83it/s]
+done LPCHPC.full_zero_withD_s42
+done LPCHPC.A4_plusDQKS_s42
+done LPCHPC.B5_flagship_BAD_chronos2_s42
+done LPCHPC.cnn_ae_s42
+E8_CHAMPIONS_DONE

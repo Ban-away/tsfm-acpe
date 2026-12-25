@@ -1,0 +1,30 @@
+{
+  "e0": {
+    "n_unit_csv": 144,
+    "n_res": 144,
+    "n_pt": 72,
+    "n_diverged": 0,
+    "diverged": []
+  },
+  "e1": {
+    "n_unit_csv": 84,
+    "n_res": 84,
+    "n_pt": 84,
+    "n_diverged": 0,
+    "diverged": []
+  },
+  "e2": {
+    "n_unit_csv": 72,
+    "n_res": 72,
+    "n_pt": 72,
+    "n_diverged": 0,
+    "diverged": []
+  },
+  "e4": {
+    "n_unit_csv": 48,
+    "n_res": 48,
+    "n_pt": 48,
+    "n_diverged": 0,
+    "diverged": []
+  }
+}

@@ -1,0 +1,1631 @@
+# E8_final progress.log — 原始运行日志逐字拼接（t12归档构建，未做任何修改）
+# built_at: 2026-12-26T06:11:42  built_by: integrator (t12)
+# note: E8冠军350跑（14子集×5种子×A4/B5/full_zero等）+ E8-Orig全微调31新跑（39存档复用，8100步原协议）。
+# note: failed_tasks.csv 合并 e8champ_failed.csv + e8orig_failed.csv（0 行失败）。
+# note: 机组级Holm统计/机龄负对照/TRA审计/双口径P1P2见 summary_methods.csv、stats_paired_holm.csv、age_negative_controls.csv、tra_range_fp_audit.csv 与 paper_tables/。
+# sources (106 files):
+#   logs_stage4_champ_driver.log
+#   logs_stage4/script10.log
+#   logs_stage4/jobs/ALL_s123.log
+#   logs_stage4/jobs/ALL_s2024.log
+#   logs_stage4/jobs/ALL_s42.log
+#   logs_stage4/jobs/ALL_s456.log
+#   logs_stage4/jobs/ALL_s789.log
+#   logs_stage4/jobs/DS01_s123.log
+#   logs_stage4/jobs/DS01_s2024.log
+#   logs_stage4/jobs/DS01_s42.log
+#   logs_stage4/jobs/DS01_s456.log
+#   logs_stage4/jobs/DS01_s789.log
+#   logs_stage4/jobs/DS02_s123.log
+#   logs_stage4/jobs/DS02_s2024.log
+#   logs_stage4/jobs/DS02_s42.log
+#   logs_stage4/jobs/DS02_s456.log
+#   logs_stage4/jobs/DS02_s789.log
+#   logs_stage4/jobs/DS03_s123.log
+#   logs_stage4/jobs/DS03_s2024.log
+#   logs_stage4/jobs/DS03_s42.log
+#   logs_stage4/jobs/DS03_s456.log
+#   logs_stage4/jobs/DS03_s789.log
+#   logs_stage4/jobs/DS04_s123.log
+#   logs_stage4/jobs/DS04_s2024.log
+#   logs_stage4/jobs/DS04_s42.log
+#   logs_stage4/jobs/DS04_s456.log
+#   logs_stage4/jobs/DS04_s789.log
+#   logs_stage4/jobs/DS05_s123.log
+#   logs_stage4/jobs/DS05_s2024.log
+#   logs_stage4/jobs/DS05_s42.log
+#   logs_stage4/jobs/DS05_s456.log
+#   logs_stage4/jobs/DS05_s789.log
+#   logs_stage4/jobs/DS06_s123.log
+#   logs_stage4/jobs/DS06_s2024.log
+#   logs_stage4/jobs/DS06_s42.log
+#   logs_stage4/jobs/DS06_s456.log
+#   logs_stage4/jobs/DS06_s789.log
+#   logs_stage4/jobs/DS07_s123.log
+#   logs_stage4/jobs/DS07_s2024.log
+#   logs_stage4/jobs/DS07_s42.log
+#   logs_stage4/jobs/DS07_s456.log
+#   logs_stage4/jobs/DS07_s789.log
+#   logs_stage4/jobs/DS08a_s123.log
+#   logs_stage4/jobs/DS08a_s2024.log
+#   logs_stage4/jobs/DS08a_s42.log
+#   logs_stage4/jobs/DS08a_s456.log
+#   logs_stage4/jobs/DS08a_s789.log
+#   logs_stage4/jobs/DS08c_s123.log
+#   logs_stage4/jobs/DS08c_s2024.log
+#   logs_stage4/jobs/DS08c_s42.log
+#   logs_stage4/jobs/DS08c_s456.log
+#   logs_stage4/jobs/DS08c_s789.log
+#   logs_stage4/jobs/HPC_s123.log
+#   logs_stage4/jobs/HPC_s2024.log
+#   logs_stage4/jobs/HPC_s42.log
+#   logs_stage4/jobs/HPC_s456.log
+#   logs_stage4/jobs/HPC_s789.log
+#   logs_stage4/jobs/HPTLPT_s123.log
+#   logs_stage4/jobs/HPTLPT_s2024.log
+#   logs_stage4/jobs/HPTLPT_s42.log
+#   logs_stage4/jobs/HPTLPT_s456.log
+#   logs_stage4/jobs/HPTLPT_s789.log
+#   logs_stage4/jobs/HPT_s123.log
+#   logs_stage4/jobs/HPT_s2024.log
+#   logs_stage4/jobs/HPT_s42.log
+#   logs_stage4/jobs/HPT_s456.log
+#   logs_stage4/jobs/HPT_s789.log
+#   logs_stage4/jobs/LPCHPC_s123.log
+#   logs_stage4/jobs/LPCHPC_s2024.log
+#   logs_stage4/jobs/LPCHPC_s42.log
+#   logs_stage4/jobs/LPCHPC_s456.log
+#   logs_stage4/jobs/LPCHPC_s789.log
+#   logs_e8orig/ALL.e8_2024.driver.log
+#   logs_e8orig/ALL.e8_456.driver.log
+#   logs_e8orig/DS01.e8_2024.driver.log
+#   logs_e8orig/DS01.e8_456.driver.log
+#   logs_e8orig/DS02.e8_2024.driver.log
+#   logs_e8orig/DS02.e8_456.driver.log
+#   logs_e8orig/DS03.e8_2024.driver.log
+#   logs_e8orig/DS03.e8_456.driver.log
+#   logs_e8orig/DS04.e8_2024.driver.log
+#   logs_e8orig/DS04.e8_456.driver.log
+#   logs_e8orig/DS05.e8_2024.driver.log
+#   logs_e8orig/DS05.e8_456.driver.log
+#   logs_e8orig/DS06.e8_2024.driver.log
+#   logs_e8orig/DS06.e8_456.driver.log
+#   logs_e8orig/DS07.e8_123.driver.log
+#   logs_e8orig/DS07.e8_2024.driver.log
+#   logs_e8orig/DS07.e8_42.driver.log
+#   logs_e8orig/DS07.e8_456.driver.log
+#   logs_e8orig/DS07.e8_789.driver.log
+#   logs_e8orig/DS08a.e8_2024.driver.log
+#   logs_e8orig/DS08a.e8_456.driver.log
+#   logs_e8orig/DS08c.e8_2024.driver.log
+#   logs_e8orig/DS08c.e8_456.driver.log
+#   logs_e8orig/HPC.e8_2024.driver.log
+#   logs_e8orig/HPC.e8_456.driver.log
+#   logs_e8orig/HPT.e8_2024.driver.log
+#   logs_e8orig/HPT.e8_456.driver.log
+#   logs_e8orig/HPTLPT.e8_2024.driver.log
+#   logs_e8orig/HPTLPT.e8_456.driver.log
+#   logs_e8orig/LPCHPC.e8_2024.driver.log
+#   logs_e8orig/LPCHPC.e8_456.driver.log
+#   logs_e8orig_driver.log
+#   logs_e8orig_dynamic.log
+#   logs_e8orig_gpu4.log
+# markers markers_stage4 (71 files):
+#   markers_stage4/e8champ.claim
+#   markers_stage4/jobs/ALL_s123.claim
+#   markers_stage4/jobs/ALL_s2024.claim
+#   markers_stage4/jobs/ALL_s42.claim
+#   markers_stage4/jobs/ALL_s456.claim
+#   markers_stage4/jobs/ALL_s789.claim
+#   markers_stage4/jobs/DS01_s123.claim
+#   markers_stage4/jobs/DS01_s2024.claim
+#   markers_stage4/jobs/DS01_s42.claim
+#   markers_stage4/jobs/DS01_s456.claim
+#   markers_stage4/jobs/DS01_s789.claim
+#   markers_stage4/jobs/DS02_s123.claim
+#   markers_stage4/jobs/DS02_s2024.claim
+#   markers_stage4/jobs/DS02_s42.claim
+#   markers_stage4/jobs/DS02_s456.claim
+#   markers_stage4/jobs/DS02_s789.claim
+#   markers_stage4/jobs/DS03_s123.claim
+#   markers_stage4/jobs/DS03_s2024.claim
+#   markers_stage4/jobs/DS03_s42.claim
+#   markers_stage4/jobs/DS03_s456.claim
+#   markers_stage4/jobs/DS03_s789.claim
+#   markers_stage4/jobs/DS04_s123.claim
+#   markers_stage4/jobs/DS04_s2024.claim
+#   markers_stage4/jobs/DS04_s42.claim
+#   markers_stage4/jobs/DS04_s456.claim
+#   markers_stage4/jobs/DS04_s789.claim
+#   markers_stage4/jobs/DS05_s123.claim
+#   markers_stage4/jobs/DS05_s2024.claim
+#   markers_stage4/jobs/DS05_s42.claim
+#   markers_stage4/jobs/DS05_s456.claim
+#   markers_stage4/jobs/DS05_s789.claim
+#   markers_stage4/jobs/DS06_s123.claim
+#   markers_stage4/jobs/DS06_s2024.claim
+#   markers_stage4/jobs/DS06_s42.claim
+#   markers_stage4/jobs/DS06_s456.claim
+#   markers_stage4/jobs/DS06_s789.claim
+#   markers_stage4/jobs/DS07_s123.claim
+#   markers_stage4/jobs/DS07_s2024.claim
+#   markers_stage4/jobs/DS07_s42.claim
+#   markers_stage4/jobs/DS07_s456.claim
+#   markers_stage4/jobs/DS07_s789.claim
+#   markers_stage4/jobs/DS08a_s123.claim
+#   markers_stage4/jobs/DS08a_s2024.claim
+#   markers_stage4/jobs/DS08a_s42.claim
+#   markers_stage4/jobs/DS08a_s456.claim
+#   markers_stage4/jobs/DS08a_s789.claim
+#   markers_stage4/jobs/DS08c_s123.claim
+#   markers_stage4/jobs/DS08c_s2024.claim
+#   markers_stage4/jobs/DS08c_s42.claim
+#   markers_stage4/jobs/DS08c_s456.claim
+#   markers_stage4/jobs/DS08c_s789.claim
+#   markers_stage4/jobs/HPC_s123.claim
+#   markers_stage4/jobs/HPC_s2024.claim
+#   markers_stage4/jobs/HPC_s42.claim
+#   markers_stage4/jobs/HPC_s456.claim
+#   markers_stage4/jobs/HPC_s789.claim
+#   markers_stage4/jobs/HPTLPT_s123.claim
+#   markers_stage4/jobs/HPTLPT_s2024.claim
+#   markers_stage4/jobs/HPTLPT_s42.claim
+#   markers_stage4/jobs/HPTLPT_s456.claim
+#   markers_stage4/jobs/HPTLPT_s789.claim
+#   markers_stage4/jobs/HPT_s123.claim
+#   markers_stage4/jobs/HPT_s2024.claim
+#   markers_stage4/jobs/HPT_s42.claim
+#   markers_stage4/jobs/HPT_s456.claim
+#   markers_stage4/jobs/HPT_s789.claim
+#   markers_stage4/jobs/LPCHPC_s123.claim
+#   markers_stage4/jobs/LPCHPC_s2024.claim
+#   markers_stage4/jobs/LPCHPC_s42.claim
+#   markers_stage4/jobs/LPCHPC_s456.claim
+#   markers_stage4/jobs/LPCHPC_s789.claim
+# markers markers_e8orig (0 files):
+
+===== BEGIN logs_stage4_champ_driver.log =====
+[e8champ] pending=70 gpus=['0', '1', '2', '3', '4'] workers/gpu=2 total=10
+[e8champ] 5/70 ALL_s456 gpu2 exit=0 elapsed=628s
+[e8champ] 10/70 ALL_s2024 gpu4 exit=0 elapsed=763s
+[e8champ] 15/70 HPC_s123 gpu3 exit=0 elapsed=1233s
+[e8champ] 20/70 HPC_s789 gpu4 exit=0 elapsed=1378s
+[e8champ] 25/70 DS08c_s42 gpu0 exit=0 elapsed=1525s
+[e8champ] 30/70 DS06_s123 gpu3 exit=0 elapsed=1681s
+[e8champ] 35/70 LPCHPC_s789 gpu1 exit=0 elapsed=1727s
+[e8champ] 40/70 DS05_s456 gpu3 exit=0 elapsed=1796s
+[e8champ] 45/70 DS08a_s789 gpu2 exit=0 elapsed=1903s
+[e8champ] 50/70 DS03_s789 gpu3 exit=0 elapsed=1972s
+[e8champ] 55/70 LPCHPC_s2024 gpu4 exit=0 elapsed=2085s
+[e8champ] 60/70 DS04_s789 gpu2 exit=0 elapsed=2151s
+[e8champ] 65/70 DS04_s123 gpu3 exit=0 elapsed=2206s
+[e8champ] 70/70 DS04_s2024 gpu4 exit=0 elapsed=2318s
+[e8champ] DONE elapsed=2318s failures=0
+
+===== END logs_stage4_champ_driver.log =====
+
+===== BEGIN logs_stage4/script10.log =====
+E8 champions unit files=350, e8_orig eval rows=140
+机龄负对照全套5项（E8主对比从残差重算）: 98 fam×method
+=== 机组级配对检验（Holm-Bonferroni 校正，lateauc_p1） ===
+                    cand                      ref   n  mean_gain    ci_lo    ci_hi  p_perm_holm  sig_holm_0.05   w  t  l
+             A4_plusDQKS          full_zero_withD 130    0.00210  0.00120  0.00300      0.00120           True  85  0 45
+B5_flagship_BAD_chronos2          full_zero_withD 130    0.00368  0.00190  0.00560      0.00160           True  70  0 60
+             A4_plusDQKS B5_flagship_BAD_chronos2 130   -0.00157 -0.00318 -0.00007      0.21478          False  74  0 56
+B5_flagship_BAD_chronos2                   e8orig 130    0.05887  0.05211  0.06522      0.00090           True 125  0  5
+B5_flagship_BAD_chronos2                  e8_ymap 130    0.11581  0.10907  0.12227      0.00090           True 129  0  1
+B5_flagship_BAD_chronos2                   cnn_ae 130    0.16125  0.14442  0.17936      0.00090           True 130  0  0
+B5_flagship_BAD_chronos2        lagInteract_ridge 130    0.01807  0.01547  0.02058      0.00090           True 121  0  9
+         full_zero_withD                   e8orig 130    0.05519  0.04869  0.06143      0.00090           True 123  0  7
+汇总完成: /root/autodl-tmp/gemini_exp_1225/final_summary (methods=253, families=14)
+
+===== END logs_stage4/script10.log =====
+
+===== BEGIN logs_stage4/jobs/ALL_s123.log =====
+done ALL.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4967.72it/s]
+done ALL.full_zero_withD_s123
+done ALL.A4_plusDQKS_s123
+done ALL.B5_flagship_BAD_chronos2_s123
+done ALL.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/ALL_s123.log =====
+
+===== BEGIN logs_stage4/jobs/ALL_s2024.log =====
+done ALL.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4266.15it/s]
+done ALL.full_zero_withD_s2024
+done ALL.A4_plusDQKS_s2024
+done ALL.B5_flagship_BAD_chronos2_s2024
+done ALL.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/ALL_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/ALL_s42.log =====
+done ALL.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4995.63it/s]
+done ALL.full_zero_withD_s42
+done ALL.A4_plusDQKS_s42
+done ALL.B5_flagship_BAD_chronos2_s42
+done ALL.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/ALL_s42.log =====
+
+===== BEGIN logs_stage4/jobs/ALL_s456.log =====
+done ALL.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5226.62it/s]
+done ALL.full_zero_withD_s456
+done ALL.A4_plusDQKS_s456
+done ALL.B5_flagship_BAD_chronos2_s456
+done ALL.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/ALL_s456.log =====
+
+===== BEGIN logs_stage4/jobs/ALL_s789.log =====
+done ALL.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5027.62it/s]
+done ALL.full_zero_withD_s789
+done ALL.A4_plusDQKS_s789
+done ALL.B5_flagship_BAD_chronos2_s789
+done ALL.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/ALL_s789.log =====
+
+===== BEGIN logs_stage4/jobs/DS01_s123.log =====
+done DS01.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5152.30it/s]
+done DS01.full_zero_withD_s123
+done DS01.A4_plusDQKS_s123
+done DS01.B5_flagship_BAD_chronos2_s123
+done DS01.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS01_s123.log =====
+
+===== BEGIN logs_stage4/jobs/DS01_s2024.log =====
+done DS01.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4584.85it/s]
+done DS01.full_zero_withD_s2024
+done DS01.A4_plusDQKS_s2024
+done DS01.B5_flagship_BAD_chronos2_s2024
+done DS01.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS01_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/DS01_s42.log =====
+done DS01.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5835.05it/s]
+done DS01.full_zero_withD_s42
+done DS01.A4_plusDQKS_s42
+done DS01.B5_flagship_BAD_chronos2_s42
+done DS01.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS01_s42.log =====
+
+===== BEGIN logs_stage4/jobs/DS01_s456.log =====
+done DS01.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4915.83it/s]
+done DS01.full_zero_withD_s456
+done DS01.A4_plusDQKS_s456
+done DS01.B5_flagship_BAD_chronos2_s456
+done DS01.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS01_s456.log =====
+
+===== BEGIN logs_stage4/jobs/DS01_s789.log =====
+done DS01.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4944.09it/s]
+done DS01.full_zero_withD_s789
+done DS01.A4_plusDQKS_s789
+done DS01.B5_flagship_BAD_chronos2_s789
+done DS01.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS01_s789.log =====
+
+===== BEGIN logs_stage4/jobs/DS02_s123.log =====
+done DS02.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4892.05it/s]
+done DS02.full_zero_withD_s123
+done DS02.A4_plusDQKS_s123
+done DS02.B5_flagship_BAD_chronos2_s123
+done DS02.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS02_s123.log =====
+
+===== BEGIN logs_stage4/jobs/DS02_s2024.log =====
+done DS02.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4307.83it/s]
+done DS02.full_zero_withD_s2024
+done DS02.A4_plusDQKS_s2024
+done DS02.B5_flagship_BAD_chronos2_s2024
+done DS02.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS02_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/DS02_s42.log =====
+done DS02.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5203.36it/s]
+done DS02.full_zero_withD_s42
+done DS02.A4_plusDQKS_s42
+done DS02.B5_flagship_BAD_chronos2_s42
+done DS02.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS02_s42.log =====
+
+===== BEGIN logs_stage4/jobs/DS02_s456.log =====
+done DS02.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4799.94it/s]
+done DS02.full_zero_withD_s456
+done DS02.A4_plusDQKS_s456
+done DS02.B5_flagship_BAD_chronos2_s456
+done DS02.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS02_s456.log =====
+
+===== BEGIN logs_stage4/jobs/DS02_s789.log =====
+done DS02.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 7512.63it/s]
+done DS02.full_zero_withD_s789
+done DS02.A4_plusDQKS_s789
+done DS02.B5_flagship_BAD_chronos2_s789
+done DS02.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS02_s789.log =====
+
+===== BEGIN logs_stage4/jobs/DS03_s123.log =====
+done DS03.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4752.15it/s]
+done DS03.full_zero_withD_s123
+done DS03.A4_plusDQKS_s123
+done DS03.B5_flagship_BAD_chronos2_s123
+done DS03.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS03_s123.log =====
+
+===== BEGIN logs_stage4/jobs/DS03_s2024.log =====
+done DS03.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4820.81it/s]
+done DS03.full_zero_withD_s2024
+done DS03.A4_plusDQKS_s2024
+done DS03.B5_flagship_BAD_chronos2_s2024
+done DS03.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS03_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/DS03_s42.log =====
+done DS03.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5988.39it/s]
+done DS03.full_zero_withD_s42
+done DS03.A4_plusDQKS_s42
+done DS03.B5_flagship_BAD_chronos2_s42
+done DS03.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS03_s42.log =====
+
+===== BEGIN logs_stage4/jobs/DS03_s456.log =====
+done DS03.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5755.13it/s]
+done DS03.full_zero_withD_s456
+done DS03.A4_plusDQKS_s456
+done DS03.B5_flagship_BAD_chronos2_s456
+done DS03.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS03_s456.log =====
+
+===== BEGIN logs_stage4/jobs/DS03_s789.log =====
+done DS03.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 7565.48it/s]
+done DS03.full_zero_withD_s789
+done DS03.A4_plusDQKS_s789
+done DS03.B5_flagship_BAD_chronos2_s789
+done DS03.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS03_s789.log =====
+
+===== BEGIN logs_stage4/jobs/DS04_s123.log =====
+done DS04.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5679.81it/s]
+done DS04.full_zero_withD_s123
+done DS04.A4_plusDQKS_s123
+done DS04.B5_flagship_BAD_chronos2_s123
+done DS04.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS04_s123.log =====
+
+===== BEGIN logs_stage4/jobs/DS04_s2024.log =====
+done DS04.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5084.15it/s]
+done DS04.full_zero_withD_s2024
+done DS04.A4_plusDQKS_s2024
+done DS04.B5_flagship_BAD_chronos2_s2024
+done DS04.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS04_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/DS04_s42.log =====
+done DS04.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5091.05it/s]
+done DS04.full_zero_withD_s42
+done DS04.A4_plusDQKS_s42
+done DS04.B5_flagship_BAD_chronos2_s42
+done DS04.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS04_s42.log =====
+
+===== BEGIN logs_stage4/jobs/DS04_s456.log =====
+done DS04.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5265.92it/s]
+done DS04.full_zero_withD_s456
+done DS04.A4_plusDQKS_s456
+done DS04.B5_flagship_BAD_chronos2_s456
+done DS04.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS04_s456.log =====
+
+===== BEGIN logs_stage4/jobs/DS04_s789.log =====
+done DS04.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5410.61it/s]
+done DS04.full_zero_withD_s789
+done DS04.A4_plusDQKS_s789
+done DS04.B5_flagship_BAD_chronos2_s789
+done DS04.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS04_s789.log =====
+
+===== BEGIN logs_stage4/jobs/DS05_s123.log =====
+done DS05.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4874.20it/s]
+done DS05.full_zero_withD_s123
+done DS05.A4_plusDQKS_s123
+done DS05.B5_flagship_BAD_chronos2_s123
+done DS05.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS05_s123.log =====
+
+===== BEGIN logs_stage4/jobs/DS05_s2024.log =====
+done DS05.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5528.41it/s]
+done DS05.full_zero_withD_s2024
+done DS05.A4_plusDQKS_s2024
+done DS05.B5_flagship_BAD_chronos2_s2024
+done DS05.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS05_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/DS05_s42.log =====
+done DS05.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4967.13it/s]
+done DS05.full_zero_withD_s42
+done DS05.A4_plusDQKS_s42
+done DS05.B5_flagship_BAD_chronos2_s42
+done DS05.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS05_s42.log =====
+
+===== BEGIN logs_stage4/jobs/DS05_s456.log =====
+done DS05.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5097.56it/s]
+done DS05.full_zero_withD_s456
+done DS05.A4_plusDQKS_s456
+done DS05.B5_flagship_BAD_chronos2_s456
+done DS05.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS05_s456.log =====
+
+===== BEGIN logs_stage4/jobs/DS05_s789.log =====
+done DS05.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5742.20it/s]
+done DS05.full_zero_withD_s789
+done DS05.A4_plusDQKS_s789
+done DS05.B5_flagship_BAD_chronos2_s789
+done DS05.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS05_s789.log =====
+
+===== BEGIN logs_stage4/jobs/DS06_s123.log =====
+done DS06.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4736.65it/s]
+done DS06.full_zero_withD_s123
+done DS06.A4_plusDQKS_s123
+done DS06.B5_flagship_BAD_chronos2_s123
+done DS06.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS06_s123.log =====
+
+===== BEGIN logs_stage4/jobs/DS06_s2024.log =====
+done DS06.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4157.16it/s]
+done DS06.full_zero_withD_s2024
+done DS06.A4_plusDQKS_s2024
+done DS06.B5_flagship_BAD_chronos2_s2024
+done DS06.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS06_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/DS06_s42.log =====
+done DS06.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4827.44it/s]
+done DS06.full_zero_withD_s42
+done DS06.A4_plusDQKS_s42
+done DS06.B5_flagship_BAD_chronos2_s42
+done DS06.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS06_s42.log =====
+
+===== BEGIN logs_stage4/jobs/DS06_s456.log =====
+done DS06.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5131.09it/s]
+done DS06.full_zero_withD_s456
+done DS06.A4_plusDQKS_s456
+done DS06.B5_flagship_BAD_chronos2_s456
+done DS06.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS06_s456.log =====
+
+===== BEGIN logs_stage4/jobs/DS06_s789.log =====
+done DS06.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5595.52it/s]
+done DS06.full_zero_withD_s789
+done DS06.A4_plusDQKS_s789
+done DS06.B5_flagship_BAD_chronos2_s789
+done DS06.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS06_s789.log =====
+
+===== BEGIN logs_stage4/jobs/DS07_s123.log =====
+done DS07.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5031.91it/s]
+done DS07.full_zero_withD_s123
+done DS07.A4_plusDQKS_s123
+done DS07.B5_flagship_BAD_chronos2_s123
+done DS07.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS07_s123.log =====
+
+===== BEGIN logs_stage4/jobs/DS07_s2024.log =====
+done DS07.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5966.99it/s]
+done DS07.full_zero_withD_s2024
+done DS07.A4_plusDQKS_s2024
+done DS07.B5_flagship_BAD_chronos2_s2024
+done DS07.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS07_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/DS07_s42.log =====
+done DS07.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4891.32it/s]
+done DS07.full_zero_withD_s42
+done DS07.A4_plusDQKS_s42
+done DS07.B5_flagship_BAD_chronos2_s42
+done DS07.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS07_s42.log =====
+
+===== BEGIN logs_stage4/jobs/DS07_s456.log =====
+done DS07.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5176.54it/s]
+done DS07.full_zero_withD_s456
+done DS07.A4_plusDQKS_s456
+done DS07.B5_flagship_BAD_chronos2_s456
+done DS07.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS07_s456.log =====
+
+===== BEGIN logs_stage4/jobs/DS07_s789.log =====
+done DS07.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5282.46it/s]
+done DS07.full_zero_withD_s789
+done DS07.A4_plusDQKS_s789
+done DS07.B5_flagship_BAD_chronos2_s789
+done DS07.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS07_s789.log =====
+
+===== BEGIN logs_stage4/jobs/DS08a_s123.log =====
+done DS08a.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5120.59it/s]
+done DS08a.full_zero_withD_s123
+done DS08a.A4_plusDQKS_s123
+done DS08a.B5_flagship_BAD_chronos2_s123
+done DS08a.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS08a_s123.log =====
+
+===== BEGIN logs_stage4/jobs/DS08a_s2024.log =====
+done DS08a.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5552.04it/s]
+done DS08a.full_zero_withD_s2024
+done DS08a.A4_plusDQKS_s2024
+done DS08a.B5_flagship_BAD_chronos2_s2024
+done DS08a.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS08a_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/DS08a_s42.log =====
+done DS08a.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4825.41it/s]
+done DS08a.full_zero_withD_s42
+done DS08a.A4_plusDQKS_s42
+done DS08a.B5_flagship_BAD_chronos2_s42
+done DS08a.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS08a_s42.log =====
+
+===== BEGIN logs_stage4/jobs/DS08a_s456.log =====
+done DS08a.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4661.43it/s]
+done DS08a.full_zero_withD_s456
+done DS08a.A4_plusDQKS_s456
+done DS08a.B5_flagship_BAD_chronos2_s456
+done DS08a.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS08a_s456.log =====
+
+===== BEGIN logs_stage4/jobs/DS08a_s789.log =====
+done DS08a.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5507.14it/s]
+done DS08a.full_zero_withD_s789
+done DS08a.A4_plusDQKS_s789
+done DS08a.B5_flagship_BAD_chronos2_s789
+done DS08a.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS08a_s789.log =====
+
+===== BEGIN logs_stage4/jobs/DS08c_s123.log =====
+done DS08c.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5644.42it/s]
+done DS08c.full_zero_withD_s123
+done DS08c.A4_plusDQKS_s123
+done DS08c.B5_flagship_BAD_chronos2_s123
+done DS08c.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS08c_s123.log =====
+
+===== BEGIN logs_stage4/jobs/DS08c_s2024.log =====
+done DS08c.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 6065.57it/s]
+done DS08c.full_zero_withD_s2024
+done DS08c.A4_plusDQKS_s2024
+done DS08c.B5_flagship_BAD_chronos2_s2024
+done DS08c.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS08c_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/DS08c_s42.log =====
+done DS08c.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4787.60it/s]
+done DS08c.full_zero_withD_s42
+done DS08c.A4_plusDQKS_s42
+done DS08c.B5_flagship_BAD_chronos2_s42
+done DS08c.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS08c_s42.log =====
+
+===== BEGIN logs_stage4/jobs/DS08c_s456.log =====
+done DS08c.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 6155.00it/s]
+done DS08c.full_zero_withD_s456
+done DS08c.A4_plusDQKS_s456
+done DS08c.B5_flagship_BAD_chronos2_s456
+done DS08c.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS08c_s456.log =====
+
+===== BEGIN logs_stage4/jobs/DS08c_s789.log =====
+done DS08c.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5141.71it/s]
+done DS08c.full_zero_withD_s789
+done DS08c.A4_plusDQKS_s789
+done DS08c.B5_flagship_BAD_chronos2_s789
+done DS08c.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/DS08c_s789.log =====
+
+===== BEGIN logs_stage4/jobs/HPC_s123.log =====
+done HPC.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5737.44it/s]
+done HPC.full_zero_withD_s123
+done HPC.A4_plusDQKS_s123
+done HPC.B5_flagship_BAD_chronos2_s123
+done HPC.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPC_s123.log =====
+
+===== BEGIN logs_stage4/jobs/HPC_s2024.log =====
+done HPC.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5966.79it/s]
+done HPC.full_zero_withD_s2024
+done HPC.A4_plusDQKS_s2024
+done HPC.B5_flagship_BAD_chronos2_s2024
+done HPC.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPC_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/HPC_s42.log =====
+done HPC.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5203.43it/s]
+done HPC.full_zero_withD_s42
+done HPC.A4_plusDQKS_s42
+done HPC.B5_flagship_BAD_chronos2_s42
+done HPC.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPC_s42.log =====
+
+===== BEGIN logs_stage4/jobs/HPC_s456.log =====
+done HPC.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 7463.72it/s]
+done HPC.full_zero_withD_s456
+done HPC.A4_plusDQKS_s456
+done HPC.B5_flagship_BAD_chronos2_s456
+done HPC.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPC_s456.log =====
+
+===== BEGIN logs_stage4/jobs/HPC_s789.log =====
+done HPC.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4892.79it/s]
+done HPC.full_zero_withD_s789
+done HPC.A4_plusDQKS_s789
+done HPC.B5_flagship_BAD_chronos2_s789
+done HPC.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPC_s789.log =====
+
+===== BEGIN logs_stage4/jobs/HPTLPT_s123.log =====
+done HPTLPT.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4968.83it/s]
+done HPTLPT.full_zero_withD_s123
+done HPTLPT.A4_plusDQKS_s123
+done HPTLPT.B5_flagship_BAD_chronos2_s123
+done HPTLPT.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPTLPT_s123.log =====
+
+===== BEGIN logs_stage4/jobs/HPTLPT_s2024.log =====
+done HPTLPT.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5121.77it/s]
+done HPTLPT.full_zero_withD_s2024
+done HPTLPT.A4_plusDQKS_s2024
+done HPTLPT.B5_flagship_BAD_chronos2_s2024
+done HPTLPT.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPTLPT_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/HPTLPT_s42.log =====
+done HPTLPT.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 7587.95it/s]
+done HPTLPT.full_zero_withD_s42
+done HPTLPT.A4_plusDQKS_s42
+done HPTLPT.B5_flagship_BAD_chronos2_s42
+done HPTLPT.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPTLPT_s42.log =====
+
+===== BEGIN logs_stage4/jobs/HPTLPT_s456.log =====
+done HPTLPT.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5283.95it/s]
+done HPTLPT.full_zero_withD_s456
+done HPTLPT.A4_plusDQKS_s456
+done HPTLPT.B5_flagship_BAD_chronos2_s456
+done HPTLPT.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPTLPT_s456.log =====
+
+===== BEGIN logs_stage4/jobs/HPTLPT_s789.log =====
+done HPTLPT.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5072.07it/s]
+done HPTLPT.full_zero_withD_s789
+done HPTLPT.A4_plusDQKS_s789
+done HPTLPT.B5_flagship_BAD_chronos2_s789
+done HPTLPT.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPTLPT_s789.log =====
+
+===== BEGIN logs_stage4/jobs/HPT_s123.log =====
+done HPT.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4925.88it/s]
+done HPT.full_zero_withD_s123
+done HPT.A4_plusDQKS_s123
+done HPT.B5_flagship_BAD_chronos2_s123
+done HPT.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPT_s123.log =====
+
+===== BEGIN logs_stage4/jobs/HPT_s2024.log =====
+done HPT.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 6148.41it/s]
+done HPT.full_zero_withD_s2024
+done HPT.A4_plusDQKS_s2024
+done HPT.B5_flagship_BAD_chronos2_s2024
+done HPT.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPT_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/HPT_s42.log =====
+done HPT.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5868.48it/s]
+done HPT.full_zero_withD_s42
+done HPT.A4_plusDQKS_s42
+done HPT.B5_flagship_BAD_chronos2_s42
+done HPT.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPT_s42.log =====
+
+===== BEGIN logs_stage4/jobs/HPT_s456.log =====
+done HPT.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5202.98it/s]
+done HPT.full_zero_withD_s456
+done HPT.A4_plusDQKS_s456
+done HPT.B5_flagship_BAD_chronos2_s456
+done HPT.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPT_s456.log =====
+
+===== BEGIN logs_stage4/jobs/HPT_s789.log =====
+done HPT.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5784.92it/s]
+done HPT.full_zero_withD_s789
+done HPT.A4_plusDQKS_s789
+done HPT.B5_flagship_BAD_chronos2_s789
+done HPT.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/HPT_s789.log =====
+
+===== BEGIN logs_stage4/jobs/LPCHPC_s123.log =====
+done LPCHPC.lagInteract_ridge_s123
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5392.81it/s]
+done LPCHPC.full_zero_withD_s123
+done LPCHPC.A4_plusDQKS_s123
+done LPCHPC.B5_flagship_BAD_chronos2_s123
+done LPCHPC.cnn_ae_s123
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/LPCHPC_s123.log =====
+
+===== BEGIN logs_stage4/jobs/LPCHPC_s2024.log =====
+done LPCHPC.lagInteract_ridge_s2024
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5161.47it/s]
+done LPCHPC.full_zero_withD_s2024
+done LPCHPC.A4_plusDQKS_s2024
+done LPCHPC.B5_flagship_BAD_chronos2_s2024
+done LPCHPC.cnn_ae_s2024
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/LPCHPC_s2024.log =====
+
+===== BEGIN logs_stage4/jobs/LPCHPC_s42.log =====
+done LPCHPC.lagInteract_ridge_s42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5333.83it/s]
+done LPCHPC.full_zero_withD_s42
+done LPCHPC.A4_plusDQKS_s42
+done LPCHPC.B5_flagship_BAD_chronos2_s42
+done LPCHPC.cnn_ae_s42
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/LPCHPC_s42.log =====
+
+===== BEGIN logs_stage4/jobs/LPCHPC_s456.log =====
+done LPCHPC.lagInteract_ridge_s456
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5205.41it/s]
+done LPCHPC.full_zero_withD_s456
+done LPCHPC.A4_plusDQKS_s456
+done LPCHPC.B5_flagship_BAD_chronos2_s456
+done LPCHPC.cnn_ae_s456
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/LPCHPC_s456.log =====
+
+===== BEGIN logs_stage4/jobs/LPCHPC_s789.log =====
+done LPCHPC.lagInteract_ridge_s789
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4960.81it/s]
+done LPCHPC.full_zero_withD_s789
+done LPCHPC.A4_plusDQKS_s789
+done LPCHPC.B5_flagship_BAD_chronos2_s789
+done LPCHPC.cnn_ae_s789
+E8_CHAMPIONS_DONE
+
+===== END logs_stage4/jobs/LPCHPC_s789.log =====
+
+===== BEGIN logs_e8orig/ALL.e8_2024.driver.log =====
+2026-12-25 22:56:20 ALL seed 2024 gpu 1 n_train 135291 n_val 1966 n_test 216018 EP 4
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  53%|█████▎    | 90/170 [00:00<00:00, 890.24it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 852.40it/s]
+2026-12-25 22:56:21 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-25 23:14:01 Ep 1/4 recon=57.43514 kl=261.58920 (1060s)
+2026-12-26 00:02:02 DONE ALL.e8_2024 train_s 3548.6 eval_s 390.6 val_mae 0.06107
+
+===== END logs_e8orig/ALL.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/ALL.e8_456.driver.log =====
+2026-12-25 22:56:20 ALL seed 456 gpu 0 n_train 135291 n_val 1966 n_test 216018 EP 4
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  46%|████▌     | 78/170 [00:00<00:00, 769.27it/s]
+Loading weights:  94%|█████████▍| 160/170 [00:00<00:00, 790.87it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 793.43it/s]
+2026-12-25 22:56:21 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-25 23:16:00 Ep 1/4 recon=41.67493 kl=258.70858 (1179s)
+2026-12-26 00:02:31 DONE ALL.e8_456 train_s 3587.6 eval_s 381.0 val_mae 0.015692
+
+===== END logs_e8orig/ALL.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/DS01.e8_2024.driver.log =====
+2026-12-26 02:51:38 DS01 seed 2024 gpu 3 n_train 17280 n_val 3737 n_test 45044 EP 30
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  48%|████▊     | 82/170 [00:00<00:00, 817.28it/s]
+Loading weights:  97%|█████████▋| 165/170 [00:00<00:00, 819.97it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 815.71it/s]
+2026-12-26 02:51:39 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 02:55:09 Ep 1/30 recon=126.21211 kl=215.65730 (210s)
+2026-12-26 03:20:12 Ep 10/30 recon=33.95012 kl=247.36562 (1714s)
+2026-12-26 03:36:01 Ep 20/30 recon=26.93801 kl=250.28547 (2662s)
+2026-12-26 03:51:49 Ep 30/30 recon=23.08101 kl=249.77789 (3611s)
+2026-12-26 03:53:19 DONE DS01.e8_2024 train_s 3610.8 eval_s 87.4 val_mae 0.047957
+
+===== END logs_e8orig/DS01.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/DS01.e8_456.driver.log =====
+2026-12-26 02:48:23 DS01 seed 456 gpu 2 n_train 17280 n_val 3737 n_test 45044 EP 30
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  53%|█████▎    | 90/170 [00:00<00:00, 898.21it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 948.91it/s]
+2026-12-26 02:48:24 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 02:49:57 Ep 1/30 recon=146.28644 kl=258.84827 (93s)
+2026-12-26 03:03:57 Ep 10/30 recon=33.19460 kl=251.03983 (933s)
+2026-12-26 03:19:32 Ep 20/30 recon=24.93271 kl=248.71319 (1868s)
+2026-12-26 03:35:08 Ep 30/30 recon=20.60052 kl=218.19504 (2804s)
+2026-12-26 03:36:36 DONE DS01.e8_456 train_s 2804.4 eval_s 85.8 val_mae 0.043538
+
+===== END logs_e8orig/DS01.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/DS02.e8_2024.driver.log =====
+2026-12-26 04:43:18 DS02 seed 2024 gpu 3 n_train 12569 n_val 3194 n_test 33258 EP 42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  52%|█████▏    | 88/170 [00:00<00:00, 878.10it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 870.11it/s]
+2026-12-26 04:43:19 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 04:44:28 Ep 1/42 recon=129.60856 kl=248.97013 (69s)
+2026-12-26 04:54:47 Ep 10/42 recon=20.90427 kl=271.57835 (688s)
+2026-12-26 05:06:13 Ep 20/42 recon=12.75685 kl=246.37750 (1374s)
+2026-12-26 05:17:41 Ep 30/42 recon=9.00766 kl=232.45049 (2062s)
+2026-12-26 05:29:07 Ep 40/42 recon=7.25818 kl=220.24239 (2748s)
+2026-12-26 05:32:32 DONE DS02.e8_2024 train_s 2885.7 eval_s 65.4 val_mae 0.016405
+
+===== END logs_e8orig/DS02.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/DS02.e8_456.driver.log =====
+2026-12-26 04:31:19 DS02 seed 456 gpu 0 n_train 12569 n_val 3194 n_test 33258 EP 42
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  55%|█████▍    | 93/170 [00:00<00:00, 928.76it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 903.86it/s]
+2026-12-26 04:31:19 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 04:32:27 Ep 1/42 recon=152.17369 kl=236.14235 (68s)
+2026-12-26 04:42:37 Ep 10/42 recon=28.21464 kl=276.35075 (678s)
+2026-12-26 04:53:55 Ep 20/42 recon=19.61326 kl=264.15132 (1356s)
+2026-12-26 05:05:12 Ep 30/42 recon=15.25867 kl=244.23575 (2032s)
+2026-12-26 05:16:29 Ep 40/42 recon=12.69689 kl=226.42766 (2710s)
+2026-12-26 05:19:50 DONE DS02.e8_456 train_s 2844.9 eval_s 63.7 val_mae 0.029601
+
+===== END logs_e8orig/DS02.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/DS03.e8_2024.driver.log =====
+2026-12-26 00:47:16 DS03 seed 2024 gpu 3 n_train 27818 n_val 2624 n_test 70154 EP 19
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  45%|████▍     | 76/170 [00:00<00:00, 747.74it/s]
+Loading weights:  89%|████████▉ | 151/170 [00:00<00:00, 705.12it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 683.85it/s]
+2026-12-26 00:47:17 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 00:55:40 Ep 1/19 recon=97.04443 kl=228.42463 (502s)
+2026-12-26 01:55:53 Ep 10/19 recon=24.86676 kl=296.07269 (4116s)
+2026-12-26 02:51:31 DONE DS03.e8_2024 train_s 7161.1 eval_s 291.0 val_mae 0.063066
+
+===== END logs_e8orig/DS03.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/DS03.e8_456.driver.log =====
+2026-12-26 00:47:17 DS03 seed 456 gpu 4 n_train 27818 n_val 2624 n_test 70154 EP 19
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  49%|████▉     | 84/170 [00:00<00:00, 835.13it/s]
+Loading weights:  99%|█████████▉| 168/170 [00:00<00:00, 820.39it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 827.54it/s]
+2026-12-26 00:47:18 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 00:52:55 Ep 1/19 recon=115.40167 kl=281.13052 (337s)
+2026-12-26 01:43:32 Ep 10/19 recon=13.27861 kl=253.12276 (3374s)
+2026-12-26 02:38:48 DONE DS03.e8_456 train_s 6401.0 eval_s 287.7 val_mae 0.021198
+
+===== END logs_e8orig/DS03.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/DS04.e8_2024.driver.log =====
+2026-12-26 02:38:55 DS04 seed 2024 gpu 4 n_train 17593 n_val 3716 n_test 59489 EP 30
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  48%|████▊     | 81/170 [00:00<00:00, 805.28it/s]
+Loading weights:  96%|█████████▌| 163/170 [00:00<00:00, 812.20it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 818.89it/s]
+2026-12-26 02:38:56 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 02:42:27 Ep 1/30 recon=107.30656 kl=254.80866 (211s)
+2026-12-26 02:58:00 Ep 10/30 recon=16.04642 kl=242.26030 (1145s)
+2026-12-26 03:14:12 Ep 20/30 recon=10.32561 kl=237.81355 (2116s)
+2026-12-26 03:30:23 Ep 30/30 recon=8.00247 kl=236.27351 (3087s)
+2026-12-26 03:32:18 DONE DS04.e8_2024 train_s 3087.3 eval_s 113.6 val_mae 0.017793
+
+===== END logs_e8orig/DS04.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/DS04.e8_456.driver.log =====
+2026-12-26 02:17:18 DS04 seed 456 gpu 1 n_train 17593 n_val 3716 n_test 59489 EP 30
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  52%|█████▏    | 88/170 [00:00<00:00, 871.48it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 858.30it/s]
+2026-12-26 02:17:19 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 02:18:56 Ep 1/30 recon=111.93662 kl=242.17709 (97s)
+2026-12-26 02:33:25 Ep 10/30 recon=16.86954 kl=242.02699 (967s)
+2026-12-26 02:49:30 Ep 20/30 recon=10.06422 kl=238.35681 (1932s)
+2026-12-26 03:05:35 Ep 30/30 recon=7.64629 kl=242.12022 (2896s)
+2026-12-26 03:07:30 DONE DS04.e8_456 train_s 2896.4 eval_s 112.7 val_mae 0.017039
+
+===== END logs_e8orig/DS04.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/DS05.e8_2024.driver.log =====
+2026-12-26 03:07:36 DS05 seed 2024 gpu 1 n_train 16478 n_val 3955 n_test 42174 EP 32
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  52%|█████▏    | 88/170 [00:00<00:00, 869.43it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 863.27it/s]
+2026-12-26 03:07:37 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 03:09:08 Ep 1/32 recon=113.89871 kl=269.58416 (91s)
+2026-12-26 03:22:44 Ep 10/32 recon=17.10345 kl=250.73664 (908s)
+2026-12-26 03:37:52 Ep 20/32 recon=10.75878 kl=255.08267 (1815s)
+2026-12-26 03:52:59 Ep 30/32 recon=7.41217 kl=260.06863 (2722s)
+2026-12-26 03:57:24 DONE DS05.e8_2024 train_s 2903.3 eval_s 82.4 val_mae 0.012897
+
+===== END logs_e8orig/DS05.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/DS05.e8_456.driver.log =====
+2026-12-26 02:53:06 DS05 seed 456 gpu 0 n_train 16478 n_val 3955 n_test 42174 EP 32
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  55%|█████▍    | 93/170 [00:00<00:00, 925.33it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 904.30it/s]
+2026-12-26 02:53:07 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 02:54:36 Ep 1/32 recon=195.08327 kl=329.35057 (89s)
+2026-12-26 03:07:59 Ep 10/32 recon=33.67004 kl=272.00360 (892s)
+2026-12-26 03:22:52 Ep 20/32 recon=37.44086 kl=311.54749 (1785s)
+2026-12-26 03:37:47 Ep 30/32 recon=23.75429 kl=283.83093 (2680s)
+2026-12-26 03:42:09 DONE DS05.e8_456 train_s 2858.8 eval_s 81.1 val_mae 0.042287
+
+===== END logs_e8orig/DS05.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/DS06.e8_2024.driver.log =====
+2026-12-26 04:25:36 DS06 seed 2024 gpu 2 n_train 15169 n_val 3785 n_test 41522 EP 35
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  52%|█████▏    | 88/170 [00:00<00:00, 875.63it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 860.52it/s]
+2026-12-26 04:25:37 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 04:26:59 Ep 1/35 recon=130.37515 kl=233.27515 (82s)
+2026-12-26 04:39:15 Ep 10/35 recon=30.54658 kl=278.16700 (819s)
+2026-12-26 04:52:56 Ep 20/35 recon=24.22432 kl=283.01062 (1639s)
+2026-12-26 05:06:36 Ep 30/35 recon=17.96403 kl=249.00329 (2460s)
+2026-12-26 05:14:48 DONE DS06.e8_2024 train_s 2869.9 eval_s 79.6 val_mae 0.031314
+
+===== END logs_e8orig/DS06.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/DS06.e8_456.driver.log =====
+2026-12-26 04:22:44 DS06 seed 456 gpu 4 n_train 15169 n_val 3785 n_test 41522 EP 35
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  53%|█████▎    | 90/170 [00:00<00:00, 885.60it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 915.00it/s]
+2026-12-26 04:22:44 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 04:24:08 Ep 1/35 recon=147.21847 kl=291.96238 (84s)
+2026-12-26 04:36:43 Ep 10/35 recon=23.13904 kl=270.59808 (838s)
+2026-12-26 04:50:43 Ep 20/35 recon=13.15543 kl=250.95569 (1678s)
+2026-12-26 05:04:41 Ep 30/35 recon=8.99208 kl=252.44943 (2517s)
+2026-12-26 05:13:04 DONE DS06.e8_456 train_s 2936.0 eval_s 81.6 val_mae 0.014044
+
+===== END logs_e8orig/DS06.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/DS07.e8_123.driver.log =====
+2026-12-26 03:36:42 DS07 seed 123 gpu 2 n_train 16478 n_val 4152 n_test 47277 EP 32
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  54%|█████▎    | 91/170 [00:00<00:00, 905.62it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 913.24it/s]
+2026-12-26 03:36:43 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 03:38:12 Ep 1/32 recon=128.82268 kl=260.69847 (89s)
+2026-12-26 03:51:29 Ep 10/32 recon=16.53328 kl=253.42674 (886s)
+2026-12-26 04:06:15 Ep 20/32 recon=9.26827 kl=255.58640 (1772s)
+2026-12-26 04:21:01 Ep 30/32 recon=6.26392 kl=268.96926 (2658s)
+2026-12-26 04:25:29 DONE DS07.e8_123 train_s 2834.9 eval_s 89.9 val_mae 0.008047
+
+===== END logs_e8orig/DS07.e8_123.driver.log =====
+
+===== BEGIN logs_e8orig/DS07.e8_2024.driver.log =====
+2026-12-26 03:57:31 DS07 seed 2024 gpu 1 n_train 16478 n_val 4152 n_test 47277 EP 32
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  51%|█████     | 86/170 [00:00<00:00, 851.23it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 860.12it/s]
+2026-12-26 03:57:31 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 03:59:02 Ep 1/32 recon=115.77746 kl=300.70746 (91s)
+2026-12-26 04:12:36 Ep 10/32 recon=17.29933 kl=274.91060 (905s)
+2026-12-26 04:27:41 Ep 20/32 recon=11.51326 kl=258.63379 (1810s)
+2026-12-26 04:42:47 Ep 30/32 recon=7.93434 kl=257.97635 (2715s)
+2026-12-26 04:47:22 DONE DS07.e8_2024 train_s 2896.4 eval_s 92.0 val_mae 0.013555
+
+===== END logs_e8orig/DS07.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/DS07.e8_42.driver.log =====
+2026-12-26 03:32:25 DS07 seed 42 gpu 4 n_train 16478 n_val 4152 n_test 47277 EP 32
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  53%|█████▎    | 90/170 [00:00<00:00, 884.80it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 891.36it/s]
+2026-12-26 03:32:26 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 03:33:56 Ep 1/32 recon=181.09070 kl=238.90912 (91s)
+2026-12-26 03:47:36 Ep 10/32 recon=21.86257 kl=245.96414 (910s)
+2026-12-26 04:02:47 Ep 20/32 recon=23.08805 kl=249.26773 (1822s)
+2026-12-26 04:18:00 Ep 30/32 recon=16.26737 kl=240.20622 (2734s)
+2026-12-26 04:22:37 DONE DS07.e8_42 train_s 2916.6 eval_s 93.0 val_mae 0.02796
+
+===== END logs_e8orig/DS07.e8_42.driver.log =====
+
+===== BEGIN logs_e8orig/DS07.e8_456.driver.log =====
+2026-12-26 03:42:15 DS07 seed 456 gpu 0 n_train 16478 n_val 4152 n_test 47277 EP 32
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  52%|█████▏    | 89/170 [00:00<00:00, 889.47it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 896.43it/s]
+2026-12-26 03:42:16 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 03:43:45 Ep 1/32 recon=191.90835 kl=314.45390 (89s)
+2026-12-26 03:57:04 Ep 10/32 recon=30.24846 kl=246.36247 (888s)
+2026-12-26 04:11:53 Ep 20/32 recon=20.99786 kl=251.50311 (1777s)
+2026-12-26 04:26:43 Ep 30/32 recon=16.35032 kl=248.12073 (2667s)
+2026-12-26 04:31:12 DONE DS07.e8_456 train_s 2844.6 eval_s 89.9 val_mae 0.030904
+
+===== END logs_e8orig/DS07.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/DS07.e8_789.driver.log =====
+2026-12-26 03:53:25 DS07 seed 789 gpu 3 n_train 16478 n_val 4152 n_test 47277 EP 32
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  59%|█████▉    | 100/170 [00:00<00:00, 991.35it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 978.61it/s]
+2026-12-26 03:53:26 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 03:54:56 Ep 1/32 recon=133.38040 kl=253.90115 (90s)
+2026-12-26 04:08:29 Ep 10/32 recon=17.87486 kl=250.18020 (903s)
+2026-12-26 04:23:33 Ep 20/32 recon=10.06574 kl=256.09711 (1807s)
+2026-12-26 04:38:37 Ep 30/32 recon=6.86693 kl=259.82608 (2711s)
+2026-12-26 04:43:12 DONE DS07.e8_789 train_s 2891.9 eval_s 92.3 val_mae 0.012725
+
+===== END logs_e8orig/DS07.e8_789.driver.log =====
+
+===== BEGIN logs_e8orig/DS08a.e8_2024.driver.log =====
+2026-12-26 00:47:17 DS08a seed 2024 gpu 2 n_train 23101 n_val 2035 n_test 61443 EP 23
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  46%|████▌     | 78/170 [00:00<00:00, 774.53it/s]
+Loading weights:  92%|█████████▏| 156/170 [00:00<00:00, 745.21it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 753.68it/s]
+2026-12-26 00:47:18 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 00:52:28 Ep 1/23 recon=96.83741 kl=268.31048 (310s)
+2026-12-26 01:31:35 Ep 10/23 recon=14.66258 kl=249.27944 (2657s)
+2026-12-26 01:52:15 Ep 20/23 recon=8.19015 kl=243.22400 (3897s)
+2026-12-26 02:00:19 DONE DS08a.e8_2024 train_s 4268.6 eval_s 111.0 val_mae 0.022591
+
+===== END logs_e8orig/DS08a.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/DS08a.e8_456.driver.log =====
+2026-12-26 00:47:17 DS08a seed 456 gpu 1 n_train 23101 n_val 2035 n_test 61443 EP 23
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  46%|████▌     | 78/170 [00:00<00:00, 749.14it/s]
+Loading weights:  90%|█████████ | 153/170 [00:00<00:00, 747.12it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 736.05it/s]
+2026-12-26 00:47:18 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 00:51:55 Ep 1/23 recon=106.38312 kl=260.45930 (278s)
+2026-12-26 01:24:26 Ep 10/23 recon=15.48475 kl=278.22482 (2228s)
+2026-12-26 02:08:55 Ep 20/23 recon=8.75961 kl=266.37629 (4897s)
+2026-12-26 02:17:11 DONE DS08a.e8_456 train_s 5278.1 eval_s 113.4 val_mae 0.023066
+
+===== END logs_e8orig/DS08a.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/DS08c.e8_2024.driver.log =====
+2026-12-26 02:05:16 DS08c seed 2024 gpu 0 n_train 19243 n_val 3093 n_test 34914 EP 27
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  54%|█████▎    | 91/170 [00:00<00:00, 874.22it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 909.31it/s]
+2026-12-26 02:05:16 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 02:07:00 Ep 1/27 recon=103.72583 kl=247.72682 (103s)
+2026-12-26 02:22:31 Ep 10/27 recon=17.57468 kl=258.82478 (1035s)
+2026-12-26 02:39:47 Ep 20/27 recon=10.60604 kl=254.02856 (2071s)
+2026-12-26 02:53:00 DONE DS08c.e8_2024 train_s 2795.2 eval_s 66.4 val_mae 0.022897
+
+===== END logs_e8orig/DS08c.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/DS08c.e8_456.driver.log =====
+2026-12-26 02:00:26 DS08c seed 456 gpu 2 n_train 19243 n_val 3093 n_test 34914 EP 27
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  53%|█████▎    | 90/170 [00:00<00:00, 876.34it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 912.14it/s]
+2026-12-26 02:00:27 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 02:02:11 Ep 1/27 recon=245.13095 kl=5065.93619 (104s)
+2026-12-26 02:17:45 Ep 10/27 recon=21.92013 kl=219.42424 (1038s)
+2026-12-26 02:35:03 Ep 20/27 recon=14.74326 kl=217.84902 (2076s)
+2026-12-26 02:48:16 DONE DS08c.e8_456 train_s 2800.9 eval_s 66.5 val_mae 0.039471
+
+===== END logs_e8orig/DS08c.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/HPC.e8_2024.driver.log =====
+2026-12-26 00:47:18 HPC seed 2024 gpu 0 n_train 104625 n_val 28579 n_test 208043 EP 5
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  52%|█████▏    | 89/170 [00:00<00:00, 878.97it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 829.91it/s]
+2026-12-26 00:47:18 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 01:07:51 Ep 1/5 recon=47.92816 kl=269.54823 (1233s)
+2026-12-26 02:05:09 DONE HPC.e8_2024 train_s 4254.4 eval_s 414.0 val_mae 0.020089
+
+===== END logs_e8orig/HPC.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/HPC.e8_456.driver.log =====
+2026-12-26 00:47:08 CLAIM exists, another worker owns this task; exit
+                                                                                                                                                                                                                                                                                                                                    2026-12-26 01:04:16 Ep 1/5 recon=60.93458 kl=243.18491 (1130s)
+2026-12-26 02:44:20 DONE HPC.e8_456 train_s 6199.6 eval_s 931.7 val_mae 0.058069
+
+===== END logs_e8orig/HPC.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/HPT.e8_2024.driver.log =====
+2026-12-26 00:47:08 CLAIM exists, another worker owns this task; exit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        2026-12-26 01:05:09 DONE HPT.e8_2024 train_s 6631.0 eval_s 1096.3 val_mae 0.040084
+
+===== END logs_e8orig/HPT.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/HPT.e8_456.driver.log =====
+2026-12-25 22:56:19 HPT seed 456 gpu 2 n_train 132657 n_val 4515 n_test 181151 EP 4
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  56%|█████▋    | 96/170 [00:00<00:00, 954.44it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 918.95it/s]
+2026-12-25 22:56:20 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-25 23:12:19 Ep 1/4 recon=81.10795 kl=3575.37917 (959s)
+2026-12-25 23:58:39 DONE HPT.e8_456 train_s 3411.5 eval_s 325.5 val_mae 0.013273
+
+===== END logs_e8orig/HPT.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/HPTLPT.e8_2024.driver.log =====
+2026-12-26 00:47:08 CLAIM exists, another worker owns this task; exit
+                                                                                                                                                                                                                                                                                                                                                                                                     2026-12-26 01:30:18 DONE HPTLPT.e8_2024 train_s 4392.8 eval_s 863.0 val_mae 0.046555
+
+===== END logs_e8orig/HPTLPT.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/HPTLPT.e8_456.driver.log =====
+2026-12-26 00:47:09 CLAIM exists, another worker owns this task; exit
+                                                                                                                                                                                                                                                                                                                                                                                                  2026-12-26 01:12:22 DONE HPTLPT.e8_456 train_s 3327.8 eval_s 881.2 val_mae 0.03749
+
+===== END logs_e8orig/HPTLPT.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig/LPCHPC.e8_2024.driver.log =====
+2026-12-26 00:47:08 CLAIM exists, another worker owns this task; exit
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          2026-12-26 01:31:39 DONE LPCHPC.e8_2024 train_s 4437.6 eval_s 898.6 val_mae 0.050723
+
+===== END logs_e8orig/LPCHPC.e8_2024.driver.log =====
+
+===== BEGIN logs_e8orig/LPCHPC.e8_456.driver.log =====
+2026-12-25 22:56:20 LPCHPC seed 456 gpu 4 n_train 128948 n_val 3148 n_test 228735 EP 5
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  42%|████▏     | 72/170 [00:00<00:00, 709.43it/s]
+Loading weights:  90%|█████████ | 153/170 [00:00<00:00, 767.87it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 767.55it/s]
+2026-12-25 22:56:21 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-25 23:28:56 Ep 1/5 recon=81.30577 kl=1566.06420 (1955s)
+2026-12-26 00:33:40 DONE LPCHPC.e8_456 train_s 5417.6 eval_s 420.0 val_mae 0.029184
+
+===== END logs_e8orig/LPCHPC.e8_456.driver.log =====
+
+===== BEGIN logs_e8orig_driver.log =====
+[e8orig] pending=31 gpus=['0', '1', '2', '3', '4'] (GPU-bound 1/card)
+  ALL.e8_456 EP=4 n_train=135291
+  ALL.e8_2024 EP=4 n_train=135291
+  HPT.e8_456 EP=4 n_train=132657
+  HPT.e8_2024 EP=4 n_train=132657
+  LPCHPC.e8_456 EP=5 n_train=128948
+  LPCHPC.e8_2024 EP=5 n_train=128948
+  HPTLPT.e8_456 EP=5 n_train=108523
+  HPTLPT.e8_2024 EP=5 n_train=108523
+  HPC.e8_456 EP=5 n_train=104625
+  HPC.e8_2024 EP=5 n_train=104625
+  DS03.e8_456 EP=19 n_train=27818
+  DS03.e8_2024 EP=19 n_train=27818
+  DS08a.e8_456 EP=23 n_train=23101
+  DS08a.e8_2024 EP=23 n_train=23101
+  DS08c.e8_456 EP=27 n_train=19243
+  DS08c.e8_2024 EP=27 n_train=19243
+  DS04.e8_456 EP=30 n_train=17593
+  DS04.e8_2024 EP=30 n_train=17593
+  DS01.e8_456 EP=30 n_train=17280
+  DS01.e8_2024 EP=30 n_train=17280
+[e8orig] 1/31 HPT.e8_456 gpu2 exit=0 elapsed=3753s
+[e8orig] 2/31 ALL.e8_2024 gpu1 exit=0 elapsed=3957s
+[e8orig] 3/31 ALL.e8_456 gpu0 exit=0 elapsed=3986s
+[e8orig] 4/31 LPCHPC.e8_456 gpu4 exit=0 elapsed=5855s
+
+===== END logs_e8orig_driver.log =====
+
+===== BEGIN logs_e8orig_dynamic.log =====
+[e8orig] pending=27 gpus=['0', '1', '2', '3', '4'] workers/gpu=1 (dynamic work-stealing)
+[e8orig] 1/27 HPT.e8_2024 gpu0 exit=0 elapsed=7s
+[e8orig] 2/27 HPC.e8_456 gpu4 exit=0 elapsed=7s
+[e8orig] 3/27 HPTLPT.e8_2024 gpu3 exit=0 elapsed=7s
+[e8orig] 4/27 LPCHPC.e8_2024 gpu1 exit=0 elapsed=7s
+[e8orig] 5/27 HPTLPT.e8_456 gpu2 exit=0 elapsed=7s
+[e8orig] 6/27 DS08a.e8_2024 gpu2 exit=0 elapsed=4398s
+[e8orig] 7/27 HPC.e8_2024 gpu0 exit=0 elapsed=4687s
+[e8orig] 8/27 DS08a.e8_456 gpu1 exit=0 elapsed=5410s
+[e8orig] 9/27 DS03.e8_456 gpu4 exit=0 elapsed=6706s
+[e8orig] 10/27 DS08c.e8_456 gpu2 exit=0 elapsed=7274s
+[e8orig] 11/27 DS03.e8_2024 gpu3 exit=0 elapsed=7470s
+[e8orig] 12/27 DS08c.e8_2024 gpu0 exit=0 elapsed=7558s
+[e8orig] 13/27 DS04.e8_456 gpu1 exit=0 elapsed=8428s
+[e8orig] 14/27 DS04.e8_2024 gpu4 exit=0 elapsed=9917s
+[e8orig] 15/27 DS01.e8_456 gpu2 exit=0 elapsed=10174s
+[e8orig] 16/27 DS05.e8_456 gpu0 exit=0 elapsed=10507s
+[e8orig] 17/27 DS01.e8_2024 gpu3 exit=0 elapsed=11177s
+[e8orig] 18/27 DS05.e8_2024 gpu1 exit=0 elapsed=11422s
+[e8orig] 19/27 DS07.e8_42 gpu4 exit=0 elapsed=12935s
+[e8orig] 20/27 DS07.e8_123 gpu2 exit=0 elapsed=13108s
+[e8orig] 21/27 DS07.e8_456 gpu0 exit=0 elapsed=13450s
+[e8orig] 22/27 DS07.e8_789 gpu3 exit=0 elapsed=14170s
+[e8orig] 23/27 DS07.e8_2024 gpu1 exit=0 elapsed=14420s
+[e8orig] 24/27 DS06.e8_456 gpu4 exit=0 elapsed=15962s
+[e8orig] 25/27 DS06.e8_2024 gpu2 exit=0 elapsed=16066s
+[e8orig] 26/27 DS02.e8_456 gpu0 exit=0 elapsed=16368s
+[e8orig] 27/27 DS02.e8_2024 gpu3 exit=0 elapsed=17130s
+[e8orig] DONE elapsed=17130s failures=0
+
+===== END logs_e8orig_dynamic.log =====
+
+===== BEGIN logs_e8orig_gpu4.log =====
+[e8orig] pending=27 gpus=['4'] (GPU-bound 1/card)
+  HPT.e8_2024 EP=4 n_train=132657
+  LPCHPC.e8_2024 EP=5 n_train=128948
+  HPTLPT.e8_456 EP=5 n_train=108523
+  HPTLPT.e8_2024 EP=5 n_train=108523
+  HPC.e8_456 EP=5 n_train=104625
+  HPC.e8_2024 EP=5 n_train=104625
+  DS03.e8_456 EP=19 n_train=27818
+  DS03.e8_2024 EP=19 n_train=27818
+  DS08a.e8_456 EP=23 n_train=23101
+  DS08a.e8_2024 EP=23 n_train=23101
+  DS08c.e8_456 EP=27 n_train=19243
+  DS08c.e8_2024 EP=27 n_train=19243
+  DS04.e8_456 EP=30 n_train=17593
+  DS04.e8_2024 EP=30 n_train=17593
+  DS01.e8_456 EP=30 n_train=17280
+  DS01.e8_2024 EP=30 n_train=17280
+  DS05.e8_456 EP=32 n_train=16478
+  DS05.e8_2024 EP=32 n_train=16478
+  DS07.e8_42 EP=32 n_train=16478
+  DS07.e8_123 EP=32 n_train=16478
+[e8orig] 1/27 HPT.e8_2024 gpu4 exit=0 elapsed=7s
+[e8orig] 2/27 LPCHPC.e8_2024 gpu4 exit=0 elapsed=13s
+[e8orig] 3/27 HPTLPT.e8_456 gpu4 exit=0 elapsed=20s
+[e8orig] 4/27 HPTLPT.e8_2024 gpu4 exit=0 elapsed=26s
+
+===== END logs_e8orig_gpu4.log =====

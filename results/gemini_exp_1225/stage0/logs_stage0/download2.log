@@ -1,0 +1,39 @@
+==== START Fri Dec 25 17:47:52 CST 2026 ====
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00,  4.77it/s]
+DL_RETRY ibm-granite/granite-timeseries-flowstate-r1 attempt0: TypeError('process() takes no keyword arguments')
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00,  4.96it/s]
+DL_RETRY ibm-granite/granite-timeseries-flowstate-r1 attempt1: TypeError('process() takes no keyword arguments')
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00,  5.28it/s]
+DL_RETRY ibm-granite/granite-timeseries-flowstate-r1 attempt2: TypeError('process() takes no keyword arguments')
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00,  4.96it/s]
+DL_RETRY ibm-granite/granite-timeseries-flowstate-r1 attempt3: TypeError('process() takes no keyword arguments')
+==== START Fri Dec 25 17:50:01 CST 2026 ====
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00,  6.50it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00,  6.49it/s]
+DL_OK ibm-granite/granite-timeseries-flowstate-r1 -> /root/autodl-tmp/models/ibm/flowstate-r1 (1s)
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00,  9.00it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00,  8.99it/s]
+DL_OK ibm-granite/granite-timeseries-ttm-r2 -> /root/autodl-tmp/models/ibm/granite-ttm (1s)
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:02,  1.27it/s]You have used a large amount of egress over the last 30 days. To protect our platform health, once you reach your account's max quota, your downloads will be throttled or blocked. If you regularly need more, you may consider upgrading your current user or organization plan to benefit from higher allowances.
+Fetching 4 files:  50%|█████     | 2/4 [00:01<00:01,  1.56it/s]Fetching 4 files:  75%|███████▌  | 3/4 [00:01<00:00,  2.12it/s]Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 328.16it/s]
+DL_OK ibm-granite/granite-timeseries-flowstate-r1 -> /root/autodl-tmp/models/ibm/flowstate-r1 (1s)
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 298.39it/s]
+DL_OK ibm-granite/granite-timeseries-ttm-r2 -> /root/autodl-tmp/models/ibm/granite-ttm (1s)
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:44<00:00, 17.30s/it]Fetching 4 files: 100%|██████████| 4/4 [00:44<00:00, 11.17s/it]
+DL_OK NX-AI/TiRex -> /root/autodl-tmp/models/NX-AI/TiRex (46s)
+Fetching 4 files: 100%|██████████| 4/4 [00:18<00:00,  4.70s/it]Fetching 4 files: 100%|██████████| 4/4 [00:18<00:00,  4.70s/it]
+DL_OK NX-AI/TiRex -> /root/autodl-tmp/models/NX-AI/TiRex (19s)
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:  11%|█         | 1/9 [00:00<00:06,  1.31it/s]Fetching 9 files:  22%|██▏       | 2/9 [00:01<00:03,  2.04it/s]Fetching 9 files:  11%|█         | 1/9 [00:01<00:08,  1.01s/it]Fetching 9 files:  22%|██▏       | 2/9 [00:01<00:03,  1.95it/s]You have used a large amount of egress over the last 30 days. To protect our platform health, once you reach your account's max quota, your downloads will be throttled or blocked. If you regularly need more, you may consider upgrading your current user or organization plan to benefit from higher allowances.
+Fetching 9 files:  44%|████▍     | 4/9 [00:01<00:01,  3.87it/s]Fetching 9 files:  56%|█████▌    | 5/9 [00:01<00:01,  2.97it/s]Fetching 9 files:  67%|██████▋   | 6/9 [00:02<00:00,  3.75it/s]Fetching 9 files:  78%|███████▊  | 7/9 [00:02<00:00,  4.21it/s]Fetching 9 files:  89%|████████▉ | 8/9 [00:02<00:00,  2.62it/s]Fetching 9 files: 100%|██████████| 9/9 [02:12<00:00, 39.46s/it]Fetching 9 files: 100%|██████████| 9/9 [02:12<00:00, 14.73s/it]
+DL_OK thuml/sundial-base-128m -> /root/autodl-tmp/models/thuml/sundial-base-128m (134s)
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:02,  1.16it/s]Fetching 4 files:  50%|█████     | 2/4 [00:01<00:01,  1.68it/s]Fetching 4 files: 100%|██████████| 4/4 [00:10<00:00,  3.21s/it]Fetching 4 files: 100%|██████████| 4/4 [00:10<00:00,  2.70s/it]
+DL_OK Salesforce/moirai-2.0-R-small -> /root/autodl-tmp/models/Salesforce/moirai-2.0-R-small (12s)
+FAILS: []
+== TiRex ckpt -> safetensors ==
+TIREX_CONVERT_OK 157 tensors -> /root/autodl-tmp/models/NX-AI/TiRex/model.safetensors
+== inventory ==
+35M	/root/autodl-tmp/models/ibm/flowstate-r1
+3.2M	/root/autodl-tmp/models/ibm/granite-ttm
+270M	/root/autodl-tmp/models/NX-AI/TiRex
+620M	/root/autodl-tmp/models/thuml/sundial-base-128m
+44M	/root/autodl-tmp/models/Salesforce/moirai-2.0-R-small
+/dev/md127      204G  152G   53G  75% /root/autodl-tmp
+==== DONE Fri Dec 25 17:53:18 CST 2026 ====

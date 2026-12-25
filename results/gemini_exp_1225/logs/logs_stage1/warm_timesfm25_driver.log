@@ -1,0 +1,13 @@
+[warm] timesfm25 DS02 start Fri Dec 25 20:54:41 CST 2026
+PCA_DS02_timesfm25_READY (49021, 4, 4, 32) (49021, 32)
+[warm] timesfm25 DS02 exit=0 Fri Dec 25 20:55:43 CST 2026
+[warm] timesfm25 DS04 start Fri Dec 25 20:55:43 CST 2026
+PCA_DS04_timesfm25_READY (80798, 4, 4, 32) (80798, 32)
+[warm] timesfm25 DS04 exit=0 Fri Dec 25 20:57:21 CST 2026
+[warm] timesfm25 HPC start Fri Dec 25 20:57:21 CST 2026
+PCA_HPC_timesfm25_READY (341247, 4, 4, 32) (341247, 32)
+[warm] timesfm25 HPC exit=0 Fri Dec 25 21:03:40 CST 2026
+[warm] timesfm25 HPTLPT start Fri Dec 25 21:03:40 CST 2026
+PCA_HPTLPT_timesfm25_READY (331068, 4, 4, 32) (331068, 32)
+[warm] timesfm25 HPTLPT exit=0 Fri Dec 25 21:09:51 CST 2026
+[warm] timesfm25 ALL DONE Fri Dec 25 21:09:51 CST 2026

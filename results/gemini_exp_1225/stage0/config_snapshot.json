@@ -1,0 +1,1243 @@
+{
+  "stage": "Stage0",
+  "built_at": "2026-12-26T06:11:42",
+  "built_by": "integrator (t12 archive build)",
+  "description": "忠实 bundling：以下 sources 为原始配置/环境快照原文嵌入，未修改；provenance 记录六件套来源文件SHA256。",
+  "six_piece_mapping": {
+    "prep": "01_prepare ALL14 --include-sensors --verify-ds04；总窗数2,336,039（stride=60代码核实；文档453万为估算口径差异）"
+  },
+  "sources": {
+    "env_snapshot": {
+      "python": "3.12.3",
+      "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+      "torch": "2.8.0+cu128",
+      "cuda_available": true,
+      "cuda_count": 3,
+      "numpy": "2.3.2",
+      "gpus": [
+        "NVIDIA GeForce RTX 2080 Ti",
+        "NVIDIA GeForce RTX 2080 Ti",
+        "NVIDIA GeForce RTX 2080 Ti"
+      ]
+    },
+    "preflight_report": {
+      "backbones": {
+        "chronos2": {
+          "status": "READY",
+          "path": "/root/autodl-tmp/models/amazon/chronos-2",
+          "pkg": "chronos",
+          "has_pkg": true,
+          "has_weights": true
+        },
+        "random_chronos2": {
+          "status": "READY",
+          "path": "/root/autodl-tmp/models/amazon/chronos-2",
+          "pkg": "chronos",
+          "has_pkg": true,
+          "has_weights": true
+        },
+        "flowstate": {
+          "status": "READY",
+          "path": "/root/autodl-tmp/models/ibm/flowstate-r1",
+          "pkg": "tsfm_public",
+          "has_pkg": true,
+          "has_weights": true
+        },
+        "tirex2": {
+          "status": "READY",
+          "path": "/root/autodl-tmp/models/NX-AI/TiRex",
+          "pkg": "tirex",
+          "has_pkg": true,
+          "has_weights": true
+        },
+        "moirai2": {
+          "status": "READY",
+          "path": "/root/autodl-tmp/models/Salesforce/moirai-2.0-R-small",
+          "pkg": "uni2ts",
+          "has_pkg": true,
+          "has_weights": true
+        },
+        "moirai": {
+          "status": "READY",
+          "path": "/root/autodl-tmp/models/Salesforce/moirai-1.1-R-base",
+          "pkg": "uni2ts",
+          "has_pkg": true,
+          "has_weights": true
+        },
+        "sundial": {
+          "status": "READY",
+          "path": "/root/autodl-tmp/models/thuml/sundial-base-128m",
+          "pkg": "transformers",
+          "has_pkg": true,
+          "has_weights": true
+        },
+        "timesfm25": {
+          "status": "READY",
+          "path": "/root/autodl-tmp/models/google/timesfm-2.5-200m-pytorch",
+          "pkg": "timesfm",
+          "has_pkg": true,
+          "has_weights": true
+        },
+        "granite_ttm": {
+          "status": "READY",
+          "path": "/root/autodl-tmp/models/ibm/granite-ttm",
+          "pkg": "tsfm_public",
+          "has_pkg": true,
+          "has_weights": true
+        },
+        "moment": {
+          "status": "READY",
+          "path": "/root/autodl-tmp/models/AutonLab/MOMENT-1-base",
+          "pkg": "momentfm",
+          "has_pkg": true,
+          "has_weights": true
+        }
+      },
+      "datasets": {
+        "DS01": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS01-005.h5",
+          "size_gb": 2.676,
+          "dev_rows": 4906636,
+          "test_rows": 2735232,
+          "schema_ok": true
+        },
+        "DS02": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS02-006.h5",
+          "size_gb": 2.282,
+          "dev_rows": 5263447,
+          "test_rows": 1253743,
+          "schema_ok": true
+        },
+        "DS03": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS03-012.h5",
+          "size_gb": 3.44,
+          "dev_rows": 5571277,
+          "test_rows": 4251560,
+          "schema_ok": true
+        },
+        "DS04": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS04.h5",
+          "size_gb": 3.495,
+          "dev_rows": 6377452,
+          "test_rows": 3602561,
+          "schema_ok": true
+        },
+        "DS05": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS05.h5",
+          "size_gb": 2.421,
+          "dev_rows": 4350606,
+          "test_rows": 2562046,
+          "schema_ok": true
+        },
+        "DS06": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS06.h5",
+          "size_gb": 2.374,
+          "dev_rows": 4257209,
+          "test_rows": 2522447,
+          "schema_ok": true
+        },
+        "DS07": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS07.h5",
+          "size_gb": 2.528,
+          "dev_rows": 4350176,
+          "test_rows": 2869786,
+          "schema_ok": true
+        },
+        "DS08a": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS08a-009.h5",
+          "size_gb": 3.014,
+          "dev_rows": 4885389,
+          "test_rows": 3722997,
+          "schema_ok": true
+        },
+        "DS08c": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS08c-008.h5",
+          "size_gb": 2.247,
+          "dev_rows": 4299918,
+          "test_rows": 2117819,
+          "schema_ok": true
+        },
+        "HPC": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/AGTF30/AGTF30_HPC.h5",
+          "size_gb": 12.243,
+          "dev_rows": 28191050,
+          "test_rows": 12619860,
+          "schema_ok": true
+        },
+        "HPT": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/AGTF30/AGTF30_HPT.h5",
+          "size_gb": 11.594,
+          "dev_rows": 27691315,
+          "test_rows": 10995305,
+          "schema_ok": true
+        },
+        "HPTLPT": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/AGTF30/AGTF30_HPTLPT.h5",
+          "size_gb": 11.537,
+          "dev_rows": 26732766,
+          "test_rows": 11728405,
+          "schema_ok": true
+        },
+        "LPCHPC": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/AGTF30/AGTF30_LPCHPC.h5",
+          "size_gb": 12.986,
+          "dev_rows": 29482615,
+          "test_rows": 13872544,
+          "schema_ok": true
+        },
+        "ALL": {
+          "status": "FOUND",
+          "path": "/root/autodl-tmp/data/AGTF30/AGTF30_ALL.h5",
+          "size_gb": 13.008,
+          "dev_rows": 30261493,
+          "test_rows": 13099883,
+          "schema_ok": true
+        }
+      }
+    },
+    "stage0_gate_report": {
+      "total_windows": 2336039,
+      "fails": [],
+      "per_family": {
+        "DS01": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              66061,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              66061,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              66061,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              66061,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              66061,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              66061,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              66061,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              66061,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 66061,
+          "n_train": 17280,
+          "n_val": 3737,
+          "n_test": 45044
+        },
+        "DS02": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              49021,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              49021,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              49021,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              49021,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              49021,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              49021,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              49021,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              49021,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 49021,
+          "n_train": 12569,
+          "n_val": 3194,
+          "n_test": 33258
+        },
+        "DS03": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              100596,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              100596,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              100596,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              100596,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              100596,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              100596,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              100596,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              100596,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 100596,
+          "n_train": 27818,
+          "n_val": 2624,
+          "n_test": 70154
+        },
+        "DS04": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              80798,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              80798,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              80798,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              80798,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              80798,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              80798,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              80798,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              80798,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 80798,
+          "n_train": 17593,
+          "n_val": 3716,
+          "n_test": 59489
+        },
+        "DS05": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              62607,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              62607,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              62607,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              62607,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              62607,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              62607,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              62607,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              62607,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 62607,
+          "n_train": 16478,
+          "n_val": 3955,
+          "n_test": 42174
+        },
+        "DS06": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              60476,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              60476,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              60476,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              60476,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              60476,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              60476,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              60476,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              60476,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 60476,
+          "n_train": 15169,
+          "n_val": 3785,
+          "n_test": 41522
+        },
+        "DS07": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              67907,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              67907,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              67907,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              67907,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              67907,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              67907,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              67907,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              67907,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 67907,
+          "n_train": 16478,
+          "n_val": 4152,
+          "n_test": 47277
+        },
+        "DS08a": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              86579,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              86579,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              86579,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              86579,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              86579,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              86579,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              86579,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              86579,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 86579,
+          "n_train": 23101,
+          "n_val": 2035,
+          "n_test": 61443
+        },
+        "DS08c": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              57250,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              57250,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              57250,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              57250,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              57250,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              57250,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              57250,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              57250,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 57250,
+          "n_train": 19243,
+          "n_val": 3093,
+          "n_test": 34914
+        },
+        "HPC": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              341247,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              341247,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              341247,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              341247,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              341247,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              341247,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              341247,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              341247,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 341247,
+          "n_train": 104625,
+          "n_val": 28579,
+          "n_test": 208043
+        },
+        "HPT": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              318323,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              318323,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              318323,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              318323,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              318323,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              318323,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              318323,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              318323,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 318323,
+          "n_train": 132657,
+          "n_val": 4515,
+          "n_test": 181151
+        },
+        "HPTLPT": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              331068,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              331068,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              331068,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              331068,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              331068,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              331068,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              331068,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              331068,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 331068,
+          "n_train": 108523,
+          "n_val": 29218,
+          "n_test": 193327
+        },
+        "LPCHPC": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              360831,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              360831,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              360831,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              360831,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              360831,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              360831,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              360831,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              360831,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 360831,
+          "n_train": 128948,
+          "n_val": 3148,
+          "n_test": 228735
+        },
+        "ALL": {
+          "U.npy": {
+            "finite": true,
+            "shape": [
+              353275,
+              4,
+              128
+            ],
+            "dtype": "float32"
+          },
+          "Y_raw.npy": {
+            "finite": true,
+            "shape": [
+              353275,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_sy.npy": {
+            "finite": true,
+            "shape": [
+              353275,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "res_scaled.npy": {
+            "finite": true,
+            "shape": [
+              353275,
+              5
+            ],
+            "dtype": "float32"
+          },
+          "D_subpatch.npy": {
+            "finite": true,
+            "shape": [
+              353275,
+              8,
+              64
+            ],
+            "dtype": "float16"
+          },
+          "C_dyn.npy": {
+            "finite": true,
+            "shape": [
+              353275,
+              56
+            ],
+            "dtype": "float32"
+          },
+          "F_xs.npy": {
+            "finite": true,
+            "shape": [
+              353275,
+              14,
+              8
+            ],
+            "dtype": "float32"
+          },
+          "T_eval_only.npy": {
+            "finite": true,
+            "shape": [
+              353275,
+              10
+            ],
+            "dtype": "float32"
+          },
+          "n_total": 353275,
+          "n_train": 135291,
+          "n_val": 1966,
+          "n_test": 216018
+        }
+      }
+    }
+  },
+  "provenance": {
+    "note": "Stage0为准备阶段，无metrics/unit_metrics；预检与门控报告即其验收产物。"
+  }
+}

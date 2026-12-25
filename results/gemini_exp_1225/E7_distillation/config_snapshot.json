@@ -1,0 +1,64 @@
+{
+  "stage": "E7_distillation",
+  "built_at": "2026-12-26T06:11:42",
+  "built_by": "integrator (t12 archive build)",
+  "description": "忠实 bundling：以下 sources 为原始配置/环境快照原文嵌入，未修改；provenance 记录六件套来源文件SHA256。",
+  "six_piece_mapping": {
+    "metrics.csv": "t12重建：144逐跑unit.csv → 官方aggregate_seed_then_unit（48行=4集×2臂×6预算）；runner现存e7_summary.csv仅f50批，逐字保留并对账",
+    "unit_metrics.csv": "t12重建：144逐跑unit.csv拼接（1584行；f100时代缺flight_only/dual_matched列留空不造）；runner现存e7_units.csv仅f50批，逐字保留",
+    "failed_tasks.csv": "重建空台账（runner未产出；t10/t11报告144跑0失败0发散）",
+    "e7_latency_benchmark.csv": "头对头延迟基准（f50批，不含119M TSFM编码器）；gate2/3 e7_bench.json补全完整教师CPU基准195×",
+    "SHA256SUMS_original.txt": "runner原始99条清单（96逐跑全过；3汇总CSV为t11跑后合法更新，偏差留痕gates/archive_manifest_deviations.json）",
+    "reconstruction": {
+      "per_run_files": 144,
+      "unit_rows": 1584,
+      "metric_rows": 48,
+      "f50_check_max_rel_diff": 2.492497410550991e-16,
+      "schema_note": "f100(t10) era unit.csv lacks flight_only_early_auc/dual_matched_pair_count columns; left empty in reconstruction (not fabricated)."
+    }
+  },
+  "sources": {
+    "e7_config": {
+      "experiment": "E7 distillation",
+      "datasets": 4,
+      "modes": [
+        "student_no_kd",
+        "student_with_kd"
+      ],
+      "seeds": [
+        42,
+        123,
+        789
+      ],
+      "teacher": "B5_flagship_BAD",
+      "alpha": 0.5,
+      "student_n_states": 24,
+      "timestamp": "2026-12-25T22:36:12"
+    }
+  },
+  "provenance": {
+    "metrics.csv": {
+      "path": "e7_distillation/e7_summary.csv",
+      "sha256": "2d8c74a335a036987cff71c4abd99d1537c475a27c24e6d2acd4fd8cac71d22b",
+      "bytes": 5404
+    },
+    "unit_metrics.csv": {
+      "path": "e7_distillation/e7_units.csv",
+      "sha256": "6018cf967fbf295a169489c0b77c81752f5762d78be1cc7d5c0024503d7bd5fa",
+      "bytes": 135847
+    },
+    "latency_benchmark": {
+      "path": "e7_distillation/e7_latency_benchmark.csv",
+      "sha256": "995df36978cca27018e56b5d328b906ad94b6ea46c8f9c95aea88af41b5ef880",
+      "bytes": 670
+    },
+    "progress_sources": [
+      "logs_stage2/e7.log",
+      "logs_stage4/e7_f001.log",
+      "logs_stage4/e7_f005.log",
+      "logs_stage4/e7_f010.log",
+      "logs_stage4/e7_f025.log",
+      "logs_stage4/e7_f050.log"
+    ]
+  }
+}

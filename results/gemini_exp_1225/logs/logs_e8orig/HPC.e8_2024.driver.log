@@ -1,0 +1,5 @@
+2026-12-26 00:47:18 HPC seed 2024 gpu 0 n_train 104625 n_val 28579 n_test 208043 EP 5
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 89/170 [00:00<00:00, 878.97it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 829.91it/s]
+2026-12-26 00:47:18 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-26 01:07:51 Ep 1/5 recon=47.92816 kl=269.54823 (1233s)
+2026-12-26 02:05:09 DONE HPC.e8_2024 train_s 4254.4 eval_s 414.0 val_mae 0.020089

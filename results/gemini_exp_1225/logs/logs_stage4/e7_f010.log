@@ -1,0 +1,13 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 6141.11it/s]
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 6492.85it/s]
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5291.32it/s]
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4918.07it/s]
+family              role  n_params  n_params_M  batch_latency_ms  per_window_ms
+  DS02 teacher_head_only   66801.0    0.066801          3.313444       0.051773
+  DS02       student_ssm   10013.0    0.010013          1.577341       0.024646
+  DS04 teacher_head_only   66801.0    0.066801          3.215399       0.050241
+  DS04       student_ssm   10013.0    0.010013          1.583548       0.024743
+   HPC teacher_head_only   66801.0    0.066801          3.246405       0.050725
+   HPC       student_ssm   10013.0    0.010013          1.579789       0.024684
+HPTLPT teacher_head_only   66801.0    0.066801          3.308083       0.051689
+HPTLPT       student_ssm   10013.0    0.010013          1.639168       0.025612

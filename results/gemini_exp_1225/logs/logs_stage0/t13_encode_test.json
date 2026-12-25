@@ -1,0 +1,113 @@
+{
+  "flowstate|din=False": {
+    "ok": true,
+    "P": 128,
+    "D": 512,
+    "native_dim": 512,
+    "h_std": 0.6723670363426208,
+    "h_mean": 0.020218249410390854
+  },
+  "flowstate|din=True": {
+    "ok": true,
+    "P": 128,
+    "D": 512,
+    "native_dim": 512,
+    "h_std": 0.6924521923065186,
+    "h_mean": 0.016794132068753242
+  },
+  "granite_ttm|din=False": {
+    "ok": true,
+    "P": 8,
+    "D": 192,
+    "native_dim": 192,
+    "h_std": 8.485777854919434,
+    "h_mean": 0.03786936402320862
+  },
+  "granite_ttm|din=True": {
+    "ok": true,
+    "P": 8,
+    "D": 192,
+    "native_dim": 192,
+    "h_std": 0.23178677260875702,
+    "h_mean": 0.002051916904747486
+  },
+  "tirex2|din=False": {
+    "ok": true,
+    "P": 4,
+    "D": 512,
+    "native_dim": 512,
+    "h_std": 20.60336685180664,
+    "h_mean": 0.491656631231308
+  },
+  "tirex2|din=True": {
+    "ok": true,
+    "P": 4,
+    "D": 512,
+    "native_dim": 512,
+    "h_std": 21.530790328979492,
+    "h_mean": 0.8054011464118958
+  },
+  "moirai2|din=False": {
+    "ok": true,
+    "P": 8,
+    "D": 384,
+    "native_dim": 384,
+    "h_std": 0.35969576239585876,
+    "h_mean": 0.0017555768135935068
+  },
+  "moirai2|din=True": {
+    "ok": true,
+    "P": 8,
+    "D": 384,
+    "native_dim": 384,
+    "h_std": 0.3643732964992523,
+    "h_mean": 0.0013043414801359177
+  },
+  "sundial|din=False": {
+    "ok": true,
+    "P": 8,
+    "D": 768,
+    "native_dim": 768,
+    "h_std": 0.44526124000549316,
+    "h_mean": -0.0001885375677375123
+  },
+  "sundial|din=True": {
+    "ok": true,
+    "P": 8,
+    "D": 768,
+    "native_dim": 768,
+    "h_std": 0.44526124000549316,
+    "h_mean": -0.0001885375677375123
+  },
+  "moment|din=False": {
+    "ok": true,
+    "P": 16,
+    "D": 768,
+    "native_dim": 768,
+    "h_std": 0.27517956495285034,
+    "h_mean": 0.003282558638602495
+  },
+  "moment|din=True": {
+    "ok": true,
+    "P": 16,
+    "D": 768,
+    "native_dim": 768,
+    "h_std": 0.27517956495285034,
+    "h_mean": 0.003282558638602495
+  },
+  "chronos2|regression": {
+    "ok": true,
+    "P": 9,
+    "D": 768
+  },
+  "timesfm25|regression": {
+    "ok": true,
+    "P": 4,
+    "D": 1280
+  },
+  "moirai|regression": {
+    "ok": true,
+    "P": 8,
+    "D": 768
+  }
+}

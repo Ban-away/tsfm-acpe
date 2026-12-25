@@ -1,0 +1,9 @@
+DS04.c2m_42 start n_train=17593 n_val=3716 n_test=59489 xw=144 zero_assert=0.00e+00
+ep1 val=0.732257 best=0.732257 sec=8.6
+ep2 val=0.714699 best=0.714699 sec=17.1
+ep3 val=0.702344 best=0.702344 sec=25.8
+ep4 val=0.702154 best=0.702154 sec=34.4
+ep5 val=0.712478 best=0.702154 sec=43.0
+ep6 val=0.705302 best=0.702154 sec=51.6
+ep7 val=0.697418 best=0.697418 sec=60.2
+ep8 val=0.679892 best=0.679892 sec=68.8

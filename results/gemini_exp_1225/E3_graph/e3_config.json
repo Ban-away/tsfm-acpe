@@ -1,0 +1,14 @@
+{
+  "experiment": "E3 gaspath graph",
+  "datasets": 9,
+  "modes": 5,
+  "seeds": [
+    42,
+    123,
+    789
+  ],
+  "runs": 135,
+  "epochs": 12,
+  "timestamp": "2026-12-25T22:35:02",
+  "note": "T10 truth read only at eval for localization"
+}

@@ -1,0 +1,5 @@
+2026-12-25 22:56:20 ALL seed 456 gpu 0 n_train 135291 n_val 1966 n_test 216018 EP 4
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  46%|████▌     | 78/170 [00:00<00:00, 769.27it/s]Loading weights:  94%|█████████▍| 160/170 [00:00<00:00, 790.87it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 793.43it/s]
+2026-12-25 22:56:21 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-25 23:16:00 Ep 1/4 recon=41.67493 kl=258.70858 (1179s)
+2026-12-26 00:02:31 DONE ALL.e8_456 train_s 3587.6 eval_s 381.0 val_mae 0.015692

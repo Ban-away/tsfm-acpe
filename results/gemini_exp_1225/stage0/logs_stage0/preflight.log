@@ -1,0 +1,51 @@
+==== PREFLIGHT START Fri Dec 25 17:54:25 CST 2026 ====
+== weight sanity: safetensors headers ==
+SF_OK ibm/flowstate-r1: 76 tensors, size=36.3MB
+SF_OK ibm/granite-ttm: 134 tensors, size=3.2MB
+SF_OK NX-AI/TiRex: 157 tensors, size=141.2MB
+SF_OK thuml/sundial-base-128m: 212 tensors, size=513.3MB
+SF_OK Salesforce/moirai-2.0-R-small: 85 tensors, size=45.6MB
+== sha256 verify vs HF LFS oid (guards against earlier concurrent-download race) ==
+SHA_ERR ibm/flowstate-r1: <HTTPError 403: 'Forbidden'>
+SHA_ERR ibm/granite-ttm: <HTTPError 403: 'Forbidden'>
+SHA_ERR thuml/sundial-base-128m: <HTTPError 403: 'Forbidden'>
+SHA_ERR Salesforce/moirai-2.0-R-small: <HTTPError 403: 'Forbidden'>
+== 00_check_env_and_data ==
+=== 1. TSFM 骨干依赖与权重状态 ===
+  chronos2         -> READY           (pkg=chronos, path=/root/autodl-tmp/models/amazon/chronos-2)
+  random_chronos2  -> READY           (pkg=chronos, path=/root/autodl-tmp/models/amazon/chronos-2)
+  flowstate        -> READY           (pkg=tsfm_public, path=/root/autodl-tmp/models/ibm/flowstate-r1)
+  tirex2           -> READY           (pkg=tirex, path=/root/autodl-tmp/models/NX-AI/TiRex)
+  moirai2          -> READY           (pkg=uni2ts, path=/root/autodl-tmp/models/Salesforce/moirai-2.0-R-small)
+  moirai           -> READY           (pkg=uni2ts, path=/root/autodl-tmp/models/Salesforce/moirai-1.1-R-base)
+  sundial          -> READY           (pkg=transformers, path=/root/autodl-tmp/models/thuml/sundial-base-128m)
+  timesfm25        -> READY           (pkg=timesfm, path=/root/autodl-tmp/models/google/timesfm-2.5-200m-pytorch)
+  granite_ttm      -> READY           (pkg=tsfm_public, path=/root/autodl-tmp/models/ibm/granite-ttm)
+  moment           -> READY           (pkg=momentfm, path=/root/autodl-tmp/models/AutonLab/MOMENT-1-base)
+
+=== 2. 14 子集 HDF5 文件与 Schema 检查 ===
+  DS01     -> FOUND (2.676 GB, schema_ok=True)
+  DS02     -> FOUND (2.282 GB, schema_ok=True)
+  DS03     -> FOUND (3.44 GB, schema_ok=True)
+  DS04     -> FOUND (3.495 GB, schema_ok=True)
+  DS05     -> FOUND (2.421 GB, schema_ok=True)
+  DS06     -> FOUND (2.374 GB, schema_ok=True)
+  DS07     -> FOUND (2.528 GB, schema_ok=True)
+  DS08a    -> FOUND (3.014 GB, schema_ok=True)
+  DS08c    -> FOUND (2.247 GB, schema_ok=True)
+  HPC      -> FOUND (12.243 GB, schema_ok=True)
+  HPT      -> FOUND (11.594 GB, schema_ok=True)
+  HPTLPT   -> FOUND (11.537 GB, schema_ok=True)
+  LPCHPC   -> FOUND (12.986 GB, schema_ok=True)
+  ALL      -> FOUND (13.008 GB, schema_ok=True)
+
+预检报告已保存: /root/autodl-tmp/gemini_exp_1225/preflight_report.json
+PREFLIGHT_EXIT=0
+==== PREFLIGHT DONE Fri Dec 25 17:54:36 CST 2026 ====
+== sha256 verify via HEAD x-linked-etag Fri Dec 25 17:55:00 CST 2026 ==
+SHA_OK ibm/flowstate-r1/model.safetensors local=07a7844db841047d remote=07a7844db841047d
+SHA_OK ibm/granite-ttm/model.safetensors local=a706726a7eb01bbc remote=a706726a7eb01bbc
+SHA_OK NX-AI/TiRex/model.ckpt local=b8c3f5a036c63272 remote=b8c3f5a036c63272
+SHA_OK thuml/sundial-base-128m/model.safetensors local=414435b508391f92 remote=414435b508391f92
+SHA_OK Salesforce/moirai-2.0-R-small/model.safetensors local=fb5652a3db8ea572 remote=fb5652a3db8ea572
+== SHA DONE ==

@@ -1,0 +1,10 @@
+[prewarm] pending=10 gpus=['1', '2', '3', '4'] workers/gpu=1
+[prewarm] 1/10 DS03_chronos2 gpu4 exit=0 elapsed=229s
+[prewarm] 2/10 HPT_chronos2 gpu3 exit=0 elapsed=689s
+[prewarm] 3/10 ALL_chronos2 gpu2 exit=0 elapsed=755s
+[prewarm] 4/10 LPCHPC_chronos2 gpu1 exit=0 elapsed=786s
+[prewarm] 5/10 DS05_chronos2 gpu3 exit=0 elapsed=903s
+[prewarm] 6/10 DS01_chronos2 gpu2 exit=0 elapsed=910s
+[prewarm] 7/10 DS06_chronos2 gpu4 exit=0 elapsed=930s
+[prewarm] 8/10 DS08a_chronos2 gpu1 exit=0 elapsed=988s
+[prewarm] DONE elapsed=988s failures=0

@@ -1,0 +1,24 @@
+[    0.1s] bundles loaded {'DS02': 36452, 'DS04': 63205, 'HPC': 236622, 'HPTLPT': 222545}
+[   39.6s] recompute e0: 144 runs, mismatches=0, worst dynerr=0.00e+00 lateauc_p1=2.06e-16 fp100=0.00e+00 clean10=0.00e+00
+[   61.9s] recompute e1: 84 runs, mismatches=0, worst dynerr=0.00e+00 lateauc_p1=1.64e-16 fp100=0.00e+00 clean10=0.00e+00
+[   80.9s] recompute e2: 72 runs, mismatches=0, worst dynerr=0.00e+00 lateauc_p1=1.63e-16 fp100=0.00e+00 clean10=0.00e+00
+[   93.8s] recompute e4: 48 runs, mismatches=0, worst dynerr=0.00e+00 lateauc_p1=1.63e-16 fp100=0.00e+00 clean10=0.00e+00
+[   93.9s] summary-level recompute done
+[   94.4s] inventory/divergence: {'e0': (144, 72, 0), 'e1': (84, 84, 0), 'e2': (72, 72, 0), 'e4': (48, 48, 0)}
+[   97.6s] sha256: {'e0': (451, 0, 0), 'e1': (298, 0, 0), 'e2': (272, 0, 0), 'e4': (200, 0, 0)}
+[   98.2s] steady-state: n= 24 max= 0.0 all<1e-6: True
+[  103.2s] trend recompute mismatches: 0
+[  103.7s] paired stats done: 64 rows
+[  105.0s] xv diagnosis done
+[  105.2s] GATE_TABLES_DONE
+{
+  "gate2_steady_max": 0.0,
+  "gate2_steady_all_lt_1e6": true,
+  "gate3_diverged": {
+    "e0": 0,
+    "e1": 0,
+    "e2": 0,
+    "e4": 0
+  }
+}
+AUDIT_SCRIPT_COMPLETE

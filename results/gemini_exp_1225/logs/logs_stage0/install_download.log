@@ -1,0 +1,50 @@
+==== START Fri Dec 25 17:45:09 CST 2026 ====
+== step1: pip installs (--no-deps to protect torch 2.8/transformers 5.21) ==
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Collecting granite-tsfm==0.3.12
+  Downloading http://mirrors.aliyun.com/pypi/packages/14/96/acdddc684bc11d50ef7d693429f03ffb35dae0929c30eef75589d3043700/granite_tsfm-0.3.12-py3-none-any.whl (3.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 567.6 kB/s eta 0:00:00
+Collecting tirex-ts==1.4.2
+  Downloading http://mirrors.aliyun.com/pypi/packages/2a/03/25b6e53bfef109ea29d1fce4c7224aa5ea5e5ca42433d2494058262a4a64/tirex_ts-1.4.2-py3-none-any.whl (60 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 60.7/60.7 kB 18.8 MB/s eta 0:00:00
+Installing collected packages: tirex-ts, granite-tsfm
+Successfully installed granite-tsfm-0.3.12 tirex-ts-1.4.2
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+Requirement already satisfied: transformers>=4.48 in ./miniconda3/lib/python3.12/site-packages (5.21.0)
+== step2: import probes ==
+IMPORT_FAIL tsfm_public: PackageNotFoundError('dill')
+IMPORT_OK tirex ?
+IMPORT_OK chronos 2.3.3.dev0
+IMPORT_OK uni2ts 2.0.0
+IMPORT_OK timesfm ?
+IMPORT_OK momentfm ?
+IMPORT_OK transformers 5.21.0
+IMPORT_OK h5py 3.14.0
+IMPORT_OK torch 2.8.0+cu128
+== step3: download 5 repos via hf-mirror ==
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]You have used a large amount of egress over the last 30 days. To protect our platform health, once you reach your account's max quota, your downloads will be throttled or blocked. If you regularly need more, you may consider upgrading your current user or organization plan to benefit from higher allowances.
+Fetching 5 files:  20%|██        | 1/5 [00:01<00:05,  1.39s/it]Fetching 5 files:  40%|████      | 2/5 [00:09<00:13,  4.63s/it]
+DL_RETRY ibm-granite/granite-timeseries-flowstate-r1 attempt0: TypeError('process() takes no keyword arguments')
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00,  5.72it/s]
+DL_RETRY ibm-granite/granite-timeseries-flowstate-r1 attempt1: TypeError('process() takes no keyword arguments')
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00,  5.24it/s]
+DL_RETRY ibm-granite/granite-timeseries-flowstate-r1 attempt2: TypeError('process() takes no keyword arguments')
+DL_RETRY ibm-granite/granite-timeseries-flowstate-r1 attempt3: IncompleteSnapshotError('The cached snapshot for \'ibm-granite/granite-timeseries-flowstate-r1\' (revision \'main\', commit 05effc6cb39ee16dce9dd0064ed1a76e4b8ff464) is incomplete: 1 file(s) are missing (config.json). The Hub could not be reached (Hf
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  80%|████████  | 4/5 [00:00<00:00,  5.12it/s]
+DL_RETRY ibm-granite/granite-timeseries-flowstate-r1 attempt4: TypeError('process() takes no keyword arguments')
+DL_FAIL ibm-granite/granite-timeseries-flowstate-r1
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  17%|█▋        | 1/6 [00:00<00:03,  1.43it/s]Fetching 6 files:  33%|███▎      | 2/6 [00:01<00:02,  1.44it/s]Fetching 6 files:  50%|█████     | 3/6 [00:01<00:01,  2.12it/s]Fetching 6 files:  50%|█████     | 3/6 [00:06<00:06,  2.11s/it]
+DL_RETRY ibm-granite/granite-timeseries-ttm-r2 attempt0: TypeError('process() takes no keyword arguments')
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:00<00:00,  6.08it/s]
+DL_RETRY ibm-granite/granite-timeseries-ttm-r2 attempt1: TypeError('process() takes no keyword arguments')
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:00<00:00,  5.67it/s]
+DL_RETRY ibm-granite/granite-timeseries-ttm-r2 attempt2: TypeError('process() takes no keyword arguments')
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  83%|████████▎ | 5/6 [00:00<00:00,  6.83it/s]
+DL_RETRY ibm-granite/granite-timeseries-ttm-r2 attempt3: TypeError('process() takes no keyword arguments')
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 312.93it/s]
+DL_OK ibm-granite/granite-timeseries-ttm-r2 -> /root/autodl-tmp/models/ibm/granite-ttm (1s)
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  75%|███████▌  | 3/4 [00:00<00:00, 18.55it/s]Fetching 4 files:  75%|███████▌  | 3/4 [00:11<00:00, 18.55it/s]Fetching 4 files: 100%|██████████| 4/4 [00:43<00:00, 13.94s/it]Fetching 4 files: 100%|██████████| 4/4 [00:43<00:00, 10.81s/it]
+DL_OK NX-AI/TiRex -> /root/autodl-tmp/models/NX-AI/TiRex (44s)
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:   0%|          | 0/9 [00:02<?, ?it/s]
+DL_RETRY thuml/sundial-base-128m attempt0: TypeError('process() takes no keyword arguments')
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]

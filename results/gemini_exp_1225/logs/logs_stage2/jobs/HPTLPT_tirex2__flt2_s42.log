@@ -1,0 +1,4 @@
+Loading weights from local directory
+[cache] HPTLPT/tirex2 pca_dim=32 P=4
+done HPTLPT.tirex2__flt2_s42
+[E5-HPTLPT_tirex2__flt2_s42] new_runs=1

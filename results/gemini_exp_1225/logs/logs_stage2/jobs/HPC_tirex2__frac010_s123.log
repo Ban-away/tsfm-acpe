@@ -1,0 +1,4 @@
+Loading weights from local directory
+[cache] HPC/tirex2 pca_dim=32 P=4
+done HPC.tirex2__frac010_s123
+[E5-HPC_tirex2__frac010_s123] new_runs=1

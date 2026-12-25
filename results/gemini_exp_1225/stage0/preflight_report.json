@@ -1,0 +1,188 @@
+{
+  "backbones": {
+    "chronos2": {
+      "status": "READY",
+      "path": "/root/autodl-tmp/models/amazon/chronos-2",
+      "pkg": "chronos",
+      "has_pkg": true,
+      "has_weights": true
+    },
+    "random_chronos2": {
+      "status": "READY",
+      "path": "/root/autodl-tmp/models/amazon/chronos-2",
+      "pkg": "chronos",
+      "has_pkg": true,
+      "has_weights": true
+    },
+    "flowstate": {
+      "status": "READY",
+      "path": "/root/autodl-tmp/models/ibm/flowstate-r1",
+      "pkg": "tsfm_public",
+      "has_pkg": true,
+      "has_weights": true
+    },
+    "tirex2": {
+      "status": "READY",
+      "path": "/root/autodl-tmp/models/NX-AI/TiRex",
+      "pkg": "tirex",
+      "has_pkg": true,
+      "has_weights": true
+    },
+    "moirai2": {
+      "status": "READY",
+      "path": "/root/autodl-tmp/models/Salesforce/moirai-2.0-R-small",
+      "pkg": "uni2ts",
+      "has_pkg": true,
+      "has_weights": true
+    },
+    "moirai": {
+      "status": "READY",
+      "path": "/root/autodl-tmp/models/Salesforce/moirai-1.1-R-base",
+      "pkg": "uni2ts",
+      "has_pkg": true,
+      "has_weights": true
+    },
+    "sundial": {
+      "status": "READY",
+      "path": "/root/autodl-tmp/models/thuml/sundial-base-128m",
+      "pkg": "transformers",
+      "has_pkg": true,
+      "has_weights": true
+    },
+    "timesfm25": {
+      "status": "READY",
+      "path": "/root/autodl-tmp/models/google/timesfm-2.5-200m-pytorch",
+      "pkg": "timesfm",
+      "has_pkg": true,
+      "has_weights": true
+    },
+    "granite_ttm": {
+      "status": "READY",
+      "path": "/root/autodl-tmp/models/ibm/granite-ttm",
+      "pkg": "tsfm_public",
+      "has_pkg": true,
+      "has_weights": true
+    },
+    "moment": {
+      "status": "READY",
+      "path": "/root/autodl-tmp/models/AutonLab/MOMENT-1-base",
+      "pkg": "momentfm",
+      "has_pkg": true,
+      "has_weights": true
+    }
+  },
+  "datasets": {
+    "DS01": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS01-005.h5",
+      "size_gb": 2.676,
+      "dev_rows": 4906636,
+      "test_rows": 2735232,
+      "schema_ok": true
+    },
+    "DS02": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS02-006.h5",
+      "size_gb": 2.282,
+      "dev_rows": 5263447,
+      "test_rows": 1253743,
+      "schema_ok": true
+    },
+    "DS03": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS03-012.h5",
+      "size_gb": 3.44,
+      "dev_rows": 5571277,
+      "test_rows": 4251560,
+      "schema_ok": true
+    },
+    "DS04": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS04.h5",
+      "size_gb": 3.495,
+      "dev_rows": 6377452,
+      "test_rows": 3602561,
+      "schema_ok": true
+    },
+    "DS05": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS05.h5",
+      "size_gb": 2.421,
+      "dev_rows": 4350606,
+      "test_rows": 2562046,
+      "schema_ok": true
+    },
+    "DS06": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS06.h5",
+      "size_gb": 2.374,
+      "dev_rows": 4257209,
+      "test_rows": 2522447,
+      "schema_ok": true
+    },
+    "DS07": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS07.h5",
+      "size_gb": 2.528,
+      "dev_rows": 4350176,
+      "test_rows": 2869786,
+      "schema_ok": true
+    },
+    "DS08a": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS08a-009.h5",
+      "size_gb": 3.014,
+      "dev_rows": 4885389,
+      "test_rows": 3722997,
+      "schema_ok": true
+    },
+    "DS08c": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/N-CMAPSS/data_set/N-CMAPSS_DS08c-008.h5",
+      "size_gb": 2.247,
+      "dev_rows": 4299918,
+      "test_rows": 2117819,
+      "schema_ok": true
+    },
+    "HPC": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/AGTF30/AGTF30_HPC.h5",
+      "size_gb": 12.243,
+      "dev_rows": 28191050,
+      "test_rows": 12619860,
+      "schema_ok": true
+    },
+    "HPT": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/AGTF30/AGTF30_HPT.h5",
+      "size_gb": 11.594,
+      "dev_rows": 27691315,
+      "test_rows": 10995305,
+      "schema_ok": true
+    },
+    "HPTLPT": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/AGTF30/AGTF30_HPTLPT.h5",
+      "size_gb": 11.537,
+      "dev_rows": 26732766,
+      "test_rows": 11728405,
+      "schema_ok": true
+    },
+    "LPCHPC": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/AGTF30/AGTF30_LPCHPC.h5",
+      "size_gb": 12.986,
+      "dev_rows": 29482615,
+      "test_rows": 13872544,
+      "schema_ok": true
+    },
+    "ALL": {
+      "status": "FOUND",
+      "path": "/root/autodl-tmp/data/AGTF30/AGTF30_ALL.h5",
+      "size_gb": 13.008,
+      "dev_rows": 30261493,
+      "test_rows": 13099883,
+      "schema_ok": true
+    }
+  }
+}

@@ -1,0 +1,2 @@
+family,xv_leak_early_auc_FORBIDDEN,n_valid_xv_cols,note
+HPC,0.5075066243508249,12,DEMO ONLY - X_v is forbidden as detector input (surge-margin leakage)

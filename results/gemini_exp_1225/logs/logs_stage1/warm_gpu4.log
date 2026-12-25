@@ -1,0 +1,29 @@
+[warm-gpu4] granite_ttm DS02 start Fri Dec 25 21:48:17 CST 2026
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 5227.52it/s]
+PCA_DS02_granite_ttm_READY pca32 (49021, 4, 8, 32) (49021, 32)
+[warm-gpu4] granite_ttm DS02 exit=0 Fri Dec 25 21:48:28 CST 2026
+[warm-gpu4] moment DS02 start Fri Dec 25 21:48:28 CST 2026
+PCA_DS02_moment_READY pca32 (49021, 4, 16, 32) (49021, 32)
+[warm-gpu4] moment DS02 exit=0 Fri Dec 25 21:49:55 CST 2026
+[warm-gpu4] granite_ttm DS04 start Fri Dec 25 21:49:55 CST 2026
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 4303.20it/s]
+PCA_DS04_granite_ttm_READY pca32 (80798, 4, 8, 32) (80798, 32)
+[warm-gpu4] granite_ttm DS04 exit=0 Fri Dec 25 21:50:07 CST 2026
+[warm-gpu4] moment DS04 start Fri Dec 25 21:50:07 CST 2026
+PCA_DS04_moment_READY pca32 (80798, 4, 16, 32) (80798, 32)
+[warm-gpu4] moment DS04 exit=0 Fri Dec 25 21:52:23 CST 2026
+[warm-gpu4] granite_ttm HPC start Fri Dec 25 21:52:23 CST 2026
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 4008.99it/s]
+PCA_HPC_granite_ttm_READY pca32 (341247, 4, 8, 32) (341247, 32)
+[warm-gpu4] granite_ttm HPC exit=0 Fri Dec 25 21:52:47 CST 2026
+[warm-gpu4] moment HPC start Fri Dec 25 21:52:47 CST 2026
+Terminated
+[warm-gpu4] moment HPC exit=143 Fri Dec 25 22:07:38 CST 2026
+[warm-gpu4] granite_ttm HPTLPT start Fri Dec 25 22:07:38 CST 2026
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 5711.76it/s]
+PCA_HPTLPT_granite_ttm_READY pca32 (331068, 4, 8, 32) (331068, 32)
+[warm-gpu4] granite_ttm HPTLPT exit=0 Fri Dec 25 22:08:00 CST 2026
+[warm-gpu4] moment HPTLPT start Fri Dec 25 22:08:00 CST 2026
+PCA_HPTLPT_moment_READY pca32 (331068, 4, 16, 32) (331068, 32)
+[warm-gpu4] moment HPTLPT exit=0 Fri Dec 25 22:08:23 CST 2026
+GPU4_WARM_GRANITE_MOMENT_DONE

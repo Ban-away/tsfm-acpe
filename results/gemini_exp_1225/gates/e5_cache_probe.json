@@ -1,0 +1,110 @@
+{
+  "chronos2": {
+    "status": "READY",
+    "P": 9,
+    "D": 768,
+    "cache_GB_per_fam": {
+      "DS02": 0.113,
+      "DS04": 0.186,
+      "HPC": 0.786,
+      "HPTLPT": 0.763
+    },
+    "total_GB_4fam": 1.848
+  },
+  "random_chronos2": {
+    "status": "READY",
+    "P": 9,
+    "D": 768,
+    "cache_GB_per_fam": {
+      "DS02": 0.113,
+      "DS04": 0.186,
+      "HPC": 0.786,
+      "HPTLPT": 0.763
+    },
+    "total_GB_4fam": 1.848
+  },
+  "flowstate": {
+    "status": "READY",
+    "P": 128,
+    "D": 512,
+    "cache_GB_per_fam": {
+      "DS02": 1.606,
+      "DS04": 2.648,
+      "HPC": 11.182,
+      "HPTLPT": 10.848
+    },
+    "total_GB_4fam": 26.284
+  },
+  "tirex2": {
+    "status": "READY",
+    "P": 4,
+    "D": 512,
+    "cache_GB_per_fam": {
+      "DS02": 0.05,
+      "DS04": 0.083,
+      "HPC": 0.349,
+      "HPTLPT": 0.339
+    },
+    "total_GB_4fam": 0.821
+  },
+  "moirai2": {
+    "status": "READY",
+    "P": 8,
+    "D": 384,
+    "cache_GB_per_fam": {
+      "DS02": 0.1,
+      "DS04": 0.165,
+      "HPC": 0.699,
+      "HPTLPT": 0.678
+    },
+    "total_GB_4fam": 1.642
+  },
+  "sundial": {
+    "status": "READY",
+    "P": 8,
+    "D": 768,
+    "cache_GB_per_fam": {
+      "DS02": 0.1,
+      "DS04": 0.165,
+      "HPC": 0.699,
+      "HPTLPT": 0.678
+    },
+    "total_GB_4fam": 1.642
+  },
+  "timesfm25": {
+    "status": "READY",
+    "P": 4,
+    "D": 1280,
+    "cache_GB_per_fam": {
+      "DS02": 0.05,
+      "DS04": 0.083,
+      "HPC": 0.349,
+      "HPTLPT": 0.339
+    },
+    "total_GB_4fam": 0.821
+  },
+  "granite_ttm": {
+    "status": "READY",
+    "P": 8,
+    "D": 192,
+    "cache_GB_per_fam": {
+      "DS02": 0.1,
+      "DS04": 0.165,
+      "HPC": 0.699,
+      "HPTLPT": 0.678
+    },
+    "total_GB_4fam": 1.642
+  },
+  "moment": {
+    "status": "READY",
+    "P": 16,
+    "D": 768,
+    "cache_GB_per_fam": {
+      "DS02": 0.201,
+      "DS04": 0.331,
+      "HPC": 1.398,
+      "HPTLPT": 1.356
+    },
+    "total_GB_4fam": 3.286
+  }
+}

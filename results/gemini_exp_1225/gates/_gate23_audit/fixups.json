@@ -1,0 +1,247 @@
+{
+  "e3_loc_corrected": {
+    "n_csv": 135,
+    "n_json": 135,
+    "n_merged": 135,
+    "max_top1_csv_vs_json": 0.0,
+    "max_top3_csv_vs_json": 0.0,
+    "top1_by_method_fammean": {
+      "C0_full_with_proxy": 0.2223,
+      "C1_full_no_proxy": 0.2003,
+      "C2_random_matched": 0.2062,
+      "C3_strict_dag": 0.243,
+      "C4_strict_dag_thermo": 0.243
+    },
+    "top3_by_method_fammean": {
+      "C0_full_with_proxy": 0.6449,
+      "C1_full_no_proxy": 0.64,
+      "C2_random_matched": 0.6187,
+      "C3_strict_dag": 0.6436,
+      "C4_strict_dag_thermo": 0.617
+    },
+    "top1_by_method_overall": {
+      "C0_full_with_proxy": 0.2223,
+      "C1_full_no_proxy": 0.2003,
+      "C2_random_matched": 0.2062,
+      "C3_strict_dag": 0.243,
+      "C4_strict_dag_thermo": 0.243
+    },
+    "note": "e3_localization.csv is per-run (135 rows); prior 0.30 diff was aggregation-join artifact; csv==json exact"
+  },
+  "e5_counts": {
+    "fewshot_exclude_frac100": {
+      "flowstate": 4,
+      "granite_ttm": 3,
+      "sundial": 1,
+      "tirex2": 3
+    },
+    "narrow_frac001_005_010_flt1_flt2": {
+      "flowstate": 4,
+      "granite_ttm": 2,
+      "sundial": 1,
+      "tirex2": 3
+    },
+    "all_budgets": {
+      "chronos2": 1,
+      "flowstate": 4,
+      "granite_ttm": 3,
+      "sundial": 1,
+      "tirex2": 4
+    },
+    "granite_sig_pretrain_better_lateauc": [
+      {
+        "family": "HPC",
+        "budget": "flt1",
+        "mean_gain": 0.0007088938096092382,
+        "p_holm": 0.00110626220703125,
+        "w": 17,
+        "l": 1
+      },
+      {
+        "family": "HPC",
+        "budget": "flt5",
+        "mean_gain": 0.001272383444781866,
+        "p_holm": 0.004058837890625,
+        "w": 16,
+        "l": 2
+      },
+      {
+        "family": "HPTLPT",
+        "budget": "flt2",
+        "mean_gain": 0.0008549307641305003,
+        "p_holm": 0.000244140625,
+        "w": 18,
+        "l": 0
+      }
+    ],
+    "chronos2_sig_lateauc": [
+      {
+        "family": "HPC",
+        "budget": "frac001",
+        "mean_gain": -0.0003758551489304411,
+        "p_holm": 0.000244140625,
+        "pretrain_better": false,
+        "w": 0,
+        "l": 18
+      },
+      {
+        "family": "HPC",
+        "budget": "frac025",
+        "mean_gain": -0.0017228594356010578,
+        "p_holm": 0.000244140625,
+        "pretrain_better": false,
+        "w": 0,
+        "l": 18
+      },
+      {
+        "family": "HPTLPT",
+        "budget": "flt5",
+        "mean_gain": -0.00037250664764499404,
+        "p_holm": 0.0144195556640625,
+        "pretrain_better": false,
+        "w": 3,
+        "l": 15
+      },
+      {
+        "family": "HPTLPT",
+        "budget": "frac010",
+        "mean_gain": -0.0005650615863328366,
+        "p_holm": 0.000244140625,
+        "pretrain_better": false,
+        "w": 0,
+        "l": 18
+      },
+      {
+        "family": "HPTLPT",
+        "budget": "frac025",
+        "mean_gain": -0.0007311204033765469,
+        "p_holm": 0.001068115234375,
+        "pretrain_better": false,
+        "w": 2,
+        "l": 16
+      },
+      {
+        "family": "HPTLPT",
+        "budget": "frac100",
+        "mean_gain": 0.0007416010180338514,
+        "p_holm": 0.0004425048828125,
+        "pretrain_better": true,
+        "w": 17,
+        "l": 1
+      }
+    ]
+  },
+  "data_only_age_controls": {
+    "DS02": {
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "dual_matched_pair_count": 58272
+    },
+    "DS04": {
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "dual_matched_pair_count": 0
+    },
+    "DS08a": {
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "dual_matched_pair_count": 74267
+    },
+    "DS08c": {
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "dual_matched_pair_count": 22806
+    },
+    "HPC": {
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "dual_matched_pair_count": 889754
+    },
+    "HPT": {
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "dual_matched_pair_count": 897058
+    },
+    "HPTLPT": {
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "dual_matched_pair_count": 507547
+    },
+    "LPCHPC": {
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "dual_matched_pair_count": 348981
+    },
+    "ALL": {
+      "note": "ALL matched-pairs skipped (60 units, heavy); time/flight computed",
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0
+    }
+  },
+  "e3_age_filled": [
+    {
+      "family": "DS02",
+      "method": "C0_full_with_proxy",
+      "seed": 42,
+      "early_partial_spearman_given_age": 0.0004959703967751111,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0
+    },
+    {
+      "family": "DS02",
+      "method": "C3_strict_dag",
+      "seed": 42,
+      "early_partial_spearman_given_age": 0.022620582312482228,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0
+    },
+    {
+      "family": "DS04",
+      "method": "C0_full_with_proxy",
+      "seed": 42,
+      "early_partial_spearman_given_age": -0.018527678908856534,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0
+    },
+    {
+      "family": "DS04",
+      "method": "C3_strict_dag",
+      "seed": 42,
+      "early_partial_spearman_given_age": 0.03179002507971477,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0
+    },
+    {
+      "family": "HPC",
+      "method": "C0_full_with_proxy",
+      "seed": 42,
+      "early_partial_spearman_given_age": 0.04941132683385095,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0
+    },
+    {
+      "family": "HPC",
+      "method": "C3_strict_dag",
+      "seed": 42,
+      "early_partial_spearman_given_age": 0.004657708971242904,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0
+    },
+    {
+      "family": "HPTLPT",
+      "method": "C0_full_with_proxy",
+      "seed": 42,
+      "early_partial_spearman_given_age": 0.04717211062308743,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0
+    },
+    {
+      "family": "HPTLPT",
+      "method": "C3_strict_dag",
+      "seed": 42,
+      "early_partial_spearman_given_age": 0.007453590379955369,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0
+    }
+  ]
+}

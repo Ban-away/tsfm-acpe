@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 5332.11it/s]
+[cache] HPC/granite_ttm pca_dim=32 P=8
+done HPC.granite_ttm__frac005_s123
+[E5-HPC_granite_ttm__frac005_s123] new_runs=1

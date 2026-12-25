@@ -1,0 +1,6 @@
+[launch] audit start Fri Dec 25 18:20:58 CST 2026
+[launch] audit exit=0 Fri Dec 25 18:21:49 CST 2026
+[launch] gpu0 PID=4982
+[launch] gpu1 PID=4984
+[launch] gpu2 PID=4986
+[launch] dispatched Fri Dec 25 18:21:49 CST 2026

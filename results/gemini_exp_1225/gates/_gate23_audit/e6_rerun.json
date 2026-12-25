@@ -1,0 +1,85 @@
+{
+  "rerun": {
+    "HPTLPT/zs_from_DS02": {
+      "n_units": 18,
+      "worst_rel_diff": 5.493539597338139e-06,
+      "n_bad": 0
+    },
+    "HPTLPT/icl_random_ctrl_DS02": {
+      "n_units": 18,
+      "worst_rel_diff": 3.522056881227252e-06,
+      "n_bad": 0
+    },
+    "HPTLPT/icl_knn_DS02": {
+      "n_units": 18,
+      "worst_rel_diff": 2.172275965936022e-06,
+      "n_bad": 0
+    },
+    "DS04/zs_from_DS02": {
+      "n_units": 4,
+      "worst_rel_diff": 4.830861197758335e-06,
+      "n_bad": 0
+    },
+    "DS04/icl_random_ctrl_DS02": {
+      "n_units": 4,
+      "worst_rel_diff": 4.019362070787921e-07,
+      "n_bad": 0
+    },
+    "DS04/icl_knn_DS02": {
+      "n_units": 4,
+      "worst_rel_diff": 5.144178462119916e-07,
+      "n_bad": 0
+    }
+  },
+  "age_controls": [
+    {
+      "family": "HPTLPT",
+      "method": "zs_from_DS02",
+      "seed": 42,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "early_partial_spearman_given_age": 0.06934098945268521
+    },
+    {
+      "family": "HPTLPT",
+      "method": "icl_random_ctrl_DS02",
+      "seed": 42,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "early_partial_spearman_given_age": 0.06376761911389814
+    },
+    {
+      "family": "HPTLPT",
+      "method": "icl_knn_DS02",
+      "seed": 42,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "early_partial_spearman_given_age": 0.023750337006151253
+    },
+    {
+      "family": "DS04",
+      "method": "zs_from_DS02",
+      "seed": 42,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "early_partial_spearman_given_age": 0.02300668474629771
+    },
+    {
+      "family": "DS04",
+      "method": "icl_random_ctrl_DS02",
+      "seed": 42,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "early_partial_spearman_given_age": 0.0054691757102781745
+    },
+    {
+      "family": "DS04",
+      "method": "icl_knn_DS02",
+      "seed": 42,
+      "time_only_early_auc": 1.0,
+      "flight_only_early_auc": 1.0,
+      "early_partial_spearman_given_age": -0.09868667006118755
+    }
+  ],
+  "note": "CPU re-run seed42 HPTLPT/DS04 3 arms; metrics independently recomputed; ICL correction via source module (reproducibility); rtol 1e-5 (float32 CPU vs GPU)"
+}

@@ -1,0 +1,29 @@
+[e8orig] pending=27 gpus=['0', '1', '2', '3', '4'] workers/gpu=1 (dynamic work-stealing)
+[e8orig] 1/27 HPT.e8_2024 gpu0 exit=0 elapsed=7s
+[e8orig] 2/27 HPC.e8_456 gpu4 exit=0 elapsed=7s
+[e8orig] 3/27 HPTLPT.e8_2024 gpu3 exit=0 elapsed=7s
+[e8orig] 4/27 LPCHPC.e8_2024 gpu1 exit=0 elapsed=7s
+[e8orig] 5/27 HPTLPT.e8_456 gpu2 exit=0 elapsed=7s
+[e8orig] 6/27 DS08a.e8_2024 gpu2 exit=0 elapsed=4398s
+[e8orig] 7/27 HPC.e8_2024 gpu0 exit=0 elapsed=4687s
+[e8orig] 8/27 DS08a.e8_456 gpu1 exit=0 elapsed=5410s
+[e8orig] 9/27 DS03.e8_456 gpu4 exit=0 elapsed=6706s
+[e8orig] 10/27 DS08c.e8_456 gpu2 exit=0 elapsed=7274s
+[e8orig] 11/27 DS03.e8_2024 gpu3 exit=0 elapsed=7470s
+[e8orig] 12/27 DS08c.e8_2024 gpu0 exit=0 elapsed=7558s
+[e8orig] 13/27 DS04.e8_456 gpu1 exit=0 elapsed=8428s
+[e8orig] 14/27 DS04.e8_2024 gpu4 exit=0 elapsed=9917s
+[e8orig] 15/27 DS01.e8_456 gpu2 exit=0 elapsed=10174s
+[e8orig] 16/27 DS05.e8_456 gpu0 exit=0 elapsed=10507s
+[e8orig] 17/27 DS01.e8_2024 gpu3 exit=0 elapsed=11177s
+[e8orig] 18/27 DS05.e8_2024 gpu1 exit=0 elapsed=11422s
+[e8orig] 19/27 DS07.e8_42 gpu4 exit=0 elapsed=12935s
+[e8orig] 20/27 DS07.e8_123 gpu2 exit=0 elapsed=13108s
+[e8orig] 21/27 DS07.e8_456 gpu0 exit=0 elapsed=13450s
+[e8orig] 22/27 DS07.e8_789 gpu3 exit=0 elapsed=14170s
+[e8orig] 23/27 DS07.e8_2024 gpu1 exit=0 elapsed=14420s
+[e8orig] 24/27 DS06.e8_456 gpu4 exit=0 elapsed=15962s
+[e8orig] 25/27 DS06.e8_2024 gpu2 exit=0 elapsed=16066s
+[e8orig] 26/27 DS02.e8_456 gpu0 exit=0 elapsed=16368s
+[e8orig] 27/27 DS02.e8_2024 gpu3 exit=0 elapsed=17130s
+[e8orig] DONE elapsed=17130s failures=0

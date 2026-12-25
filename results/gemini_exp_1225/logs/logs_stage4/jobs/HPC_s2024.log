@@ -1,0 +1,7 @@
+done HPC.lagInteract_ridge_s2024
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5966.79it/s]
+done HPC.full_zero_withD_s2024
+done HPC.A4_plusDQKS_s2024
+done HPC.B5_flagship_BAD_chronos2_s2024
+done HPC.cnn_ae_s2024
+E8_CHAMPIONS_DONE

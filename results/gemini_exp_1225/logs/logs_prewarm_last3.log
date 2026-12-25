@@ -1,0 +1,8 @@
+[prewarm] pending=6 gpus=['0', '1', '2', '3', '4'] workers/gpu=1
+[prewarm] 1/6 DS02_moirai2 gpu4 exit=0 elapsed=64s
+[prewarm] 2/6 DS04_sundial gpu2 exit=0 elapsed=210s
+[prewarm] 3/6 HPC_sundial gpu0 exit=0 elapsed=662s
+[prewarm] 4/6 DS02_sundial gpu0 exit=0 elapsed=716s
+[prewarm] 5/6 DS02_tirex2 gpu3 exit=0 elapsed=912s
+[prewarm] 6/6 DS04_tirex2 gpu1 exit=0 elapsed=1370s
+[prewarm] DONE elapsed=1371s failures=0

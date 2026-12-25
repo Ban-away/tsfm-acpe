@@ -1,0 +1,66 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 81/170 [00:00<00:00, 809.21it/s]Loading weights:  97%|█████████▋| 165/170 [00:00<00:00, 815.85it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 829.53it/s]
+DS02 cache 0/49021 0.4s
+DS02 cache 25600/49021 12.1s
+DS02 cache ready 22.9s
+DS02.c2m_42 ep1 val=0.658704 best=0.658704 sec=6.2
+DS02.c2m_42 ep2 val=0.659139 best=0.658704 sec=12.2
+DS02.c2m_42 ep3 val=0.607495 best=0.607495 sec=18.4
+DS02.c2m_42 ep4 val=0.594289 best=0.594289 sec=24.5
+DS02.c2m_42 ep5 val=0.564222 best=0.564222 sec=30.7
+DS02.c2m_42 ep6 val=0.539248 best=0.539248 sec=36.8
+DS02.c2m_42 ep7 val=0.539860 best=0.539248 sec=43.0
+DS02.c2m_42 ep8 val=0.513464 best=0.513464 sec=49.1
+DS02.c2m_42 DONE ep 8 val 0.51346 sec 61.0
+DS02.c2m_123 ep1 val=0.683259 best=0.683259 sec=6.2
+DS02.c2m_123 ep2 val=0.624179 best=0.624179 sec=12.3
+DS02.c2m_123 ep3 val=0.620972 best=0.620972 sec=18.5
+DS02.c2m_123 ep4 val=0.585714 best=0.585714 sec=24.7
+DS02.c2m_123 ep5 val=0.585886 best=0.585714 sec=30.9
+DS02.c2m_123 ep6 val=0.545728 best=0.545728 sec=37.1
+DS02.c2m_123 ep7 val=0.545819 best=0.545728 sec=43.3
+DS02.c2m_123 ep8 val=0.485944 best=0.485944 sec=49.5
+DS02.c2m_123 DONE ep 8 val 0.48594 sec 61.5
+DS02.c2m_789 ep1 val=0.664557 best=0.664557 sec=6.2
+DS02.c2m_789 ep2 val=0.619955 best=0.619955 sec=12.4
+DS02.c2m_789 ep3 val=0.630724 best=0.619955 sec=18.6
+DS02.c2m_789 ep4 val=0.598365 best=0.598365 sec=24.9
+DS02.c2m_789 ep5 val=0.571649 best=0.571649 sec=31.0
+DS02.c2m_789 ep6 val=0.520563 best=0.520563 sec=37.3
+DS02.c2m_789 ep7 val=0.551742 best=0.520563 sec=43.5
+DS02.c2m_789 ep8 val=0.508292 best=0.508292 sec=49.7
+DS02.c2m_789 DONE ep 8 val 0.50829 sec 61.7
+DS02 cache deleted
+DS04 cache 0/80798 0.1s
+DS04 cache 25600/80798 12.1s
+DS04 cache 51200/80798 24.1s
+DS04 cache 76800/80798 36.2s
+DS04 cache ready 38.1s
+DS04.c2m_42 ep1 val=0.732257 best=0.732257 sec=8.6
+DS04.c2m_42 ep2 val=0.714699 best=0.714699 sec=17.1
+DS04.c2m_42 ep3 val=0.702344 best=0.702344 sec=25.8
+DS04.c2m_42 ep4 val=0.702154 best=0.702154 sec=34.4
+DS04.c2m_42 ep5 val=0.712478 best=0.702154 sec=43.0
+DS04.c2m_42 ep6 val=0.705302 best=0.702154 sec=51.6
+DS04.c2m_42 ep7 val=0.697418 best=0.697418 sec=60.2
+DS04.c2m_42 ep8 val=0.679892 best=0.679892 sec=68.8
+DS04.c2m_42 DONE ep 8 val 0.67989 sec 89.7
+DS04.c2m_123 ep1 val=0.737714 best=0.737714 sec=8.6
+DS04.c2m_123 ep2 val=0.700354 best=0.700354 sec=17.2
+DS04.c2m_123 ep3 val=0.697759 best=0.697759 sec=25.9
+DS04.c2m_123 ep4 val=0.701301 best=0.697759 sec=34.5
+DS04.c2m_123 ep5 val=0.692167 best=0.692167 sec=43.1
+DS04.c2m_123 ep6 val=0.687791 best=0.687791 sec=51.7
+DS04.c2m_123 ep7 val=0.680963 best=0.680963 sec=60.3
+DS04.c2m_123 ep8 val=0.693348 best=0.680963 sec=68.8
+DS04.c2m_123 DONE ep 7 val 0.68096 sec 89.8
+DS04.c2m_789 ep1 val=0.738270 best=0.738270 sec=8.6
+DS04.c2m_789 ep2 val=0.725323 best=0.725323 sec=17.2
+DS04.c2m_789 ep3 val=0.704958 best=0.704958 sec=25.8
+DS04.c2m_789 ep4 val=0.697826 best=0.697826 sec=34.3
+DS04.c2m_789 ep5 val=0.719641 best=0.697826 sec=42.9
+DS04.c2m_789 ep6 val=0.709092 best=0.697826 sec=51.5
+DS04.c2m_789 ep7 val=0.681348 best=0.681348 sec=60.1
+DS04.c2m_789 ep8 val=0.681213 best=0.681213 sec=68.7
+DS04.c2m_789 DONE ep 8 val 0.68121 sec 89.6
+DS04 cache deleted
+C2M_DONE fams=['DS02', 'DS04'] failed=0

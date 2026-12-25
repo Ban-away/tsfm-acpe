@@ -1,0 +1,168 @@
+{
+  "stage": "E2_slow_fast",
+  "built_at": "2026-12-26T06:11:42",
+  "built_by": "integrator (t12 archive build)",
+  "description": "忠实 bundling：以下 sources 为原始配置/环境快照原文嵌入，未修改；provenance 记录六件套来源文件SHA256。",
+  "six_piece_mapping": {
+    "metrics.csv": "e2_summary.csv",
+    "unit_metrics.csv": "e2_units.csv",
+    "failed_tasks.csv": "stage1_parallel_failed.csv 过滤 job 前缀 e2_（0 行）",
+    "SHA256SUMS_original.txt": "runner原始清单（构建前复核全过）"
+  },
+  "sources": {
+    "stage1_config_env": {
+      "timestamp": "2026-12-25T20:45:31",
+      "stage": "Stage1 MVP",
+      "datasets": [
+        "DS02",
+        "DS04",
+        "HPC",
+        "HPTLPT"
+      ],
+      "seeds": [
+        42,
+        123,
+        789
+      ],
+      "epochs": 12,
+      "experiments": {
+        "e1": {
+          "script": "03_run_e1_attention_physics.py",
+          "arms": 7,
+          "runs": 84,
+          "backbone": "chronos2",
+          "pca_dim": 32,
+          "d_model": 128,
+          "n_heads": 4
+        },
+        "e2": {
+          "script": "04_run_e2_slow_fast_ssm.py",
+          "arms": 6,
+          "runs": 72,
+          "backbone": "chronos2",
+          "n_states": 32
+        },
+        "e4": {
+          "script": "06_run_e4_hetero_and_trend.py",
+          "variants": 4,
+          "runs": 48,
+          "backbone": "chronos2",
+          "n_states": 32,
+          "trend_eval": "stage1_merge.py (CMA/EWMA/CUSUM, fp100 budgets 0.5/1.0/2.0, val-calibrated)"
+        }
+      },
+      "protocol": {
+        "loader": "num_workers=0 deterministic",
+        "train": "AdamW lr3e-3 wd1e-3 BS384 L1(+physics) clip1.0 cosine 12ep",
+        "val_select": "1200 healthy rng42",
+        "residual": "sy-normalized",
+        "threshold": "healthy-val P99 + consec3 same-flight"
+      },
+      "concurrency": {
+        "orchestrator": "stage1_parallel.py",
+        "workers_per_gpu": 5,
+        "gpus_used": "0,1,2 (3-card at run time; server later expanded to 5)",
+        "omp_mkl_openblas": 1,
+        "claim": "per-job + orchestrator",
+        "skip_if_exists": true
+      },
+      "env": {
+        "python": "3.12.3",
+        "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+        "torch": "2.8.0+cu128",
+        "cuda": "12.8",
+        "gpu_count": 5,
+        "gpu": "NVIDIA GeForce RTX 2080 Ti",
+        "numpy": "2.3.2",
+        "pandas": "3.1.0",
+        "scipy": "1.18.1",
+        "sklearn": "1.9.1",
+        "transformers": "5.21.0",
+        "chronos": "2.3.3.dev0",
+        "git_sha": null
+      },
+      "divergence": {
+        "e1": 0,
+        "e2": 0,
+        "e4": 0,
+        "total": 0
+      },
+      "steady_state_zero_assert": "A5/A6 <1e-5, 0 assertion failures across 204 runs"
+    },
+    "stage1_summary": {
+      "datasets": [
+        "DS02",
+        "DS04",
+        "HPC",
+        "HPTLPT"
+      ],
+      "seeds": [
+        42,
+        123,
+        789
+      ],
+      "experiments": {
+        "e1": {
+          "unit_runs": 84,
+          "diverged": 0,
+          "weights": 84
+        },
+        "e2": {
+          "unit_runs": 72,
+          "diverged": 0,
+          "weights": 72
+        },
+        "e4": {
+          "unit_runs": 48,
+          "diverged": 0,
+          "weights": 48
+        }
+      },
+      "total_diverged": 0
+    }
+  },
+  "provenance": {
+    "metrics.csv": {
+      "path": "e2_slow_fast/e2_summary.csv",
+      "sha256": "c1d54422aa7e271435c747be0bc6e185901f160a4d0688b6af6183a5ae021620",
+      "bytes": 14559
+    },
+    "unit_metrics.csv": {
+      "path": "e2_slow_fast/e2_units.csv",
+      "sha256": "83445e143d3ce1bcc9fddc141a59674f522a4efecf3c5e6b687ebfac808a5fd6",
+      "bytes": 393875
+    },
+    "failed_tasks_source": {
+      "path": "stage1_parallel_failed.csv",
+      "sha256": "2daae8973c05de28cf2222f95185b6c6d1cc5111233ccf3fc176095faa2c97f6",
+      "bytes": 17
+    },
+    "progress_sources": [
+      "logs_stage1/e2_gpu2.log",
+      "logs_stage1/jobs/e2_HPC_B5_flagship_BAD_chronos2_s123.log",
+      "logs_stage1/jobs/e2_HPC_B5_flagship_BAD_chronos2_s42.log",
+      "logs_stage1/jobs/e2_HPC_B5_flagship_BAD_chronos2_s789.log",
+      "logs_stage1/jobs/e2_HPTLPT_B0_pure_lpv_ssm_s123.log",
+      "logs_stage1/jobs/e2_HPTLPT_B0_pure_lpv_ssm_s42.log",
+      "logs_stage1/jobs/e2_HPTLPT_B0_pure_lpv_ssm_s789.log",
+      "logs_stage1/jobs/e2_HPTLPT_B1_random_hyper_ssm_s123.log",
+      "logs_stage1/jobs/e2_HPTLPT_B1_random_hyper_ssm_s42.log",
+      "logs_stage1/jobs/e2_HPTLPT_B1_random_hyper_ssm_s789.log",
+      "logs_stage1/jobs/e2_HPTLPT_B2_concat_ssm_chronos2_s123.log",
+      "logs_stage1/jobs/e2_HPTLPT_B2_concat_ssm_chronos2_s42.log",
+      "logs_stage1/jobs/e2_HPTLPT_B2_concat_ssm_chronos2_s789.log",
+      "logs_stage1/jobs/e2_HPTLPT_B3_hyper_ssm_chronos2_s123.log",
+      "logs_stage1/jobs/e2_HPTLPT_B3_hyper_ssm_chronos2_s42.log",
+      "logs_stage1/jobs/e2_HPTLPT_B3_hyper_ssm_chronos2_s789.log",
+      "logs_stage1/jobs/e2_HPTLPT_B4_hyper_ssm_attn_chronos2_s123.log",
+      "logs_stage1/jobs/e2_HPTLPT_B4_hyper_ssm_attn_chronos2_s42.log",
+      "logs_stage1/jobs/e2_HPTLPT_B4_hyper_ssm_attn_chronos2_s789.log",
+      "logs_stage1/jobs/e2_HPTLPT_B5_flagship_BAD_chronos2_s123.log",
+      "logs_stage1/jobs/e2_HPTLPT_B5_flagship_BAD_chronos2_s42.log",
+      "logs_stage1/jobs/e2_HPTLPT_B5_flagship_BAD_chronos2_s789.log",
+      "logs_stage1/parallel_driver.log",
+      "logs_stage1/merge.log",
+      "logs_stage1_e2_driver.log"
+    ]
+  }
+}

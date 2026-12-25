@@ -1,0 +1,84 @@
+[seq] build DS02 random_flowstate pca8 start Fri Dec 25 23:47:04 CST 2026
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+INFO:p-100250:t-140617148946240:modeling_flowstate.py:__init__: Total Number of parameters: 9069.312k
+INFO:p-100250:t-140617148946240:modeling_flowstate.py:__init__:Number of decoder parameters: 1181.952k (13.03%)
+PCA_DS02_random_flowstate_READY pca8 (49021, 4, 128, 8) (49021, 8)
+[seq] build DS02 random_flowstate exit=0 Fri Dec 25 23:55:05 CST 2026
+[seq] build DS02 random_tirex2 pca32 start Fri Dec 25 23:55:05 CST 2026
+PCA_DS02_random_tirex2_READY pca32 (49021, 4, 4, 32) (49021, 32)
+[seq] build DS02 random_tirex2 exit=0 Sat Dec 26 00:14:46 CST 2026
+[seq] build DS04 random_flowstate pca8 start Sat Dec 26 00:14:46 CST 2026
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+INFO:p-101577:t-140458879444800:modeling_flowstate.py:__init__: Total Number of parameters: 9069.312k
+INFO:p-101577:t-140458879444800:modeling_flowstate.py:__init__:Number of decoder parameters: 1181.952k (13.03%)
+PCA_DS04_random_flowstate_READY pca8 (80798, 4, 128, 8) (80798, 8)
+[seq] build DS04 random_flowstate exit=0 Sat Dec 26 00:27:19 CST 2026
+[seq] build DS04 random_tirex2 pca32 start Sat Dec 26 00:27:19 CST 2026
+PCA_DS04_random_tirex2_READY pca32 (80798, 4, 4, 32) (80798, 32)
+[seq] build DS04 random_tirex2 exit=0 Sat Dec 26 01:04:17 CST 2026
+[seq] build HPTLPT random_flowstate pca8 start Sat Dec 26 01:04:17 CST 2026
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+INFO:p-105204:t-140088811603776:modeling_flowstate.py:__init__: Total Number of parameters: 9069.312k
+INFO:p-105204:t-140088811603776:modeling_flowstate.py:__init__:Number of decoder parameters: 1181.952k (13.03%)
+Traceback (most recent call last):
+  File "/root/autodl-tmp/gemini_exp_1225/code/scripts/e0_pca_warm.py", line 17, in <module>
+    tok, glb = fit_pca_and_cache(ad, np.asarray(b.U), b.tr_idx, OUT / 'cache' / fam / bk, pca_dim=pca_dim, device='cuda')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/gemini_exp_1225/code/src/models/tsfm_backbones.py", line 433, in fit_pca_and_cache
+    h4, _ = adapter.encode(xb)
+            ^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/gemini_exp_1225/code/src/models/tsfm_backbones.py", line 404, in encode
+    h4 = self._encode_fn(x).float()
+         ^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/gemini_exp_1225/code/src/models/tsfm_backbones.py", line 271, in _enc
+    enc = self.backbone.encoder(emb, scale_factor=1.0, min_context=1)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/tsfm_public/models/flowstate/modeling_flowstate.py", line 535, in forward
+    output = lay(output, scale_factor=scale_factor, min_context=min_context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/tsfm_public/models/flowstate/modeling_flowstate.py", line 448, in forward
+    x = self.ssm(x, scale_factor, min_context=min_context)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/tsfm_public/models/flowstate/modeling_flowstate.py", line 394, in forward
+    xs = self.apply_ssm_kern_ff(Bu_elements, kernel, min_context=min_context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/tsfm_public/models/flowstate/modeling_flowstate.py", line 366, in apply_ssm_kern_ff
+    o = torch.fft.ifft(kff * buff, n=2 * l, dim=0)[:l]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1024.00 MiB. GPU 0 has a total capacity of 21.49 GiB of which 537.31 MiB is free. Process 70722 has 7.26 GiB memory in use. Process 103952 has 7.16 GiB memory in use. Including non-PyTorch memory, this process has 6.54 GiB memory in use. Of the allocated memory 6.29 GiB is allocated by PyTorch, and 50.77 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[seq] build HPTLPT random_flowstate exit=1 Sat Dec 26 01:04:26 CST 2026
+[seq] build HPTLPT random_tirex2 pca32 start Sat Dec 26 01:04:26 CST 2026
+Traceback (most recent call last):
+  File "/root/autodl-tmp/gemini_exp_1225/code/scripts/e0_pca_warm.py", line 17, in <module>
+    tok, glb = fit_pca_and_cache(ad, np.asarray(b.U), b.tr_idx, OUT / 'cache' / fam / bk, pca_dim=pca_dim, device='cuda')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/gemini_exp_1225/code/src/models/tsfm_backbones.py", line 461, in fit_pca_and_cache
+    return np.load(tok_file, mmap_mode="r"), np.load(glb_file, mmap_mode="r")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/autodl-tmp/gemini_exp_1225/cache/HPTLPT/random_tirex2.tokens.npy'
+[seq] build HPTLPT random_tirex2 exit=1 Sat Dec 26 03:14:53 CST 2026
+[seq] E5B_PREWARM_SEQ_DONE Sat Dec 26 03:14:53 CST 2026

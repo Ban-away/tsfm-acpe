@@ -1,0 +1,9 @@
+HPC.c2m_42 start n_train=104625 n_val=28579 n_test=208043 xw=144 zero_assert=0.00e+00
+ep1 val=0.529277 best=0.529277 sec=48.8
+ep2 val=0.493967 best=0.493967 sec=97.4
+ep3 val=0.478936 best=0.478936 sec=146.5
+ep4 val=0.458398 best=0.458398 sec=195.5
+ep5 val=0.464543 best=0.458398 sec=244.4
+ep6 val=0.448217 best=0.448217 sec=293.5
+ep7 val=0.448496 best=0.448217 sec=342.4
+ep8 val=0.431820 best=0.431820 sec=391.1

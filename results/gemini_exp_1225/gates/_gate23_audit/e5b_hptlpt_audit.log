@@ -1,0 +1,8 @@
+[  27.0s] recompute 384 runs (4 fams), mismatches=0, diverged=0, worst dynerr=0.00e+00 lateauc=1.63e-16
+[  36.6s] Holm merged 128 p_holm diff 0.0 gain diff 0.0 sig agree True pb agree True wl agree True
+[  36.6s] lateauc sig pretrain-better: {'flowstate|HPTLPT': 5, 'tirex2|HPTLPT': 8}
+[  36.6s] lateauc sig random-better: {'flowstate|HPC': 6, 'flowstate|HPTLPT': 1, 'tirex2|HPC': 5}
+[  36.6s] lateauc total sig by backbone: {'flowstate': 12, 'tirex2': 13}
+[  36.6s] dynerr sig pretrain-better: {'flowstate|HPC': 1, 'flowstate|HPTLPT': 2, 'tirex2|HPC': 1, 'tirex2|HPTLPT': 8}
+[  36.6s] SHA256 lines 4997 ok 4997 bad 0 miss 0 total_e5_runs 1248
+E5B_HPTLPT_AUDIT_COMPLETE

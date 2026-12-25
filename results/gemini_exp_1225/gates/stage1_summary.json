@@ -1,0 +1,31 @@
+{
+  "datasets": [
+    "DS02",
+    "DS04",
+    "HPC",
+    "HPTLPT"
+  ],
+  "seeds": [
+    42,
+    123,
+    789
+  ],
+  "experiments": {
+    "e1": {
+      "unit_runs": 84,
+      "diverged": 0,
+      "weights": 84
+    },
+    "e2": {
+      "unit_runs": 72,
+      "diverged": 0,
+      "weights": 72
+    },
+    "e4": {
+      "unit_runs": 48,
+      "diverged": 0,
+      "weights": 48
+    }
+  },
+  "total_diverged": 0
+}

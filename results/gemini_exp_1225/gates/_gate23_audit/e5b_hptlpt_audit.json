@@ -1,0 +1,203 @@
+{
+  "n_recompute": 384,
+  "worst_rel_by_metric": {
+    "err": 0.0,
+    "dynerr": 0.0,
+    "lateauc_p1": 1.6292495557036533e-16,
+    "earlyauc_p1": 2.2157010123325712e-16,
+    "fp100": 0.0,
+    "by10": 0.0,
+    "clean10": 0.0,
+    "dyn_fp_share": 0.0,
+    "thr": 0.0
+  },
+  "n_mismatches": 0,
+  "mismatches": [],
+  "diverged": 0,
+  "pca_dim_by_kind": {
+    "flowstate": [
+      8
+    ],
+    "random_flowstate": [
+      8
+    ],
+    "tirex2": [
+      32
+    ],
+    "random_tirex2": [
+      32
+    ]
+  },
+  "holm": {
+    "n_arch": 128,
+    "n_my": 128,
+    "n_merged": 128,
+    "max_p_holm_diff": 0.0,
+    "max_mean_gain_diff": 0.0,
+    "sig_agree": true,
+    "pretrain_better_agree": true,
+    "wl_agree": true,
+    "family": "per (pretrained,random_ctrl,metric) x 4 fams x 8 budgets = 32",
+    "lateauc": {
+      "pretrain_better": {
+        "flowstate|HPTLPT": 5,
+        "tirex2|HPTLPT": 8
+      },
+      "random_better": {
+        "flowstate|HPC": 6,
+        "flowstate|HPTLPT": 1,
+        "tirex2|HPC": 5
+      },
+      "total_sig_by_backbone": {
+        "flowstate": 12,
+        "tirex2": 13
+      }
+    },
+    "dynerr": {
+      "pretrain_better": {
+        "flowstate|HPC": 1,
+        "flowstate|HPTLPT": 2,
+        "tirex2|HPC": 1,
+        "tirex2|HPTLPT": 8
+      },
+      "random_better": {
+        "flowstate|HPC": 5,
+        "flowstate|HPTLPT": 5,
+        "tirex2|HPC": 4
+      },
+      "total_sig_by_backbone": {
+        "flowstate": 13,
+        "tirex2": 13
+      }
+    },
+    "HPTLPT_pretrain_better_lateauc_detail": [
+      {
+        "pretrained": "flowstate",
+        "budget": "frac005",
+        "mean_gain": 0.00036944895011697336,
+        "p_holm": 0.000244140625,
+        "w": 18,
+        "l": 0,
+        "t": 0
+      },
+      {
+        "pretrained": "flowstate",
+        "budget": "frac010",
+        "mean_gain": 0.0007317009512797235,
+        "p_holm": 0.000244140625,
+        "w": 18,
+        "l": 0,
+        "t": 0
+      },
+      {
+        "pretrained": "flowstate",
+        "budget": "frac025",
+        "mean_gain": 0.0015795440444249336,
+        "p_holm": 0.000244140625,
+        "w": 18,
+        "l": 0,
+        "t": 0
+      },
+      {
+        "pretrained": "flowstate",
+        "budget": "frac100",
+        "mean_gain": 0.0025611750352064876,
+        "p_holm": 0.000244140625,
+        "w": 18,
+        "l": 0,
+        "t": 0
+      },
+      {
+        "pretrained": "flowstate",
+        "budget": "flt2",
+        "mean_gain": 0.00035064868981806346,
+        "p_holm": 0.00304412841796875,
+        "w": 15,
+        "l": 3,
+        "t": 0
+      },
+      {
+        "pretrained": "tirex2",
+        "budget": "frac001",
+        "mean_gain": 5.912938445323812e-05,
+        "p_holm": 0.0003204345703125,
+        "w": 17,
+        "l": 1,
+        "t": 0
+      },
+      {
+        "pretrained": "tirex2",
+        "budget": "frac005",
+        "mean_gain": 0.0004964270205040952,
+        "p_holm": 0.000244140625,
+        "w": 18,
+        "l": 0,
+        "t": 0
+      },
+      {
+        "pretrained": "tirex2",
+        "budget": "frac010",
+        "mean_gain": 0.001120633658717803,
+        "p_holm": 0.000244140625,
+        "w": 18,
+        "l": 0,
+        "t": 0
+      },
+      {
+        "pretrained": "tirex2",
+        "budget": "frac025",
+        "mean_gain": 0.0023626507683183317,
+        "p_holm": 0.000244140625,
+        "w": 18,
+        "l": 0,
+        "t": 0
+      },
+      {
+        "pretrained": "tirex2",
+        "budget": "frac100",
+        "mean_gain": 0.0035853948582490035,
+        "p_holm": 0.000244140625,
+        "w": 18,
+        "l": 0,
+        "t": 0
+      },
+      {
+        "pretrained": "tirex2",
+        "budget": "flt1",
+        "mean_gain": 0.0012480767350113288,
+        "p_holm": 0.000244140625,
+        "w": 18,
+        "l": 0,
+        "t": 0
+      },
+      {
+        "pretrained": "tirex2",
+        "budget": "flt2",
+        "mean_gain": 0.0028697838149518615,
+        "p_holm": 0.000244140625,
+        "w": 18,
+        "l": 0,
+        "t": 0
+      },
+      {
+        "pretrained": "tirex2",
+        "budget": "flt5",
+        "mean_gain": 0.00430643224327481,
+        "p_holm": 0.000244140625,
+        "w": 18,
+        "l": 0,
+        "t": 0
+      }
+    ]
+  },
+  "sha256": {
+    "n_lines": 4997,
+    "n_ok": 4997,
+    "n_bad": 0,
+    "bad": [],
+    "n_missing": 0,
+    "missing": []
+  },
+  "total_e5_runs": 1248,
+  "random_init_verified": "code-level (gate23 E5b): random_flowstate FlowStateModel(cfg) no pretrained seed456 pca8; random_tirex2 TiRexZero(hp) no state_dict seed456 pca32; HPTLPT cache dims identical to pretrained"
+}

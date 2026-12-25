@@ -1,0 +1,132 @@
+# E0-E8 完整实验超参数、评估口径与止损门控配置
+
+seeds:
+  mvp: [42, 123, 789]
+  final: [42, 123, 456, 789, 2024]
+
+training:
+  epochs: 12
+  batch_size: 384
+  lr: 0.003
+  weight_decay: 0.001
+  grad_clip: 1.0
+  val_select_size: 1200
+  val_select_rng: 42
+  scheduler: cosine
+  early_stop_patience: 4
+
+  # E8-Orig 原方案完整复现（论文 Chronos-FRD 配置）
+  e8_orig:
+    batch_size: 64
+    lr_enc: 0.001
+    lr_head: 0.005
+    weight_decay: 0.001
+    kl_beta: 0.001
+    enc_grad_clip: 1.0
+    step_budget: 8100
+
+models:
+  attention_physics:
+    d_model: 128
+    n_heads: 4
+    n_resp: 5
+    n_cond: 4
+    n_patches: 8
+    patch_len: 16
+    init_tau_bounds_sec: [1.0, 120.0]
+
+  lpv_ssm:
+    n_states: 32
+    init_tau_bounds_sec: [0.5, 180.0]
+    hyper_rank: 16
+    cond_hidden: 64
+    dropout: 0.05
+
+  gaspath_graph:
+    d_model: 64
+    n_heads: 4
+    n_layers: 2
+    proxy_r2_threshold: 0.9995
+
+  hetero:
+    b_min: 0.05
+    log_b_reg: 0.01
+    hidden: 64
+
+  distillation:
+    alpha: 0.5
+    state_loss_weight: 0.2
+    scale_loss_weight: 0.2
+    student_states: 24
+
+  icl:
+    healthy_flights_per_unit: 5
+    top_k: 8
+    temperature: 1.0
+
+tsfm_zoo:
+  chronos2:
+    repo: amazon/chronos-2
+    rel_path: amazon/chronos-2
+    supports_group_attn: true
+    supports_disable_inorm: true
+  flowstate:
+    repo: ibm-granite/granite-timeseries-flowstate-r1
+    rel_path: ibm/flowstate-r1
+    supports_group_attn: false
+    supports_disable_inorm: false
+  tirex2:
+    repo: NX-AI/TiRex
+    rel_path: NX-AI/TiRex
+    supports_group_attn: false
+    supports_disable_inorm: false
+  moirai2:
+    repo: Salesforce/moirai-2.0-R-small
+    rel_path: Salesforce/moirai-2.0-R-small
+    supports_group_attn: true
+    supports_disable_inorm: false
+  sundial:
+    repo: thuml/sundial-base-128m
+    rel_path: thuml/sundial-base-128m
+    supports_group_attn: false
+    supports_disable_inorm: false
+  timesfm25:
+    repo: google/timesfm-2.5-200m-pytorch
+    rel_path: google/timesfm-2.5-200m-pytorch
+    supports_group_attn: false
+    supports_disable_inorm: false
+  granite_ttm:
+    repo: ibm-granite/granite-timeseries-ttm-r2
+    rel_path: ibm/granite-ttm
+    supports_group_attn: false
+    supports_disable_inorm: false
+  moment:
+    repo: AutonLab/MOMENT-1-base
+    rel_path: AutonLab/MOMENT-1-base
+    supports_group_attn: false
+    supports_disable_inorm: false
+
+fewshot:
+  fractions: [0.01, 0.05, 0.10, 0.25, 1.0]
+  flight_shots: [1, 2, 5]
+
+evaluation:
+  val_quantile: 0.99
+  quantile_method: higher
+  consec_alarm: 3
+  fp100_factor: 6000
+  early_elapsed_cut: 0.10          # P1 冻结口径
+  early_half_split: 0.50           # P2 论文兼容口径（50/50 样本数）
+  fpr_caps_offline: [0.005, 0.01, 0.05, 0.10]
+  fp100_budgets_online: [0.5, 1.0, 2.0]
+  trend_detectors:
+    cma_windows: [0, 60, 180, 600]   # 0 = 全历史因果累积均值
+    ewma_lambdas: [0.02, 0.05, 0.10, 0.20]
+    cusum_kappas: [0.5, 1.0, 1.5]
+
+gates:
+  zero_anchor_tol: 1.0e-5
+  stage1_max_divergence_rate: 0.0
+  stage2_min_fewshot_rel_gain: 0.03
+  stage3_student_max_err_ratio: 1.03
+  stage3_min_speedup: 10.0

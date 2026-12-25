@@ -1,0 +1,7 @@
+family,method,seed,time_only_early_auc,flight_only_early_auc,early_partial_spearman_given_age
+HPTLPT,zs_from_DS02,42,1.0,1.0,0.06934098945268521
+HPTLPT,icl_random_ctrl_DS02,42,1.0,1.0,0.06376761911389814
+HPTLPT,icl_knn_DS02,42,1.0,1.0,0.023750337006151253
+DS04,zs_from_DS02,42,1.0,1.0,0.02300668474629771
+DS04,icl_random_ctrl_DS02,42,1.0,1.0,0.0054691757102781745
+DS04,icl_knn_DS02,42,1.0,1.0,-0.09868667006118755

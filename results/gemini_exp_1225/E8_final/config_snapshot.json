@@ -1,0 +1,439 @@
+{
+  "stage": "E8_final",
+  "built_at": "2026-12-26T06:11:42",
+  "built_by": "integrator (t12 archive build)",
+  "description": "忠实 bundling：以下 sources 为原始配置/环境快照原文嵌入，未修改；provenance 记录六件套来源文件SHA256。",
+  "six_piece_mapping": {
+    "metrics.csv": "final_summary/summary_methods.csv（253方法×14子集，先种子后机组等权）",
+    "unit_metrics.csv": "final_summary/all_units_merged.csv（38894行统一机组级单位表，含ALL聚合行与budget_fp100）",
+    "failed_tasks.csv": "e8champ_failed.csv + e8orig_failed.csv 合并（0 行）",
+    "e8_champions/": "冠军臂逐跑残差+权重+机组CSV（350跑）",
+    "e8_orig_eval/": "E8-Orig字面+映射双口径机组CSV（70跑：31新+39存档复用）"
+  },
+  "sources": {
+    "e8_prep_report": {
+      "subsets": {
+        "DS01": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            66061,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "chronos2_cache": true,
+          "n_train": 17280,
+          "n_val": 3737,
+          "n_test": 45044,
+          "status": "PASS"
+        },
+        "DS02": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            49021,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "frozen_splits": true,
+          "chronos2_cache": true,
+          "n_train": 12569,
+          "n_val": 3194,
+          "n_test": 33258,
+          "status": "PASS"
+        },
+        "DS03": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            100596,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "chronos2_cache": true,
+          "n_train": 27818,
+          "n_val": 2624,
+          "n_test": 70154,
+          "status": "PASS"
+        },
+        "DS04": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            80798,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "frozen_splits": true,
+          "chronos2_cache": true,
+          "n_train": 17593,
+          "n_val": 3716,
+          "n_test": 59489,
+          "status": "PASS"
+        },
+        "DS05": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            62607,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "chronos2_cache": true,
+          "n_train": 16478,
+          "n_val": 3955,
+          "n_test": 42174,
+          "status": "PASS"
+        },
+        "DS06": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            60476,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "chronos2_cache": true,
+          "n_train": 15169,
+          "n_val": 3785,
+          "n_test": 41522,
+          "status": "PASS"
+        },
+        "DS07": {
+          "regen": true,
+          "info_exact": true,
+          "yend_exact": true,
+          "yseq_shape": [
+            67907,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "chronos2_cache": true,
+          "n_train": 16478,
+          "n_val": 4152,
+          "n_test": 47277,
+          "status": "PASS"
+        },
+        "DS08a": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            86579,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "chronos2_cache": true,
+          "n_train": 23101,
+          "n_val": 2035,
+          "n_test": 61443,
+          "status": "PASS"
+        },
+        "DS08c": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            57250,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "chronos2_cache": true,
+          "n_train": 19243,
+          "n_val": 3093,
+          "n_test": 34914,
+          "status": "PASS"
+        },
+        "HPC": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            341247,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "frozen_splits": true,
+          "chronos2_cache": true,
+          "n_train": 104625,
+          "n_val": 28579,
+          "n_test": 208043,
+          "status": "PASS"
+        },
+        "HPT": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            318323,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "chronos2_cache": true,
+          "n_train": 132657,
+          "n_val": 4515,
+          "n_test": 181151,
+          "status": "PASS"
+        },
+        "HPTLPT": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            331068,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "frozen_splits": true,
+          "chronos2_cache": true,
+          "n_train": 108523,
+          "n_val": 29218,
+          "n_test": 193327,
+          "status": "PASS"
+        },
+        "LPCHPC": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            360831,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "chronos2_cache": true,
+          "n_train": 128948,
+          "n_val": 3148,
+          "n_test": 228735,
+          "status": "PASS"
+        },
+        "ALL": {
+          "regen": false,
+          "yseq_end_exact": true,
+          "yseq_shape": [
+            353275,
+            5,
+            128
+          ],
+          "e8stats_ym_sy_close": true,
+          "train_val_healthy": true,
+          "units_disjoint": true,
+          "chronos2_cache": true,
+          "n_train": 135291,
+          "n_val": 1966,
+          "n_test": 216018,
+          "status": "PASS"
+        }
+      },
+      "all_pass": true,
+      "yseq_coverage": 14
+    },
+    "env_snapshot": {
+      "python": "3.12.3",
+      "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+      "torch": "2.8.0+cu128",
+      "cuda_available": true,
+      "cuda_count": 3,
+      "numpy": "2.3.2",
+      "gpus": [
+        "NVIDIA GeForce RTX 2080 Ti",
+        "NVIDIA GeForce RTX 2080 Ti",
+        "NVIDIA GeForce RTX 2080 Ti"
+      ]
+    }
+  },
+  "provenance": {
+    "metrics.csv": {
+      "path": "final_summary/summary_methods.csv",
+      "sha256": "da70502ee364673fd89978bbab373e8acc6507f7f3128943d4d179ee2a54d60b",
+      "bytes": 629122
+    },
+    "unit_metrics.csv": {
+      "path": "final_summary/all_units_merged.csv",
+      "sha256": "e79e6e090bf1700d1fa496f4621aca32f6c5ef7dddac5f1e197662882f56601a",
+      "bytes": 18213576
+    },
+    "age_negative_controls.csv": {
+      "path": "final_summary/age_negative_controls.csv",
+      "sha256": "ee3bf0484f59ed87a71220805cde83ccd7003734cd350f456cd73cc0e4e30a78",
+      "bytes": 7489
+    },
+    "tra_range_fp_audit.csv": {
+      "path": "final_summary/tra_range_fp_audit.csv",
+      "sha256": "51d1cbef51d61cb0e1c18d7c8c472f425af893b71cc53f3e1cdabe764995e738",
+      "bytes": 120109
+    },
+    "stats_paired_holm.csv": {
+      "path": "final_summary/stats_paired_holm.csv",
+      "sha256": "b3bd540b2ab32f73ccdb56d7b24999fa113934635384b62634054403d5e0df76",
+      "bytes": 14676
+    },
+    "e8_champions_units": {
+      "path": "e8_champions/e8_champions_units.csv",
+      "sha256": "d76721a4299d61553b666e225402a9030dc64dc6c2b88949fff3d8f965588b40",
+      "bytes": 1668891
+    },
+    "e8_orig_units": {
+      "path": "e8_orig_eval/e8_orig_units.csv",
+      "sha256": "672a05814319d9c6794dc9b20fe6ab9d0f6f6e02faf254fa76e661c84b738b53",
+      "bytes": 612397
+    },
+    "failed_sources": [
+      {
+        "path": "e8champ_failed.csv",
+        "sha256": "8a6f0898bcfdc5574e835f255dd4369fa2c02b90e671a3f6d1c05803a9450de4",
+        "bytes": 13
+      },
+      {
+        "path": "e8orig_failed.csv",
+        "sha256": "e480c4d2f44e3677392a619876f532a151cbab6e79119c86445fa75269e51c69",
+        "bytes": 21
+      }
+    ],
+    "progress_sources": [
+      "logs_stage4_champ_driver.log",
+      "logs_stage4/script10.log",
+      "logs_stage4/jobs/ALL_s123.log",
+      "logs_stage4/jobs/ALL_s2024.log",
+      "logs_stage4/jobs/ALL_s42.log",
+      "logs_stage4/jobs/ALL_s456.log",
+      "logs_stage4/jobs/ALL_s789.log",
+      "logs_stage4/jobs/DS01_s123.log",
+      "logs_stage4/jobs/DS01_s2024.log",
+      "logs_stage4/jobs/DS01_s42.log",
+      "logs_stage4/jobs/DS01_s456.log",
+      "logs_stage4/jobs/DS01_s789.log",
+      "logs_stage4/jobs/DS02_s123.log",
+      "logs_stage4/jobs/DS02_s2024.log",
+      "logs_stage4/jobs/DS02_s42.log",
+      "logs_stage4/jobs/DS02_s456.log",
+      "logs_stage4/jobs/DS02_s789.log",
+      "logs_stage4/jobs/DS03_s123.log",
+      "logs_stage4/jobs/DS03_s2024.log",
+      "logs_stage4/jobs/DS03_s42.log",
+      "logs_stage4/jobs/DS03_s456.log",
+      "logs_stage4/jobs/DS03_s789.log",
+      "logs_stage4/jobs/DS04_s123.log",
+      "logs_stage4/jobs/DS04_s2024.log",
+      "logs_stage4/jobs/DS04_s42.log",
+      "logs_stage4/jobs/DS04_s456.log",
+      "logs_stage4/jobs/DS04_s789.log",
+      "logs_stage4/jobs/DS05_s123.log",
+      "logs_stage4/jobs/DS05_s2024.log",
+      "logs_stage4/jobs/DS05_s42.log",
+      "logs_stage4/jobs/DS05_s456.log",
+      "logs_stage4/jobs/DS05_s789.log",
+      "logs_stage4/jobs/DS06_s123.log",
+      "logs_stage4/jobs/DS06_s2024.log",
+      "logs_stage4/jobs/DS06_s42.log",
+      "logs_stage4/jobs/DS06_s456.log",
+      "logs_stage4/jobs/DS06_s789.log",
+      "logs_stage4/jobs/DS07_s123.log",
+      "logs_stage4/jobs/DS07_s2024.log",
+      "logs_stage4/jobs/DS07_s42.log",
+      "logs_stage4/jobs/DS07_s456.log",
+      "logs_stage4/jobs/DS07_s789.log",
+      "logs_stage4/jobs/DS08a_s123.log",
+      "logs_stage4/jobs/DS08a_s2024.log",
+      "logs_stage4/jobs/DS08a_s42.log",
+      "logs_stage4/jobs/DS08a_s456.log",
+      "logs_stage4/jobs/DS08a_s789.log",
+      "logs_stage4/jobs/DS08c_s123.log",
+      "logs_stage4/jobs/DS08c_s2024.log",
+      "logs_stage4/jobs/DS08c_s42.log",
+      "logs_stage4/jobs/DS08c_s456.log",
+      "logs_stage4/jobs/DS08c_s789.log",
+      "logs_stage4/jobs/HPC_s123.log",
+      "logs_stage4/jobs/HPC_s2024.log",
+      "logs_stage4/jobs/HPC_s42.log",
+      "logs_stage4/jobs/HPC_s456.log",
+      "logs_stage4/jobs/HPC_s789.log",
+      "logs_stage4/jobs/HPTLPT_s123.log",
+      "logs_stage4/jobs/HPTLPT_s2024.log",
+      "logs_stage4/jobs/HPTLPT_s42.log",
+      "logs_stage4/jobs/HPTLPT_s456.log",
+      "logs_stage4/jobs/HPTLPT_s789.log",
+      "logs_stage4/jobs/HPT_s123.log",
+      "logs_stage4/jobs/HPT_s2024.log",
+      "logs_stage4/jobs/HPT_s42.log",
+      "logs_stage4/jobs/HPT_s456.log",
+      "logs_stage4/jobs/HPT_s789.log",
+      "logs_stage4/jobs/LPCHPC_s123.log",
+      "logs_stage4/jobs/LPCHPC_s2024.log",
+      "logs_stage4/jobs/LPCHPC_s42.log",
+      "logs_stage4/jobs/LPCHPC_s456.log",
+      "logs_stage4/jobs/LPCHPC_s789.log",
+      "logs_e8orig/ALL.e8_2024.driver.log",
+      "logs_e8orig/ALL.e8_456.driver.log",
+      "logs_e8orig/DS01.e8_2024.driver.log",
+      "logs_e8orig/DS01.e8_456.driver.log",
+      "logs_e8orig/DS02.e8_2024.driver.log",
+      "logs_e8orig/DS02.e8_456.driver.log",
+      "logs_e8orig/DS03.e8_2024.driver.log",
+      "logs_e8orig/DS03.e8_456.driver.log",
+      "logs_e8orig/DS04.e8_2024.driver.log",
+      "logs_e8orig/DS04.e8_456.driver.log",
+      "logs_e8orig/DS05.e8_2024.driver.log",
+      "logs_e8orig/DS05.e8_456.driver.log",
+      "logs_e8orig/DS06.e8_2024.driver.log",
+      "logs_e8orig/DS06.e8_456.driver.log",
+      "logs_e8orig/DS07.e8_123.driver.log",
+      "logs_e8orig/DS07.e8_2024.driver.log",
+      "logs_e8orig/DS07.e8_42.driver.log",
+      "logs_e8orig/DS07.e8_456.driver.log",
+      "logs_e8orig/DS07.e8_789.driver.log",
+      "logs_e8orig/DS08a.e8_2024.driver.log",
+      "logs_e8orig/DS08a.e8_456.driver.log",
+      "logs_e8orig/DS08c.e8_2024.driver.log",
+      "logs_e8orig/DS08c.e8_456.driver.log",
+      "logs_e8orig/HPC.e8_2024.driver.log",
+      "logs_e8orig/HPC.e8_456.driver.log",
+      "logs_e8orig/HPT.e8_2024.driver.log",
+      "logs_e8orig/HPT.e8_456.driver.log",
+      "logs_e8orig/HPTLPT.e8_2024.driver.log",
+      "logs_e8orig/HPTLPT.e8_456.driver.log",
+      "logs_e8orig/LPCHPC.e8_2024.driver.log",
+      "logs_e8orig/LPCHPC.e8_456.driver.log",
+      "logs_e8orig_driver.log",
+      "logs_e8orig_dynamic.log",
+      "logs_e8orig_gpu4.log"
+    ]
+  },
+  "dual_protocol": {
+    "P1": "冻结口径：128s窗，early=10-90%阶段（团队执行guidance口径）",
+    "P2": "论文口径：60s窗，50-50阶段（团队执行guidance口径）"
+  },
+  "champion_verdict": "A4_plusDQKS + B5_flagship_BAD_chronos2 + full_zero_withD 并列主对比（gate1条件1）；AGTF30不宣称旗舰优（A4 vs B5 ns）"
+}

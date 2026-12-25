@@ -1,0 +1,25 @@
+[e8orig] pending=31 gpus=['0', '1', '2', '3', '4'] (GPU-bound 1/card)
+  ALL.e8_456 EP=4 n_train=135291
+  ALL.e8_2024 EP=4 n_train=135291
+  HPT.e8_456 EP=4 n_train=132657
+  HPT.e8_2024 EP=4 n_train=132657
+  LPCHPC.e8_456 EP=5 n_train=128948
+  LPCHPC.e8_2024 EP=5 n_train=128948
+  HPTLPT.e8_456 EP=5 n_train=108523
+  HPTLPT.e8_2024 EP=5 n_train=108523
+  HPC.e8_456 EP=5 n_train=104625
+  HPC.e8_2024 EP=5 n_train=104625
+  DS03.e8_456 EP=19 n_train=27818
+  DS03.e8_2024 EP=19 n_train=27818
+  DS08a.e8_456 EP=23 n_train=23101
+  DS08a.e8_2024 EP=23 n_train=23101
+  DS08c.e8_456 EP=27 n_train=19243
+  DS08c.e8_2024 EP=27 n_train=19243
+  DS04.e8_456 EP=30 n_train=17593
+  DS04.e8_2024 EP=30 n_train=17593
+  DS01.e8_456 EP=30 n_train=17280
+  DS01.e8_2024 EP=30 n_train=17280
+[e8orig] 1/31 HPT.e8_456 gpu2 exit=0 elapsed=3753s
+[e8orig] 2/31 ALL.e8_2024 gpu1 exit=0 elapsed=3957s
+[e8orig] 3/31 ALL.e8_456 gpu0 exit=0 elapsed=3986s
+[e8orig] 4/31 LPCHPC.e8_456 gpu4 exit=0 elapsed=5855s

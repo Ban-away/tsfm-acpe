@@ -1,0 +1,1 @@
+[prewarm] pending=2 gpus=['1', '2'] workers/gpu=1

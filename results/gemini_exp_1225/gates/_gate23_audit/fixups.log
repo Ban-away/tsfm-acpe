@@ -1,0 +1,14 @@
+[   0.0s] E3 loc csv vs json max diff 0.0 0.0
+[   0.0s] E3 top1 by method (fam-mean): {'C0_full_with_proxy': 0.2223, 'C1_full_no_proxy': 0.2003, 'C2_random_matched': 0.2062, 'C3_strict_dag': 0.243, 'C4_strict_dag_thermo': 0.243}
+[   0.0s] E5 narrow filter sig pretrain-better lateauc: {'flowstate': 4, 'granite_ttm': 2, 'sundial': 1, 'tirex2': 3}
+[   0.0s] E5 exclude-frac100: {'flowstate': 4, 'granite_ttm': 3, 'sundial': 1, 'tirex2': 3}
+[   0.1s] data controls DS02: {'time_only_early_auc': 1.0, 'flight_only_early_auc': 1.0, 'dual_matched_pair_count': 58272}
+[   0.1s] data controls DS04: {'time_only_early_auc': 1.0, 'flight_only_early_auc': 1.0, 'dual_matched_pair_count': 0}
+[   0.1s] data controls DS08a: {'time_only_early_auc': 1.0, 'flight_only_early_auc': 1.0, 'dual_matched_pair_count': 74267}
+[   0.2s] data controls DS08c: {'time_only_early_auc': 1.0, 'flight_only_early_auc': 1.0, 'dual_matched_pair_count': 22806}
+[   0.4s] data controls HPC: {'time_only_early_auc': 1.0, 'flight_only_early_auc': 1.0, 'dual_matched_pair_count': 889754}
+[   0.6s] data controls HPT: {'time_only_early_auc': 1.0, 'flight_only_early_auc': 1.0, 'dual_matched_pair_count': 897058}
+[   0.9s] data controls HPTLPT: {'time_only_early_auc': 1.0, 'flight_only_early_auc': 1.0, 'dual_matched_pair_count': 507547}
+[   1.2s] data controls LPCHPC: {'time_only_early_auc': 1.0, 'flight_only_early_auc': 1.0, 'dual_matched_pair_count': 348981}
+[   1.5s] data controls ALL: {'note': 'ALL matched-pairs skipped (60 units, heavy); time/flight computed', 'time_only_early_auc': 1.0, 'flight_only_early_auc': 1.0}
+[   2.1s] FIXUPS_COMPLETE

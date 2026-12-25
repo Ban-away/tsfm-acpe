@@ -1,0 +1,5 @@
+[   0.1s] student ms/win 0.07438340544467792 params 10013
+[   0.4s] teacher head ms/win 0.1310138191911392 params 66801
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5215.00it/s]
+[  15.1s] encoder ms/win 14.379912041476928 params 119477664
+[  15.1s] E7_BENCH_COMPLETE full speedup 195.1 head-only 1.76

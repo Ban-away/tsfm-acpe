@@ -1,0 +1,5 @@
+2026-12-25 22:56:20 LPCHPC seed 456 gpu 4 n_train 128948 n_val 3148 n_test 228735 EP 5
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  42%|████▏     | 72/170 [00:00<00:00, 709.43it/s]Loading weights:  90%|█████████ | 153/170 [00:00<00:00, 767.87it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 767.55it/s]
+2026-12-25 22:56:21 DM 768 head_params 840320 enc_params 119477664 film_params 640
+2026-12-25 23:28:56 Ep 1/5 recon=81.30577 kl=1566.06420 (1955s)
+2026-12-26 00:33:40 DONE LPCHPC.e8_456 train_s 5417.6 eval_s 420.0 val_mae 0.029184

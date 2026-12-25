@@ -1,0 +1,76 @@
+{
+  "n_recompute": 288,
+  "worst_rel_by_metric": {
+    "err": 0.0,
+    "dynerr": 0.0,
+    "lateauc_p1": 1.6292495557036533e-16,
+    "earlyauc_p1": 2.2157010123325712e-16,
+    "fp100": 0.0,
+    "by10": 0.0,
+    "clean10": 0.0,
+    "dyn_fp_share": 0.0,
+    "thr": 0.0
+  },
+  "n_mismatches": 0,
+  "mismatches": [],
+  "pca_dim_by_kind": {
+    "flowstate": [
+      8
+    ],
+    "random_flowstate": [
+      8
+    ],
+    "tirex2": [
+      32
+    ],
+    "random_tirex2": [
+      32
+    ]
+  },
+  "holm": {
+    "n_arch": 96,
+    "n_my": 96,
+    "n_merged": 96,
+    "max_p_holm_diff": 0.0,
+    "max_mean_gain_diff": 0.0,
+    "sig_agree": true,
+    "pretrain_better_agree": true,
+    "family": "per (pretrained,random_ctrl,metric) x 3 fams x 8 budgets = 24",
+    "sig_lateauc_pretrain_better": {},
+    "sig_lateauc_random_better": {
+      "flowstate": 6,
+      "tirex2": 5
+    },
+    "sig_dynerr_pretrain_better": {
+      "flowstate": 1,
+      "tirex2": 1
+    },
+    "sig_dynerr_random_better": {
+      "flowstate": 5,
+      "tirex2": 4
+    }
+  },
+  "sha256": {
+    "n_ok": 4224,
+    "n_bad": 4,
+    "bad": [
+      "e5_data_efficiency.csv",
+      "e5_pretrain_vs_random_holm.csv",
+      "e5_summary.csv",
+      "e5_units.csv"
+    ],
+    "n_missing": 0,
+    "missing": []
+  },
+  "coverage": {
+    "fams": [
+      "DS02",
+      "DS04",
+      "HPC"
+    ],
+    "HPTLPT": "PENDING (random_flowstate/random_tirex2 not yet run for HPTLPT)",
+    "random_flowstate_runs": 72,
+    "random_tirex2_runs": 72
+  },
+  "random_init_verified": "code: random_flowstate=FlowStateModel(cfg) no from_pretrained seed456; random_tirex2=TiRexZero(hp) no state_dict seed456+explicit stable sLSTM init; same arch/config/pca_dim as pretrained"
+}

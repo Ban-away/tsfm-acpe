@@ -1,0 +1,2 @@
+[prewarm] pending=20 gpus=['3', '4'] workers/gpu=1
+[prewarm] 1/20 HPC_moirai2 gpu4 exit=0 elapsed=55s

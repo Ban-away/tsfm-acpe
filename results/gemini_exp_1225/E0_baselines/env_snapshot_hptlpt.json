@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-12-25T18:49:23",
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+  "torch": "2.8.0+cu128",
+  "cuda_available": true,
+  "numpy": "2.3.2",
+  "pandas": "3.1.0",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "omp_num_threads": "1",
+  "mkl_num_threads": "1",
+  "openblas_num_threads": "1",
+  "cuda_visible_devices": "1",
+  "torch_num_threads": 1,
+  "transformers": "5.21.0",
+  "chronos": "2.3.3.dev0",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "gpu_count": 1,
+  "git_sha": null
+}

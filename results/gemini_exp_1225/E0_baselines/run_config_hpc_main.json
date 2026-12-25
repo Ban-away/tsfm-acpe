@@ -1,0 +1,43 @@
+{
+  "script": "02_run_e0_repro_and_baselines.py",
+  "tag": "hpc_main",
+  "datasets": [
+    "HPC"
+  ],
+  "seeds": [
+    42,
+    123,
+    789
+  ],
+  "epochs": 12,
+  "include_leak_demo": true,
+  "skip_tsfm": false,
+  "skip_c2": true,
+  "only_c2": false,
+  "device": "cuda",
+  "methods": [
+    "static_poly3",
+    "lagInteract_ridge",
+    "c2_same_input_ridge",
+    "c2_same_input_mlp",
+    "lagMLP_cdyn",
+    "dilatedTCN_1Hz",
+    "full_zero_withD",
+    "full_zero_noD",
+    "cnn_ae",
+    "cnn_ae_orig",
+    "e8orig",
+    "e8_ymap",
+    "joint_both",
+    "c2"
+  ],
+  "out_root": "/root/autodl-tmp/gemini_exp_1225",
+  "models_root": "/root/autodl-tmp/models",
+  "archive_root": "/root/autodl-tmp",
+  "c2_protocol": "e0_c2_masked.py: joint-both raw768 head + masked W4+X_s14(144), 8ep BS384 lr.003 wd.001 L1 clip1 1200val rng42",
+  "cnn_ae_protocol": "CNNAEBaseline(5,128,64) on e8stats-standardized Yseq, unified 12ep BS384 lr3e-3 wd1e-3; ymap endpoint + orig literal dual",
+  "e8orig_note": "literal score = per-element squared recon error time-mean -> channel max (std space), tiled to 5 so robust/max degenerates to scalar",
+  "archive_reuse": "e8orig/e8_ymap/joint_both from frozen-protocol archives after bitwise alignment + SHA256 audit",
+  "c2_archive_excluded": "multichannel_1224 archived c2 residuals UNMASKED (mc_train.py bug) -> excluded from E0 main comparison",
+  "timestamp": "2026-12-25T18:48:49"
+}

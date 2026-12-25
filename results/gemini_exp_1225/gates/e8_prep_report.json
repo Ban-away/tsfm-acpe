@@ -1,0 +1,249 @@
+{
+  "subsets": {
+    "DS01": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        66061,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "chronos2_cache": true,
+      "n_train": 17280,
+      "n_val": 3737,
+      "n_test": 45044,
+      "status": "PASS"
+    },
+    "DS02": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        49021,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "frozen_splits": true,
+      "chronos2_cache": true,
+      "n_train": 12569,
+      "n_val": 3194,
+      "n_test": 33258,
+      "status": "PASS"
+    },
+    "DS03": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        100596,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "chronos2_cache": true,
+      "n_train": 27818,
+      "n_val": 2624,
+      "n_test": 70154,
+      "status": "PASS"
+    },
+    "DS04": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        80798,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "frozen_splits": true,
+      "chronos2_cache": true,
+      "n_train": 17593,
+      "n_val": 3716,
+      "n_test": 59489,
+      "status": "PASS"
+    },
+    "DS05": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        62607,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "chronos2_cache": true,
+      "n_train": 16478,
+      "n_val": 3955,
+      "n_test": 42174,
+      "status": "PASS"
+    },
+    "DS06": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        60476,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "chronos2_cache": true,
+      "n_train": 15169,
+      "n_val": 3785,
+      "n_test": 41522,
+      "status": "PASS"
+    },
+    "DS07": {
+      "regen": true,
+      "info_exact": true,
+      "yend_exact": true,
+      "yseq_shape": [
+        67907,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "chronos2_cache": true,
+      "n_train": 16478,
+      "n_val": 4152,
+      "n_test": 47277,
+      "status": "PASS"
+    },
+    "DS08a": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        86579,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "chronos2_cache": true,
+      "n_train": 23101,
+      "n_val": 2035,
+      "n_test": 61443,
+      "status": "PASS"
+    },
+    "DS08c": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        57250,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "chronos2_cache": true,
+      "n_train": 19243,
+      "n_val": 3093,
+      "n_test": 34914,
+      "status": "PASS"
+    },
+    "HPC": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        341247,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "frozen_splits": true,
+      "chronos2_cache": true,
+      "n_train": 104625,
+      "n_val": 28579,
+      "n_test": 208043,
+      "status": "PASS"
+    },
+    "HPT": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        318323,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "chronos2_cache": true,
+      "n_train": 132657,
+      "n_val": 4515,
+      "n_test": 181151,
+      "status": "PASS"
+    },
+    "HPTLPT": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        331068,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "frozen_splits": true,
+      "chronos2_cache": true,
+      "n_train": 108523,
+      "n_val": 29218,
+      "n_test": 193327,
+      "status": "PASS"
+    },
+    "LPCHPC": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        360831,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "chronos2_cache": true,
+      "n_train": 128948,
+      "n_val": 3148,
+      "n_test": 228735,
+      "status": "PASS"
+    },
+    "ALL": {
+      "regen": false,
+      "yseq_end_exact": true,
+      "yseq_shape": [
+        353275,
+        5,
+        128
+      ],
+      "e8stats_ym_sy_close": true,
+      "train_val_healthy": true,
+      "units_disjoint": true,
+      "chronos2_cache": true,
+      "n_train": 135291,
+      "n_val": 1966,
+      "n_test": 216018,
+      "status": "PASS"
+    }
+  },
+  "all_pass": true,
+  "yseq_coverage": 14
+}

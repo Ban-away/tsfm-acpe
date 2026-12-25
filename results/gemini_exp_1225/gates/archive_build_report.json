@@ -1,0 +1,190 @@
+{
+  "built_at": "2026-12-26T06:11:42",
+  "root": "/root/autodl-tmp/gemini_exp_1225",
+  "archive": "/root/autodl-tmp/gemini_exp_1225/_archive_t12/results",
+  "original_sums_verification": [
+    {
+      "dir": "e0_baselines",
+      "present": true,
+      "total": 451,
+      "ok": 451,
+      "bad": []
+    },
+    {
+      "dir": "e1_attention_physics",
+      "present": true,
+      "total": 298,
+      "ok": 298,
+      "bad": []
+    },
+    {
+      "dir": "e2_slow_fast",
+      "present": true,
+      "total": 272,
+      "ok": 272,
+      "bad": []
+    },
+    {
+      "dir": "e3_graph",
+      "present": true,
+      "total": 408,
+      "ok": 408,
+      "bad": []
+    },
+    {
+      "dir": "e4_hetero_trend",
+      "present": true,
+      "total": 200,
+      "ok": 200,
+      "bad": []
+    },
+    {
+      "dir": "e5_tsfm_zoo",
+      "present": true,
+      "total": 4997,
+      "ok": 4997,
+      "bad": []
+    },
+    {
+      "dir": "e6_icl_transfer",
+      "present": true,
+      "total": 2,
+      "ok": 2,
+      "bad": []
+    },
+    {
+      "dir": "e7_distillation",
+      "present": true,
+      "total": 99,
+      "ok": 96,
+      "bad": [
+        "e7_latency_benchmark.csv MISMATCH",
+        "e7_summary.csv MISMATCH",
+        "e7_units.csv MISMATCH"
+      ]
+    },
+    {
+      "dir": "final_summary",
+      "present": true,
+      "total": 5,
+      "ok": 5,
+      "bad": []
+    }
+  ],
+  "stages": {
+    "E0_baselines": {
+      "source": "e0_baselines",
+      "progress_files": 33,
+      "regen_sums": 469
+    },
+    "E1_attention_physics": {
+      "source": "e1_attention_physics",
+      "progress_files": 26,
+      "failed_rows": 0,
+      "regen_sums": 304
+    },
+    "E2_slow_fast": {
+      "source": "e2_slow_fast",
+      "progress_files": 25,
+      "failed_rows": 0,
+      "regen_sums": 278
+    },
+    "E4_hetero_trend": {
+      "source": "e4_hetero_trend",
+      "progress_files": 18,
+      "failed_rows": 0,
+      "regen_sums": 206
+    },
+    "E3_graph": {
+      "source": "e3_graph",
+      "progress_files": 137,
+      "regen_sums": 415
+    },
+    "E5_tsfm_zoo": {
+      "source": "e5_tsfm_zoo",
+      "progress_files": 1294,
+      "regen_sums": 5003
+    },
+    "E6_icl_transfer": {
+      "source": "e6_icl_transfer",
+      "progress_files": 1,
+      "regen_sums": 9
+    },
+    "E7_distillation": {
+      "source": "e7_distillation",
+      "progress_files": 6,
+      "reconstruction": {
+        "per_run_files": 144,
+        "unit_rows": 1584,
+        "metric_rows": 48,
+        "f50_check_max_rel_diff": 2.492497410550991e-16,
+        "schema_note": "f100(t10) era unit.csv lacks flight_only_early_auc/dual_matched_pair_count columns; left empty in reconstruction (not fabricated)."
+      },
+      "regen_sums": 586
+    },
+    "E8_final": {
+      "source": "e8_champions+e8_orig_eval+final_summary",
+      "progress_files": 106,
+      "failed_rows": 0,
+      "regen_sums": 1062
+    },
+    "final_summary": {
+      "regen_sums": 6
+    }
+  },
+  "documented_deviations": [
+    {
+      "dir": "e7_distillation",
+      "file": "e7_latency_benchmark.csv",
+      "old_sha256": "4a6d1321de846030252877e4c825a09e6bd2227fa0eff06d19feff3ee47f11f8",
+      "new_sha256": "995df36978cca27018e56b5d328b906ad94b6ea46c8f9c95aea88af41b5ef880",
+      "bytes": 670,
+      "mtime": "2026-12-26T05:46:37.377325",
+      "sums_mtime": "2026-12-25T22:36:12.982787",
+      "cause": "t11 E7 few-shot completion ran 09_run_e7_distillation.py per budget batch; each invocation overwrites merged CSVs with that batch only; last batch f50 (2026-12-26 05:46) superseded t10 sums (2026-12-25 22:36). Per-run artifacts 96/96 verified OK; 120 few-shot runs (480 files) added post-sums and covered by regenerated SHA256SUMS.",
+      "resolution": "runner CSVs preserved verbatim; canonical metrics.csv/unit_metrics.csv reconstructed from all 144 per-run unit.csv with official aggregate_seed_then_unit; f50 subset reconciles exactly (max_rel_diff=2.4925e-16)."
+    },
+    {
+      "dir": "e7_distillation",
+      "file": "e7_summary.csv",
+      "old_sha256": "65a4ca8b3db32967f42106b612ee550fde3873109af76267331c5d7f97196e17",
+      "new_sha256": "2d8c74a335a036987cff71c4abd99d1537c475a27c24e6d2acd4fd8cac71d22b",
+      "bytes": 5404,
+      "mtime": "2026-12-26T05:46:37.377325",
+      "sums_mtime": "2026-12-25T22:36:12.982787",
+      "cause": "t11 E7 few-shot completion ran 09_run_e7_distillation.py per budget batch; each invocation overwrites merged CSVs with that batch only; last batch f50 (2026-12-26 05:46) superseded t10 sums (2026-12-25 22:36). Per-run artifacts 96/96 verified OK; 120 few-shot runs (480 files) added post-sums and covered by regenerated SHA256SUMS.",
+      "resolution": "runner CSVs preserved verbatim; canonical metrics.csv/unit_metrics.csv reconstructed from all 144 per-run unit.csv with official aggregate_seed_then_unit; f50 subset reconciles exactly (max_rel_diff=2.4925e-16)."
+    },
+    {
+      "dir": "e7_distillation",
+      "file": "e7_units.csv",
+      "old_sha256": "fc85e11937ecf256dfedcf9634b70d50e7c8738c9f0f846c3e693b3566da885d",
+      "new_sha256": "6018cf967fbf295a169489c0b77c81752f5762d78be1cc7d5c0024503d7bd5fa",
+      "bytes": 135847,
+      "mtime": "2026-12-26T05:46:37.369323",
+      "sums_mtime": "2026-12-25T22:36:12.982787",
+      "cause": "t11 E7 few-shot completion ran 09_run_e7_distillation.py per budget batch; each invocation overwrites merged CSVs with that batch only; last batch f50 (2026-12-26 05:46) superseded t10 sums (2026-12-25 22:36). Per-run artifacts 96/96 verified OK; 120 few-shot runs (480 files) added post-sums and covered by regenerated SHA256SUMS.",
+      "resolution": "runner CSVs preserved verbatim; canonical metrics.csv/unit_metrics.csv reconstructed from all 144 per-run unit.csv with official aggregate_seed_then_unit; f50 subset reconciles exactly (max_rel_diff=2.4925e-16)."
+    }
+  ],
+  "manifest_large_files": {
+    "files": 4459,
+    "bytes": 7049552349
+  },
+  "MANIFEST_models.csv": {
+    "files": 114,
+    "bytes": 3247536678,
+    "source_dir": "/root/autodl-tmp/models"
+  },
+  "MANIFEST_prepared.csv": {
+    "files": 158,
+    "bytes": 9178962164,
+    "source_dir": "/root/autodl-tmp/gemini_exp_1225/prepared"
+  },
+  "MANIFEST_cache.csv": {
+    "files": 8,
+    "bytes": 1899454336,
+    "source_dir": "/root/autodl-tmp/gemini_exp_1225/cache"
+  },
+  "top_sums_entries": 10489
+}

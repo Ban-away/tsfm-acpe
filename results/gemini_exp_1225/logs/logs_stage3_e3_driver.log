@@ -1,0 +1,111 @@
+[e3parallel] pending=135 gpus=['0', '1', '2', '3', '4'] workers/gpu=4 total=20
+[e3parallel] 10/135 ALL_C1_full_no_proxy_s789 gpu0 exit=0 elapsed=280s
+[e3parallel] 20/135 ALL_C4_strict_dag_thermo_s123 gpu2 exit=0 elapsed=320s
+[e3parallel] 30/135 HPTLPT_C3_strict_dag_s123 gpu0 exit=0 elapsed=543s
+[e3parallel] 40/135 HPT_C0_full_with_proxy_s789 gpu2 exit=0 elapsed=622s
+[e3parallel] 50/135 LPCHPC_C1_full_no_proxy_s123 gpu4 exit=0 elapsed=787s
+[e3parallel] 60/135 LPCHPC_C1_full_no_proxy_s789 gpu2 exit=0 elapsed=853s
+[e3parallel] 70/135 DS08c_C1_full_no_proxy_s123 gpu4 exit=0 elapsed=908s
+[e3parallel] 80/135 HPT_C3_strict_dag_s789 gpu4 exit=0 elapsed=928s
+[e3parallel] 90/135 DS08c_C3_strict_dag_s123 gpu1 exit=0 elapsed=947s
+[e3parallel] 100/135 LPCHPC_C4_strict_dag_thermo_s789 gpu4 exit=0 elapsed=964s
+[e3parallel] 110/135 DS04_C1_full_no_proxy_s42 gpu3 exit=0 elapsed=975s
+[e3parallel] 120/135 DS04_C4_strict_dag_thermo_s42 gpu2 exit=0 elapsed=985s
+[e3parallel] 130/135 DS02_C3_strict_dag_s789 gpu1 exit=0 elapsed=998s
+[e3parallel] DONE elapsed=1005s failures=0
+=== E3 部件级定位 Top1/Top3（仅评估读T10） ===
+                               top1    top3
+family method                              
+ALL    C0_full_with_proxy    0.0519  0.3353
+       C1_full_no_proxy      0.0372  0.3019
+       C2_random_matched     0.0549  0.3272
+       C3_strict_dag         0.0440  0.3442
+       C4_strict_dag_thermo  0.0328  0.2886
+DS02   C0_full_with_proxy    0.2716  0.8041
+       C1_full_no_proxy      0.1568  0.7622
+       C2_random_matched     0.3141  0.8044
+       C3_strict_dag         0.2449  0.8424
+       C4_strict_dag_thermo  0.2165  0.8385
+DS04   C0_full_with_proxy    0.1587  0.6251
+       C1_full_no_proxy      0.2342  0.6634
+       C2_random_matched     0.1691  0.6331
+       C3_strict_dag         0.1660  0.6046
+       C4_strict_dag_thermo  0.1473  0.5762
+DS08a  C0_full_with_proxy    0.1376  0.5484
+       C1_full_no_proxy      0.1438  0.5487
+       C2_random_matched     0.1140  0.5328
+       C3_strict_dag         0.1187  0.5855
+       C4_strict_dag_thermo  0.1201  0.5658
+DS08c  C0_full_with_proxy    0.1589  0.5870
+       C1_full_no_proxy      0.1589  0.5376
+       C2_random_matched     0.1354  0.5431
+       C3_strict_dag         0.1255  0.4945
+       C4_strict_dag_thermo  0.1169  0.4462
+HPC    C0_full_with_proxy    0.1130  0.8128
+       C1_full_no_proxy      0.1621  0.7637
+       C2_random_matched     0.2375  0.7200
+       C3_strict_dag         0.0400  0.7624
+       C4_strict_dag_thermo  0.0505  0.7257
+HPT    C0_full_with_proxy    0.5028  0.8063
+       C1_full_no_proxy      0.4427  0.8479
+       C2_random_matched     0.2312  0.8019
+       C3_strict_dag         0.7588  0.9206
+       C4_strict_dag_thermo  0.7814  0.9056
+HPTLPT C0_full_with_proxy    0.5585  0.9067
+       C1_full_no_proxy      0.3554  0.8544
+       C2_random_matched     0.5473  0.8567
+       C3_strict_dag         0.6369  0.9102
+       C4_strict_dag_thermo  0.6754  0.9170
+LPCHPC C0_full_with_proxy    0.0477  0.3788
+       C1_full_no_proxy      0.1121  0.4807
+       C2_random_matched     0.0525  0.3495
+       C3_strict_dag         0.0526  0.3279
+       C4_strict_dag_thermo  0.0457  0.2891
+=== E3 summary ===
+family               method    err  dynerr  lateauc_p1  earlyauc_p1   fp100
+   ALL   C0_full_with_proxy 0.0115  0.0120      0.9486       0.5467  5.5672
+   ALL     C1_full_no_proxy 0.0187  0.0197      0.9459       0.5326  6.0862
+   ALL    C2_random_matched 0.0146  0.0137      0.9105       0.5231  6.1753
+   ALL        C3_strict_dag 0.0113  0.0122      0.8545       0.5167  3.9307
+   ALL C4_strict_dag_thermo 0.0136  0.0147      0.9109       0.4912  9.0767
+  DS02   C0_full_with_proxy 0.0507  0.0576      0.7514       0.5375  5.7065
+  DS02     C1_full_no_proxy 0.0525  0.0579      0.7633       0.5518  7.4483
+  DS02    C2_random_matched 0.0500  0.0595      0.7767       0.5580 11.9097
+  DS02        C3_strict_dag 0.0607  0.0729      0.7475       0.5418  4.6785
+  DS02 C4_strict_dag_thermo 0.0546  0.0587      0.7490       0.5484  6.8061
+  DS04   C0_full_with_proxy 0.0351  0.0378      0.5752       0.4920 11.5041
+  DS04     C1_full_no_proxy 0.0402  0.0412      0.5738       0.4951 11.9650
+  DS04    C2_random_matched 0.0430  0.0423      0.5757       0.4981 11.6265
+  DS04        C3_strict_dag 0.0428  0.0365      0.5572       0.5079 12.4330
+  DS04 C4_strict_dag_thermo 0.0455  0.0439      0.5784       0.5011 11.6790
+ DS08a   C0_full_with_proxy 0.0385  0.0421      0.6551       0.4780  3.4649
+ DS08a     C1_full_no_proxy 0.0438  0.0454      0.6416       0.4885  9.1667
+ DS08a    C2_random_matched 0.0364  0.0381      0.6721       0.4962  8.0827
+ DS08a        C3_strict_dag 0.0371  0.0391      0.6583       0.4947  9.4295
+ DS08a C4_strict_dag_thermo 0.0357  0.0374      0.6827       0.4966  6.5270
+ DS08c   C0_full_with_proxy 0.0396  0.0436      0.6798       0.5139  2.0808
+ DS08c     C1_full_no_proxy 0.0424  0.0485      0.7028       0.5268  3.8847
+ DS08c    C2_random_matched 0.0411  0.0479      0.6730       0.5155  1.2936
+ DS08c        C3_strict_dag 0.0409  0.0428      0.6596       0.5180  2.7544
+ DS08c C4_strict_dag_thermo 0.0392  0.0452      0.6861       0.5135  4.6937
+   HPC   C0_full_with_proxy 0.0118  0.0131      0.9330       0.5606  4.5468
+   HPC     C1_full_no_proxy 0.0168  0.0173      0.9259       0.5525  4.3363
+   HPC    C2_random_matched 0.0180  0.0175      0.9242       0.5569  5.1433
+   HPC        C3_strict_dag 0.0150  0.0173      0.8763       0.5313  5.3693
+   HPC C4_strict_dag_thermo 0.0164  0.0163      0.8380       0.5214  4.7271
+   HPT   C0_full_with_proxy 0.0144  0.0153      0.9479       0.6016  8.9838
+   HPT     C1_full_no_proxy 0.0151  0.0144      0.9405       0.5962  9.4659
+   HPT    C2_random_matched 0.0151  0.0153      0.9348       0.5765  3.9528
+   HPT        C3_strict_dag 0.0113  0.0118      0.9504       0.6264  2.8951
+   HPT C4_strict_dag_thermo 0.0141  0.0146      0.9475       0.6097  5.7551
+HPTLPT   C0_full_with_proxy 0.0136  0.0148      0.9542       0.5550  2.8700
+HPTLPT     C1_full_no_proxy 0.0150  0.0140      0.9513       0.5739  5.6237
+HPTLPT    C2_random_matched 0.0129  0.0138      0.8956       0.5194  3.8190
+HPTLPT        C3_strict_dag 0.0150  0.0158      0.8901       0.5316  2.1422
+HPTLPT C4_strict_dag_thermo 0.0140  0.0150      0.9324       0.5404  3.2205
+LPCHPC   C0_full_with_proxy 0.0173  0.0164      0.9542       0.6073  9.0165
+LPCHPC     C1_full_no_proxy 0.0146  0.0143      0.9459       0.6005  8.7724
+LPCHPC    C2_random_matched 0.0149  0.0147      0.9520       0.6359  4.5690
+LPCHPC        C3_strict_dag 0.0161  0.0144      0.8873       0.5494  6.1227
+LPCHPC C4_strict_dag_thermo 0.0151  0.0137      0.8929       0.5329  9.9908
+E3_MERGE_DONE runs=135

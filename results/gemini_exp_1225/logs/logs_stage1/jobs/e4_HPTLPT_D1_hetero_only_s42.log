@@ -1,0 +1,3 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4456.14it/s]
+done HPTLPT.D1_hetero_only_s42
+[E4-e4_HPTLPT_D1_hetero_only_s42] new_runs=1

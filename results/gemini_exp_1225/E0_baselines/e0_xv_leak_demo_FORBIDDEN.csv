@@ -1,0 +1,5 @@
+family,xv_leak_early_auc_FORBIDDEN,n_valid_xv_cols,note
+DS02,0.4934650520890582,14,DEMO ONLY - X_v is forbidden as detector input (surge-margin leakage)
+DS04,0.5010889862076475,14,DEMO ONLY - X_v is forbidden as detector input (surge-margin leakage)
+HPC,0.5075066243508249,12,DEMO ONLY - X_v is forbidden as detector input (surge-margin leakage)
+HPTLPT,0.4826796135643592,12,DEMO ONLY - X_v is forbidden as detector input (surge-margin leakage)

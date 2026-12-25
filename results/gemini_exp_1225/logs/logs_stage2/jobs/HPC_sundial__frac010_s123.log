@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/212 [00:00<?, ?it/s]Loading weights: 100%|██████████| 212/212 [00:00<00:00, 3957.45it/s]
+[cache] HPC/sundial pca_dim=32 P=8
+done HPC.sundial__frac010_s123
+[E5-HPC_sundial__frac010_s123] new_runs=1

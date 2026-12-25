@@ -1,0 +1,9 @@
+family,method,seed,early_partial_spearman_given_age,time_only_early_auc,flight_only_early_auc
+DS02,C0_full_with_proxy,42,0.0004959703967751111,1.0,1.0
+DS02,C3_strict_dag,42,0.022620582312482228,1.0,1.0
+DS04,C0_full_with_proxy,42,-0.018527678908856534,1.0,1.0
+DS04,C3_strict_dag,42,0.03179002507971477,1.0,1.0
+HPC,C0_full_with_proxy,42,0.04941132683385095,1.0,1.0
+HPC,C3_strict_dag,42,0.004657708971242904,1.0,1.0
+HPTLPT,C0_full_with_proxy,42,0.04717211062308743,1.0,1.0
+HPTLPT,C3_strict_dag,42,0.007453590379955369,1.0,1.0

@@ -1,0 +1,16 @@
+{
+  "family": "DS02",
+  "batch": 64,
+  "device": "cpu",
+  "n_iters": 20,
+  "student_ms_per_win": 0.07438340544467792,
+  "student_params": 10013,
+  "teacher_head_ms_per_win": 0.1310138191911392,
+  "teacher_head_params": 66801,
+  "encoder_ms_per_win": 14.379912041476928,
+  "encoder_params": 119477664,
+  "teacher_full_ms_per_win": 14.510925860668067,
+  "head_only_speedup": 1.761331286298524,
+  "full_teacher_speedup": 195.08283835512822,
+  "note": "full teacher = 119M encoder + head; student pure LPV-SSM no encoder; CPU measurement fills archive head-only gap"
+}

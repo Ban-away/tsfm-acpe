@@ -1,0 +1,45 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  59%|█████▉    | 100/170 [00:00<00:00, 998.54it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1008.90it/s]
+HPC cache 0/341247 0.5s
+HPC cache 25600/341247 12.5s
+HPC cache 51200/341247 24.5s
+HPC cache 76800/341247 36.5s
+HPC cache 102400/341247 48.4s
+HPC cache 128000/341247 60.4s
+HPC cache 153600/341247 72.5s
+HPC cache 179200/341247 84.5s
+HPC cache 204800/341247 96.5s
+HPC cache 230400/341247 108.6s
+HPC cache 256000/341247 120.6s
+HPC cache 281600/341247 132.7s
+HPC cache 307200/341247 144.9s
+HPC cache 332800/341247 156.9s
+HPC cache ready 161.5s
+HPC.c2m_42 ep1 val=0.529277 best=0.529277 sec=48.8
+HPC.c2m_42 ep2 val=0.493967 best=0.493967 sec=97.4
+HPC.c2m_42 ep3 val=0.478936 best=0.478936 sec=146.5
+HPC.c2m_42 ep4 val=0.458398 best=0.458398 sec=195.5
+HPC.c2m_42 ep5 val=0.464543 best=0.458398 sec=244.4
+HPC.c2m_42 ep6 val=0.448217 best=0.448217 sec=293.5
+HPC.c2m_42 ep7 val=0.448496 best=0.448217 sec=342.4
+HPC.c2m_42 ep8 val=0.431820 best=0.431820 sec=391.1
+HPC.c2m_42 DONE ep 8 val 0.43182 sec 469.4
+HPC.c2m_123 ep1 val=0.541686 best=0.541686 sec=48.8
+HPC.c2m_123 ep2 val=0.506387 best=0.506387 sec=97.9
+HPC.c2m_123 ep3 val=0.484149 best=0.484149 sec=146.8
+HPC.c2m_123 ep4 val=0.465863 best=0.465863 sec=195.6
+HPC.c2m_123 ep5 val=0.460153 best=0.460153 sec=244.8
+HPC.c2m_123 ep6 val=0.447823 best=0.447823 sec=293.7
+HPC.c2m_123 ep7 val=0.444068 best=0.444068 sec=342.5
+HPC.c2m_123 ep8 val=0.430821 best=0.430821 sec=391.6
+HPC.c2m_123 DONE ep 8 val 0.43082 sec 470.1
+HPC.c2m_789 ep1 val=0.523425 best=0.523425 sec=49.0
+HPC.c2m_789 ep2 val=0.490597 best=0.490597 sec=98.2
+HPC.c2m_789 ep3 val=0.477838 best=0.477838 sec=147.2
+HPC.c2m_789 ep4 val=0.473028 best=0.473028 sec=196.1
+HPC.c2m_789 ep5 val=0.455649 best=0.455649 sec=245.1
+HPC.c2m_789 ep6 val=0.443105 best=0.443105 sec=294.3
+HPC.c2m_789 ep7 val=0.440676 best=0.440676 sec=343.3
+HPC.c2m_789 ep8 val=0.436662 best=0.436662 sec=392.4
+HPC.c2m_789 DONE ep 8 val 0.43666 sec 470.8
+HPC cache deleted
+C2M_DONE fams=['HPC'] failed=0

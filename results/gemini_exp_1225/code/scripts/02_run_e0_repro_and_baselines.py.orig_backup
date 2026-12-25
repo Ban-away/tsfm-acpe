@@ -1,0 +1,161 @@
+"""02_run_e0_repro_and_baselines.py — E0 公平基线、亚 patch D 消融、同输入 c2 非大模型对照与 X_v 泄漏警示。"""
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import torch
+import torch.nn.functional as F
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from scripts._common import get_device, resolve_families, save_run_outputs, select_val_subset, train_generic_head
+from src.data.dataset import GasPathDataset, load_prepared
+from src.data.schema import PROXY_GROUPS_STATIC, RESP_NAMES, XS_NAMES
+from src.eval.metrics import aggregate_seed_then_unit, roc_auc_fast
+from src.models.baselines import (
+    DilatedTCNBaseline,
+    FullZeroAdapterBaseline,
+    LagMLPBaseline,
+    fit_cross_sensor_ridge,
+)
+from src.models.tsfm_backbones import UnifiedTSFMAdapter, fit_pca_and_cache
+
+
+def _build_c2_feature_and_masks(bundle):
+    """构建严格同 c2 的 W4 + X_s14 滞后差展平特征与逐目标屏蔽掩码（屏蔽自身 + 代理组）。"""
+    # W4 8 点特征 (N, 4, 8) = C_dyn 的前 32 列
+    w4 = bundle.C_dyn[:, :32].reshape(len(bundle.C_dyn), 4, 8)
+    xs14 = np.asarray(bundle.F_xs, dtype=np.float32)  # (N, 14, 8)
+    x_all = np.concatenate([w4, xs14], axis=1).reshape(len(w4), -1)  # (N, 18*8=144)
+
+    names = ["alt", "Mach", "T2", "act"] + list(XS_NAMES)
+    masks = np.ones((len(RESP_NAMES), 18 * 8), dtype=bool)
+    for ri, rname in enumerate(RESP_NAMES):
+        blocked = {rname}
+        for grp in PROXY_GROUPS_STATIC:
+            if rname in grp:
+                blocked.update(grp)
+        for bn in blocked:
+            idx = names.index(bn)
+            masks[ri, idx * 8 : (idx + 1) * 8] = False
+    return x_all, masks
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--datasets", nargs="+", default=["MVP4"])
+    ap.add_argument("--out-root", type=Path, default=Path("/root/autodl-tmp/gemini_exp_1225"))
+    ap.add_argument("--models-root", type=Path, default=Path("/root/autodl-tmp/models"))
+    ap.add_argument("--seeds", nargs="+", type=int, default=[42, 123, 789])
+    ap.add_argument("--epochs", type=int, default=12)
+    ap.add_argument("--include-leak-demo", action="store_true")
+    ap.add_argument("--skip-tsfm", action="store_true")
+    ap.add_argument("--device", default="cuda")
+    args = ap.parse_args()
+
+    device = get_device(args.device)
+    out_dir = args.out_root / "e0_baselines"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    fams = resolve_families(args.datasets)
+
+    all_dfs = []
+    leak_rows = []
+    for fam in fams:
+        bundle = load_prepared(args.out_root / "prepared" / fam, load_sensors=True)
+        tr, va, te = bundle.tr_idx, bundle.va_idx, bundle.te_idx
+        ev = np.r_[va, te]
+        va_sel = va[select_val_subset(len(va), 1200, 42)]
+
+        # 1. 静态三次多项式基准 (pred_scaled == 0)
+        all_dfs.append(save_run_outputs(out_dir, fam, "static_poly3", 0, bundle, np.zeros((len(ev), 5), dtype=np.float32)))
+
+        # 2. 闭式滞后与工况交互岭回归 (lagInteract)
+        u_end = bundle.C_dyn[:, :4].astype(np.float64)
+        lags = bundle.C_dyn[:, 4:32].astype(np.float64)
+        z_int = np.column_stack([lags, *[lags * u_end[:, i : i + 1] for i in range(4)]])
+        m = z_int[tr]
+        beta = np.linalg.solve(m.T @ m + 1e-3 * np.eye(m.shape[1]), m.T @ bundle.res_scaled[tr].astype(np.float64))
+        pred_int = (z_int[ev] @ beta).astype(np.float32)
+        all_dfs.append(save_run_outputs(out_dir, fam, "lagInteract_ridge", 0, bundle, pred_int))
+
+        # 3. 严格同 c2 输入的跨传感器非大模型岭回归对照（验证 c2 是否仅靠共线回归）
+        if bundle.F_xs is not None:
+            xc2, masks = _build_c2_feature_and_masks(bundle)
+            pred_c2r = fit_cross_sensor_ridge(xc2[tr], bundle.res_scaled[tr], xc2[ev], masks, alpha=1e-2)
+            all_dfs.append(save_run_outputs(out_dir, fam, "c2_same_input_ridge", 0, bundle, pred_c2r))
+
+        # 4. 神经非大模型基线（Lag-MLP & 1Hz 扩张 TCN）
+        tr_ds = GasPathDataset(bundle, tr)
+        va_ds = GasPathDataset(bundle, va_sel)
+        ev_ds = GasPathDataset(bundle, ev)
+        for seed in args.seeds:
+            m_mlp = LagMLPBaseline(in_dim=bundle.C_dyn.shape[1], hidden=128)
+            p_ev, _, st, meta = train_generic_head(
+                m_mlp, tr_ds, va_ds, ev_ds,
+                forward_fn=lambda net, b: net(b["C_dyn"]),
+                loss_fn=lambda b, p: F.l1_loss(p, b["target"]),
+                device=device, epochs=args.epochs, seed=seed,
+            )
+            all_dfs.append(save_run_outputs(out_dir, fam, "lagMLP_cdyn", seed, bundle, p_ev, state_dict=st, extra_meta=meta))
+
+            m_tcn = DilatedTCNBaseline(n_cond=4, channels=32, cdyn_dim=bundle.C_dyn.shape[1])
+            p_ev, _, st, meta = train_generic_head(
+                m_tcn, tr_ds, va_ds, ev_ds,
+                forward_fn=lambda net, b: net(b["U"], b["C_dyn"]),
+                loss_fn=lambda b, p: F.l1_loss(p, b["target"]),
+                device=device, epochs=args.epochs, seed=seed,
+            )
+            all_dfs.append(save_run_outputs(out_dir, fam, "dilatedTCN_1Hz", seed, bundle, p_ev, state_dict=st, extra_meta=meta))
+
+        # 5. stage5 full-zero（有 D vs 去 D 亚 patch 败因实证对照！）
+        if (not args.skip_tsfm) and (args.models_root / "amazon" / "chronos-2").exists():
+            adapter = UnifiedTSFMAdapter("chronos2", args.models_root, device=device)
+            tok_all, glb_all = fit_pca_and_cache(
+                adapter, np.asarray(bundle.U), tr, args.out_root / "cache" / fam / "chronos2", pca_dim=32, device=device
+            )
+            tr_tds = GasPathDataset(bundle, tr, tsfm_tokens=tok_all[tr], tsfm_global=glb_all[tr])
+            va_tds = GasPathDataset(bundle, va_sel, tsfm_tokens=tok_all[va_sel], tsfm_global=glb_all[va_sel])
+            ev_tds = GasPathDataset(bundle, ev, tsfm_tokens=tok_all[ev], tsfm_global=glb_all[ev])
+            for use_d in (True, False):
+                mname = "full_zero_withD" if use_d else "full_zero_noD"
+                for seed in args.seeds:
+                    net = FullZeroAdapterBaseline(tsfm_dim=32, use_subpatch_d=use_d)
+                    p_ev, _, st, meta = train_generic_head(
+                        net, tr_tds, va_tds, ev_tds,
+                        forward_fn=lambda n, b: n(b["h_tokens"], b["C_dyn"][:, :32], b["D"].reshape(b["D"].size(0), 8, 64)),
+                        loss_fn=lambda b, p: F.l1_loss(p, b["target"]),
+                        device=device, epochs=args.epochs, seed=seed,
+                    )
+                    all_dfs.append(save_run_outputs(out_dir, fam, mname, seed, bundle, p_ev, state_dict=st, extra_meta=meta))
+            del adapter
+
+        # 6. X_v 泄漏警示演示（仅计算单变量最大 z 分数早期 AUC，严禁用于检测！）
+        xv_file = args.out_root / "prepared" / fam / "LEAK_DEMO_ONLY_xv_end.npy"
+        if args.include_leak_demo and xv_file.exists():
+            xv = np.load(xv_file)
+            valid_cols = np.all(np.isfinite(xv), axis=0) & (np.std(xv[va], axis=0) > 1e-12)
+            xvv = xv[:, valid_cols]
+            med = np.median(xvv[va], axis=0)
+            mad = np.maximum(np.median(np.abs(xvv[va] - med), axis=0), 1e-7)
+            s_leak = np.abs((xvv - med) / mad).max(axis=1)
+            h_te = te[bundle.info[te, 3] == 1]
+            e_te = te[(bundle.info[te, 3] == 0) & (bundle.info[te, 4] < 0.1)]
+            leak_rows.append({"family": fam, "xv_leak_early_auc_FORBIDDEN": roc_auc_fast(s_leak[h_te], s_leak[e_te])})
+
+    df_all = pd.concat(all_dfs, ignore_index=True)
+    df_all.to_csv(out_dir / "e0_units.csv", index=False)
+    agg = aggregate_seed_then_unit(df_all)
+    agg.to_csv(out_dir / "e0_summary.csv", index=False)
+    if leak_rows:
+        pd.DataFrame(leak_rows).to_csv(out_dir / "e0_xv_leak_demo_FORBIDDEN.csv", index=False)
+    print(agg[["family", "method", "err", "dynerr", "lateauc_p1", "earlyauc_p1", "dyn_fp_share", "fp100", "by10"]].round(4).to_string(index=False))
+
+
+if __name__ == "__main__":
+    main()

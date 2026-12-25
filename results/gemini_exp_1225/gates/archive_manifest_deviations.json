@@ -1,0 +1,46 @@
+{
+  "documented_at": "2026-12-26T06:11:42",
+  "by": "integrator (t12)",
+  "deviations": [
+    {
+      "dir": "e7_distillation",
+      "file": "e7_latency_benchmark.csv",
+      "old_sha256": "4a6d1321de846030252877e4c825a09e6bd2227fa0eff06d19feff3ee47f11f8",
+      "new_sha256": "995df36978cca27018e56b5d328b906ad94b6ea46c8f9c95aea88af41b5ef880",
+      "bytes": 670,
+      "mtime": "2026-12-26T05:46:37.377325",
+      "sums_mtime": "2026-12-25T22:36:12.982787",
+      "cause": "t11 E7 few-shot completion ran 09_run_e7_distillation.py per budget batch; each invocation overwrites merged CSVs with that batch only; last batch f50 (2026-12-26 05:46) superseded t10 sums (2026-12-25 22:36). Per-run artifacts 96/96 verified OK; 120 few-shot runs (480 files) added post-sums and covered by regenerated SHA256SUMS.",
+      "resolution": "runner CSVs preserved verbatim; canonical metrics.csv/unit_metrics.csv reconstructed from all 144 per-run unit.csv with official aggregate_seed_then_unit; f50 subset reconciles exactly (max_rel_diff=2.4925e-16)."
+    },
+    {
+      "dir": "e7_distillation",
+      "file": "e7_summary.csv",
+      "old_sha256": "65a4ca8b3db32967f42106b612ee550fde3873109af76267331c5d7f97196e17",
+      "new_sha256": "2d8c74a335a036987cff71c4abd99d1537c475a27c24e6d2acd4fd8cac71d22b",
+      "bytes": 5404,
+      "mtime": "2026-12-26T05:46:37.377325",
+      "sums_mtime": "2026-12-25T22:36:12.982787",
+      "cause": "t11 E7 few-shot completion ran 09_run_e7_distillation.py per budget batch; each invocation overwrites merged CSVs with that batch only; last batch f50 (2026-12-26 05:46) superseded t10 sums (2026-12-25 22:36). Per-run artifacts 96/96 verified OK; 120 few-shot runs (480 files) added post-sums and covered by regenerated SHA256SUMS.",
+      "resolution": "runner CSVs preserved verbatim; canonical metrics.csv/unit_metrics.csv reconstructed from all 144 per-run unit.csv with official aggregate_seed_then_unit; f50 subset reconciles exactly (max_rel_diff=2.4925e-16)."
+    },
+    {
+      "dir": "e7_distillation",
+      "file": "e7_units.csv",
+      "old_sha256": "fc85e11937ecf256dfedcf9634b70d50e7c8738c9f0f846c3e693b3566da885d",
+      "new_sha256": "6018cf967fbf295a169489c0b77c81752f5762d78be1cc7d5c0024503d7bd5fa",
+      "bytes": 135847,
+      "mtime": "2026-12-26T05:46:37.369323",
+      "sums_mtime": "2026-12-25T22:36:12.982787",
+      "cause": "t11 E7 few-shot completion ran 09_run_e7_distillation.py per budget batch; each invocation overwrites merged CSVs with that batch only; last batch f50 (2026-12-26 05:46) superseded t10 sums (2026-12-25 22:36). Per-run artifacts 96/96 verified OK; 120 few-shot runs (480 files) added post-sums and covered by regenerated SHA256SUMS.",
+      "resolution": "runner CSVs preserved verbatim; canonical metrics.csv/unit_metrics.csv reconstructed from all 144 per-run unit.csv with official aggregate_seed_then_unit; f50 subset reconciles exactly (max_rel_diff=2.4925e-16)."
+    }
+  ],
+  "e7_reconstruction": {
+    "per_run_files": 144,
+    "unit_rows": 1584,
+    "metric_rows": 48,
+    "f50_check_max_rel_diff": 2.492497410550991e-16,
+    "schema_note": "f100(t10) era unit.csv lacks flight_only_early_auc/dual_matched_pair_count columns; left empty in reconstruction (not fabricated)."
+  }
+}

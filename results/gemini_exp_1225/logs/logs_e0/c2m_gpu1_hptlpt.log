@@ -1,0 +1,44 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  54%|█████▎    | 91/170 [00:00<00:00, 904.95it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 904.56it/s]
+HPTLPT cache 0/331068 0.4s
+HPTLPT cache 25600/331068 12.1s
+HPTLPT cache 51200/331068 24.0s
+HPTLPT cache 76800/331068 35.8s
+HPTLPT cache 102400/331068 47.7s
+HPTLPT cache 128000/331068 59.6s
+HPTLPT cache 153600/331068 71.6s
+HPTLPT cache 179200/331068 83.6s
+HPTLPT cache 204800/331068 95.6s
+HPTLPT cache 230400/331068 107.6s
+HPTLPT cache 256000/331068 119.7s
+HPTLPT cache 281600/331068 131.7s
+HPTLPT cache 307200/331068 143.8s
+HPTLPT cache ready 155.7s
+HPTLPT.c2m_42 ep1 val=0.513783 best=0.513783 sec=51.2
+HPTLPT.c2m_42 ep2 val=0.464895 best=0.464895 sec=102.5
+HPTLPT.c2m_42 ep3 val=0.449195 best=0.449195 sec=154.3
+HPTLPT.c2m_42 ep4 val=0.439692 best=0.439692 sec=205.9
+HPTLPT.c2m_42 ep5 val=0.428861 best=0.428861 sec=257.7
+HPTLPT.c2m_42 ep6 val=0.422170 best=0.422170 sec=309.6
+HPTLPT.c2m_42 ep7 val=0.425451 best=0.422170 sec=361.0
+HPTLPT.c2m_42 ep8 val=0.419582 best=0.419582 sec=412.7
+HPTLPT.c2m_42 DONE ep 8 val 0.41958 sec 487.1
+HPTLPT.c2m_123 ep1 val=0.525663 best=0.525663 sec=51.0
+HPTLPT.c2m_123 ep2 val=0.463692 best=0.463692 sec=102.1
+HPTLPT.c2m_123 ep3 val=0.456184 best=0.456184 sec=153.4
+HPTLPT.c2m_123 ep4 val=0.440794 best=0.440794 sec=204.8
+HPTLPT.c2m_123 ep5 val=0.430325 best=0.430325 sec=256.3
+HPTLPT.c2m_123 ep6 val=0.426750 best=0.426750 sec=307.7
+HPTLPT.c2m_123 ep7 val=0.422965 best=0.422965 sec=359.2
+HPTLPT.c2m_123 ep8 val=0.415390 best=0.415390 sec=410.6
+HPTLPT.c2m_123 DONE ep 8 val 0.41539 sec 484.9
+HPTLPT.c2m_789 ep1 val=0.518391 best=0.518391 sec=51.1
+HPTLPT.c2m_789 ep2 val=0.480126 best=0.480126 sec=102.5
+HPTLPT.c2m_789 ep3 val=0.456912 best=0.456912 sec=154.1
+HPTLPT.c2m_789 ep4 val=0.445355 best=0.445355 sec=205.6
+HPTLPT.c2m_789 ep5 val=0.443935 best=0.443935 sec=257.0
+HPTLPT.c2m_789 ep6 val=0.429522 best=0.429522 sec=308.6
+HPTLPT.c2m_789 ep7 val=0.429825 best=0.429522 sec=359.8
+HPTLPT.c2m_789 ep8 val=0.415893 best=0.415893 sec=411.3
+HPTLPT.c2m_789 DONE ep 8 val 0.41589 sec 485.7
+HPTLPT cache deleted
+C2M_DONE fams=['HPTLPT'] failed=0

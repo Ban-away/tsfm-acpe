@@ -1,0 +1,9 @@
+HPTLPT.c2m_789 start n_train=108523 n_val=29218 n_test=193327 xw=144 zero_assert=0.00e+00
+ep1 val=0.518391 best=0.518391 sec=51.1
+ep2 val=0.480126 best=0.480126 sec=102.5
+ep3 val=0.456912 best=0.456912 sec=154.1
+ep4 val=0.445355 best=0.445355 sec=205.6
+ep5 val=0.443935 best=0.443935 sec=257.0
+ep6 val=0.429522 best=0.429522 sec=308.6
+ep7 val=0.429825 best=0.429522 sec=359.8
+ep8 val=0.415893 best=0.415893 sec=411.3

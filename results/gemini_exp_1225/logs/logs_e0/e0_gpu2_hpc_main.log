@@ -1,0 +1,17 @@
+=== HPC: n_train=104625 n_val=28579 n_test=208043 audit=PASS ===
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 6208.81it/s]
+family              method    err  dynerr  lateauc_p1  earlyauc_p1  dyn_fp_share  fp100   by10
+   HPC   c2_same_input_mlp 0.0074  0.0075      0.9381       0.5537        0.2822 1.2310 0.1667
+   HPC c2_same_input_ridge 0.0083  0.0089      0.9095       0.5135        0.4985 2.7936 0.4444
+   HPC              cnn_ae 0.0178  0.0303      0.8801       0.5124        0.9601 0.4064 0.0000
+   HPC         cnn_ae_orig 0.0004  0.0007      0.9500       0.5190        0.8068 3.3414 0.2778
+   HPC      dilatedTCN_1Hz 0.0101  0.0108      0.9572       0.5809        0.4132 3.6834 0.3333
+   HPC             e8_ymap 0.0313  0.0790      0.8328       0.5177        1.0000 0.0000 0.0000
+   HPC              e8orig 0.0022  0.0061      0.8983       0.5083        0.9174 2.5843 0.3333
+   HPC       full_zero_noD 0.0079  0.0081      0.9737       0.6415        0.3567 1.1390 0.3148
+   HPC     full_zero_withD 0.0079  0.0080      0.9739       0.6398        0.3428 0.9930 0.2407
+   HPC          joint_both 0.0086  0.0088      0.9682       0.6115        0.4991 1.3242 0.3889
+   HPC   lagInteract_ridge 0.0109  0.0122      0.9536       0.5724        0.4471 4.4910 0.3333
+   HPC         lagMLP_cdyn 0.0096  0.0103      0.9625       0.5891        0.4751 2.7140 0.4444
+   HPC        static_poly3 0.0128  0.0183      0.9337       0.5642        0.9592 0.2811 0.0000
+[E0-hpc_main] arms_done=33 failed=0 leak_rows=1

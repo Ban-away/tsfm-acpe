@@ -1,0 +1,16 @@
+[e8champ] pending=70 gpus=['0', '1', '2', '3', '4'] workers/gpu=2 total=10
+[e8champ] 5/70 ALL_s456 gpu2 exit=0 elapsed=628s
+[e8champ] 10/70 ALL_s2024 gpu4 exit=0 elapsed=763s
+[e8champ] 15/70 HPC_s123 gpu3 exit=0 elapsed=1233s
+[e8champ] 20/70 HPC_s789 gpu4 exit=0 elapsed=1378s
+[e8champ] 25/70 DS08c_s42 gpu0 exit=0 elapsed=1525s
+[e8champ] 30/70 DS06_s123 gpu3 exit=0 elapsed=1681s
+[e8champ] 35/70 LPCHPC_s789 gpu1 exit=0 elapsed=1727s
+[e8champ] 40/70 DS05_s456 gpu3 exit=0 elapsed=1796s
+[e8champ] 45/70 DS08a_s789 gpu2 exit=0 elapsed=1903s
+[e8champ] 50/70 DS03_s789 gpu3 exit=0 elapsed=1972s
+[e8champ] 55/70 LPCHPC_s2024 gpu4 exit=0 elapsed=2085s
+[e8champ] 60/70 DS04_s789 gpu2 exit=0 elapsed=2151s
+[e8champ] 65/70 DS04_s123 gpu3 exit=0 elapsed=2206s
+[e8champ] 70/70 DS04_s2024 gpu4 exit=0 elapsed=2318s
+[e8champ] DONE elapsed=2318s failures=0

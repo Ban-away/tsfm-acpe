@@ -1,0 +1,4 @@
+[gpu0] start Fri Dec 25 18:21:49 CST 2026
+[gpu0] c2m DS02/DS04 exit=0 Fri Dec 25 18:30:41 CST 2026
+[gpu0] c2m HPC exit=0 Fri Dec 25 18:57:30 CST 2026
+[gpu0] done Fri Dec 25 18:57:30 CST 2026

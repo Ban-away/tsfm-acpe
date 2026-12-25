@@ -1,0 +1,12 @@
+[   14.7s] recompute e3: 135 runs, mismatches=0, worst dynerr=0.00e+00 lateauc=2.16e-16 fp100=0.00e+00
+[  131.2s] recompute e5: 1056 runs, mismatches=0, worst dynerr=0.00e+00 lateauc=1.63e-16 fp100=0.00e+00
+[  134.1s] recompute e7: 24 runs, mismatches=0, worst dynerr=0.00e+00 lateauc=1.63e-16 fp100=0.00e+00
+[  136.8s] E5 Holm: merged 512 max p_holm diff 0.0 sig agree True
+[  136.8s] E5 sig pretrain-better lateauc FEWSHOT: {'flowstate': 4, 'granite_ttm': 3, 'sundial': 1, 'tirex2': 3}
+[  136.8s] E3 DAG audit done; loc json 135 top1 agg diff 0.3004691344671877
+[  136.8s] E7 ratios: {'DS02': 1.071, 'DS04': 1.052, 'HPC': 1.206, 'HPTLPT': 1.214}
+[  146.7s] SHA256: {'e3': (408, 0, 0), 'e5': (4228, 0, 0), 'e6': (2, 0, 0), 'e7': (99, 0, 0)}
+[  146.7s] divergence: {'e3': (0, 0), 'e5': (1056, 0), 'e6': (0, 0), 'e7': (24, 0)}
+[  146.7s] age coverage: {'e3': {'has_time_only': False, 'has_age_spearman': False, 'has_partial': False, 'has_flight_only': False}, 'e5': {'has_time_only': True, 'has_age_spearman': True, 'has_partial': True, 'has_flight_only': False}, 'e6': {'has_time_only': False, 'has_age_spearman': False, 'has_partial': False, 'has_flight_only': False}, 'e7': {'has_time_only': True, 'has_age_spearman': True, 'has_partial': True, 'has_flight_only': False}}
+[  146.8s] E6 summary==agg: True arms: ['icl_knn_DS02', 'icl_random_ctrl_DS02', 'zs_from_DS02']
+MAIN_AUDIT_COMPLETE

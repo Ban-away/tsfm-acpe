@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 6932.48it/s]
+[cache] DS02/granite_ttm pca_dim=32 P=8
+done DS02.granite_ttm__frac010_s789
+[E5-DS02_granite_ttm__frac010_s789] new_runs=1

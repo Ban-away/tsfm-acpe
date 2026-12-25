@@ -1,0 +1,260 @@
+{
+  "timestamp": "2026-12-25T19:20:40",
+  "checks": {
+    "A1_subpatch_D_ablation": {
+      "pass": true,
+      "strong_mean_ratio_ge_1.2": false,
+      "mean_ratio": 1.0205071089237783,
+      "per_family": {
+        "DS02": {
+          "dynerr_withD": 0.008522656164132059,
+          "dynerr_noD": 0.008673348192435999,
+          "ratio_noD_over_withD": 1.0176813455103508,
+          "increased": true
+        },
+        "DS04": {
+          "dynerr_withD": 0.008351341277981797,
+          "dynerr_noD": 0.00884016277268529,
+          "ratio_noD_over_withD": 1.0585320942388337,
+          "increased": true
+        },
+        "HPC": {
+          "dynerr_withD": 0.008040712844511425,
+          "dynerr_noD": 0.008073701712958238,
+          "ratio_noD_over_withD": 1.004102729333175,
+          "increased": true
+        },
+        "HPTLPT": {
+          "dynerr_withD": 0.007785648831890689,
+          "dynerr_noD": 0.007798979938444164,
+          "ratio_noD_over_withD": 1.001712266612754,
+          "increased": true
+        }
+      },
+      "criterion": "full_zero_noD dynerr > full_zero_withD dynerr on every family (亚 patch 败因实锤)"
+    },
+    "A2_c2_net_gain": {
+      "pass": true,
+      "per_family": {
+        "DS02": {
+          "c2": {
+            "err": 0.006574145518243313,
+            "dynerr": 0.008072073454968631,
+            "lateauc_p1": 0.9342958161130791
+          },
+          "c2_same_input_ridge": {
+            "err": 0.004246419412083924,
+            "dynerr": 0.005153583828359842,
+            "lateauc_p1": 0.9471822832312597
+          },
+          "c2_same_input_mlp": {
+            "err": 0.00731092233521243,
+            "dynerr": 0.008875969991398353,
+            "lateauc_p1": 0.9298257228196684
+          },
+          "net_gain_err_vs_ridge": -0.002327726106159389,
+          "net_gain_err_vs_mlp": 0.0007367768169691171,
+          "net_gain_dynerr_vs_ridge": -0.002918489626608789,
+          "net_gain_dynerr_vs_mlp": 0.000803896536429722,
+          "net_gain_lateauc_vs_ridge": -0.012886467118180644,
+          "net_gain_lateauc_vs_mlp": 0.0044700932934107485
+        },
+        "DS04": {
+          "c2": {
+            "err": 0.007438335179661711,
+            "dynerr": 0.00838489388115704,
+            "lateauc_p1": 0.7533347370787784
+          },
+          "c2_same_input_ridge": {
+            "err": 0.006859544315375388,
+            "dynerr": 0.0073259222554042935,
+            "lateauc_p1": 0.7549338619539474
+          },
+          "c2_same_input_mlp": {
+            "err": 0.007711021268429855,
+            "dynerr": 0.008821202752490837,
+            "lateauc_p1": 0.7539695247566623
+          },
+          "net_gain_err_vs_ridge": -0.0005787908642863231,
+          "net_gain_err_vs_mlp": 0.00027268608876814416,
+          "net_gain_dynerr_vs_ridge": -0.001058971625752747,
+          "net_gain_dynerr_vs_mlp": 0.0004363088713337966,
+          "net_gain_lateauc_vs_ridge": -0.0015991248751690001,
+          "net_gain_lateauc_vs_mlp": -0.0006347876778839412
+        },
+        "HPC": {
+          "c2": {
+            "err": 0.008300593174580071,
+            "dynerr": 0.008518351250569578,
+            "lateauc_p1": 0.9680091208711306
+          },
+          "c2_same_input_ridge": {
+            "err": 0.008316731597814295,
+            "dynerr": 0.008898217075814804,
+            "lateauc_p1": 0.9094634915486652
+          },
+          "c2_same_input_mlp": {
+            "err": 0.007370689970061735,
+            "dynerr": 0.007472860540642783,
+            "lateauc_p1": 0.9380777869347633
+          },
+          "net_gain_err_vs_ridge": 1.613842323422432e-05,
+          "net_gain_err_vs_mlp": -0.0009299032045183364,
+          "net_gain_dynerr_vs_ridge": 0.0003798658252452264,
+          "net_gain_dynerr_vs_mlp": -0.001045490709926795,
+          "net_gain_lateauc_vs_ridge": 0.05854562932246532,
+          "net_gain_lateauc_vs_mlp": 0.029931333936367266
+        },
+        "HPTLPT": {
+          "c2": {
+            "err": 0.008106631959822995,
+            "dynerr": 0.008367386879399419,
+            "lateauc_p1": 0.9856483370624579
+          },
+          "c2_same_input_ridge": {
+            "err": 0.008118460989660688,
+            "dynerr": 0.008686741762277152,
+            "lateauc_p1": 0.9420405773473338
+          },
+          "c2_same_input_mlp": {
+            "err": 0.007150709706669052,
+            "dynerr": 0.007255687257619919,
+            "lateauc_p1": 0.9685093383897103
+          },
+          "net_gain_err_vs_ridge": 1.182902983769274e-05,
+          "net_gain_err_vs_mlp": -0.0009559222531539428,
+          "net_gain_dynerr_vs_ridge": 0.0003193548828777336,
+          "net_gain_dynerr_vs_mlp": -0.0011116996217795001,
+          "net_gain_lateauc_vs_ridge": 0.043607759715124095,
+          "net_gain_lateauc_vs_mlp": 0.017138998672747596
+        }
+      },
+      "criterion": "comparison computed for every family; positive net_gain = c2 better; negative reported honestly (no fabrication)",
+      "note": "c2 = masking-fixed rerun; archived unmasked c2 excluded (trivial-copy soft target)"
+    },
+    "A3_e8_dual_reporting": {
+      "pass": true,
+      "per_family": {
+        "DS02": {
+          "e8orig_err": 0.003937150264391676,
+          "e8_ymap_err": 0.03169783313448231,
+          "e8orig_lateauc": 0.9181617614718276,
+          "e8_ymap_lateauc": 0.8576842506615733
+        },
+        "DS04": {
+          "e8orig_err": 0.002791100424171115,
+          "e8_ymap_err": 0.030398439460744463,
+          "e8orig_lateauc": 0.6633583882038104,
+          "e8_ymap_lateauc": 0.6588769777146049
+        },
+        "HPC": {
+          "e8orig_err": 0.0022334671337847357,
+          "e8_ymap_err": 0.03128901092956463,
+          "e8orig_lateauc": 0.8983253507449942,
+          "e8_ymap_lateauc": 0.8327771175697001
+        },
+        "HPTLPT": {
+          "e8orig_err": 0.0034421450896102383,
+          "e8_ymap_err": 0.036235273677717755,
+          "e8orig_lateauc": 0.9452649643581501,
+          "e8_ymap_lateauc": 0.8889334321350497
+        }
+      }
+    },
+    "A4_xv_leak_warning": {
+      "pass": true,
+      "rows": [
+        {
+          "family": "DS02",
+          "xv_leak_early_auc_FORBIDDEN": 0.4934650520890582,
+          "n_valid_xv_cols": 14,
+          "note": "DEMO ONLY - X_v is forbidden as detector input (surge-margin leakage)"
+        },
+        {
+          "family": "DS04",
+          "xv_leak_early_auc_FORBIDDEN": 0.5010889862076475,
+          "n_valid_xv_cols": 14,
+          "note": "DEMO ONLY - X_v is forbidden as detector input (surge-margin leakage)"
+        },
+        {
+          "family": "HPC",
+          "xv_leak_early_auc_FORBIDDEN": 0.5075066243508249,
+          "n_valid_xv_cols": 12,
+          "note": "DEMO ONLY - X_v is forbidden as detector input (surge-margin leakage)"
+        },
+        {
+          "family": "HPTLPT",
+          "xv_leak_early_auc_FORBIDDEN": 0.4826796135643592,
+          "n_valid_xv_cols": 12,
+          "note": "DEMO ONLY - X_v is forbidden as detector input (surge-margin leakage)"
+        }
+      ],
+      "note": "X_v early AUC demo ONLY; X_v forbidden as detector input"
+    },
+    "A5_coverage": {
+      "pass": true,
+      "per_family": {
+        "DS02": {
+          "missing": [],
+          "n_unit_rows": 144
+        },
+        "DS04": {
+          "missing": [],
+          "n_unit_rows": 144
+        },
+        "HPC": {
+          "missing": [],
+          "n_unit_rows": 648
+        },
+        "HPTLPT": {
+          "missing": [],
+          "n_unit_rows": 648
+        }
+      }
+    },
+    "A6_failed_tasks": {
+      "n_failed": 0,
+      "rows": []
+    },
+    "A7_independent_recompute": {
+      "pass": true,
+      "detail": {
+        "DS02/full_zero_withD": {
+          "max_rel_diff": 0.0,
+          "ok": true
+        },
+        "DS02/e8_ymap": {
+          "max_rel_diff": 0.0,
+          "ok": true
+        },
+        "DS04/full_zero_withD": {
+          "max_rel_diff": 0.0,
+          "ok": true
+        },
+        "DS04/e8_ymap": {
+          "max_rel_diff": 0.0,
+          "ok": true
+        },
+        "HPC/full_zero_withD": {
+          "max_rel_diff": 0.0,
+          "ok": true
+        },
+        "HPC/e8_ymap": {
+          "max_rel_diff": 0.0,
+          "ok": true
+        },
+        "HPTLPT/full_zero_withD": {
+          "max_rel_diff": 0.0,
+          "ok": true
+        },
+        "HPTLPT/e8_ymap": {
+          "max_rel_diff": 0.0,
+          "ok": true
+        }
+      },
+      "rtol": 1e-06
+    }
+  },
+  "all_pass": true,
+  "failed_count": 0
+}

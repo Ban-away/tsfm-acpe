@@ -1,0 +1,538 @@
+{
+  "e0": {
+    "err": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dynerr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "lowerr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "auc_full": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "earlyauc_p1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "lateauc_p1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "earlyauc_p2": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "lateauc_p2": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dynauc": {
+      "worst_rel": 2.1322844738835533e-16,
+      "all_ok": true
+    },
+    "fpr": {
+      "worst_rel": 1.2697919072583256e-16,
+      "all_ok": true
+    },
+    "dynfpr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dyn_fp_share": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dyn_win_share": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "alarms_h": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "fp100": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "by10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "by20": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "clean10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "hit": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "hours": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "thr": {
+      "worst_rel": 1.1288048665961497e-16,
+      "all_ok": true
+    },
+    "healthy_n": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr0p5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr0p5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr1": {
+      "worst_rel": 1.71535805973067e-16,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr5": {
+      "worst_rel": 1.560804313521672e-16,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr5": {
+      "worst_rel": 1.8663832128225247e-16,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr10": {
+      "worst_rel": 1.2116239680892202e-16,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "healthy_score_age_spearman": {
+      "worst_rel": 1.235993057662594e-16,
+      "all_ok": true
+    },
+    "early_partial_spearman_given_age": {
+      "worst_rel": 3.059034669414709e-16,
+      "all_ok": true
+    },
+    "time_only_early_auc": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    }
+  },
+  "e1": {
+    "err": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dynerr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "lowerr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "auc_full": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "earlyauc_p1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "lateauc_p1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "earlyauc_p2": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "lateauc_p2": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dynauc": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "fpr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dynfpr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dyn_fp_share": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dyn_win_share": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "alarms_h": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "fp100": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "by10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "by20": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "clean10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "hit": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "hours": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "thr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "healthy_n": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr0p5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr0p5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "healthy_score_age_spearman": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "early_partial_spearman_given_age": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "time_only_early_auc": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    }
+  },
+  "e2": {
+    "err": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dynerr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "lowerr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "auc_full": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "earlyauc_p1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "lateauc_p1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "earlyauc_p2": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "lateauc_p2": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dynauc": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "fpr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dynfpr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dyn_fp_share": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dyn_win_share": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "alarms_h": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "fp100": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "by10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "by20": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "clean10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "hit": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "hours": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "thr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "healthy_n": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr0p5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr0p5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "healthy_score_age_spearman": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "early_partial_spearman_given_age": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "time_only_early_auc": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    }
+  },
+  "e4": {
+    "err": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dynerr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "lowerr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "auc_full": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "earlyauc_p1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "lateauc_p1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "earlyauc_p2": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "lateauc_p2": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dynauc": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "fpr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dynfpr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dyn_fp_share": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "dyn_win_share": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "alarms_h": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "fp100": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "by10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "by20": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "clean10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "hit": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "hours": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "thr": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "healthy_n": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr0p5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr0p5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr1": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr5": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_early_p1_fpr10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "tpr_late_p2_fpr10": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "healthy_score_age_spearman": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "early_partial_spearman_given_age": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    },
+    "time_only_early_auc": {
+      "worst_rel": 0.0,
+      "all_ok": true
+    }
+  }
+}

@@ -1,0 +1,4 @@
+[prewarm] pending=6 gpus=['0'] workers/gpu=1
+[prewarm] 1/6 DS07_chronos2 gpu0 exit=0 elapsed=158s
+[prewarm] 2/6 DS08c_chronos2 gpu0 exit=0 elapsed=295s
+[prewarm] DONE elapsed=295s failures=0

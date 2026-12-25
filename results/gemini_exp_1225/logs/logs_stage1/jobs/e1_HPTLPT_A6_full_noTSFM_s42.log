@@ -1,0 +1,3 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4754.84it/s]
+done HPTLPT.A6_full_noTSFM_s42
+[E1-e1_HPTLPT_A6_full_noTSFM_s42] new_runs=1

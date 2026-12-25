@@ -1,0 +1,753 @@
+{
+  "timestamp": "2026-12-25T18:20:59",
+  "purpose": "E0 archive reuse audit + leak-demo prep",
+  "fams": {
+    "DS02": {
+      "status": "PASS",
+      "checks": {
+        "info_exact": true,
+        "meta_info_exact": true,
+        "Y_exact": true,
+        "static_res_max_diff": 1.8328428268432617e-06,
+        "static_res_ok": true,
+        "U_f32_max_diff": 4.76837158203125e-07,
+        "train_val_healthy": true,
+        "units_disjoint": true,
+        "frozen_splits": true,
+        "yseq_shape": [
+          49021,
+          5,
+          128
+        ],
+        "yseq_end_exact": true,
+        "yseq_finite": true,
+        "e8stats_ym_sy_close": true,
+        "e8stats_sy_max_diff": 1.0000007932831068e-08,
+        "e8stats_sha256_match": true,
+        "leak_info_regen_exact": true,
+        "leak_file": "/root/autodl-tmp/gemini_exp_1225/prepared/DS02/LEAK_DEMO_ONLY_xv_end.npy",
+        "leak_shape": [
+          49021,
+          14
+        ],
+        "leak_sha256": "b169fa190432fadffc8ffb2076c1b257ac613c6b06e25e8175ef4ee73443cfd5",
+        "leak_finite_cols": 14
+      },
+      "arms": {
+        "cnn_ae_yseq": {
+          "ok": true,
+          "source": "/root/autodl-tmp/e8_1224/DS02.Yseq.npy"
+        },
+        "e8_ymap": {
+          "ok": true,
+          "source": "/root/autodl-tmp/e8_1224",
+          "seeds": {
+            "DS02.e8_42": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  36452,
+                  5
+                ],
+                ".orig.npy": [
+                  36452
+                ],
+                ".win.npy": [
+                  36452,
+                  5
+                ]
+              }
+            },
+            "DS02.e8_123": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  36452,
+                  5
+                ],
+                ".orig.npy": [
+                  36452
+                ],
+                ".win.npy": [
+                  36452,
+                  5
+                ]
+              }
+            },
+            "DS02.e8_789": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  36452,
+                  5
+                ],
+                ".orig.npy": [
+                  36452
+                ],
+                ".win.npy": [
+                  36452,
+                  5
+                ]
+              }
+            }
+          }
+        },
+        "e8orig": {
+          "ok": true,
+          "source": "/root/autodl-tmp/e8_1224",
+          "seeds": {
+            "DS02.e8_42": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  36452,
+                  5
+                ],
+                ".orig.npy": [
+                  36452
+                ],
+                ".win.npy": [
+                  36452,
+                  5
+                ]
+              }
+            },
+            "DS02.e8_123": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  36452,
+                  5
+                ],
+                ".orig.npy": [
+                  36452
+                ],
+                ".win.npy": [
+                  36452,
+                  5
+                ]
+              }
+            },
+            "DS02.e8_789": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  36452,
+                  5
+                ],
+                ".orig.npy": [
+                  36452
+                ],
+                ".win.npy": [
+                  36452,
+                  5
+                ]
+              }
+            }
+          },
+          "note": "literal scalar tiled to 5 channels; robust/max degenerates to scalar"
+        },
+        "joint_both": {
+          "ok": true,
+          "source": "/root/autodl-tmp/joint_1224",
+          "hashes": {
+            "DS02.both_42.npy": {
+              "sha256": "b6b2497e2ed117edee06b6a85e96b5375e5c526bef43a231539022ba79289368",
+              "shape_ok_finite": true
+            },
+            "DS02.both_123.npy": {
+              "sha256": "06457054cb7a3eb835ad7bba0569a26d078442954f19c488c74dc5c06d4a51c3",
+              "shape_ok_finite": true
+            },
+            "DS02.both_789.npy": {
+              "sha256": "ee4eecdcfaacd82742a716b6d6b4bea3190bc7ddc99d64c4b1c5dc2935955109",
+              "shape_ok_finite": true
+            }
+          },
+          "note": "frozen E1 both (q+c, no D); alignment via dyn info/Y bitwise checks"
+        },
+        "c2_archived_unmasked": {
+          "ok": false,
+          "files": {
+            "DS02.c2_42.npy": {
+              "sha256": "8174d0f53c8d6895ad82b5c03560887c32fcebaad902d1c1c0f411c056bea0ca",
+              "exists": true
+            },
+            "DS02.c2_123.npy": {
+              "sha256": "3982037b96d77f1dd673bdd482915fffc7fb2ab956d21b824cb663280f5abac9",
+              "exists": true
+            },
+            "DS02.c2_789.npy": {
+              "sha256": "5bf0f80f37c9b5c99f72007862cf4f20d537021b3cc6a410dec230a781ecd4ba",
+              "exists": true
+            }
+          },
+          "note": "EXCLUDED from E0 main comparison: mc_train.py c2 path did NOT apply per-target masking (only arm=='c' masked); archived residuals contain target-response self lags (trivial copy). E0 c2 uses e0_c2_masked.py corrected rerun."
+        }
+      },
+      "n_train": 12569,
+      "n_val": 3194,
+      "n_test": 33258
+    },
+    "DS04": {
+      "status": "PASS",
+      "checks": {
+        "info_exact": true,
+        "meta_info_exact": true,
+        "Y_exact": true,
+        "static_res_max_diff": 7.664784789085388e-07,
+        "static_res_ok": true,
+        "U_f32_max_diff": 7.152557373046875e-07,
+        "train_val_healthy": true,
+        "units_disjoint": true,
+        "frozen_splits": true,
+        "yseq_shape": [
+          80798,
+          5,
+          128
+        ],
+        "yseq_end_exact": true,
+        "yseq_finite": true,
+        "e8stats_ym_sy_close": true,
+        "e8stats_sy_max_diff": 1.0000007932831068e-08,
+        "e8stats_sha256_match": true,
+        "leak_info_regen_exact": true,
+        "leak_file": "/root/autodl-tmp/gemini_exp_1225/prepared/DS04/LEAK_DEMO_ONLY_xv_end.npy",
+        "leak_shape": [
+          80798,
+          14
+        ],
+        "leak_sha256": "da4ac85912210092bdc7f380f05ddef7649ab2d25a20ca52ace7d42409f7f02f",
+        "leak_finite_cols": 14
+      },
+      "arms": {
+        "cnn_ae_yseq": {
+          "ok": true,
+          "source": "/root/autodl-tmp/e8_1224/DS04.Yseq.npy"
+        },
+        "e8_ymap": {
+          "ok": true,
+          "source": "/root/autodl-tmp/e8_1224",
+          "seeds": {
+            "DS04.e8_42": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  63205,
+                  5
+                ],
+                ".orig.npy": [
+                  63205
+                ],
+                ".win.npy": [
+                  63205,
+                  5
+                ]
+              }
+            },
+            "DS04.e8_123": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  63205,
+                  5
+                ],
+                ".orig.npy": [
+                  63205
+                ],
+                ".win.npy": [
+                  63205,
+                  5
+                ]
+              }
+            },
+            "DS04.e8_789": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  63205,
+                  5
+                ],
+                ".orig.npy": [
+                  63205
+                ],
+                ".win.npy": [
+                  63205,
+                  5
+                ]
+              }
+            }
+          }
+        },
+        "e8orig": {
+          "ok": true,
+          "source": "/root/autodl-tmp/e8_1224",
+          "seeds": {
+            "DS04.e8_42": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  63205,
+                  5
+                ],
+                ".orig.npy": [
+                  63205
+                ],
+                ".win.npy": [
+                  63205,
+                  5
+                ]
+              }
+            },
+            "DS04.e8_123": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  63205,
+                  5
+                ],
+                ".orig.npy": [
+                  63205
+                ],
+                ".win.npy": [
+                  63205,
+                  5
+                ]
+              }
+            },
+            "DS04.e8_789": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  63205,
+                  5
+                ],
+                ".orig.npy": [
+                  63205
+                ],
+                ".win.npy": [
+                  63205,
+                  5
+                ]
+              }
+            }
+          },
+          "note": "literal scalar tiled to 5 channels; robust/max degenerates to scalar"
+        },
+        "joint_both": {
+          "ok": true,
+          "source": "/root/autodl-tmp/joint_1224",
+          "hashes": {
+            "DS04.both_42.npy": {
+              "sha256": "56b189f61bcbfd49747c656f140eca5289667b63bfa32ff5b1af332f7dd40255",
+              "shape_ok_finite": true
+            },
+            "DS04.both_123.npy": {
+              "sha256": "9f492c4e69e4bda5d7194c361d0091ecc6ab0e08d6188e064ab5f8b368ee6f0d",
+              "shape_ok_finite": true
+            },
+            "DS04.both_789.npy": {
+              "sha256": "599298ea476aa4d17920424a4fa908020e44ba455c0a81acb62dd1eabcf125fa",
+              "shape_ok_finite": true
+            }
+          },
+          "note": "frozen E1 both (q+c, no D); alignment via dyn info/Y bitwise checks"
+        },
+        "c2_archived_unmasked": {
+          "ok": false,
+          "files": {
+            "DS04.c2_42.npy": {
+              "sha256": "a623a5486af83e39f9e4df2fb843ab3d3884ba9eb5511e2e65cdb477a5747fde",
+              "exists": true
+            },
+            "DS04.c2_123.npy": {
+              "sha256": "05245b1cabb6c33c5bf52fa897263bbed90eb6fd51392497c21cdd7621265eec",
+              "exists": true
+            },
+            "DS04.c2_789.npy": {
+              "sha256": "61722735e2b4db25d9fe3ec87a28a2db378c611e44dc5f66509b77ab1404ac24",
+              "exists": true
+            }
+          },
+          "note": "EXCLUDED from E0 main comparison: mc_train.py c2 path did NOT apply per-target masking (only arm=='c' masked); archived residuals contain target-response self lags (trivial copy). E0 c2 uses e0_c2_masked.py corrected rerun."
+        }
+      },
+      "n_train": 17593,
+      "n_val": 3716,
+      "n_test": 59489
+    },
+    "HPC": {
+      "status": "PASS",
+      "checks": {
+        "info_exact": true,
+        "meta_info_exact": true,
+        "Y_exact": true,
+        "static_res_max_diff": 2.562999725341797e-06,
+        "static_res_ok": true,
+        "U_f32_max_diff": 9.5367431640625e-07,
+        "train_val_healthy": true,
+        "units_disjoint": true,
+        "frozen_splits": true,
+        "yseq_shape": [
+          341247,
+          5,
+          128
+        ],
+        "yseq_end_exact": true,
+        "yseq_finite": true,
+        "e8stats_ym_sy_close": true,
+        "e8stats_sy_max_diff": 1.0000007932831068e-08,
+        "e8stats_sha256_match": true,
+        "leak_info_regen_exact": true,
+        "leak_file": "/root/autodl-tmp/gemini_exp_1225/prepared/HPC/LEAK_DEMO_ONLY_xv_end.npy",
+        "leak_shape": [
+          341247,
+          14
+        ],
+        "leak_sha256": "301831148d0ee326f866e823a4a458d5c9b751162bdf7fa9fe65a401a5a27ea8",
+        "leak_finite_cols": 12
+      },
+      "arms": {
+        "cnn_ae_yseq": {
+          "ok": true,
+          "source": "/root/autodl-tmp/e8_1224/HPC.Yseq.npy"
+        },
+        "e8_ymap": {
+          "ok": true,
+          "source": "/root/autodl-tmp/e8_1224",
+          "seeds": {
+            "HPC.e8_42": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  236622,
+                  5
+                ],
+                ".orig.npy": [
+                  236622
+                ],
+                ".win.npy": [
+                  236622,
+                  5
+                ]
+              }
+            },
+            "HPC.e8_123": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  236622,
+                  5
+                ],
+                ".orig.npy": [
+                  236622
+                ],
+                ".win.npy": [
+                  236622,
+                  5
+                ]
+              }
+            },
+            "HPC.e8_789": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  236622,
+                  5
+                ],
+                ".orig.npy": [
+                  236622
+                ],
+                ".win.npy": [
+                  236622,
+                  5
+                ]
+              }
+            }
+          }
+        },
+        "e8orig": {
+          "ok": true,
+          "source": "/root/autodl-tmp/e8_1224",
+          "seeds": {
+            "HPC.e8_42": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  236622,
+                  5
+                ],
+                ".orig.npy": [
+                  236622
+                ],
+                ".win.npy": [
+                  236622,
+                  5
+                ]
+              }
+            },
+            "HPC.e8_123": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  236622,
+                  5
+                ],
+                ".orig.npy": [
+                  236622
+                ],
+                ".win.npy": [
+                  236622,
+                  5
+                ]
+              }
+            },
+            "HPC.e8_789": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  236622,
+                  5
+                ],
+                ".orig.npy": [
+                  236622
+                ],
+                ".win.npy": [
+                  236622,
+                  5
+                ]
+              }
+            }
+          },
+          "note": "literal scalar tiled to 5 channels; robust/max degenerates to scalar"
+        },
+        "joint_both": {
+          "ok": true,
+          "source": "/root/autodl-tmp/joint_1224",
+          "hashes": {
+            "HPC.both_42.npy": {
+              "sha256": "8131e42b5e860474710cbf19804997870b059deccf29504a2dd048aa14c9e74c",
+              "shape_ok_finite": true
+            },
+            "HPC.both_123.npy": {
+              "sha256": "cdf169ec53636f5adf84cc5fe505d7a0c23d9bc24637132584c41382e7fe040f",
+              "shape_ok_finite": true
+            },
+            "HPC.both_789.npy": {
+              "sha256": "9a228052f4e0f386445bbb34b3e3c2b23d842d14efa8fcf41cc3b0c64c548ac3",
+              "shape_ok_finite": true
+            }
+          },
+          "note": "frozen E1 both (q+c, no D); alignment via dyn info/Y bitwise checks"
+        },
+        "c2_archived_unmasked": {
+          "ok": false,
+          "files": {},
+          "note": "EXCLUDED from E0 main comparison: mc_train.py c2 path did NOT apply per-target masking (only arm=='c' masked); archived residuals contain target-response self lags (trivial copy). E0 c2 uses e0_c2_masked.py corrected rerun."
+        }
+      },
+      "n_train": 104625,
+      "n_val": 28579,
+      "n_test": 208043
+    },
+    "HPTLPT": {
+      "status": "PASS",
+      "checks": {
+        "info_exact": true,
+        "meta_info_exact": true,
+        "Y_exact": true,
+        "static_res_max_diff": 5.031004548072815e-06,
+        "static_res_ok": true,
+        "U_f32_max_diff": 7.152557373046875e-07,
+        "train_val_healthy": true,
+        "units_disjoint": true,
+        "frozen_splits": true,
+        "yseq_shape": [
+          331068,
+          5,
+          128
+        ],
+        "yseq_end_exact": true,
+        "yseq_finite": true,
+        "e8stats_ym_sy_close": true,
+        "e8stats_sy_max_diff": 1.0000007932831068e-08,
+        "e8stats_sha256_match": true,
+        "leak_info_regen_exact": true,
+        "leak_file": "/root/autodl-tmp/gemini_exp_1225/prepared/HPTLPT/LEAK_DEMO_ONLY_xv_end.npy",
+        "leak_shape": [
+          331068,
+          14
+        ],
+        "leak_sha256": "6386820e56a229493dac78a74c0401b3ee2b0db9c9e346a2e9416f3124e0d18a",
+        "leak_finite_cols": 12
+      },
+      "arms": {
+        "cnn_ae_yseq": {
+          "ok": true,
+          "source": "/root/autodl-tmp/e8_1224/HPTLPT.Yseq.npy"
+        },
+        "e8_ymap": {
+          "ok": true,
+          "source": "/root/autodl-tmp/e8_1224",
+          "seeds": {
+            "HPTLPT.e8_42": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  222545,
+                  5
+                ],
+                ".orig.npy": [
+                  222545
+                ],
+                ".win.npy": [
+                  222545,
+                  5
+                ]
+              }
+            },
+            "HPTLPT.e8_123": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  222545,
+                  5
+                ],
+                ".orig.npy": [
+                  222545
+                ],
+                ".win.npy": [
+                  222545,
+                  5
+                ]
+              }
+            },
+            "HPTLPT.e8_789": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  222545,
+                  5
+                ],
+                ".orig.npy": [
+                  222545
+                ],
+                ".win.npy": [
+                  222545,
+                  5
+                ]
+              }
+            }
+          }
+        },
+        "e8orig": {
+          "ok": true,
+          "source": "/root/autodl-tmp/e8_1224",
+          "seeds": {
+            "HPTLPT.e8_42": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  222545,
+                  5
+                ],
+                ".orig.npy": [
+                  222545
+                ],
+                ".win.npy": [
+                  222545,
+                  5
+                ]
+              }
+            },
+            "HPTLPT.e8_123": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  222545,
+                  5
+                ],
+                ".orig.npy": [
+                  222545
+                ],
+                ".win.npy": [
+                  222545,
+                  5
+                ]
+              }
+            },
+            "HPTLPT.e8_789": {
+              "config_ok": true,
+              "hash_shape_ok": true,
+              "shapes": {
+                ".npy": [
+                  222545,
+                  5
+                ],
+                ".orig.npy": [
+                  222545
+                ],
+                ".win.npy": [
+                  222545,
+                  5
+                ]
+              }
+            }
+          },
+          "note": "literal scalar tiled to 5 channels; robust/max degenerates to scalar"
+        },
+        "joint_both": {
+          "ok": true,
+          "source": "/root/autodl-tmp/joint_1224",
+          "hashes": {
+            "HPTLPT.both_42.npy": {
+              "sha256": "3bc1ad0e3f8d01e00ca62bf57ed65b7d77072b0faf0b4c636a6ed8180df25eee",
+              "shape_ok_finite": true
+            },
+            "HPTLPT.both_123.npy": {
+              "sha256": "7d87abff6d5c1934fe026c483c8992c935919f921b86ec7ec354e429315dbb7b",
+              "shape_ok_finite": true
+            },
+            "HPTLPT.both_789.npy": {
+              "sha256": "e497d170dab1f2a8c62a955a6e792a92a55bc8419b50a94b7a41c3744f4ed439",
+              "shape_ok_finite": true
+            }
+          },
+          "note": "frozen E1 both (q+c, no D); alignment via dyn info/Y bitwise checks"
+        },
+        "c2_archived_unmasked": {
+          "ok": false,
+          "files": {},
+          "note": "EXCLUDED from E0 main comparison: mc_train.py c2 path did NOT apply per-target masking (only arm=='c' masked); archived residuals contain target-response self lags (trivial copy). E0 c2 uses e0_c2_masked.py corrected rerun."
+        }
+      },
+      "n_train": 108523,
+      "n_val": 29218,
+      "n_test": 193327
+    }
+  },
+  "all_pass": true
+}

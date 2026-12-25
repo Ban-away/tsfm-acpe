@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/212 [00:00<?, ?it/s]Loading weights: 100%|██████████| 212/212 [00:00<00:00, 6188.18it/s]
+[cache] DS04/sundial pca_dim=32 P=8
+done DS04.sundial__frac010_s123
+[E5-DS04_sundial__frac010_s123] new_runs=1

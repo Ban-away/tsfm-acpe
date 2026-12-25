@@ -1,0 +1,7 @@
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+INFO:p-25469:t-140563922339648:modeling_flowstate.py:__init__: Total Number of parameters: 9069.312k
+INFO:p-25469:t-140563922339648:modeling_flowstate.py:__init__:Number of decoder parameters: 1181.952k (13.03%)
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7088.44it/s]
+[cache] DS02/flowstate pca_dim=8 P=128
+done DS02.flowstate__frac025_s42
+[E5-DS02_flowstate__frac025_s42] new_runs=1

@@ -1,0 +1,4 @@
+=== HPC: n_train=104625 n_val=28579 n_test=208043 audit=PASS ===
+family method    err  dynerr  lateauc_p1  earlyauc_p1  dyn_fp_share  fp100   by10
+   HPC     c2 0.0083  0.0085       0.968       0.6123        0.4282 1.5713 0.3704
+[E0-hpc_c2] arms_done=3 failed=0 leak_rows=0

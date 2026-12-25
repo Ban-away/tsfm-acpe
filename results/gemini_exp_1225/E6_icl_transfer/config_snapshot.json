@@ -1,0 +1,47 @@
+{
+  "stage": "E6_icl_transfer",
+  "built_at": "2026-12-26T06:11:42",
+  "built_by": "integrator (t12 archive build)",
+  "description": "忠实 bundling：以下 sources 为原始配置/环境快照原文嵌入，未修改；provenance 记录六件套来源文件SHA256。",
+  "six_piece_mapping": {
+    "metrics.csv": "e6_summary.csv",
+    "unit_metrics.csv": "e6_units.csv",
+    "failed_tasks.csv": "重建空台账（runner未产出；t8报告0失败）",
+    "SHA256SUMS_original.txt": "runner原始2条清单（构建前复核全过）"
+  },
+  "sources": {
+    "e6_config": {
+      "experiment": "E6 ICL transfer",
+      "source": "DS02",
+      "targets": 10,
+      "seeds": [
+        42,
+        123,
+        789
+      ],
+      "arms": [
+        "zs_from_DS02",
+        "icl_random_ctrl_DS02",
+        "icl_knn_DS02"
+      ],
+      "healthy_flights": 5,
+      "top_k": 8,
+      "timestamp": "2026-12-25T22:34:26"
+    }
+  },
+  "provenance": {
+    "metrics.csv": {
+      "path": "e6_icl_transfer/e6_summary.csv",
+      "sha256": "65347cc77ad4381bf1f195fb757db828710790442c27ed19e04120ce0498b35f",
+      "bytes": 16561
+    },
+    "unit_metrics.csv": {
+      "path": "e6_icl_transfer/e6_units.csv",
+      "sha256": "b16902a31850d9f7854fbd43cc21165815d4d4a9fe13a6a9854a5a00483a837d",
+      "bytes": 305845
+    },
+    "progress_sources": [
+      "logs_stage2/e6.log"
+    ]
+  }
+}

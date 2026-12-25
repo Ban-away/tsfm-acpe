@@ -1,0 +1,4 @@
+[prewarm] pending=12 gpus=['0', '1', '2', '3', '4'] workers/gpu=1
+[prewarm] 1/12 HPTLPT_granite_ttm gpu3 exit=0 elapsed=47s
+[prewarm] 2/12 HPTLPT_moirai2 gpu1 exit=0 elapsed=123s
+[prewarm] 3/12 DS04_moirai2 gpu1 exit=0 elapsed=206s

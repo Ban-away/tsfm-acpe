@@ -1,0 +1,17 @@
+{
+  "experiment": "E7 distillation",
+  "datasets": 4,
+  "modes": [
+    "student_no_kd",
+    "student_with_kd"
+  ],
+  "seeds": [
+    42,
+    123,
+    789
+  ],
+  "teacher": "B5_flagship_BAD",
+  "alpha": 0.5,
+  "student_n_states": 24,
+  "timestamp": "2026-12-25T22:36:12"
+}

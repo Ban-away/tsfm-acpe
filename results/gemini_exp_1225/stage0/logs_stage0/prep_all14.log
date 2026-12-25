@@ -1,0 +1,15 @@
+DS04 标签构建器校验: {'exact_match': True, 'n_rows': 449, 'field_mismatch': 0, 'max_elapsed_diff': 0.0}
+[READY] DS01 -> /root/autodl-tmp/gemini_exp_1225/prepared/DS01
+[READY] DS02 -> /root/autodl-tmp/gemini_exp_1225/prepared/DS02
+[READY] DS03 -> /root/autodl-tmp/gemini_exp_1225/prepared/DS03
+[READY] DS04 -> /root/autodl-tmp/gemini_exp_1225/prepared/DS04
+[READY] DS05 -> /root/autodl-tmp/gemini_exp_1225/prepared/DS05
+[READY] DS06 -> /root/autodl-tmp/gemini_exp_1225/prepared/DS06
+[READY] DS07 -> /root/autodl-tmp/gemini_exp_1225/prepared/DS07
+[READY] DS08a -> /root/autodl-tmp/gemini_exp_1225/prepared/DS08a
+[READY] DS08c -> /root/autodl-tmp/gemini_exp_1225/prepared/DS08c
+[READY] HPC -> /root/autodl-tmp/gemini_exp_1225/prepared/HPC
+[READY] HPT -> /root/autodl-tmp/gemini_exp_1225/prepared/HPT
+[READY] HPTLPT -> /root/autodl-tmp/gemini_exp_1225/prepared/HPTLPT
+[READY] LPCHPC -> /root/autodl-tmp/gemini_exp_1225/prepared/LPCHPC
+[READY] ALL -> /root/autodl-tmp/gemini_exp_1225/prepared/ALL
