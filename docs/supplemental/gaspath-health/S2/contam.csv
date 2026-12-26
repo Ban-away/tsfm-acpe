@@ -1,0 +1,17 @@
+donors,condition,amplitude,signed
+0,persistent,20,20.000000
+0,persistent,40,40.000000
+0,healed,20,0.000000
+0,healed,40,0.000000
+1,persistent,20,18.194166
+1,persistent,40,38.077619
+1,healed,20,-1.805834
+1,healed,40,-1.922381
+2,persistent,20,1.570274
+2,persistent,40,1.786438
+2,healed,20,-18.429726
+2,healed,40,-38.213562
+3,persistent,20,0.000000
+3,persistent,40,0.000000
+3,healed,20,-20.000000
+3,healed,40,-40.000000

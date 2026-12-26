@@ -1,0 +1,17 @@
+set,processes,segments,count,pattern,centered,robust,edge
+earlier,3,2,1,constant,0.734375,0.734375,0.812500
+earlier,3,2,1,load,0.656250,0.687500,0.671875
+earlier,3,2,2,constant,0.392857,0.562500,0.660714
+earlier,3,2,2,load,0.281250,0.482143,0.379464
+earlier,3,2,2,opposed,0.647321,0.553571,0.544643
+earlier,3,2,3,constant,0.107143,0.401786,0.433036
+earlier,3,2,3,load,0.029018,0.243304,0.156250
+earlier,3,2,3,opposed,0.493304,0.517857,0.397321
+development,37,23,1,constant,0.860054,0.843750,0.843750
+development,37,23,1,load,0.842391,0.823370,0.826087
+development,37,23,2,constant,0.735248,0.795807,0.795807
+development,37,23,2,load,0.664596,0.750388,0.752717
+development,37,23,2,opposed,0.847050,0.797748,0.797748
+development,37,23,3,constant,0.515916,0.751359,0.741848
+development,37,23,3,load,0.449922,0.673913,0.675272
+development,37,23,3,opposed,0.786879,0.771933,0.762422
