@@ -1,0 +1,12 @@
+{
+  "phase": "completed",
+  "verified": {
+    "primary": 48,
+    "vm": 24,
+    "reuse": 48
+  },
+  "manual_first": 1,
+  "queued_primary": 47,
+  "queued_vm": 24,
+  "pending": 0
+}

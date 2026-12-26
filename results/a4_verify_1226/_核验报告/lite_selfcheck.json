@@ -1,0 +1,15 @@
+{
+  "manifest": "D:\\Personal\\wxw\\西北工业大学\\学习\\0-毕业论文\\方案与实验\\03_评审与修订\\两套退化检测方案复核_20261226\\A4验证交付_1226\\_核验报告\\lite_manifest.csv",
+  "local_root": "D:\\Personal\\wxw\\西北工业大学\\学习\\0-毕业论文\\方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\_t12_work\\tsfm-acpe\\results\\a4_verify_1226",
+  "expected_files": 527,
+  "local_files": 528,
+  "verified_ok": 527,
+  "missing": [],
+  "size_mismatch": [],
+  "hash_mismatch": [],
+  "extra_local": [
+    "SHA256SUMS.txt"
+  ],
+  "strict_extra": false,
+  "passed": true
+}

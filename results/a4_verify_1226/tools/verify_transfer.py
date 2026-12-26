@@ -53,7 +53,7 @@ def verify(manifest, local_root, report, strict_extra=False):
     expected = {}
     with open(manifest, newline="", encoding="utf-8-sig") as f:
         for row in csv.DictReader(f):
-            rel = row["relpath"].strip().replace("\\", "/")
+            rel = (row.get("relpath") or row.get("path", "")).strip().replace("\\", "/")
             expected[rel] = (int(row["bytes"]), row["sha256"].strip().lower())
     actual = {}
     for dirpath, dirnames, filenames in os.walk(local_root):

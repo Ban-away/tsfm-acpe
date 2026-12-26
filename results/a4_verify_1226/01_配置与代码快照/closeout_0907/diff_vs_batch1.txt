@@ -1,0 +1,24 @@
+--- batch1_0858/a4_verify.py
++++ closeout_0907/a4_verify.py
+@@ -477,6 +477,9 @@
+ 
+ 
+ def main() -> None:
++    if __name__ == "__main__":
++        print("A4 1226 closed: 48 primary + 24 VM + 48 reused. No restart. See markers/verified_final.json.")
++        return
+     ap = argparse.ArgumentParser(description="A4 机制干净对照验证（独立输出 a4_verify_1226）")
+     ap.add_argument("--mode", choices=["orchestrate", "run", "cache", "reuse", "merge"], default="orchestrate")
+     ap.add_argument("--fam", default=None)
+--- batch1_0858/a4_verify_vm.py
++++ closeout_0907/a4_verify_vm.py
+@@ -516,6 +516,9 @@
+ 
+ 
+ def main():
++    if not ("--mode" in sys.argv and sys.argv[sys.argv.index("--mode")+1:] == ["validate"]):
++        print("A4 1226 closed: 48 primary + 24 VM + 48 reused. No restart. See markers/verified_final.json.")
++        return
+     ap = argparse.ArgumentParser(description="V/M 接续臂 + 校验 + 72 位置清单（独立）")
+     ap.add_argument("--mode", choices=["orchestrate", "run", "cache", "validate"], default="orchestrate")
+     ap.add_argument("--fam", default=None)

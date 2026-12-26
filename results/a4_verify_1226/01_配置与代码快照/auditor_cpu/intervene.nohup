@@ -1,0 +1,46 @@
+[DS02] N_ev=36452 tokens=(49021, 4, 9, 32) dyn_healthy=2861
+  DS02.A4_plusDQKS_s42 baseline max_abs_diff=6.799e-08 rel=7.205e-08 (archived match)
+  DS02.A4_plusDQKS_s123 baseline max_abs_diff=5.960e-08 rel=6.346e-08 (archived match)
+  DS02.A4_plusDQKS_s789 baseline max_abs_diff=7.637e-08 rel=8.107e-08 (archived match)
+[DS04] N_ev=63205 tokens=(80798, 4, 9, 32) dyn_healthy=3201
+  DS04.A4_plusDQKS_s42 baseline max_abs_diff=5.960e-08 rel=7.018e-08 (archived match)
+  DS04.A4_plusDQKS_s123 baseline max_abs_diff=5.960e-08 rel=6.953e-08 (archived match)
+  DS04.A4_plusDQKS_s789 baseline max_abs_diff=7.264e-08 rel=8.569e-08 (archived match)
+[HPC] N_ev=236622 tokens=(341247, 4, 9, 32) dyn_healthy=14510
+  HPC.A4_plusDQKS_s42 baseline max_abs_diff=1.192e-07 rel=1.392e-07 (archived match)
+  HPC.A4_plusDQKS_s123 baseline max_abs_diff=1.490e-07 rel=1.729e-07 (archived match)
+  HPC.A4_plusDQKS_s789 baseline max_abs_diff=1.220e-07 rel=1.415e-07 (archived match)
+[HPTLPT] N_ev=222545 tokens=(331068, 4, 9, 32) dyn_healthy=14190
+  HPTLPT.A4_plusDQKS_s42 baseline max_abs_diff=1.192e-07 rel=1.071e-07 (archived match)
+  HPTLPT.A4_plusDQKS_s123 baseline max_abs_diff=1.281e-07 rel=1.120e-07 (archived match)
+  HPTLPT.A4_plusDQKS_s789 baseline max_abs_diff=1.192e-07 rel=1.071e-07 (archived match)
+DONE elapsed_sec=528.2
+baseline max_abs_diff overall=1.490e-07
+== delta dynerr ==
+intervention  attn_uniform  no_decay  sign_zero
+family                                         
+DS02              0.002104  0.001112   0.001465
+DS04              0.002931  0.003937   0.001788
+HPC               0.008370  0.011955   0.006748
+HPTLPT            0.011099  0.015662   0.007200
+== delta lateauc_p1 ==
+intervention  attn_uniform  no_decay  sign_zero
+family                                         
+DS02              0.011666  0.022871   0.012461
+DS04             -0.003972 -0.007795  -0.015334
+HPC              -0.032292 -0.036149  -0.029006
+HPTLPT           -0.025046 -0.040476  -0.022548
+== delta fp100 ==
+intervention  attn_uniform  no_decay  sign_zero
+family                                         
+DS02              1.180947 -0.433613   0.141844
+DS04             -0.289274  0.339215   0.592940
+HPC              -0.725824 -0.982205  -0.782322
+HPTLPT           -0.844185 -0.720409  -0.675135
+== delta clean10 ==
+intervention  attn_uniform  no_decay  sign_zero
+family                                         
+DS02              0.083333  0.000000   0.000000
+DS04              0.000000  0.000000   0.000000
+HPC              -0.166667 -0.203704  -0.166667
+HPTLPT           -0.222222 -0.222222  -0.240741

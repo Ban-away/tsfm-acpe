@@ -1,0 +1,269 @@
+{
+  "a4_runs": 12,
+  "arm_avail": {
+    "R": 12,
+    "N": 12,
+    "K": 12,
+    "Q": 12,
+    "V": 12,
+    "M": 12
+  },
+  "pending": [],
+  "nparams_A4": 141153,
+  "M_pct_diff_vs_A4": -0.10485076477297685,
+  "compare": {
+    "R": {
+      "dynerr": {
+        "gain_4set_eq": 2.6942700734017074e-05,
+        "ci95_lo": -6.6746565506846635e-06,
+        "ci95_hi": 5.743438243236467e-05,
+        "p_signflip_dataset_n4": 0.5,
+        "win": 32,
+        "loss": 12,
+        "tie": 0,
+        "direction": "A4_better"
+      },
+      "lateauc_p1": {
+        "gain_4set_eq": -0.002016371306034424,
+        "ci95_lo": -0.00304892760023382,
+        "ci95_hi": -0.0009737410177208694,
+        "p_signflip_dataset_n4": 0.5,
+        "win": 28,
+        "loss": 16,
+        "tie": 0,
+        "direction": "arm_better"
+      },
+      "fp100": {
+        "gain_4set_eq": 0.12524254907488905,
+        "ci95_lo": -0.5193279928356025,
+        "ci95_hi": 0.7539261182768546,
+        "p_signflip_dataset_n4": 0.75,
+        "win": 9,
+        "loss": 12,
+        "tie": 23,
+        "direction": "A4_better"
+      },
+      "clean10": {
+        "gain_4set_eq": 0.0023148148148148147,
+        "ci95_lo": -0.039351851851851846,
+        "ci95_hi": 0.05092592592592592,
+        "p_signflip_dataset_n4": 1.0,
+        "win": 3,
+        "loss": 5,
+        "tie": 36,
+        "direction": "A4_better"
+      }
+    },
+    "N": {
+      "dynerr": {
+        "gain_4set_eq": 0.000303866514177234,
+        "ci95_lo": 0.0002553275395055404,
+        "ci95_hi": 0.0003596036286681839,
+        "p_signflip_dataset_n4": 0.125,
+        "win": 40,
+        "loss": 4,
+        "tie": 0,
+        "direction": "A4_better"
+      },
+      "lateauc_p1": {
+        "gain_4set_eq": -0.00515846451103708,
+        "ci95_lo": -0.007758221436552219,
+        "ci95_hi": -0.0024512526287210827,
+        "p_signflip_dataset_n4": 1.0,
+        "win": 30,
+        "loss": 14,
+        "tie": 0,
+        "direction": "arm_better"
+      },
+      "fp100": {
+        "gain_4set_eq": 0.17861627833142119,
+        "ci95_lo": -0.48824950616622975,
+        "ci95_hi": 0.8443743150290628,
+        "p_signflip_dataset_n4": 0.625,
+        "win": 15,
+        "loss": 11,
+        "tie": 18,
+        "direction": "A4_better"
+      },
+      "clean10": {
+        "gain_4set_eq": 0.002314814814814818,
+        "ci95_lo": -0.06018518518518518,
+        "ci95_hi": 0.0625,
+        "p_signflip_dataset_n4": 1.0,
+        "win": 7,
+        "loss": 5,
+        "tie": 32,
+        "direction": "A4_better"
+      }
+    },
+    "K": {
+      "dynerr": {
+        "gain_4set_eq": 0.00020411619334481654,
+        "ci95_lo": 0.00017343495201203036,
+        "ci95_hi": 0.00023264267502882938,
+        "p_signflip_dataset_n4": 0.125,
+        "win": 37,
+        "loss": 7,
+        "tie": 0,
+        "direction": "A4_better"
+      },
+      "lateauc_p1": {
+        "gain_4set_eq": 0.0010662430925943796,
+        "ci95_lo": 0.00012032311033164141,
+        "ci95_hi": 0.0019054761817395831,
+        "p_signflip_dataset_n4": 0.125,
+        "win": 32,
+        "loss": 12,
+        "tie": 0,
+        "direction": "A4_better"
+      },
+      "fp100": {
+        "gain_4set_eq": -0.14275152948965764,
+        "ci95_lo": -0.5798483070361176,
+        "ci95_hi": 0.2541090284192121,
+        "p_signflip_dataset_n4": 0.625,
+        "win": 15,
+        "loss": 10,
+        "tie": 19,
+        "direction": "arm_better"
+      },
+      "clean10": {
+        "gain_4set_eq": 0.01388888888888889,
+        "ci95_lo": -0.046296296296296294,
+        "ci95_hi": 0.07175925925925927,
+        "p_signflip_dataset_n4": 1.0,
+        "win": 7,
+        "loss": 3,
+        "tie": 34,
+        "direction": "A4_better"
+      }
+    },
+    "Q": {
+      "dynerr": {
+        "gain_4set_eq": 3.867740829095799e-05,
+        "ci95_lo": 1.551275827633082e-05,
+        "ci95_hi": 6.16355841177413e-05,
+        "p_signflip_dataset_n4": 0.25,
+        "win": 31,
+        "loss": 13,
+        "tie": 0,
+        "direction": "A4_better"
+      },
+      "lateauc_p1": {
+        "gain_4set_eq": 5.60039015178963e-06,
+        "ci95_lo": -0.0007173618411906879,
+        "ci95_hi": 0.0006757573921256605,
+        "p_signflip_dataset_n4": 1.0,
+        "win": 31,
+        "loss": 13,
+        "tie": 0,
+        "direction": "A4_better"
+      },
+      "fp100": {
+        "gain_4set_eq": 0.46517683471618,
+        "ci95_lo": 0.16154493326885194,
+        "ci95_hi": 0.8021787732115996,
+        "p_signflip_dataset_n4": 0.25,
+        "win": 13,
+        "loss": 7,
+        "tie": 24,
+        "direction": "A4_better"
+      },
+      "clean10": {
+        "gain_4set_eq": 0.03009259259259259,
+        "ci95_lo": -0.004629629629629629,
+        "ci95_hi": 0.07407407407407407,
+        "p_signflip_dataset_n4": 0.25,
+        "win": 4,
+        "loss": 1,
+        "tie": 39,
+        "direction": "A4_better"
+      }
+    },
+    "V": {
+      "dynerr": {
+        "gain_4set_eq": 0.00016487607434909377,
+        "ci95_lo": 0.00013433044988670634,
+        "ci95_hi": 0.0001940979899329789,
+        "p_signflip_dataset_n4": 0.125,
+        "win": 41,
+        "loss": 3,
+        "tie": 0,
+        "direction": "A4_better"
+      },
+      "lateauc_p1": {
+        "gain_4set_eq": 0.00018378421347337335,
+        "ci95_lo": -0.0007010480379225412,
+        "ci95_hi": 0.0009680024318540004,
+        "p_signflip_dataset_n4": 0.875,
+        "win": 35,
+        "loss": 9,
+        "tie": 0,
+        "direction": "A4_better"
+      },
+      "fp100": {
+        "gain_4set_eq": 0.3821429003063219,
+        "ci95_lo": -0.10177794715262112,
+        "ci95_hi": 0.9766794334495812,
+        "p_signflip_dataset_n4": 0.625,
+        "win": 13,
+        "loss": 11,
+        "tie": 20,
+        "direction": "A4_better"
+      },
+      "clean10": {
+        "gain_4set_eq": 0.03009259259259259,
+        "ci95_lo": -0.009259259259259259,
+        "ci95_hi": 0.0763888888888889,
+        "p_signflip_dataset_n4": 0.5,
+        "win": 5,
+        "loss": 1,
+        "tie": 38,
+        "direction": "A4_better"
+      }
+    },
+    "M": {
+      "dynerr": {
+        "gain_4set_eq": -6.394128043514989e-05,
+        "ci95_lo": -0.0001235734700727604,
+        "ci95_hi": -7.672836821897083e-06,
+        "p_signflip_dataset_n4": 0.75,
+        "win": 23,
+        "loss": 21,
+        "tie": 0,
+        "direction": "arm_better"
+      },
+      "lateauc_p1": {
+        "gain_4set_eq": -0.0022749496091482293,
+        "ci95_lo": -0.003289148265894699,
+        "ci95_hi": -0.001252183438042243,
+        "p_signflip_dataset_n4": 0.5,
+        "win": 24,
+        "loss": 20,
+        "tie": 0,
+        "direction": "arm_better"
+      },
+      "fp100": {
+        "gain_4set_eq": 0.6278214887522153,
+        "ci95_lo": -0.0018672610581675765,
+        "ci95_hi": 1.2791592465054533,
+        "p_signflip_dataset_n4": 0.25,
+        "win": 14,
+        "loss": 10,
+        "tie": 20,
+        "direction": "A4_better"
+      },
+      "clean10": {
+        "gain_4set_eq": 0.00925925925925926,
+        "ci95_lo": -0.013888888888888888,
+        "ci95_hi": 0.037037037037037035,
+        "p_signflip_dataset_n4": 0.5,
+        "win": 5,
+        "loss": 3,
+        "tie": 36,
+        "direction": "A4_better"
+      }
+    }
+  },
+  "note": "E8 A4(reused)对R/N/M/V/K/Q六对；dynerr主指标,检测fp100/clean10/lateauc/by10副。四集等权+机组聚类bootstrap CI+双侧符号翻转(n=4数据集,最小p=0.125,不能制造跨子集显著性)。A4vsA3同阶段E1另算并入七对Holm。M参数量±5%核对。"
+}

@@ -1,0 +1,16 @@
+F02 done max_diff= 0.0
+F05 done
+ family  n_valid_xv dropped_missing  n_healthy  n_early  xv_auc_max_corrected  xv_auc_mean_corrected  xv14_auc_archived_spurious  SmFan_auc  SmLPC_auc  SmHPC_auc
+  DS02          14                      26053     8138                0.4978                 0.4986                      0.4978     0.4967     0.5006     0.4928
+  DS04          14                      34169    13076                0.4921                 0.4998                      0.4921     0.5121     0.5040     0.4840
+   HPC          12         W31;W32     193315    47897                0.5030                 0.5022                      1.0000     0.5455     0.5267     0.4692
+HPTLPT          12         W31;W32     197121    43643                0.4968                 0.4972                      1.0000     0.5459     0.5281     0.4659
+F09 done; lib excluded= 3966 subseq= 32486
+              method      eval_period  seed  lateauc_p1  fp100   by10  clean10  dynerr
+        icl_knn_DS02       full_leaky 318.0      0.9359 0.8386 0.0000   0.0000  0.0072
+        icl_knn_DS02 subseq_corrected 318.0      0.9330 0.6137 0.0000   0.0000  0.0085
+icl_random_ctrl_DS02       full_leaky 318.0      0.9526 0.3484 0.3333   0.3333  0.0091
+icl_random_ctrl_DS02 subseq_corrected 318.0      0.9505 0.2046 0.2500   0.2500  0.0096
+        zs_from_DS02       full_leaky 318.0      0.9314 2.7930 0.5000   0.2500  0.0093
+        zs_from_DS02 subseq_corrected 318.0      0.9259 2.9422 0.5000   0.2500  0.0094
+SERVER FIXES DONE elapsed=26.3

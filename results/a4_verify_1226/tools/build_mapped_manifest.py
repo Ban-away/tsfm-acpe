@@ -6,9 +6,9 @@
     --out expected_local_manifest.csv --remote-only ../00_manifest/MANIFEST_remote_only.csv \
     [--exclude-report excluded.json]
 映射：runs/reused→04；logs/markers/orchestrate报告→02；脚本/配置/launch→01；
-a4_units→05；failed→06；summary/compare/nparams→07；checklist/cache_status→00。
-cache/ 为可再生资产仅入 MANIFEST_remote_only；auditor_cpu/（auditor 进行中）与
-__pycache__/ 本批排除并留痕。
+a4_units→05；failed→06；summary/compare/nparams→07；checklist/cache_status→00；
+auditor_cpu/→01_配置与代码快照/auditor_cpu（auditor 完成后远端工作目录忠实快照）。
+cache/ 为可再生资产仅入 MANIFEST_remote_only；__pycache__/ 排除并留痕。
 """
 import argparse
 import csv
@@ -18,7 +18,8 @@ import os
 DIR_MAP = {"runs": "04_逐种子权重与残差/runs",
            "reused": "04_逐种子权重与残差/reused",
            "logs": "02_原始日志/logs",
-           "markers": "02_原始日志/markers"}
+           "markers": "02_原始日志/markers",
+           "auditor_cpu": "01_配置与代码快照/auditor_cpu"}
 FILE_MAP = {
     "orchestrate_report.json": "02_原始日志",
     "vm_orchestrate_report.json": "02_原始日志",
@@ -42,8 +43,7 @@ FILE_MAP = {
     "cache_status.json": "00_manifest",
 }
 REMOTE_ONLY_PREFIX = {"cache": "可再生随机骨干特征缓存，仅SHA256清单不传输（沿用gemini_exp_1225归档先例）"}
-EXCLUDE_PREFIX = {"auditor_cpu": "auditor进行中，待其完成后单独回传整合",
-                  "__pycache__": "字节码缓存，按归档惯例排除"}
+EXCLUDE_PREFIX = {"__pycache__": "字节码缓存，按归档惯例排除"}
 
 
 def main():

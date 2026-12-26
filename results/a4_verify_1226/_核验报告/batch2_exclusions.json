@@ -1,0 +1,13 @@
+{
+  "excluded": [
+    {
+      "relpath": "__pycache__/a4_verify.cpython-312.pyc",
+      "reason": "字节码缓存，按归档惯例排除"
+    },
+    {
+      "relpath": "__pycache__/a4_verify_vm.cpython-312.pyc",
+      "reason": "字节码缓存，按归档惯例排除"
+    }
+  ],
+  "unmapped": []
+}
