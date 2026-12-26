@@ -1,0 +1,585 @@
+{
+  "summary": {
+    "num_reuse": 48,
+    "num_fail": 0,
+    "all_ok": true
+  },
+  "items": [
+    {
+      "tag": "DS02.A3_plusDQK_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/DS02.A3_plusDQK_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E1_attention_physics/DS02.A3_plusDQK_s123.res.npy",
+      "orig_sha256": "7cae17728465f223c19bd25e015611fba2a5853ddf95c823d33808abcdf9a486",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS02.A3_plusDQK_s123.res.npy": true,
+        "copy:DS02.A3_plusDQK_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS02.A3_plusDQK_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/DS02.A3_plusDQK_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E1_attention_physics/DS02.A3_plusDQK_s42.res.npy",
+      "orig_sha256": "99851b97e0d6f3e4454914ab411a7147a952e14e1060fd9374d2efa2485c91f8",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS02.A3_plusDQK_s42.res.npy": true,
+        "copy:DS02.A3_plusDQK_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS02.A3_plusDQK_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/DS02.A3_plusDQK_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E1_attention_physics/DS02.A3_plusDQK_s789.res.npy",
+      "orig_sha256": "5af1059046279fc329c6f335b78b168f5922a1af88c7f82d3ef257910670c786",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS02.A3_plusDQK_s789.res.npy": true,
+        "copy:DS02.A3_plusDQK_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS02.A4_plusDQKS_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS02.A4_plusDQKS_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/DS02.A4_plusDQKS_s123.res.npy",
+      "orig_sha256": "2dbc3ddb02cf27948121b0b619ed9730a050226c968ff869e34ac9dd58d31bf8",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS02.A4_plusDQKS_s123.res.npy": true,
+        "copy:DS02.A4_plusDQKS_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS02.A4_plusDQKS_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS02.A4_plusDQKS_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/DS02.A4_plusDQKS_s42.res.npy",
+      "orig_sha256": "4db9e5f61e76bc23e23f42019831fa750d88c415ad4478dd09045f0a78920bdc",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS02.A4_plusDQKS_s42.res.npy": true,
+        "copy:DS02.A4_plusDQKS_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS02.A4_plusDQKS_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS02.A4_plusDQKS_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/DS02.A4_plusDQKS_s789.res.npy",
+      "orig_sha256": "d5aa91d38ceba91ff45d2ffbf2996e2e7d3be33884577ec46f017599044402d8",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS02.A4_plusDQKS_s789.res.npy": true,
+        "copy:DS02.A4_plusDQKS_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS02.B4_hyper_ssm_attn_chronos2_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/DS02.B4_hyper_ssm_attn_chronos2_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E2_slow_fast/DS02.B4_hyper_ssm_attn_chronos2_s123.res.npy",
+      "orig_sha256": "3bdd00282ef4f7b1b27d736f407ce4498c9221f6665ea52179084c66a4a7b817",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS02.B4_hyper_ssm_attn_chronos2_s123.res.npy": true,
+        "copy:DS02.B4_hyper_ssm_attn_chronos2_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS02.B4_hyper_ssm_attn_chronos2_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/DS02.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E2_slow_fast/DS02.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+      "orig_sha256": "0681d9c0770dee3e01ad179e083fd827d27ca14fb2c6c578c9ce1b98ccc05276",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS02.B4_hyper_ssm_attn_chronos2_s42.res.npy": true,
+        "copy:DS02.B4_hyper_ssm_attn_chronos2_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS02.B4_hyper_ssm_attn_chronos2_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/DS02.B4_hyper_ssm_attn_chronos2_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E2_slow_fast/DS02.B4_hyper_ssm_attn_chronos2_s789.res.npy",
+      "orig_sha256": "a83a03000fcf4aff8c6833cc35fcb5533824690becc06e5f31bf9d2f1cefb20c",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS02.B4_hyper_ssm_attn_chronos2_s789.res.npy": true,
+        "copy:DS02.B4_hyper_ssm_attn_chronos2_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS02.full_zero_withD_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS02.full_zero_withD_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/DS02.full_zero_withD_s123.res.npy",
+      "orig_sha256": "0346ffae92efb3139c03391c4f0437d72a8fba1e06fdd81eddccba127b9a1445",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS02.full_zero_withD_s123.res.npy": true,
+        "copy:DS02.full_zero_withD_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS02.full_zero_withD_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS02.full_zero_withD_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/DS02.full_zero_withD_s42.res.npy",
+      "orig_sha256": "4ce9f2ccccb60f7f7e6d5414be373ee3776e1c3f22944c3bb64b188644919e27",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS02.full_zero_withD_s42.res.npy": true,
+        "copy:DS02.full_zero_withD_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS02.full_zero_withD_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS02.full_zero_withD_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/DS02.full_zero_withD_s789.res.npy",
+      "orig_sha256": "45a3ea084df74620a0bd9dfe8403e4d397f06f7af1bf1fdc5fe0b325ed37a993",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS02.full_zero_withD_s789.res.npy": true,
+        "copy:DS02.full_zero_withD_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS04.A3_plusDQK_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/DS04.A3_plusDQK_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E1_attention_physics/DS04.A3_plusDQK_s123.res.npy",
+      "orig_sha256": "153b75f9bf70a03eb16b15dcd3da7bccea3c9fd8da5fa1da1d7a059fc3cd4f94",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS04.A3_plusDQK_s123.res.npy": true,
+        "copy:DS04.A3_plusDQK_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS04.A3_plusDQK_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/DS04.A3_plusDQK_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E1_attention_physics/DS04.A3_plusDQK_s42.res.npy",
+      "orig_sha256": "92fa08f574ee41f590391146de62371b831c96b4b9577b517f7c8ed0453aec48",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS04.A3_plusDQK_s42.res.npy": true,
+        "copy:DS04.A3_plusDQK_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS04.A3_plusDQK_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/DS04.A3_plusDQK_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E1_attention_physics/DS04.A3_plusDQK_s789.res.npy",
+      "orig_sha256": "24a528e01c859810ef4e53e875e94cdbaa7aa8739673d9733861257e936d7703",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS04.A3_plusDQK_s789.res.npy": true,
+        "copy:DS04.A3_plusDQK_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS04.A4_plusDQKS_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS04.A4_plusDQKS_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/DS04.A4_plusDQKS_s123.res.npy",
+      "orig_sha256": "ee03713bad7dc0e59d2a14af02ec4ee7e7cb437022d4a180e4e0848fd6401eab",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS04.A4_plusDQKS_s123.res.npy": true,
+        "copy:DS04.A4_plusDQKS_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS04.A4_plusDQKS_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS04.A4_plusDQKS_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/DS04.A4_plusDQKS_s42.res.npy",
+      "orig_sha256": "27af682c0853e1902c622ef782b03707d53f913d4ca6a244051b987800d7f2eb",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS04.A4_plusDQKS_s42.res.npy": true,
+        "copy:DS04.A4_plusDQKS_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS04.A4_plusDQKS_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS04.A4_plusDQKS_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/DS04.A4_plusDQKS_s789.res.npy",
+      "orig_sha256": "1ee79c37604cff88f5422c120ba79c509036cd4e9c8206b2b57a151d16f2306b",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS04.A4_plusDQKS_s789.res.npy": true,
+        "copy:DS04.A4_plusDQKS_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS04.B4_hyper_ssm_attn_chronos2_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/DS04.B4_hyper_ssm_attn_chronos2_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E2_slow_fast/DS04.B4_hyper_ssm_attn_chronos2_s123.res.npy",
+      "orig_sha256": "72f15e373e765a2e208a9644bf806a7c049c4d21849114e7923636a49e65c016",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS04.B4_hyper_ssm_attn_chronos2_s123.res.npy": true,
+        "copy:DS04.B4_hyper_ssm_attn_chronos2_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS04.B4_hyper_ssm_attn_chronos2_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/DS04.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E2_slow_fast/DS04.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+      "orig_sha256": "6b13822118fbacacae2131fbe9171b380817bd4f33cf09fd48c6507c7289004f",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS04.B4_hyper_ssm_attn_chronos2_s42.res.npy": true,
+        "copy:DS04.B4_hyper_ssm_attn_chronos2_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS04.B4_hyper_ssm_attn_chronos2_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/DS04.B4_hyper_ssm_attn_chronos2_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E2_slow_fast/DS04.B4_hyper_ssm_attn_chronos2_s789.res.npy",
+      "orig_sha256": "23904edaac08758780b1b0e4282efbb508c9c8f6eb175cc57e8b0f495250274e",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS04.B4_hyper_ssm_attn_chronos2_s789.res.npy": true,
+        "copy:DS04.B4_hyper_ssm_attn_chronos2_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS04.full_zero_withD_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS04.full_zero_withD_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/DS04.full_zero_withD_s123.res.npy",
+      "orig_sha256": "c78f2fc5c10aea841f2e304d9c6233febe3017837b3ea8bff278fd1c6fe7fe03",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS04.full_zero_withD_s123.res.npy": true,
+        "copy:DS04.full_zero_withD_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS04.full_zero_withD_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS04.full_zero_withD_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/DS04.full_zero_withD_s42.res.npy",
+      "orig_sha256": "316d5b31efa16d61c7b04c748aac45a2ea38aa3dd587aafd23192731432c6818",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS04.full_zero_withD_s42.res.npy": true,
+        "copy:DS04.full_zero_withD_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "DS04.full_zero_withD_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS04.full_zero_withD_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/DS04.full_zero_withD_s789.res.npy",
+      "orig_sha256": "f20a242eb7bea68f344b675328462a1ef713fe2d3bbab40f34474ea0a8eefd44",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:DS04.full_zero_withD_s789.res.npy": true,
+        "copy:DS04.full_zero_withD_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPC.A3_plusDQK_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/HPC.A3_plusDQK_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E1_attention_physics/HPC.A3_plusDQK_s123.res.npy",
+      "orig_sha256": "17deb20637bcdd7c407675567d4e24a9c69e8e8190adca24d725b60088bdb13f",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPC.A3_plusDQK_s123.res.npy": true,
+        "copy:HPC.A3_plusDQK_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPC.A3_plusDQK_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/HPC.A3_plusDQK_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E1_attention_physics/HPC.A3_plusDQK_s42.res.npy",
+      "orig_sha256": "63e9d141ea7e25a99e8c950a49eea886140c44a50a912b7a92c49ba947b39124",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPC.A3_plusDQK_s42.res.npy": true,
+        "copy:HPC.A3_plusDQK_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPC.A3_plusDQK_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/HPC.A3_plusDQK_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E1_attention_physics/HPC.A3_plusDQK_s789.res.npy",
+      "orig_sha256": "3dcfa332a64625e816c33ca0b6a8601bafb2e25fc5081927ee8d6ac10a8a1bad",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPC.A3_plusDQK_s789.res.npy": true,
+        "copy:HPC.A3_plusDQK_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPC.A4_plusDQKS_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPC.A4_plusDQKS_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/HPC.A4_plusDQKS_s123.res.npy",
+      "orig_sha256": "eed9af424b2884d06ea5bb636f52e5c5970e25f7635d4957324913cd69de47a6",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPC.A4_plusDQKS_s123.res.npy": true,
+        "copy:HPC.A4_plusDQKS_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPC.A4_plusDQKS_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPC.A4_plusDQKS_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/HPC.A4_plusDQKS_s42.res.npy",
+      "orig_sha256": "8fd0bc5d38dfae35c3100e0163e5cd95551e32a1c41af1ac1ef4d131bcd76816",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPC.A4_plusDQKS_s42.res.npy": true,
+        "copy:HPC.A4_plusDQKS_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPC.A4_plusDQKS_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPC.A4_plusDQKS_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/HPC.A4_plusDQKS_s789.res.npy",
+      "orig_sha256": "6f6944d2ec757fe4bfa55007a050965c0407b89147c285e24b79cf19892c532a",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPC.A4_plusDQKS_s789.res.npy": true,
+        "copy:HPC.A4_plusDQKS_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPC.B4_hyper_ssm_attn_chronos2_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/HPC.B4_hyper_ssm_attn_chronos2_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E2_slow_fast/HPC.B4_hyper_ssm_attn_chronos2_s123.res.npy",
+      "orig_sha256": "f8e72f278914b2c37aae62e93a27adf31a8954f207e414b28f9bc57d4e014ff2",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPC.B4_hyper_ssm_attn_chronos2_s123.res.npy": true,
+        "copy:HPC.B4_hyper_ssm_attn_chronos2_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPC.B4_hyper_ssm_attn_chronos2_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/HPC.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E2_slow_fast/HPC.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+      "orig_sha256": "103387645a1829e96bfb34904ce4cecbf735b462e2d46e0e44a5f47484826e77",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPC.B4_hyper_ssm_attn_chronos2_s42.res.npy": true,
+        "copy:HPC.B4_hyper_ssm_attn_chronos2_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPC.B4_hyper_ssm_attn_chronos2_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/HPC.B4_hyper_ssm_attn_chronos2_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E2_slow_fast/HPC.B4_hyper_ssm_attn_chronos2_s789.res.npy",
+      "orig_sha256": "00f5e2ea3fb151289e200567fa286aab8651d9998c88611b57c96f12e50b54fa",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPC.B4_hyper_ssm_attn_chronos2_s789.res.npy": true,
+        "copy:HPC.B4_hyper_ssm_attn_chronos2_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPC.full_zero_withD_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPC.full_zero_withD_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/HPC.full_zero_withD_s123.res.npy",
+      "orig_sha256": "1d52887da1be4323dbc318535ca27370cacbbe259fc651e31368915b3a092b10",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPC.full_zero_withD_s123.res.npy": true,
+        "copy:HPC.full_zero_withD_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPC.full_zero_withD_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPC.full_zero_withD_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/HPC.full_zero_withD_s42.res.npy",
+      "orig_sha256": "cb06cb906ae00f7f5b69698619a808012c8a5a60cfead4bb10200f734e59a351",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPC.full_zero_withD_s42.res.npy": true,
+        "copy:HPC.full_zero_withD_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPC.full_zero_withD_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPC.full_zero_withD_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/HPC.full_zero_withD_s789.res.npy",
+      "orig_sha256": "5c82366ef8dcd775024b6dec1583724d082fef21c77563aa33cb01931b65121a",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPC.full_zero_withD_s789.res.npy": true,
+        "copy:HPC.full_zero_withD_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPTLPT.A3_plusDQK_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/HPTLPT.A3_plusDQK_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E1_attention_physics/HPTLPT.A3_plusDQK_s123.res.npy",
+      "orig_sha256": "429e878a58025c34766746fb44571000f5cf9e8b9bdd506da0f6e041c8016ff3",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPTLPT.A3_plusDQK_s123.res.npy": true,
+        "copy:HPTLPT.A3_plusDQK_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPTLPT.A3_plusDQK_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/HPTLPT.A3_plusDQK_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E1_attention_physics/HPTLPT.A3_plusDQK_s42.res.npy",
+      "orig_sha256": "5acc955067bc6ac929c353646b111fa054a574154c0521cbd89973091ffa993a",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPTLPT.A3_plusDQK_s42.res.npy": true,
+        "copy:HPTLPT.A3_plusDQK_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPTLPT.A3_plusDQK_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/HPTLPT.A3_plusDQK_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E1_attention_physics/HPTLPT.A3_plusDQK_s789.res.npy",
+      "orig_sha256": "72b16ab0172e77e8512582c388c43bcad18a113a25015c0eac5f97f9253ee720",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPTLPT.A3_plusDQK_s789.res.npy": true,
+        "copy:HPTLPT.A3_plusDQK_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPTLPT.A4_plusDQKS_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPTLPT.A4_plusDQKS_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/HPTLPT.A4_plusDQKS_s123.res.npy",
+      "orig_sha256": "8d9df5f92c2d3a4de6e93d0e533f4c98e51253be7cffa625a67210501dc69af0",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPTLPT.A4_plusDQKS_s123.res.npy": true,
+        "copy:HPTLPT.A4_plusDQKS_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPTLPT.A4_plusDQKS_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPTLPT.A4_plusDQKS_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/HPTLPT.A4_plusDQKS_s42.res.npy",
+      "orig_sha256": "635f0fbc17b24045e697f09674334c06fb71c0d87e92e4fb32566c5b92b942bf",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPTLPT.A4_plusDQKS_s42.res.npy": true,
+        "copy:HPTLPT.A4_plusDQKS_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPTLPT.A4_plusDQKS_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPTLPT.A4_plusDQKS_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/HPTLPT.A4_plusDQKS_s789.res.npy",
+      "orig_sha256": "8ec68892850dd5c00c90d1253b0aa481458121deb476c303b392b67028dbfe8a",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPTLPT.A4_plusDQKS_s789.res.npy": true,
+        "copy:HPTLPT.A4_plusDQKS_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPTLPT.B4_hyper_ssm_attn_chronos2_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/HPTLPT.B4_hyper_ssm_attn_chronos2_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E2_slow_fast/HPTLPT.B4_hyper_ssm_attn_chronos2_s123.res.npy",
+      "orig_sha256": "962163bd29b7b6a34f2f87a7b73b4b58417e16f984d7008c5ea5e64b8b172fa9",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPTLPT.B4_hyper_ssm_attn_chronos2_s123.res.npy": true,
+        "copy:HPTLPT.B4_hyper_ssm_attn_chronos2_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPTLPT.B4_hyper_ssm_attn_chronos2_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/HPTLPT.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E2_slow_fast/HPTLPT.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+      "orig_sha256": "18c184b8b8d5476a551f7ab2b45ed6bd36e83dba2e3c194a25380eedf90b360d",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPTLPT.B4_hyper_ssm_attn_chronos2_s42.res.npy": true,
+        "copy:HPTLPT.B4_hyper_ssm_attn_chronos2_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPTLPT.B4_hyper_ssm_attn_chronos2_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/HPTLPT.B4_hyper_ssm_attn_chronos2_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E2_slow_fast/HPTLPT.B4_hyper_ssm_attn_chronos2_s789.res.npy",
+      "orig_sha256": "208fc874aaefee601d7e54a7e8f2657f1f9851899b9b2aea0add1ea126d8b18c",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPTLPT.B4_hyper_ssm_attn_chronos2_s789.res.npy": true,
+        "copy:HPTLPT.B4_hyper_ssm_attn_chronos2_s789.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPTLPT.full_zero_withD_s123",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPTLPT.full_zero_withD_s123.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/HPTLPT.full_zero_withD_s123.res.npy",
+      "orig_sha256": "4d5662ff81fd692f6fd833a13f6dc4751ede1f7926b8e7f569030cbc87751119",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPTLPT.full_zero_withD_s123.res.npy": true,
+        "copy:HPTLPT.full_zero_withD_s123.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPTLPT.full_zero_withD_s42",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPTLPT.full_zero_withD_s42.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/HPTLPT.full_zero_withD_s42.res.npy",
+      "orig_sha256": "2f264c6124d846cfbaf1758944576a7ef92fc8315e9a6213ad275da4444cc969",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPTLPT.full_zero_withD_s42.res.npy": true,
+        "copy:HPTLPT.full_zero_withD_s42.unit.csv": true
+      },
+      "all_ok": true
+    },
+    {
+      "tag": "HPTLPT.full_zero_withD_s789",
+      "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPTLPT.full_zero_withD_s789.res.npy",
+      "local_original": "方案与实验\\03_评审与修订\\Gemini方案改造_20261225\\results\\E8_final/e8_champions/HPTLPT.full_zero_withD_s789.res.npy",
+      "orig_sha256": "82c3c59b4255981dd90a38eab9eb61474d742cea99d12c7f4f7a463c73558c28",
+      "checks": {
+        "orig_matches_source_sha": true,
+        "copy:HPTLPT.full_zero_withD_s789.res.npy": true,
+        "copy:HPTLPT.full_zero_withD_s789.unit.csv": true
+      },
+      "all_ok": true
+    }
+  ]
+}

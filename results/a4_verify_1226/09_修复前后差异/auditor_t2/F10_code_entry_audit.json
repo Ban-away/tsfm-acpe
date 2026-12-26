@@ -1,0 +1,27 @@
+{
+  "E2_six_arms_results": [
+    "B0_pure_lpv_ssm",
+    "B1_random_hyper_ssm",
+    "B2_concat_ssm_chronos2",
+    "B3_hyper_ssm_chronos2",
+    "B4_hyper_ssm_attn_chronos2",
+    "B5_flagship_BAD_chronos2"
+  ],
+  "E2_n_arms": 6,
+  "E1_stage_labels_results": [
+    "A0_base",
+    "A1_plusD",
+    "A2_plusDQ",
+    "A3_plusDQK",
+    "A4_plusDQKS",
+    "A5_full_phys",
+    "A6_full_noTSFM"
+  ],
+  "E1_n_arms": 7,
+  "LoRA_code_mentions": 0,
+  "LoRA_claimed": false,
+  "LoRA_note": "E2六臂为B0-B5(无LoRA臂)；设计稿所列LoRA未在E2实现/执行，不写完成(若宣称才补)。",
+  "E4_fixed_test_event_budget": "budget_fp100为验证目标预算,测试fp100为实测,分开(见F06)。",
+  "code_entry_cleanup": "03_run_e1用A0-A6阶段标签;04_run_e2用B0-B5六臂;06_run_e4按预算阈值;入口与结果臂一致。",
+  "note": "代码入口清理审计：E2六臂/E1阶段标签与逐跑结果一致；LoRA未实现不宣称；E4验证预算与测试事件率分开。不重训。"
+}

@@ -1,0 +1,2 @@
+[a4_verify 08:49:49] start DS04.A4_eqcap_nonneg_s123 kind=V backbone=chronos2 participating=141025 total=141153 CUDA_VISIBLE_DEVICES=2
+[a4_verify 08:50:09] done DS04.A4_eqcap_nonneg_s123 best_epoch=10 participating=141025 diverged=False

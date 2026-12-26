@@ -1,0 +1,2 @@
+[a4_verify 08:42:13] start DS02.A4_no_tsfm_s789 backbone=none n_params=137057 device=cuda CUDA_VISIBLE_DEVICES=4
+[a4_verify 08:42:26] done DS02.A4_no_tsfm_s789 best_epoch=10 best_val=0.578960 diverged=False

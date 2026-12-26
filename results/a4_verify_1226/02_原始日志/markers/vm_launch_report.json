@@ -1,0 +1,194 @@
+[
+  {
+    "kind": "train_vm",
+    "tag": "HPTLPT.A4_eqcap_nonneg_s123",
+    "gpu": "3",
+    "pid": 4453,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_eqcap_nonneg_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam HPTLPT --arm A4_eqcap_nonneg --seed 123"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "HPTLPT.A4_plain_xattn_s42",
+    "gpu": "2",
+    "pid": 4458,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_plain_xattn_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam HPTLPT --arm A4_plain_xattn --seed 42"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "HPTLPT.A4_eqcap_nonneg_s789",
+    "gpu": "4",
+    "pid": 4455,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_eqcap_nonneg_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam HPTLPT --arm A4_eqcap_nonneg --seed 789"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "HPTLPT.A4_eqcap_nonneg_s42",
+    "gpu": "2",
+    "pid": 4452,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_eqcap_nonneg_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam HPTLPT --arm A4_eqcap_nonneg --seed 42"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "HPC.A4_eqcap_nonneg_s42",
+    "gpu": "4",
+    "pid": 4461,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_eqcap_nonneg_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam HPC --arm A4_eqcap_nonneg --seed 42"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "HPTLPT.A4_plain_xattn_s123",
+    "gpu": "3",
+    "pid": 4462,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_plain_xattn_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam HPTLPT --arm A4_plain_xattn --seed 123"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "HPC.A4_eqcap_nonneg_s123",
+    "gpu": "2",
+    "pid": 4464,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_eqcap_nonneg_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam HPC --arm A4_eqcap_nonneg --seed 123"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "HPC.A4_eqcap_nonneg_s789",
+    "gpu": "3",
+    "pid": 4466,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_eqcap_nonneg_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam HPC --arm A4_eqcap_nonneg --seed 789"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "HPC.A4_plain_xattn_s42",
+    "gpu": "4",
+    "pid": 4468,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_plain_xattn_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam HPC --arm A4_plain_xattn --seed 42"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "HPC.A4_plain_xattn_s123",
+    "gpu": "3",
+    "pid": 4633,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_plain_xattn_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam HPC --arm A4_plain_xattn --seed 123"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "HPTLPT.A4_plain_xattn_s789",
+    "gpu": "2",
+    "pid": 4634,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_plain_xattn_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam HPTLPT --arm A4_plain_xattn --seed 789"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "DS04.A4_eqcap_nonneg_s789",
+    "gpu": "3",
+    "pid": 4636,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_eqcap_nonneg_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam DS04 --arm A4_eqcap_nonneg --seed 789"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "DS04.A4_eqcap_nonneg_s42",
+    "gpu": "2",
+    "pid": 4646,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_eqcap_nonneg_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam DS04 --arm A4_eqcap_nonneg --seed 42"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "HPC.A4_plain_xattn_s789",
+    "gpu": "4",
+    "pid": 4648,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_plain_xattn_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam HPC --arm A4_plain_xattn --seed 789"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "DS04.A4_plain_xattn_s789",
+    "gpu": "2",
+    "pid": 4657,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_plain_xattn_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam DS04 --arm A4_plain_xattn --seed 789"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "DS02.A4_eqcap_nonneg_s42",
+    "gpu": "3",
+    "pid": 4677,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_eqcap_nonneg_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam DS02 --arm A4_eqcap_nonneg --seed 42"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "DS04.A4_plain_xattn_s42",
+    "gpu": "4",
+    "pid": 4679,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_plain_xattn_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam DS04 --arm A4_plain_xattn --seed 42"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "DS04.A4_plain_xattn_s123",
+    "gpu": "4",
+    "pid": 4695,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_plain_xattn_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam DS04 --arm A4_plain_xattn --seed 123"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "DS02.A4_eqcap_nonneg_s123",
+    "gpu": "3",
+    "pid": 4706,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_eqcap_nonneg_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam DS02 --arm A4_eqcap_nonneg --seed 123"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "DS02.A4_eqcap_nonneg_s789",
+    "gpu": "3",
+    "pid": 4709,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_eqcap_nonneg_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam DS02 --arm A4_eqcap_nonneg --seed 789"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "DS04.A4_eqcap_nonneg_s123",
+    "gpu": "2",
+    "pid": 4711,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_eqcap_nonneg_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam DS04 --arm A4_eqcap_nonneg --seed 123"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "DS02.A4_plain_xattn_s123",
+    "gpu": "2",
+    "pid": 4714,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_plain_xattn_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam DS02 --arm A4_plain_xattn --seed 123"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "DS02.A4_plain_xattn_s42",
+    "gpu": "4",
+    "pid": 4737,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_plain_xattn_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam DS02 --arm A4_plain_xattn --seed 42"
+  },
+  {
+    "kind": "train_vm",
+    "tag": "DS02.A4_plain_xattn_s789",
+    "gpu": "4",
+    "pid": 4747,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_plain_xattn_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify_vm.py --mode run --fam DS02 --arm A4_plain_xattn --seed 789"
+  }
+]

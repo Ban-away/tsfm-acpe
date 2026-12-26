@@ -1,0 +1,1210 @@
+{
+  "summary": {
+    "num_files": 120,
+    "num_bad": 0,
+    "all_ok": true,
+    "numpy_version": "2.3.2"
+  },
+  "files": [
+    {
+      "path": "runs/DS02.A4_de_K_s123.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_de_K_s42.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_de_K_s789.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_de_Q_s123.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_de_Q_s42.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_de_Q_s789.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_eqcap_nonneg_s123.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_eqcap_nonneg_s42.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_eqcap_nonneg_s789.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_no_tsfm_s123.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_no_tsfm_s42.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_no_tsfm_s789.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_plain_xattn_s123.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_plain_xattn_s42.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_plain_xattn_s789.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_random_same_arch_s123.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_random_same_arch_s42.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS02.A4_random_same_arch_s789.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_de_K_s123.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_de_K_s42.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_de_K_s789.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_de_Q_s123.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_de_Q_s42.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_de_Q_s789.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_eqcap_nonneg_s123.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_eqcap_nonneg_s42.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_eqcap_nonneg_s789.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_no_tsfm_s123.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_no_tsfm_s42.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_no_tsfm_s789.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_plain_xattn_s123.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_plain_xattn_s42.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_plain_xattn_s789.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_random_same_arch_s123.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_random_same_arch_s42.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/DS04.A4_random_same_arch_s789.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_de_K_s123.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_de_K_s42.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_de_K_s789.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_de_Q_s123.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_de_Q_s42.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_de_Q_s789.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_eqcap_nonneg_s123.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_eqcap_nonneg_s42.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_eqcap_nonneg_s789.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_no_tsfm_s123.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_no_tsfm_s42.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_no_tsfm_s789.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_plain_xattn_s123.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_plain_xattn_s42.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_plain_xattn_s789.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_random_same_arch_s123.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_random_same_arch_s42.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPC.A4_random_same_arch_s789.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_de_K_s123.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_de_K_s42.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_de_K_s789.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_de_Q_s123.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_de_Q_s42.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_de_Q_s789.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_eqcap_nonneg_s123.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_eqcap_nonneg_s42.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_eqcap_nonneg_s789.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_no_tsfm_s123.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_no_tsfm_s42.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_no_tsfm_s789.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_plain_xattn_s123.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_plain_xattn_s42.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_plain_xattn_s789.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_random_same_arch_s123.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_random_same_arch_s42.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "runs/HPTLPT.A4_random_same_arch_s789.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS02.A3_plusDQK_s123.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS02.A3_plusDQK_s42.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS02.A3_plusDQK_s789.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS02.A4_plusDQKS_s123.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS02.A4_plusDQKS_s42.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS02.A4_plusDQKS_s789.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS02.B4_hyper_ssm_attn_chronos2_s123.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS02.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS02.B4_hyper_ssm_attn_chronos2_s789.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS02.full_zero_withD_s123.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS02.full_zero_withD_s42.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS02.full_zero_withD_s789.res.npy",
+      "shape": [
+        36452,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS04.A3_plusDQK_s123.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS04.A3_plusDQK_s42.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS04.A3_plusDQK_s789.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS04.A4_plusDQKS_s123.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS04.A4_plusDQKS_s42.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS04.A4_plusDQKS_s789.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS04.B4_hyper_ssm_attn_chronos2_s123.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS04.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS04.B4_hyper_ssm_attn_chronos2_s789.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS04.full_zero_withD_s123.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS04.full_zero_withD_s42.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/DS04.full_zero_withD_s789.res.npy",
+      "shape": [
+        63205,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPC.A3_plusDQK_s123.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPC.A3_plusDQK_s42.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPC.A3_plusDQK_s789.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPC.A4_plusDQKS_s123.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPC.A4_plusDQKS_s42.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPC.A4_plusDQKS_s789.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPC.B4_hyper_ssm_attn_chronos2_s123.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPC.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPC.B4_hyper_ssm_attn_chronos2_s789.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPC.full_zero_withD_s123.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPC.full_zero_withD_s42.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPC.full_zero_withD_s789.res.npy",
+      "shape": [
+        236622,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPTLPT.A3_plusDQK_s123.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPTLPT.A3_plusDQK_s42.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPTLPT.A3_plusDQK_s789.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPTLPT.A4_plusDQKS_s123.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPTLPT.A4_plusDQKS_s42.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPTLPT.A4_plusDQKS_s789.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPTLPT.B4_hyper_ssm_attn_chronos2_s123.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPTLPT.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPTLPT.B4_hyper_ssm_attn_chronos2_s789.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPTLPT.full_zero_withD_s123.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPTLPT.full_zero_withD_s42.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    },
+    {
+      "path": "reused/HPTLPT.full_zero_withD_s789.res.npy",
+      "shape": [
+        222545,
+        5
+      ],
+      "dtype": "float32",
+      "finite_ok": true,
+      "load_ok": true
+    }
+  ]
+}

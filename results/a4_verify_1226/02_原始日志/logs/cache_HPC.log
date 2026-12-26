@@ -1,0 +1,2 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5311.10it/s]
+[a4_verify 08:53:37] cache HPC done shape=(341247, 4, 9, 32) elapsed=804.7s

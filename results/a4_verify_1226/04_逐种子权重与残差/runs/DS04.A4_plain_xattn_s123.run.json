@@ -1,0 +1,58 @@
+{
+  "tag": "DS04.A4_plain_xattn_s123",
+  "meta": {
+    "best_epoch": 12,
+    "best_val": 0.6101634407043457,
+    "diverged": false,
+    "n_params": 141005,
+    "arm": "A4_plain_xattn",
+    "kind": "M",
+    "backbone": "chronos2",
+    "fam": "DS04",
+    "seed": 123,
+    "participating_params": 141005,
+    "total_params": 141005,
+    "pca_dim": 32,
+    "seed_before_model_init": true,
+    "protocol": {
+      "epochs": 12,
+      "batch_size": 384,
+      "lr": 0.003,
+      "weight_decay": 0.001,
+      "grad_clip": 1.0,
+      "scheduler": "cosine",
+      "loss": "L1",
+      "val_subset_k": 1200,
+      "val_subset_seed": 42,
+      "eval": "va+te",
+      "num_workers": 0,
+      "seed_before_model_init": true,
+      "head": {
+        "in_tsfm_dim": 32,
+        "d_model": 128,
+        "n_heads": 4,
+        "n_resp": 5,
+        "cdyn_dim": 56
+      }
+    },
+    "cuda_visible_devices": "4",
+    "argv": [
+      "/root/autodl-tmp/a4_verify_1226/a4_verify_vm.py",
+      "--mode",
+      "run",
+      "--fam",
+      "DS04",
+      "--arm",
+      "A4_plain_xattn",
+      "--seed",
+      "123"
+    ],
+    "cwd": "/root/autodl-tmp/a4_verify_1226"
+  },
+  "sha256": {
+    "DS04.A4_plain_xattn_s123.res.npy": "def6aff90601e353f00ac880e2e6b5d015834732c44ae4ad2340e1e5605c931d",
+    "DS04.A4_plain_xattn_s123.pt": "9bc38e4cff3defe3c756a5592a0689e3ca60366b3e18a490e6b455a110592b34",
+    "DS04.A4_plain_xattn_s123.unit.csv": "68862d88b3adfca84b3f595f0a529d02695ef6d023c85a277f4bfab47a75a668"
+  },
+  "diverged": false
+}

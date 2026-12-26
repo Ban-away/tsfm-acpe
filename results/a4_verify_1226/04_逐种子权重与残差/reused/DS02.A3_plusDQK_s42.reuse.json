@@ -1,0 +1,11 @@
+{
+  "tag": "DS02.A3_plusDQK_s42",
+  "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/DS02.A3_plusDQK_s42.res.npy",
+  "source_sha256": "99851b97e0d6f3e4454914ab411a7147a952e14e1060fd9374d2efa2485c91f8",
+  "dst_sha256": {
+    "DS02.A3_plusDQK_s42.res.npy": "99851b97e0d6f3e4454914ab411a7147a952e14e1060fd9374d2efa2485c91f8",
+    "DS02.A3_plusDQK_s42.unit.csv": "67ebb316d35979978dd5fe313a49a684600e416c433c1bb05848e4b286b6637a"
+  },
+  "metrics_match_source": true,
+  "max_abs_diff": 0.0
+}

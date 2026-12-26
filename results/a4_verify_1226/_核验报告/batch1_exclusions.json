@@ -1,0 +1,325 @@
+{
+  "excluded": [
+    {
+      "relpath": "__pycache__/a4_verify.cpython-312.pyc",
+      "reason": "字节码缓存，按归档惯例排除"
+    },
+    {
+      "relpath": "__pycache__/a4_verify_vm.cpython-312.pyc",
+      "reason": "字节码缓存，按归档惯例排除"
+    },
+    {
+      "relpath": "auditor_cpu/fix_server.nohup",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/fix_server.py",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/fixes/F02_c2_mask_perturbation.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/fixes/F05_Xv_corrected.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/fixes/F09_E6_ICL_leak_fix_comparison.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/fixes/F09_E6_source_archive_manifest.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/fixes/SUMMARY_server.json",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/fixes/e6_source_archive/DS02.B3_s123.healthy_ref_res.npy",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/fixes/e6_source_archive/DS02.B3_s42.healthy_ref_res.npy",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/fixes/e6_source_archive/DS02.B3_s789.healthy_ref_res.npy",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/intervene.log",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/intervene.nohup",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/intervene.py",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS02.A4_plusDQKS_s123.attn_uniform.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS02.A4_plusDQKS_s123.baseline.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS02.A4_plusDQKS_s123.no_decay.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS02.A4_plusDQKS_s123.sign_zero.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS02.A4_plusDQKS_s42.attn_uniform.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS02.A4_plusDQKS_s42.baseline.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS02.A4_plusDQKS_s42.no_decay.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS02.A4_plusDQKS_s42.sign_zero.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS02.A4_plusDQKS_s789.attn_uniform.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS02.A4_plusDQKS_s789.baseline.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS02.A4_plusDQKS_s789.no_decay.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS02.A4_plusDQKS_s789.sign_zero.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS04.A4_plusDQKS_s123.attn_uniform.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS04.A4_plusDQKS_s123.baseline.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS04.A4_plusDQKS_s123.no_decay.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS04.A4_plusDQKS_s123.sign_zero.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS04.A4_plusDQKS_s42.attn_uniform.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS04.A4_plusDQKS_s42.baseline.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS04.A4_plusDQKS_s42.no_decay.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS04.A4_plusDQKS_s42.sign_zero.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS04.A4_plusDQKS_s789.attn_uniform.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS04.A4_plusDQKS_s789.baseline.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS04.A4_plusDQKS_s789.no_decay.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/DS04.A4_plusDQKS_s789.sign_zero.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPC.A4_plusDQKS_s123.attn_uniform.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPC.A4_plusDQKS_s123.baseline.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPC.A4_plusDQKS_s123.no_decay.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPC.A4_plusDQKS_s123.sign_zero.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPC.A4_plusDQKS_s42.attn_uniform.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPC.A4_plusDQKS_s42.baseline.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPC.A4_plusDQKS_s42.no_decay.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPC.A4_plusDQKS_s42.sign_zero.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPC.A4_plusDQKS_s789.attn_uniform.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPC.A4_plusDQKS_s789.baseline.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPC.A4_plusDQKS_s789.no_decay.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPC.A4_plusDQKS_s789.sign_zero.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPTLPT.A4_plusDQKS_s123.attn_uniform.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPTLPT.A4_plusDQKS_s123.baseline.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPTLPT.A4_plusDQKS_s123.no_decay.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPTLPT.A4_plusDQKS_s123.sign_zero.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPTLPT.A4_plusDQKS_s42.attn_uniform.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPTLPT.A4_plusDQKS_s42.baseline.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPTLPT.A4_plusDQKS_s42.no_decay.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPTLPT.A4_plusDQKS_s42.sign_zero.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPTLPT.A4_plusDQKS_s789.attn_uniform.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPTLPT.A4_plusDQKS_s789.baseline.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPTLPT.A4_plusDQKS_s789.no_decay.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/HPTLPT.A4_plusDQKS_s789.sign_zero.unit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/baseline_verify.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/intervention_by_family.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/intervention_delta.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/intervention_pivot.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/interventions/intervention_units.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/stats/SUMMARY_stats_newarms.json",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/stats/a4_compare_audit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/stats/a4_holm_input_6pairs.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/stats/a4_nparams_audit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/stats/a4_pair_A4_vs_K_per_family.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/stats/a4_pair_A4_vs_M_per_family.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/stats/a4_pair_A4_vs_N_per_family.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/stats/a4_pair_A4_vs_Q_per_family.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/stats/a4_pair_A4_vs_R_per_family.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/stats/a4_pair_A4_vs_V_per_family.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/stats/a4_units_audit.csv",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    },
+    {
+      "relpath": "auditor_cpu/stats_newarms.py",
+      "reason": "auditor进行中，待其完成后单独回传整合"
+    }
+  ],
+  "unmapped": []
+}

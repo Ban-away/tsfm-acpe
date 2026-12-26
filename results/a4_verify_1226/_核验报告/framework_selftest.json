@@ -1,0 +1,15 @@
+{
+  "manifest": "D:\\Personal\\wxw\\西北工业大学\\学习\\0-毕业论文\\方案与实验\\03_评审与修订\\两套退化检测方案复核_20261226\\A4验证交付_1226\\_核验报告\\framework_selftest_manifest.csv",
+  "local_root": "D:\\Personal\\wxw\\西北工业大学\\学习\\0-毕业论文\\方案与实验\\03_评审与修订\\两套退化检测方案复核_20261226\\A4验证交付_1226",
+  "expected_files": 27,
+  "local_files": 28,
+  "verified_ok": 27,
+  "missing": [],
+  "size_mismatch": [],
+  "hash_mismatch": [],
+  "extra_local": [
+    "_核验报告/framework_selftest_manifest.csv"
+  ],
+  "strict_extra": false,
+  "passed": true
+}

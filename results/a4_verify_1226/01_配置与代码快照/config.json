@@ -1,0 +1,101 @@
+{
+  "arms": {
+    "A4_random_same_arch": {
+      "cfg": {
+        "use_subpatch_d": true,
+        "use_multi_query": true,
+        "use_asym_kernel": true,
+        "use_signed_value": true,
+        "use_zero_gate": false
+      },
+      "backbone": "random_chronos2"
+    },
+    "A4_no_tsfm": {
+      "cfg": {
+        "use_subpatch_d": true,
+        "use_multi_query": true,
+        "use_asym_kernel": true,
+        "use_signed_value": true,
+        "use_zero_gate": false,
+        "use_tsfm": false
+      },
+      "backbone": "none"
+    },
+    "A4_de_K": {
+      "cfg": {
+        "use_subpatch_d": true,
+        "use_multi_query": true,
+        "use_asym_kernel": false,
+        "use_signed_value": true,
+        "use_zero_gate": false
+      },
+      "backbone": "chronos2"
+    },
+    "A4_de_Q": {
+      "cfg": {
+        "use_subpatch_d": true,
+        "use_multi_query": false,
+        "use_asym_kernel": true,
+        "use_signed_value": true,
+        "use_zero_gate": false
+      },
+      "backbone": "chronos2"
+    }
+  },
+  "families": [
+    "DS02",
+    "DS04",
+    "HPC",
+    "HPTLPT"
+  ],
+  "seeds": [
+    42,
+    123,
+    789
+  ],
+  "protocol": {
+    "epochs": 12,
+    "batch_size": 384,
+    "lr": 0.003,
+    "weight_decay": 0.001,
+    "grad_clip": 1.0,
+    "scheduler": "cosine",
+    "loss": "L1",
+    "val_subset_k": 1200,
+    "val_subset_seed": 42,
+    "eval": "va+te",
+    "num_workers": 0,
+    "seed_before_model_init": true,
+    "head": {
+      "in_tsfm_dim": 32,
+      "d_model": 128,
+      "n_heads": 4,
+      "n_resp": 5,
+      "cdyn_dim": 56
+    }
+  },
+  "reuse_sources": {
+    "A4_plusDQKS": [
+      "e8_champions",
+      "A4_plusDQKS"
+    ],
+    "full_zero_withD": [
+      "e8_champions",
+      "full_zero_withD"
+    ],
+    "A3_plusDQK": [
+      "e1_attention_physics",
+      "A3_plusDQK"
+    ],
+    "B4_hyper_ssm_attn_chronos2": [
+      "e2_slow_fast",
+      "B4_hyper_ssm_attn_chronos2"
+    ]
+  },
+  "random_init_seed": 456,
+  "pca_dim": 32,
+  "gemini_root": "/root/autodl-tmp/gemini_exp_1225",
+  "models_root": "/root/autodl-tmp/models",
+  "script": "/root/autodl-tmp/a4_verify_1226/a4_verify.py",
+  "launched_at": "2026-12-26 08:40:02"
+}

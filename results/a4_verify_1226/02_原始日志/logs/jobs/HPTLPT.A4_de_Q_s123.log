@@ -1,0 +1,2 @@
+[a4_verify 08:40:07] start HPTLPT.A4_de_Q_s123 backbone=chronos2 n_params=140513 device=cuda CUDA_VISIBLE_DEVICES=4
+[a4_verify 08:42:09] done HPTLPT.A4_de_Q_s123 best_epoch=12 best_val=0.394266 diverged=False

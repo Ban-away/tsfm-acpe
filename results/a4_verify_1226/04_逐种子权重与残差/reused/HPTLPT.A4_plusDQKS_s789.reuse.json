@@ -1,0 +1,11 @@
+{
+  "tag": "HPTLPT.A4_plusDQKS_s789",
+  "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/HPTLPT.A4_plusDQKS_s789.res.npy",
+  "source_sha256": "8ec68892850dd5c00c90d1253b0aa481458121deb476c303b392b67028dbfe8a",
+  "dst_sha256": {
+    "HPTLPT.A4_plusDQKS_s789.res.npy": "8ec68892850dd5c00c90d1253b0aa481458121deb476c303b392b67028dbfe8a",
+    "HPTLPT.A4_plusDQKS_s789.unit.csv": "2481198264d70898c358e42d1fdb9099b9dc3c33024e2c9d39089b8b49634e04"
+  },
+  "metrics_match_source": true,
+  "max_abs_diff": 0.0
+}

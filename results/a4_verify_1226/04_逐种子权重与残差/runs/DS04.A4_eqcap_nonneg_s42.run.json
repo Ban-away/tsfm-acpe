@@ -1,0 +1,58 @@
+{
+  "tag": "DS04.A4_eqcap_nonneg_s42",
+  "meta": {
+    "best_epoch": 10,
+    "best_val": 0.6373324759801229,
+    "diverged": false,
+    "n_params": 141153,
+    "arm": "A4_eqcap_nonneg",
+    "kind": "V",
+    "backbone": "chronos2",
+    "fam": "DS04",
+    "seed": 42,
+    "participating_params": 141025,
+    "total_params": 141153,
+    "pca_dim": 32,
+    "seed_before_model_init": true,
+    "protocol": {
+      "epochs": 12,
+      "batch_size": 384,
+      "lr": 0.003,
+      "weight_decay": 0.001,
+      "grad_clip": 1.0,
+      "scheduler": "cosine",
+      "loss": "L1",
+      "val_subset_k": 1200,
+      "val_subset_seed": 42,
+      "eval": "va+te",
+      "num_workers": 0,
+      "seed_before_model_init": true,
+      "head": {
+        "in_tsfm_dim": 32,
+        "d_model": 128,
+        "n_heads": 4,
+        "n_resp": 5,
+        "cdyn_dim": 56
+      }
+    },
+    "cuda_visible_devices": "2",
+    "argv": [
+      "/root/autodl-tmp/a4_verify_1226/a4_verify_vm.py",
+      "--mode",
+      "run",
+      "--fam",
+      "DS04",
+      "--arm",
+      "A4_eqcap_nonneg",
+      "--seed",
+      "42"
+    ],
+    "cwd": "/root/autodl-tmp/a4_verify_1226"
+  },
+  "sha256": {
+    "DS04.A4_eqcap_nonneg_s42.res.npy": "05ddffe2e863c2b02ab66f60197488e282e6c9ec81fe9e723232d0c16f28068d",
+    "DS04.A4_eqcap_nonneg_s42.pt": "09c66606e22a81fc40fda40708fbef145f0486e315fbdcce567241f00e9d5073",
+    "DS04.A4_eqcap_nonneg_s42.unit.csv": "39e68e1f685cda5be8a6f865393f67d1ee7ee3f3160c038aedfa82621263946e"
+  },
+  "diverged": false
+}

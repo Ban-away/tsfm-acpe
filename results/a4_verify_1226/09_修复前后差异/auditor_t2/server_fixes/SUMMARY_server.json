@@ -1,0 +1,50 @@
+{
+  "F02": {
+    "mask_perturbation_max_diff": 0.0,
+    "n_masked_cols_per_target": {
+      "DS02": 8,
+      "DS04": 8,
+      "HPC": 8,
+      "HPTLPT": 8
+    },
+    "code_audit": "e0_c2_masked.py predict()=[model(h,Xc[r])[:,r]] used in train loss/val select/inference全路径; Xc[r]=X with ~masks[r] zeroed (self response + PROXY_GROUPS_STATIC 8 cols). OLD mc_train.py only masked arm=='c' (c2 unmasked bug).",
+    "retraction": "旧multichannel c2(未掩码,含目标自身滞后)九子集掩码优势/低6-22倍/DS04零误报撤回; 主表c2仅采修正掩码版c2m(E0四集12跑), 旧c2历史单列。",
+    "note": "逐目标扰动自通道+代理值后重施掩码,估计输入逐位不变(max_diff=0),证明修正掩码使估计对自通道/代理扰动不变。c2m与same_input_ridge/mlp严格同掩码同输入。"
+  },
+  "F05": {
+    "corrected_xv_auc_max": {
+      "DS02": 0.4978,
+      "DS04": 0.4921,
+      "HPC": 0.503,
+      "HPTLPT": 0.4968
+    },
+    "archived_spurious_xv14": {
+      "DS02": 0.4978,
+      "DS04": 0.4921,
+      "HPC": 1.0,
+      "HPTLPT": 1.0
+    },
+    "dropped_missing": {
+      "DS02": "",
+      "DS04": "",
+      "HPC": "W31;W32",
+      "HPTLPT": "W31;W32"
+    },
+    "E0_valid_reference": {
+      "HPC": 0.5075,
+      "HPTLPT": 0.4827,
+      "DS02": 0.4935,
+      "DS04": 0.5011
+    },
+    "retraction": "X_v14组合AUC=1.0不可归给SmFan/SmLPC/SmHPC(单通道.5455/.5267/.4692); AGTF30 W31/W32全缺失,原组合排序含非有限值产生伪1.0。先剔结构缺失列+断言有限+常数/并列正确处理后重算,与E0有效通道组(.508/.483)一致。X_v/退化真值仍禁入主模型。"
+  },
+  "F09": {
+    "source_healthy_ref_archived": true,
+    "n_healthy_ref_DS02": 13484,
+    "library_windows_excluded": 3966,
+    "subseq_windows": 32486,
+    "ICL_knn_lateauc_full_leaky": 0.9358655352812443,
+    "ICL_knn_lateauc_subseq_corrected": 0.9329523788179932,
+    "note": "源DS02 B3健康参考机组残差已归档+SHA256(不记新训练)。原ICL用前5健康航班建库又对全部航班查询(含建库航班自匹配)泄漏;修正为仅评估共同后续时段(剔除建库期),禁自匹配/未来检索。结论限定为目标域已有静态基准/PCA/阈值标定条件下的适配。10目标域全量残差重生需各目标prepared/cache,本轮先归档源域+修正演示。"
+  }
+}

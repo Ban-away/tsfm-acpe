@@ -1,0 +1,31 @@
+{
+  "new_done": 72,
+  "new_total": 72,
+  "reuse_done": 48,
+  "cache_status": {
+    "DS02": {
+      "valid": true,
+      "reason": "ok"
+    },
+    "DS04": {
+      "valid": true,
+      "reason": "ok"
+    },
+    "HPC": {
+      "valid": true,
+      "reason": "ok"
+    },
+    "HPTLPT": {
+      "valid": true,
+      "reason": "ok"
+    }
+  },
+  "by_letter": {
+    "R": 12,
+    "N": 12,
+    "K": 12,
+    "Q": 12,
+    "V": 12,
+    "M": 12
+  }
+}

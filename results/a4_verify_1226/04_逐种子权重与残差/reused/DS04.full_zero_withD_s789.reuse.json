@@ -1,0 +1,11 @@
+{
+  "tag": "DS04.full_zero_withD_s789",
+  "source": "/root/autodl-tmp/gemini_exp_1225/e8_champions/DS04.full_zero_withD_s789.res.npy",
+  "source_sha256": "f20a242eb7bea68f344b675328462a1ef713fe2d3bbab40f34474ea0a8eefd44",
+  "dst_sha256": {
+    "DS04.full_zero_withD_s789.res.npy": "f20a242eb7bea68f344b675328462a1ef713fe2d3bbab40f34474ea0a8eefd44",
+    "DS04.full_zero_withD_s789.unit.csv": "db3653980d31f9363fd1ebcd24701155282096d37b23e8ac0635c08438d78f43"
+  },
+  "metrics_match_source": true,
+  "max_abs_diff": 0.0
+}

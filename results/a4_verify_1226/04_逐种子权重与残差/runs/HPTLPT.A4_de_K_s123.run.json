@@ -1,0 +1,63 @@
+{
+  "tag": "HPTLPT.A4_de_K_s123",
+  "meta": {
+    "best_epoch": 12,
+    "best_val": 0.39572556495666505,
+    "diverged": false,
+    "n_params": 140013,
+    "arm": "A4_de_K",
+    "arm_cfg": {
+      "use_subpatch_d": true,
+      "use_multi_query": true,
+      "use_asym_kernel": false,
+      "use_signed_value": true,
+      "use_zero_gate": false
+    },
+    "backbone": "chronos2",
+    "fam": "HPTLPT",
+    "seed": 123,
+    "random_init_seed": null,
+    "pca_dim": 32,
+    "seed_before_model_init": true,
+    "protocol": {
+      "epochs": 12,
+      "batch_size": 384,
+      "lr": 0.003,
+      "weight_decay": 0.001,
+      "grad_clip": 1.0,
+      "scheduler": "cosine",
+      "loss": "L1",
+      "val_subset_k": 1200,
+      "val_subset_seed": 42,
+      "eval": "va+te",
+      "num_workers": 0,
+      "seed_before_model_init": true,
+      "head": {
+        "in_tsfm_dim": 32,
+        "d_model": 128,
+        "n_heads": 4,
+        "n_resp": 5,
+        "cdyn_dim": 56
+      }
+    },
+    "cuda_visible_devices": "1",
+    "argv": [
+      "/root/autodl-tmp/a4_verify_1226/a4_verify.py",
+      "--mode",
+      "run",
+      "--fam",
+      "HPTLPT",
+      "--arm",
+      "A4_de_K",
+      "--seed",
+      "123"
+    ],
+    "cwd": "/root/autodl-tmp/a4_verify_1226"
+  },
+  "sha256": {
+    "HPTLPT.A4_de_K_s123.res.npy": "ecc3589da990fa5b1d9a22817eeb845fef07fc212a8b67b33db01be6e7d065f9",
+    "HPTLPT.A4_de_K_s123.pt": "e81298fc285f6e9955212fb3390b619988c402d36bd3347484ecdca3ce16bcde",
+    "HPTLPT.A4_de_K_s123.unit.csv": "4545db84fa7fad5cfcb7b1709a3dc9d5fd6c5cf5777d72c19763f23328f80f70"
+  },
+  "diverged": false
+}

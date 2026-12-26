@@ -1,0 +1,410 @@
+[
+  {
+    "kind": "cache",
+    "tag": "cache_HPC",
+    "gpu": "1",
+    "pid": 3466,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/cache_HPC.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode cache --fam HPC"
+  },
+  {
+    "kind": "cache",
+    "tag": "cache_HPTLPT",
+    "gpu": "0",
+    "pid": 3465,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/cache_HPTLPT.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode cache --fam HPTLPT"
+  },
+  {
+    "kind": "cache",
+    "tag": "cache_DS04",
+    "gpu": "2",
+    "pid": 3468,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/cache_DS04.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode cache --fam DS04"
+  },
+  {
+    "kind": "reuse",
+    "tag": "reuse",
+    "gpu": "",
+    "pid": 3470,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/reuse.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode reuse"
+  },
+  {
+    "kind": "train",
+    "tag": "HPTLPT.A4_de_K_s42",
+    "gpu": "0",
+    "pid": 3475,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_de_K_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPTLPT --arm A4_de_K --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "HPTLPT.A4_de_K_s123",
+    "gpu": "1",
+    "pid": 3476,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_de_K_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPTLPT --arm A4_de_K --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "HPTLPT.A4_de_K_s789",
+    "gpu": "2",
+    "pid": 3478,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_de_K_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPTLPT --arm A4_de_K --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "HPTLPT.A4_de_Q_s123",
+    "gpu": "4",
+    "pid": 3480,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_de_Q_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPTLPT --arm A4_de_Q --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "HPTLPT.A4_de_Q_s42",
+    "gpu": "3",
+    "pid": 3479,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_de_Q_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPTLPT --arm A4_de_Q --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "HPTLPT.A4_no_tsfm_s42",
+    "gpu": "1",
+    "pid": 3484,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_no_tsfm_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPTLPT --arm A4_no_tsfm --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "HPTLPT.A4_de_Q_s789",
+    "gpu": "0",
+    "pid": 3485,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_de_Q_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPTLPT --arm A4_de_Q --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "HPTLPT.A4_no_tsfm_s123",
+    "gpu": "2",
+    "pid": 3490,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_no_tsfm_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPTLPT --arm A4_no_tsfm --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "HPTLPT.A4_no_tsfm_s789",
+    "gpu": "3",
+    "pid": 3491,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_no_tsfm_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPTLPT --arm A4_no_tsfm --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "HPC.A4_no_tsfm_s42",
+    "gpu": "4",
+    "pid": 3524,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_no_tsfm_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPC --arm A4_no_tsfm --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "HPC.A4_de_K_s123",
+    "gpu": "4",
+    "pid": 3523,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_de_K_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPC --arm A4_de_K --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "HPC.A4_de_Q_s789",
+    "gpu": "3",
+    "pid": 3522,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_de_Q_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPC --arm A4_de_Q --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "DS04.A4_de_Q_s789",
+    "gpu": "3",
+    "pid": 3851,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_de_Q_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS04 --arm A4_de_Q --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "DS04.A4_no_tsfm_s123",
+    "gpu": "4",
+    "pid": 3854,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_no_tsfm_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS04 --arm A4_no_tsfm --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "HPC.A4_de_Q_s123",
+    "gpu": "1",
+    "pid": 3873,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_de_Q_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPC --arm A4_de_Q --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "HPC.A4_de_K_s42",
+    "gpu": "4",
+    "pid": 3874,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_de_K_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPC --arm A4_de_K --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "HPC.A4_de_Q_s42",
+    "gpu": "2",
+    "pid": 3927,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_de_Q_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPC --arm A4_de_Q --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "DS02.A4_no_tsfm_s123",
+    "gpu": "3",
+    "pid": 3945,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_no_tsfm_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS02 --arm A4_no_tsfm --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "HPC.A4_no_tsfm_s123",
+    "gpu": "4",
+    "pid": 3947,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_no_tsfm_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPC --arm A4_no_tsfm --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "DS04.A4_de_K_s123",
+    "gpu": "3",
+    "pid": 3966,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_de_K_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS04 --arm A4_de_K --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "DS04.A4_no_tsfm_s42",
+    "gpu": "3",
+    "pid": 3975,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_no_tsfm_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS04 --arm A4_no_tsfm --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "DS02.A4_no_tsfm_s789",
+    "gpu": "4",
+    "pid": 3999,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_no_tsfm_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS02 --arm A4_no_tsfm --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "DS04.A4_de_Q_s123",
+    "gpu": "2",
+    "pid": 4002,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_de_Q_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS04 --arm A4_de_Q --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "DS04.A4_de_K_s789",
+    "gpu": "1",
+    "pid": 4014,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_de_K_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS04 --arm A4_de_K --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "HPC.A4_de_K_s789",
+    "gpu": "0",
+    "pid": 4016,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_de_K_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPC --arm A4_de_K --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "DS04.A4_de_K_s42",
+    "gpu": "0",
+    "pid": 4036,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_de_K_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS04 --arm A4_de_K --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "DS02.A4_de_K_s789",
+    "gpu": "1",
+    "pid": 4047,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_de_K_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS02 --arm A4_de_K --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "DS02.A4_de_Q_s123",
+    "gpu": "2",
+    "pid": 4051,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_de_Q_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS02 --arm A4_de_Q --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "DS02.A4_de_K_s42",
+    "gpu": "0",
+    "pid": 4070,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_de_K_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS02 --arm A4_de_K --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "HPC.A4_no_tsfm_s789",
+    "gpu": "1",
+    "pid": 4079,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_no_tsfm_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPC --arm A4_no_tsfm --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "DS02.A4_de_K_s123",
+    "gpu": "2",
+    "pid": 4080,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_de_K_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS02 --arm A4_de_K --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "DS04.A4_no_tsfm_s789",
+    "gpu": "0",
+    "pid": 4099,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_no_tsfm_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS04 --arm A4_no_tsfm --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "DS02.A4_no_tsfm_s42",
+    "gpu": "2",
+    "pid": 4110,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_no_tsfm_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS02 --arm A4_no_tsfm --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "DS02.A4_de_Q_s789",
+    "gpu": "0",
+    "pid": 4123,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_de_Q_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS02 --arm A4_de_Q --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "DS02.A4_random_same_arch_s789",
+    "gpu": "2",
+    "pid": 4124,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_random_same_arch_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS02 --arm A4_random_same_arch --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "DS04.A4_random_same_arch_s123",
+    "gpu": "3",
+    "pid": 4141,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_random_same_arch_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS04 --arm A4_random_same_arch --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "DS04.A4_random_same_arch_s789",
+    "gpu": "4",
+    "pid": 4142,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_random_same_arch_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS04 --arm A4_random_same_arch --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "DS02.A4_random_same_arch_s42",
+    "gpu": "0",
+    "pid": 4159,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_random_same_arch_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS02 --arm A4_random_same_arch --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "DS04.A4_de_Q_s42",
+    "gpu": "1",
+    "pid": 4167,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_de_Q_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS04 --arm A4_de_Q --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "DS04.A4_random_same_arch_s42",
+    "gpu": "0",
+    "pid": 4177,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS04.A4_random_same_arch_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS04 --arm A4_random_same_arch --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "DS02.A4_random_same_arch_s123",
+    "gpu": "1",
+    "pid": 4222,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/DS02.A4_random_same_arch_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam DS02 --arm A4_random_same_arch --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "HPTLPT.A4_random_same_arch_s123",
+    "gpu": "1",
+    "pid": 4952,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_random_same_arch_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPTLPT --arm A4_random_same_arch --seed 123"
+  },
+  {
+    "kind": "train",
+    "tag": "HPTLPT.A4_random_same_arch_s789",
+    "gpu": "2",
+    "pid": 4954,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_random_same_arch_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPTLPT --arm A4_random_same_arch --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "HPTLPT.A4_random_same_arch_s42",
+    "gpu": "3",
+    "pid": 4953,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPTLPT.A4_random_same_arch_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPTLPT --arm A4_random_same_arch --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "HPC.A4_random_same_arch_s42",
+    "gpu": "4",
+    "pid": 5022,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_random_same_arch_s42.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPC --arm A4_random_same_arch --seed 42"
+  },
+  {
+    "kind": "train",
+    "tag": "HPC.A4_random_same_arch_s789",
+    "gpu": "0",
+    "pid": 5023,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_random_same_arch_s789.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPC --arm A4_random_same_arch --seed 789"
+  },
+  {
+    "kind": "train",
+    "tag": "HPC.A4_random_same_arch_s123",
+    "gpu": "1",
+    "pid": 5024,
+    "log": "/root/autodl-tmp/a4_verify_1226/logs/jobs/HPC.A4_random_same_arch_s123.log",
+    "cmd": "/root/miniconda3/bin/python /root/autodl-tmp/a4_verify_1226/a4_verify.py --mode run --fam HPC --arm A4_random_same_arch --seed 123"
+  }
+]

@@ -1,0 +1,3566 @@
+{
+  "summary": {
+    "weights_dir": "/root/autodl-tmp/a4_verify_1226/runs",
+    "pattern": "*.pt",
+    "num_files": 72,
+    "load_failures": 0,
+    "all_load_ok": true,
+    "all_finite_ok": true,
+    "files_without_tensors": [],
+    "torch_version": "2.8.0+cu128"
+  },
+  "files": [
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_de_K_s123.pt",
+      "bytes": 574946,
+      "sha256": "bf775c021c6c80119b7d9afd64f07daa5c45f39782ab3fda7ba1115b53428116",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 37,
+      "num_params": 140045,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_de_K_s42.pt",
+      "bytes": 574903,
+      "sha256": "c0ca93a8aa4bb97005aa637ef93f6b6e2fa5268c4ac49c4832b82805d02fa700",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 37,
+      "num_params": 140045,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_de_K_s789.pt",
+      "bytes": 574946,
+      "sha256": "9f00282b81a7fad0f0b41f843ab6f7051f855ea158a136bd8ad2eeb704211cb4",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 37,
+      "num_params": 140045,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_de_Q_s123.pt",
+      "bytes": 577257,
+      "sha256": "0eb52fdc5233fcc68e505980b4b5d2f1fddd153f40804b115e3f9b904caba03e",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 140545,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_de_Q_s42.pt",
+      "bytes": 577213,
+      "sha256": "6d39043172b43e752bf45fa78147559261f9cf37720b550272a1b7317c7033f2",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 140545,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_de_Q_s789.pt",
+      "bytes": 577257,
+      "sha256": "0b24d14b06dba4da3b6cffa705a3e45dbbc65cf45051016163c91890de156e9f",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 140545,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_eqcap_nonneg_s123.pt",
+      "bytes": 580504,
+      "sha256": "aa167eddbd670d2389836f0b9dcd1e0b3ae6c3d4f8316a9e097f00e6e8e154be",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_eqcap_nonneg_s42.pt",
+      "bytes": 580459,
+      "sha256": "b99ca76b7b8c304a93acaecff4ba554b6e9838e1330e56321f2aa0bfdc5fca94",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_eqcap_nonneg_s789.pt",
+      "bytes": 580504,
+      "sha256": "6f53a89b77df7803afcca9e024c843fa6cbd2117e44a803e7cacc55c664b047b",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_no_tsfm_s123.pt",
+      "bytes": 563565,
+      "sha256": "c158bda24a010ea3b42028b3056c46b953d771458df24a77712b9e703d492fdf",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 137089,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_no_tsfm_s42.pt",
+      "bytes": 563521,
+      "sha256": "072253b86456e819edc365176cecebc1fd60b2138f2459af9f3b5a79af1729c7",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 137089,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_no_tsfm_s789.pt",
+      "bytes": 563565,
+      "sha256": "ddcc22a47ad6d8294275d26469fc867a4bb752f99ad75d693aac0ae6fcf9ed47",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 137089,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_plain_xattn_s123.pt",
+      "bytes": 578817,
+      "sha256": "71a27bd7116b08cc69e0540517768211037d0a85853c6154ba242bc069ec82f7",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 36,
+      "num_params": 141005,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ],
+        "weights.k_proj.weight": [
+          128,
+          128
+        ],
+        "weights.v_proj.weight": [
+          128,
+          128
+        ],
+        "weights.q_mod.0.weight": [
+          128,
+          56
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_plain_xattn_s42.pt",
+      "bytes": 578775,
+      "sha256": "88ee4db442f8c12895a713226d1c5dfb77be488e573d6719cd7ed9009493dbb5",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 36,
+      "num_params": 141005,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ],
+        "weights.k_proj.weight": [
+          128,
+          128
+        ],
+        "weights.v_proj.weight": [
+          128,
+          128
+        ],
+        "weights.q_mod.0.weight": [
+          128,
+          56
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_plain_xattn_s789.pt",
+      "bytes": 578817,
+      "sha256": "9c34d96c609b3f2a77ca8ff26fc13d191095114cfc279afddfa37bbdb27fc28f",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 36,
+      "num_params": 141005,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ],
+        "weights.k_proj.weight": [
+          128,
+          128
+        ],
+        "weights.v_proj.weight": [
+          128,
+          128
+        ],
+        "weights.q_mod.0.weight": [
+          128,
+          56
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_random_same_arch_s123.pt",
+      "bytes": 580748,
+      "sha256": "feaf68c87cd710942df742e484beb48d9f971efd38e4b586958a47a2833f1aff",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_random_same_arch_s42.pt",
+      "bytes": 580703,
+      "sha256": "be3ec5a9c4d8900fb07b293e28cbc2aa3532f2504c8f1270dac0b7395a12567f",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS02.A4_random_same_arch_s789.pt",
+      "bytes": 580748,
+      "sha256": "ae5f69743bb4ff0c054d0bd1c2f7184110e6070efced01ec5b83f8b707b9fcfb",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_de_K_s123.pt",
+      "bytes": 574946,
+      "sha256": "d22789a55adf810a4729928f57382ed94ebb1b476cf0ea736f3e87458a57e2da",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 37,
+      "num_params": 140045,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_de_K_s42.pt",
+      "bytes": 574903,
+      "sha256": "8ea51695caa16d494184566295514f178570590972719535cc2df5eed17dcac1",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 37,
+      "num_params": 140045,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_de_K_s789.pt",
+      "bytes": 574946,
+      "sha256": "7c0f87d6f231fe691485f3f2e5a90238fe37920b291d3e5edb21a503de5ed8c5",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 37,
+      "num_params": 140045,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_de_Q_s123.pt",
+      "bytes": 577257,
+      "sha256": "f93c374c52276e9fc55a2553ed1dc42df1f36c3bf7c9a9ed4d50360f72ef5744",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 140545,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_de_Q_s42.pt",
+      "bytes": 577213,
+      "sha256": "a91f52ab3ada57d6977ab7d3ce17e50731e4d4689388afd14abf67b7c39ce3cf",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 140545,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_de_Q_s789.pt",
+      "bytes": 577257,
+      "sha256": "22ce0c50f52836bd71b02b5a871069b4174f3135c3fe7f0bc33bd86704add962",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 140545,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_eqcap_nonneg_s123.pt",
+      "bytes": 580504,
+      "sha256": "b30914dfa169760a12c7d2137354683cc03a149aeef7a00dfd635bd1c668dfcb",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_eqcap_nonneg_s42.pt",
+      "bytes": 580459,
+      "sha256": "09c66606e22a81fc40fda40708fbef145f0486e315fbdcce567241f00e9d5073",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_eqcap_nonneg_s789.pt",
+      "bytes": 580504,
+      "sha256": "349529789b9a52f854f9e97043909661103e3cd1f068353ba431caa6bd0f5c03",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_no_tsfm_s123.pt",
+      "bytes": 563565,
+      "sha256": "9224c8394893b6297d272f917423624470347c1749bebd3608d2bb8b03428808",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 137089,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_no_tsfm_s42.pt",
+      "bytes": 563521,
+      "sha256": "d63c081fe571d0660f9f672fa86d10c7221f286fd512f9e891aaf8f6587f9995",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 137089,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_no_tsfm_s789.pt",
+      "bytes": 563565,
+      "sha256": "61f5831d8c5b2eb8009bdf836c96ed40e0e2278d4d15a231af9d2092f069c44d",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 137089,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_plain_xattn_s123.pt",
+      "bytes": 578817,
+      "sha256": "9bc38e4cff3defe3c756a5592a0689e3ca60366b3e18a490e6b455a110592b34",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 36,
+      "num_params": 141005,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ],
+        "weights.k_proj.weight": [
+          128,
+          128
+        ],
+        "weights.v_proj.weight": [
+          128,
+          128
+        ],
+        "weights.q_mod.0.weight": [
+          128,
+          56
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_plain_xattn_s42.pt",
+      "bytes": 578775,
+      "sha256": "94523f3fa60d22539ad0444476179131d49af79f0d4d64b3a21d85268e3f8bd4",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 36,
+      "num_params": 141005,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ],
+        "weights.k_proj.weight": [
+          128,
+          128
+        ],
+        "weights.v_proj.weight": [
+          128,
+          128
+        ],
+        "weights.q_mod.0.weight": [
+          128,
+          56
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_plain_xattn_s789.pt",
+      "bytes": 578817,
+      "sha256": "0e2119f228b9d19b1628aad125982bc60534ed7224bae41f63f520efe18b0727",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 36,
+      "num_params": 141005,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ],
+        "weights.k_proj.weight": [
+          128,
+          128
+        ],
+        "weights.v_proj.weight": [
+          128,
+          128
+        ],
+        "weights.q_mod.0.weight": [
+          128,
+          56
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_random_same_arch_s123.pt",
+      "bytes": 580748,
+      "sha256": "72207d06aa1f7a71d78023d643ab167c94e65ae486f72c3f55b15472e5deb15e",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_random_same_arch_s42.pt",
+      "bytes": 580703,
+      "sha256": "308e9a88841d4a9f5b3215573886145a590151dc11bf9d09e822012932dcc8ab",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/DS04.A4_random_same_arch_s789.pt",
+      "bytes": 580748,
+      "sha256": "a990f3ec7920fc36d50c87e0088441a8f9433b0a3fbc12ba359e4990bc07fa3f",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_de_K_s123.pt",
+      "bytes": 574903,
+      "sha256": "c3cdbf94b6916fbe93680b2eb0434cbca2396166af971eb59ef8f0137648ad84",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 37,
+      "num_params": 140045,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_de_K_s42.pt",
+      "bytes": 574860,
+      "sha256": "956a3bb0ac5c493d6150d0f6cf9a5d099e69f6bad388f37620c4bfba0806e05d",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 37,
+      "num_params": 140045,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_de_K_s789.pt",
+      "bytes": 574903,
+      "sha256": "386f0c54f00028214cd87b56a1f30d683f16c0c638fe29cade24f2797f5a60ca",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 37,
+      "num_params": 140045,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_de_Q_s123.pt",
+      "bytes": 577213,
+      "sha256": "cc42446f8e1a68e5f2b815284e43b1c829bca4889a4276307748680c8c287fa0",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 140545,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_de_Q_s42.pt",
+      "bytes": 577169,
+      "sha256": "99ffcb5e5280d910dada09cf162febc24327df4dadc8474227877e2ab0961620",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 140545,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_de_Q_s789.pt",
+      "bytes": 577213,
+      "sha256": "b70d9ababb58e4bb52455c11f2bd65786c36002af701f3b824598c45ec556adf",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 140545,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_eqcap_nonneg_s123.pt",
+      "bytes": 580459,
+      "sha256": "d2f3bc3383c9bb858481b0680a0851846c82cac4a6a980fecccfe1f0eca13580",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_eqcap_nonneg_s42.pt",
+      "bytes": 580414,
+      "sha256": "89a63eec7af1a85d7f7ca7fb4a61934417c0ff57ca0dd554a23955b2531214a6",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_eqcap_nonneg_s789.pt",
+      "bytes": 580459,
+      "sha256": "d867172594e9264ebe1ae0685de16f905b9b4a6ba4a28af8ef7664ccf1df4452",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_no_tsfm_s123.pt",
+      "bytes": 563521,
+      "sha256": "e1f0761c85cc42a02aaefe7b649c8b05994b3f4eb13add2cc195b9edd41d333a",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 137089,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_no_tsfm_s42.pt",
+      "bytes": 563477,
+      "sha256": "af06975c05cb3240912f07dafa732eced40c936827b029ace0be267d76fbae32",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 137089,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_no_tsfm_s789.pt",
+      "bytes": 563521,
+      "sha256": "0fa63ebc2a5c21caa774db92f076579e767871db28a85b29693d7621e67a5f38",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 137089,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_plain_xattn_s123.pt",
+      "bytes": 578775,
+      "sha256": "1f1621d8e38374a7d1bf20b06cf7fb1b67e9f641cf124081b3d60b13ed2ec1c4",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 36,
+      "num_params": 141005,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ],
+        "weights.k_proj.weight": [
+          128,
+          128
+        ],
+        "weights.v_proj.weight": [
+          128,
+          128
+        ],
+        "weights.q_mod.0.weight": [
+          128,
+          56
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_plain_xattn_s42.pt",
+      "bytes": 578733,
+      "sha256": "9b49d183b31364624bb68c78a8fe04c726429c5f9a4405883f8082822e032db6",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 36,
+      "num_params": 141005,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ],
+        "weights.k_proj.weight": [
+          128,
+          128
+        ],
+        "weights.v_proj.weight": [
+          128,
+          128
+        ],
+        "weights.q_mod.0.weight": [
+          128,
+          56
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_plain_xattn_s789.pt",
+      "bytes": 578775,
+      "sha256": "e9dff4dcd96602783f84f6a0f5d5bda7ae37fb57f106ddb283f6fedecbbff0aa",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 36,
+      "num_params": 141005,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ],
+        "weights.k_proj.weight": [
+          128,
+          128
+        ],
+        "weights.v_proj.weight": [
+          128,
+          128
+        ],
+        "weights.q_mod.0.weight": [
+          128,
+          56
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_random_same_arch_s123.pt",
+      "bytes": 580703,
+      "sha256": "480fe0c1de09a9d2e14378547cfaad7d68142be01e75da791078d582197ac4ed",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_random_same_arch_s42.pt",
+      "bytes": 580658,
+      "sha256": "fcc9779207bb101eed4a8a921e5d05316cc27ea4af2230976e107bad84325fc3",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPC.A4_random_same_arch_s789.pt",
+      "bytes": 580703,
+      "sha256": "f4098c96693a49ef545900e67c361c338f15feba85fa7951f4a3410cb8178213",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_de_K_s123.pt",
+      "bytes": 575032,
+      "sha256": "e81298fc285f6e9955212fb3390b619988c402d36bd3347484ecdca3ce16bcde",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 37,
+      "num_params": 140045,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_de_K_s42.pt",
+      "bytes": 574989,
+      "sha256": "ebff360d65d8c017072e192d4f0f7cd45df37ab13b50df67e71a9976a1c0f192",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 37,
+      "num_params": 140045,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_de_K_s789.pt",
+      "bytes": 575032,
+      "sha256": "da142c5d2b89bf0750765b4b94dc613dd14989f5dbab39ec3fd59a4ad76a2f08",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 37,
+      "num_params": 140045,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_de_Q_s123.pt",
+      "bytes": 577345,
+      "sha256": "ad0dc4d88f2b58fa76de9f6544d7cff58bb04a5d1ce00436616f0f3bdeea1c61",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 140545,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_de_Q_s42.pt",
+      "bytes": 577301,
+      "sha256": "31ccbd6ca7226f1b51bd9356f1fd14484040520c8519e10bf5a2043528990783",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 140545,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_de_Q_s789.pt",
+      "bytes": 577345,
+      "sha256": "1c90a891b1b3fb9d0982d7e32d7288e7e22901675fca433a5d221a97106023e0",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 140545,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_eqcap_nonneg_s123.pt",
+      "bytes": 580594,
+      "sha256": "d3645c162b3bb68557152b0d48872696cf114e2b9ffe523958f902c712368204",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_eqcap_nonneg_s42.pt",
+      "bytes": 580549,
+      "sha256": "502e6e19b05883526b2b22230603b21d98ceb5fa78b7be08a51113c59e7f7193",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_eqcap_nonneg_s789.pt",
+      "bytes": 580594,
+      "sha256": "141d134852d51f05160ebaa3a57cf48379c8b3b03a75688bba342cda9917771e",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_no_tsfm_s123.pt",
+      "bytes": 563717,
+      "sha256": "8d626d5f586e828d99653d35bfb014c60325f2b40387a411976841775ebe9090",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 137089,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_no_tsfm_s42.pt",
+      "bytes": 563609,
+      "sha256": "833cdcf61d6bab960fd0b5bce97d789a64500f0eefd135874aca321a3a62b773",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 137089,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_no_tsfm_s789.pt",
+      "bytes": 563717,
+      "sha256": "42764edf351f0520dfcdbc0f0aed577b657664d9948dc06bc4901b4c265a7b44",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 38,
+      "num_params": 137089,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_plain_xattn_s123.pt",
+      "bytes": 578901,
+      "sha256": "f78e26ce15f732649fa062e4e584eb1a9fd692d8cc7fb7555af6f1a36c6d9c6d",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 36,
+      "num_params": 141005,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ],
+        "weights.k_proj.weight": [
+          128,
+          128
+        ],
+        "weights.v_proj.weight": [
+          128,
+          128
+        ],
+        "weights.q_mod.0.weight": [
+          128,
+          56
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_plain_xattn_s42.pt",
+      "bytes": 578859,
+      "sha256": "25ca5ea31231178c25dc7c9c3d5a94fce466dfedd2986668ef25e3a4099e4495",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 36,
+      "num_params": 141005,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ],
+        "weights.k_proj.weight": [
+          128,
+          128
+        ],
+        "weights.v_proj.weight": [
+          128,
+          128
+        ],
+        "weights.q_mod.0.weight": [
+          128,
+          56
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_plain_xattn_s789.pt",
+      "bytes": 578901,
+      "sha256": "2e0d600e3cfc65411b371500de39f7ff2e0f5319feaa99f8c5d79352214498d2",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 36,
+      "num_params": 141005,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ],
+        "weights.kv_norm.bias": [
+          128
+        ],
+        "weights.k_proj.weight": [
+          128,
+          128
+        ],
+        "weights.v_proj.weight": [
+          128,
+          128
+        ],
+        "weights.q_mod.0.weight": [
+          128,
+          56
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_random_same_arch_s123.pt",
+      "bytes": 580838,
+      "sha256": "ccfb9a3c12113f5c09146686c70dbd09b9fdbdf0826116f1de1c6e8558ea016d",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_random_same_arch_s42.pt",
+      "bytes": 580793,
+      "sha256": "5a9cd78453535d7738f755a86338a2d622f4ec4eace57e241f74856b4d22dee6",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    },
+    {
+      "path": "/root/autodl-tmp/a4_verify_1226/runs/HPTLPT.A4_random_same_arch_s789.pt",
+      "bytes": 580838,
+      "sha256": "dba5bb9e70d1e56b4cd65edf37a2c2ad4b3dff971d385ee8f89bf4c8aa0725f6",
+      "top_type": "dict",
+      "wrapper_keys": [
+        "meta",
+        "weights"
+      ],
+      "num_tensors": 39,
+      "num_params": 141185,
+      "nonfinite_tensors": [],
+      "num_nonfinite": 0,
+      "shape_sample": {
+        "weights.q_shared": [
+          1,
+          128
+        ],
+        "weights.q_resp": [
+          5,
+          128
+        ],
+        "weights.cond_bias": [
+          4,
+          5,
+          4
+        ],
+        "weights.neg_gain": [
+          4,
+          5,
+          1
+        ],
+        "weights.dt_grid": [
+          32
+        ],
+        "weights.tsfm_proj.weight": [
+          128,
+          32
+        ],
+        "weights.sub_proj.weight": [
+          128,
+          16
+        ],
+        "weights.kv_norm.weight": [
+          128
+        ]
+      },
+      "load_ok": true,
+      "finite_ok": true
+    }
+  ]
+}

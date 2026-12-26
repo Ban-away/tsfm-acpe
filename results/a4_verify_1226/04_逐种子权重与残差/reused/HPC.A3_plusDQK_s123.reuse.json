@@ -1,0 +1,11 @@
+{
+  "tag": "HPC.A3_plusDQK_s123",
+  "source": "/root/autodl-tmp/gemini_exp_1225/e1_attention_physics/HPC.A3_plusDQK_s123.res.npy",
+  "source_sha256": "17deb20637bcdd7c407675567d4e24a9c69e8e8190adca24d725b60088bdb13f",
+  "dst_sha256": {
+    "HPC.A3_plusDQK_s123.res.npy": "17deb20637bcdd7c407675567d4e24a9c69e8e8190adca24d725b60088bdb13f",
+    "HPC.A3_plusDQK_s123.unit.csv": "fee9a669c6e33159d580b01f1bc32a30c14ca283f6036638e47415d7ef306369"
+  },
+  "metrics_match_source": true,
+  "max_abs_diff": 0.0
+}

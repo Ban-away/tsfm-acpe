@@ -1,0 +1,62 @@
+{
+  "F04": {
+    "raw_onesided_lateauc": {
+      "DS02": 0.9201,
+      "DS04": 0.6993,
+      "HPC": 0.9117,
+      "HPTLPT": 0.9516
+    },
+    "flawed_tiled_lateauc": {
+      "DS02": 0.9182,
+      "DS04": 0.6634,
+      "HPC": 0.8983,
+      "HPTLPT": 0.9453
+    },
+    "e8_ymap_dynerr": {
+      "DS02": 0.076636,
+      "DS04": 0.076632,
+      "HPC": 0.079035,
+      "HPTLPT": 0.093361
+    },
+    "retraction": "e8orig原始单侧分数(orig.npy)直接按健康验证P99标定单报；撤回'复制五列再中位数中心化取绝对值'的dynerr与端点MAE混排。e8_ymap端点映射单列(可比端点MAE)。原始单侧排序与端点绝对误差不可比。"
+  },
+  "F07": {
+    "teacher_full_e2e_ms_per_win_CPU": 14.510925860668067,
+    "encoder_ms_per_win_CPU": 14.379912041476928,
+    "teacher_head_ms_per_win_CPU": 0.1310138191911392,
+    "student_ms_per_win_CPU": 0.07438340544467792,
+    "full_teacher_speedup": 195.08283835512822,
+    "teacher_encoder_params": 119477664,
+    "teacher_head_params": 66801,
+    "student_params": 10013,
+    "GPU_peak_VRAM": "MISSING_not_measured_CPU_only_benchmark",
+    "note": "完整教师端到端=119M编码器+头(CPU基准14.51ms/窗,195×于学生)；头对头(teacher_head vs student)单列；少样本f1-f100预算另列。GPU峰值显存未测(基准为CPU,不占GPU)；如需GPU显存须GPU profiling,本轮CPU范围缺失如实标注。"
+  },
+  "F10": {
+    "E2_six_arms_results": [
+      "B0_pure_lpv_ssm",
+      "B1_random_hyper_ssm",
+      "B2_concat_ssm_chronos2",
+      "B3_hyper_ssm_chronos2",
+      "B4_hyper_ssm_attn_chronos2",
+      "B5_flagship_BAD_chronos2"
+    ],
+    "E2_n_arms": 6,
+    "E1_stage_labels_results": [
+      "A0_base",
+      "A1_plusD",
+      "A2_plusDQ",
+      "A3_plusDQK",
+      "A4_plusDQKS",
+      "A5_full_phys",
+      "A6_full_noTSFM"
+    ],
+    "E1_n_arms": 7,
+    "LoRA_code_mentions": 0,
+    "LoRA_claimed": false,
+    "LoRA_note": "E2六臂为B0-B5(无LoRA臂)；设计稿所列LoRA未在E2实现/执行，不写完成(若宣称才补)。",
+    "E4_fixed_test_event_budget": "budget_fp100为验证目标预算,测试fp100为实测,分开(见F06)。",
+    "code_entry_cleanup": "03_run_e1用A0-A6阶段标签;04_run_e2用B0-B5六臂;06_run_e4按预算阈值;入口与结果臂一致。",
+    "note": "代码入口清理审计：E2六臂/E1阶段标签与逐跑结果一致；LoRA未实现不宣称；E4验证预算与测试事件率分开。不重训。"
+  }
+}

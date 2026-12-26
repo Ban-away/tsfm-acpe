@@ -1,0 +1,11 @@
+{
+  "tag": "DS04.B4_hyper_ssm_attn_chronos2_s42",
+  "source": "/root/autodl-tmp/gemini_exp_1225/e2_slow_fast/DS04.B4_hyper_ssm_attn_chronos2_s42.res.npy",
+  "source_sha256": "6b13822118fbacacae2131fbe9171b380817bd4f33cf09fd48c6507c7289004f",
+  "dst_sha256": {
+    "DS04.B4_hyper_ssm_attn_chronos2_s42.res.npy": "6b13822118fbacacae2131fbe9171b380817bd4f33cf09fd48c6507c7289004f",
+    "DS04.B4_hyper_ssm_attn_chronos2_s42.unit.csv": "f11248a56177c9017740e3fe2ef74c3a243ea4d76a402eaf89a07ede5dfe78c1"
+  },
+  "metrics_match_source": true,
+  "max_abs_diff": 0.0
+}

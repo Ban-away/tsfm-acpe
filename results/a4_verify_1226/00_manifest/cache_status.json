@@ -1,0 +1,18 @@
+{
+  "DS02": {
+    "valid": true,
+    "reason": "ok"
+  },
+  "DS04": {
+    "valid": true,
+    "reason": "ok"
+  },
+  "HPC": {
+    "valid": true,
+    "reason": "ok"
+  },
+  "HPTLPT": {
+    "valid": true,
+    "reason": "ok"
+  }
+}

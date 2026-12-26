@@ -1,0 +1,2 @@
+[a4_verify 08:49:22] start HPTLPT.A4_plain_xattn_s789 kind=M backbone=chronos2 participating=141005 total=141005 CUDA_VISIBLE_DEVICES=2
+[a4_verify 08:51:01] done HPTLPT.A4_plain_xattn_s789 best_epoch=11 participating=141005 diverged=False

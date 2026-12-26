@@ -1,0 +1,2 @@
+[a4_verify 08:44:01] start DS04.A4_random_same_arch_s789 backbone=random_chronos2 n_params=141153 device=cuda CUDA_VISIBLE_DEVICES=4
+[a4_verify 08:44:23] done DS04.A4_random_same_arch_s789 best_epoch=12 best_val=0.608980 diverged=False

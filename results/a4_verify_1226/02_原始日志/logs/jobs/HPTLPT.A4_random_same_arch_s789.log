@@ -1,0 +1,2 @@
+[a4_verify 08:52:50] start HPTLPT.A4_random_same_arch_s789 backbone=random_chronos2 n_params=141153 device=cuda CUDA_VISIBLE_DEVICES=2
+[a4_verify 08:54:40] done HPTLPT.A4_random_same_arch_s789 best_epoch=12 best_val=0.398718 diverged=False

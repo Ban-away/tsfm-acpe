@@ -1,0 +1,2 @@
+[a4_verify 08:41:52] start HPC.A4_de_K_s42 backbone=chronos2 n_params=140013 device=cuda CUDA_VISIBLE_DEVICES=4
+[a4_verify 08:43:34] done HPC.A4_de_K_s42 best_epoch=12 best_val=0.418490 diverged=False

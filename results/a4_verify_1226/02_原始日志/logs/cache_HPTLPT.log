@@ -1,0 +1,2 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 5810.80it/s]
+[a4_verify 08:52:46] cache HPTLPT done shape=(331068, 4, 9, 32) elapsed=753.7s

@@ -1,0 +1,2 @@
+[a4_verify 08:49:36] start DS04.A4_plain_xattn_s123 kind=M backbone=chronos2 participating=141005 total=141005 CUDA_VISIBLE_DEVICES=4
+[a4_verify 08:49:56] done DS04.A4_plain_xattn_s123 best_epoch=12 participating=141005 diverged=False

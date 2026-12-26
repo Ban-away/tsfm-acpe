@@ -1,0 +1,2 @@
+[a4_verify 08:43:03] start DS02.A4_de_K_s42 backbone=chronos2 n_params=140013 device=cuda CUDA_VISIBLE_DEVICES=0
+[a4_verify 08:43:23] done DS02.A4_de_K_s42 best_epoch=10 best_val=0.455440 diverged=False

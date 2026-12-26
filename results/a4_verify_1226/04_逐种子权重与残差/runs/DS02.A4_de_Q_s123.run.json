@@ -1,0 +1,63 @@
+{
+  "tag": "DS02.A4_de_Q_s123",
+  "meta": {
+    "best_epoch": 11,
+    "best_val": 0.45655203421910606,
+    "diverged": false,
+    "n_params": 140513,
+    "arm": "A4_de_Q",
+    "arm_cfg": {
+      "use_subpatch_d": true,
+      "use_multi_query": false,
+      "use_asym_kernel": true,
+      "use_signed_value": true,
+      "use_zero_gate": false
+    },
+    "backbone": "chronos2",
+    "fam": "DS02",
+    "seed": 123,
+    "random_init_seed": null,
+    "pca_dim": 32,
+    "seed_before_model_init": true,
+    "protocol": {
+      "epochs": 12,
+      "batch_size": 384,
+      "lr": 0.003,
+      "weight_decay": 0.001,
+      "grad_clip": 1.0,
+      "scheduler": "cosine",
+      "loss": "L1",
+      "val_subset_k": 1200,
+      "val_subset_seed": 42,
+      "eval": "va+te",
+      "num_workers": 0,
+      "seed_before_model_init": true,
+      "head": {
+        "in_tsfm_dim": 32,
+        "d_model": 128,
+        "n_heads": 4,
+        "n_resp": 5,
+        "cdyn_dim": 56
+      }
+    },
+    "cuda_visible_devices": "2",
+    "argv": [
+      "/root/autodl-tmp/a4_verify_1226/a4_verify.py",
+      "--mode",
+      "run",
+      "--fam",
+      "DS02",
+      "--arm",
+      "A4_de_Q",
+      "--seed",
+      "123"
+    ],
+    "cwd": "/root/autodl-tmp/a4_verify_1226"
+  },
+  "sha256": {
+    "DS02.A4_de_Q_s123.res.npy": "06700774977cef2d931d41e98da5593053edf04d3b90abebd3e28acf026547f8",
+    "DS02.A4_de_Q_s123.pt": "0eb52fdc5233fcc68e505980b4b5d2f1fddd153f40804b115e3f9b904caba03e",
+    "DS02.A4_de_Q_s123.unit.csv": "e12f5e042c24154944b8799272f1a4a3ab2184f4181dc5a8763c19420be056e5"
+  },
+  "diverged": false
+}

@@ -1,0 +1,48 @@
+{
+  "vm_arms": {
+    "A4_eqcap_nonneg": {
+      "kind": "V",
+      "backbone": "chronos2"
+    },
+    "A4_plain_xattn": {
+      "kind": "M",
+      "backbone": "chronos2"
+    }
+  },
+  "families": [
+    "DS02",
+    "DS04",
+    "HPC",
+    "HPTLPT"
+  ],
+  "seeds": [
+    42,
+    123,
+    789
+  ],
+  "protocol": {
+    "epochs": 12,
+    "batch_size": 384,
+    "lr": 0.003,
+    "weight_decay": 0.001,
+    "grad_clip": 1.0,
+    "scheduler": "cosine",
+    "loss": "L1",
+    "val_subset_k": 1200,
+    "val_subset_seed": 42,
+    "eval": "va+te",
+    "num_workers": 0,
+    "seed_before_model_init": true,
+    "head": {
+      "in_tsfm_dim": 32,
+      "d_model": 128,
+      "n_heads": 4,
+      "n_resp": 5,
+      "cdyn_dim": 56
+    }
+  },
+  "m_target": 141025,
+  "m_tol": 0.05,
+  "script": "/root/autodl-tmp/a4_verify_1226/a4_verify_vm.py",
+  "launched_at": "2026-12-26 08:47:26"
+}

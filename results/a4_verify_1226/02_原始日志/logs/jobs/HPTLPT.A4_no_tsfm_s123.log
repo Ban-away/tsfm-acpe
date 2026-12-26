@@ -1,0 +1,2 @@
+[a4_verify 08:40:07] start HPTLPT.A4_no_tsfm_s123 backbone=none n_params=137057 device=cuda CUDA_VISIBLE_DEVICES=2
+[a4_verify 08:41:52] done HPTLPT.A4_no_tsfm_s123 best_epoch=12 best_val=0.417147 diverged=False

@@ -1,0 +1,14 @@
+﻿family,train,val,test,test_flights,W_seen_in_train_or_val,units_mutually_exclusive,train_val_healthy_only
+DS01,5,1,4,341,211,True,True
+DS02,4,1,4,268,55,True,True
+DS03,8,1,6,438,231,True,True
+DS04,5,1,4,344,97,True,True
+DS05,5,1,4,327,200,True,True
+DS06,5,1,4,322,197,True,True
+DS07,5,1,4,344,197,True,True
+DS08a,8,1,6,383,206,True,True
+DS08c,5,1,4,237,38,True,True
+HPC,33,9,18,1417,1209,True,True
+HPT,41,1,18,1295,1050,True,True
+HPTLPT,33,9,18,1340,1154,True,True
+LPCHPC,41,1,18,1541,1207,True,True

@@ -1,0 +1,58 @@
+{
+  "tag": "HPTLPT.A4_eqcap_nonneg_s789",
+  "meta": {
+    "best_epoch": 12,
+    "best_val": 0.39699277957280477,
+    "diverged": false,
+    "n_params": 141153,
+    "arm": "A4_eqcap_nonneg",
+    "kind": "V",
+    "backbone": "chronos2",
+    "fam": "HPTLPT",
+    "seed": 789,
+    "participating_params": 141025,
+    "total_params": 141153,
+    "pca_dim": 32,
+    "seed_before_model_init": true,
+    "protocol": {
+      "epochs": 12,
+      "batch_size": 384,
+      "lr": 0.003,
+      "weight_decay": 0.001,
+      "grad_clip": 1.0,
+      "scheduler": "cosine",
+      "loss": "L1",
+      "val_subset_k": 1200,
+      "val_subset_seed": 42,
+      "eval": "va+te",
+      "num_workers": 0,
+      "seed_before_model_init": true,
+      "head": {
+        "in_tsfm_dim": 32,
+        "d_model": 128,
+        "n_heads": 4,
+        "n_resp": 5,
+        "cdyn_dim": 56
+      }
+    },
+    "cuda_visible_devices": "4",
+    "argv": [
+      "/root/autodl-tmp/a4_verify_1226/a4_verify_vm.py",
+      "--mode",
+      "run",
+      "--fam",
+      "HPTLPT",
+      "--arm",
+      "A4_eqcap_nonneg",
+      "--seed",
+      "789"
+    ],
+    "cwd": "/root/autodl-tmp/a4_verify_1226"
+  },
+  "sha256": {
+    "HPTLPT.A4_eqcap_nonneg_s789.res.npy": "14f5d5fa87ca80037ebc35656b66b6a6968cbbc4aa42da2f2e374b3a9bf4223d",
+    "HPTLPT.A4_eqcap_nonneg_s789.pt": "141d134852d51f05160ebaa3a57cf48379c8b3b03a75688bba342cda9917771e",
+    "HPTLPT.A4_eqcap_nonneg_s789.unit.csv": "e042b0c263bcdf9a6e1df13d03900216f84cddcd7ad33a66e8d8fe949a25c29d"
+  },
+  "diverged": false
+}

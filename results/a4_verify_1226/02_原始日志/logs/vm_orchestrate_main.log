@@ -1,0 +1,9 @@
+[a4_verify 08:47:26] no-wait: launch V/M 24 jobs immediately on gpus=['2', '3', '4']
+[a4_verify 08:47:26] vm orchestrate: 24 V/M jobs gpus=['2', '3', '4'] workers/gpu=3
+[a4_verify 08:49:21] 4/24 HPTLPT.A4_eqcap_nonneg_s42 gpu2 exit=0 elapsed=115s
+[a4_verify 08:49:26] 8/24 HPTLPT.A4_eqcap_nonneg_s789 gpu4 exit=0 elapsed=120s
+[a4_verify 08:49:46] 12/24 DS04.A4_eqcap_nonneg_s42 gpu2 exit=0 elapsed=140s
+[a4_verify 08:50:04] 16/24 DS02.A4_eqcap_nonneg_s123 gpu3 exit=0 elapsed=157s
+[a4_verify 08:50:10] 20/24 DS04.A4_eqcap_nonneg_s123 gpu2 exit=0 elapsed=163s
+[a4_verify 08:51:03] 24/24 HPC.A4_plain_xattn_s789 gpu4 exit=0 elapsed=217s
+[a4_verify 08:51:04] VM ALL DONE elapsed=217s failures=0

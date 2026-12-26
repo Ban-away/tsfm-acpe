@@ -1,0 +1,189 @@
+{
+  "F01": {
+    "merged_rows": 38894,
+    "merged_dup_keys": 792,
+    "merged_methods": 253,
+    "E8_final_rows": 4550,
+    "E8_dup_keys": 0,
+    "E8_methods": 7,
+    "E1_seeds": [
+      42,
+      123,
+      789
+    ],
+    "E2_seeds": [
+      42,
+      123,
+      789
+    ],
+    "E8_seeds": [
+      42,
+      123,
+      456,
+      789,
+      2024
+    ],
+    "common3": [
+      42,
+      123,
+      789
+    ],
+    "retraction": "all_units_merged.csv混阶段792重复键已撤回；主表仅E8两来源4550行零重复；E1(3seed)/E2(3seed)/E8(5seed)分列，共同3seed另列可比。",
+    "latex": "D:\\Personal\\wxw\\西北工业大学\\学习\\0-毕业论文\\方案与实验\\03_评审与修订\\两套退化检测方案复核_20261226\\A4验证交付_1226\\09_修复前后差异\\auditor_t2\\F01_tab_main_final_regenerated.tex"
+  },
+  "F03": {
+    "corrected_late_unit_eq": {
+      "DS02": 0.9244,
+      "DS04": 0.7498,
+      "HPC": 0.9682,
+      "HPTLPT": 0.9855
+    },
+    "flawed_late_pooled": {
+      "DS02": 0.9136,
+      "DS04": 0.7605,
+      "HPC": 0.9625,
+      "HPTLPT": 0.9842
+    },
+    "retraction": "late_auc_recompute.py先平均残差再pooled AUC(.9136/.7605/.9625/.9842)撤回；改为逐种子->机组等权(.9244/.7498/.9682/.9855量级)。禁止pooled与机组等权c2相减。"
+  },
+  "F06": {
+    "trend_rows": 14256,
+    "trend_methods": 108,
+    "by10_gt_by20": 47,
+    "by20_inconsistent_with_hours": 1871,
+    "corrected": "by20/by10/clean10统一由hours一次计算；by10<=by20、clean10<=by10断言通过；窗口占比/越限率/事件率分列；验证budget_fp100与测试fp100分开。",
+    "D0_D1_dyn_fp_share": {
+      "DS02": {
+        "D0_L1_no_hetero": 0.6198975549057127,
+        "D1_hetero_only": 0.4668477220836567
+      },
+      "DS04": {
+        "D0_L1_no_hetero": 0.6183459543753662,
+        "D1_hetero_only": 0.29644611034596874
+      },
+      "HPC": {
+        "D0_L1_no_hetero": 0.30157901548362437,
+        "D1_hetero_only": 0.23496006177569542
+      },
+      "HPTLPT": {
+        "D0_L1_no_hetero": 0.2665524393619523,
+        "D1_hetero_only": 0.2548950682704182
+      }
+    },
+    "D0_D1_fp100": {
+      "DS02": {
+        "D0_L1_no_hetero": 2.2380729752434982,
+        "D1_hetero_only": 6.371607971242115
+      },
+      "DS04": {
+        "D0_L1_no_hetero": 1.0874470222810237,
+        "D1_hetero_only": 1.4681150842362154
+      },
+      "HPC": {
+        "D0_L1_no_hetero": 2.0206343660743986,
+        "D1_hetero_only": 1.3573133983171894
+      },
+      "HPTLPT": {
+        "D0_L1_no_hetero": 1.473267044961555,
+        "D1_hetero_only": 1.7523030960157349
+      }
+    }
+  },
+  "F08": {
+    "E1": {
+      "runs": 84,
+      "seeds": [
+        42,
+        123,
+        789
+      ],
+      "methods": [
+        "A0_base",
+        "A1_plusD",
+        "A2_plusDQ",
+        "A3_plusDQK",
+        "A4_plusDQKS",
+        "A5_full_phys",
+        "A6_full_noTSFM"
+      ],
+      "n_methods": 7,
+      "hash_mismatches_vs_archived": 0,
+      "mismatches": [],
+      "five_seed_claim": "NOT_SUPPORTED"
+    },
+    "E2": {
+      "runs": 72,
+      "seeds": [
+        42,
+        123,
+        789
+      ],
+      "methods": [
+        "B0_pure_lpv_ssm",
+        "B1_random_hyper_ssm",
+        "B2_concat_ssm_chronos2",
+        "B3_hyper_ssm_chronos2",
+        "B4_hyper_ssm_attn_chronos2",
+        "B5_flagship_BAD_chronos2"
+      ],
+      "n_methods": 6,
+      "hash_mismatches_vs_archived": 0,
+      "mismatches": [],
+      "five_seed_claim": "NOT_SUPPORTED"
+    },
+    "note": "E1/E2 manifest从逐跑res/pt/unit重建并核对归档SHA256SUMS；E2仅3种子(42/123/789)×6臂×4集=72跑，五种子未证不写完成。旧哈希不符保留偏差记录。"
+  },
+  "age_leak": {
+    "leakage_all_units_exclusive": true,
+    "leakage_train_val_healthy_only": true,
+    "W_overlap_DS02": 55,
+    "W_overlap_DS04": 97,
+    "rank_collinearity_bug_confirmed": true,
+    "centered_quad_ranks_differ": true,
+    "time_only_early_auc_DS04_A4": 1.0,
+    "note": "机龄负对照：time-only AUC≈1证明标签时序有序(非模型利用机龄)；_partial_spearman对非负时间与其平方分别取秩产生重复列(共线)，二次项未被真正控制；修正为先中心化/标准化再加二次项。泄漏隔离：机组互斥+训练验证仅健康+W轨迹重叠单列(输入剖面重复非响应泄漏)。A4输入仅U/D/C_dyn/h_tokens，target仅进损失。"
+  },
+  "stats": {
+    "A4_vs_A3_E1_dynerr": {
+      "gain_4set_eq": 0.0002999799908138752,
+      "ci95_lo": 0.0002664725360335544,
+      "ci95_hi": 0.0003324970984033736,
+      "p_signflip_dataset": 0.125,
+      "n_families": 4,
+      "direction": "candidate_better"
+    },
+    "A4_vs_A3_E1_lateauc_p1": {
+      "gain_4set_eq": -0.0007211260029630351,
+      "ci95_lo": -0.002419001890315279,
+      "ci95_hi": 0.0008338196795379769,
+      "p_signflip_dataset": 1.0,
+      "n_families": 4,
+      "direction": "ref_better"
+    },
+    "A4_vs_full_zero_E8_dynerr": {
+      "gain_4set_eq": 0.00023533870504858573,
+      "ci95_lo": 0.00020189322938138728,
+      "ci95_hi": 0.0002722940972792721,
+      "p_signflip_dataset": 0.25,
+      "n_families": 4,
+      "direction": "candidate_better"
+    },
+    "A4_vs_B5_E8_dynerr": {
+      "gain_4set_eq": 0.00014326287567166797,
+      "ci95_lo": 2.2803135976161224e-05,
+      "ci95_hi": 0.0002680068658567817,
+      "p_signflip_dataset": 0.25,
+      "n_families": 4,
+      "direction": "candidate_better"
+    },
+    "main7_pending": [
+      "A4_vs_R",
+      "A4_vs_N",
+      "A4_vs_M",
+      "A4_vs_V",
+      "A4_vs_K",
+      "A4_vs_Q"
+    ],
+    "note": "主指标dynerr七对比较统一Holm(待新臂R/N/K/Q/V/M完成)；A4vsA3同阶段E1已算；A4vsfull_zero/B5为E8探索性。四开发集分别报+四集等权+机组聚类bootstrap CI+双侧符号翻转配对检验。禁种子/重叠窗当独立机组。"
+  }
+}

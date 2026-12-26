@@ -1,0 +1,64 @@
+{
+  "tag": "HPC.A4_no_tsfm_s789",
+  "meta": {
+    "best_epoch": 12,
+    "best_val": 0.42723838329315184,
+    "diverged": false,
+    "n_params": 137057,
+    "arm": "A4_no_tsfm",
+    "arm_cfg": {
+      "use_subpatch_d": true,
+      "use_multi_query": true,
+      "use_asym_kernel": true,
+      "use_signed_value": true,
+      "use_zero_gate": false,
+      "use_tsfm": false
+    },
+    "backbone": "none",
+    "fam": "HPC",
+    "seed": 789,
+    "random_init_seed": null,
+    "pca_dim": null,
+    "seed_before_model_init": true,
+    "protocol": {
+      "epochs": 12,
+      "batch_size": 384,
+      "lr": 0.003,
+      "weight_decay": 0.001,
+      "grad_clip": 1.0,
+      "scheduler": "cosine",
+      "loss": "L1",
+      "val_subset_k": 1200,
+      "val_subset_seed": 42,
+      "eval": "va+te",
+      "num_workers": 0,
+      "seed_before_model_init": true,
+      "head": {
+        "in_tsfm_dim": 32,
+        "d_model": 128,
+        "n_heads": 4,
+        "n_resp": 5,
+        "cdyn_dim": 56
+      }
+    },
+    "cuda_visible_devices": "1",
+    "argv": [
+      "/root/autodl-tmp/a4_verify_1226/a4_verify.py",
+      "--mode",
+      "run",
+      "--fam",
+      "HPC",
+      "--arm",
+      "A4_no_tsfm",
+      "--seed",
+      "789"
+    ],
+    "cwd": "/root/autodl-tmp/a4_verify_1226"
+  },
+  "sha256": {
+    "HPC.A4_no_tsfm_s789.res.npy": "80caf73b9ad229f8de6916ac3ac2af842abcac3c8c5c11b82032e57d32b7993e",
+    "HPC.A4_no_tsfm_s789.pt": "0fa63ebc2a5c21caa774db92f076579e767871db28a85b29693d7621e67a5f38",
+    "HPC.A4_no_tsfm_s789.unit.csv": "7ba28fa59032a20b5c0452cf68b2642b1ebf235bbaf51f4e2809ac6e1a95774a"
+  },
+  "diverged": false
+}

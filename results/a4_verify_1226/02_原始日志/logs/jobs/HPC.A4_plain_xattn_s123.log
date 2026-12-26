@@ -1,0 +1,2 @@
+[a4_verify 08:49:20] start HPC.A4_plain_xattn_s123 kind=M backbone=chronos2 participating=141005 total=141005 CUDA_VISIBLE_DEVICES=3
+[a4_verify 08:50:57] done HPC.A4_plain_xattn_s123 best_epoch=12 participating=141005 diverged=False

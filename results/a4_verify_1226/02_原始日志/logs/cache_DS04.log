@@ -1,0 +1,2 @@
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 4234.05it/s]
+[a4_verify 08:43:57] cache DS04 done shape=(80798, 4, 9, 32) elapsed=225.9s
