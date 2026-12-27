@@ -1,0 +1,4 @@
+window,phase,endpoints,constant_command,latent_distance,invariant_error
+96,early,512,0,0.021993224,0.000000000
+96,later,896,896,0.032120049,0.000000000
+32,early,1060,0,0.022509059,0.000000000
