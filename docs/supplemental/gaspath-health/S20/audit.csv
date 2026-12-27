@@ -1,0 +1,5 @@
+model,sample,windows,rate_difference,spatial_checks
+pre,all,2868,0.00000000,1416
+pre,separated,35,0.00000000,1416
+linear,all,2868,0.00000000,1416
+linear,separated,35,0.00000000,1416

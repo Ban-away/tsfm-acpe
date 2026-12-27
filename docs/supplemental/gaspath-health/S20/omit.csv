@@ -1,0 +1,3 @@
+model,threshold_min,threshold_max,background_min,background_max,success_min,success_max
+linear,0.92187303,1.26753303,0.01025558,0.04992648,0.77404168,0.90555814
+pre,0.99618286,1.17028271,0.05478435,0.09624198,0.74055772,0.80764798
