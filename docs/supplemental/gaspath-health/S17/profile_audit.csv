@@ -1,0 +1,3 @@
+model,scalar_checks,within_tolerance
+abrupt,4800,True
+transition,4800,True
