@@ -1,0 +1,5 @@
+study,events,segments,not_usable,any_segment_boundary,partial_prefix,flat_temperature
+short,364,35,0,0,0,0
+extra,25,3,0,0,0,0
+early,245,12,0,0,0,0
+long,130,39,0,0,2,0

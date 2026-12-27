@@ -1,0 +1,7 @@
+study,fold,events,any_outside,power,inlet,pressure,segments,incomplete
+short,0,65,26,1,11,15,7,0
+short,1,46,1,0,1,0,3,0
+short,2,68,7,0,7,7,8,0
+short,3,21,0,0,0,0,5,0
+early,0,73,0,0,0,0,5,0
+long,0,60,24,15,15,1,18,0
