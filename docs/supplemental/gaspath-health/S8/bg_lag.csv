@@ -1,0 +1,3 @@
+model,period,threshold,pts,events,per100h,valid30m,valid3h,valid12h,valid24h
+lag,cal,9.02632540,49262,123,2.99622427,0.99492509,0,0,0
+lag,late,9.02632540,109629,149,1.63095531,0.99792026,0,0,0
