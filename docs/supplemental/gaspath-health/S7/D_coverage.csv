@@ -1,0 +1,9 @@
+scope,n,period_points,coverage,hours,blocks
+all_q,222135,,,,
+valid_cross_ref,154046,222135,0.6934791906,12837.16667,4384
+calibration,35018,49262,0.7108521781,2918.166667,766
+terminal,90825,109629,0.8284760419,7568.75,1989
+no_reference_q,68089,222135,0.3065208094,,
+no_reference_runs,4316,,,,
+reset_segment_break,160,,,,
+reset_nonconsecutive_gap,4223,,,,

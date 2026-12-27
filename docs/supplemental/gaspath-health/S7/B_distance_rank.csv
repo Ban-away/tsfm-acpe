@@ -1,0 +1,3 @@
+model,fold,n,n_segments,spearman_d_vs_absresid,offline80_coverage,offline80_mae,offline80_moving_retention,fixed80_coverage,fixed80_mae,fixed80_moving_retention
+distance_rank,calibration,4982,41,0.08077974231,0.8036932959,3.043206866,0.7117117117,0.7454837415,3.058216266,0.6621621622
+distance_rank,terminal,12395,38,0.01836228733,0.80104881,4.451093808,0.6405797101,0.8066962485,4.476900649,0.5072463768

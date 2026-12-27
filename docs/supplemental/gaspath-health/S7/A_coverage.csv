@@ -1,0 +1,9 @@
+stage,n_queries,share_of_common,gap_p05,gap_p25,gap_median,gap_p75,gap_p95,gap_max,unique_refs,unique_donor_segments,ref_reuse_rate,query_segments
+common_selected_same_and_any_cross,18816,1,,,,,,,,,,
+nearest_workpoint,18816,1,7135,33153.75,136772.5,506506.25,1157475,2185385,,,,
+time_comparable,7,0.00037202381,365.5,630,750,1070,1408,1435,,,,
+any_top10_within_1440min,169,0.0089817177,,,,,,,,,,
+nearest_within_64_1440,112,0.005952381,,,,,,,,,,
+time_comparable_selected,7,0.00037202381,,,,,,,,,,
+no_time_comparable,18809,0.99962798,,,,,,,,,,
+time_unique_cross_refs,0,0,,,,,,,6,4,0.14285714,4

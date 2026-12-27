@@ -1,0 +1,7 @@
+model,fold,metric,baseline,n_segments,mean_diff,ci_low,ci_high
+dist_only,calibration,pinball_q90,age_short,41,0.35143923,0.1566575936,0.5920328299
+dist_only,terminal,pinball_q90,age_short,38,-0.1574418806,-0.3971636981,0.0856225601
+pre,calibration,pinball_q90,age_short,41,0.2173877197,0.07739571096,0.4031909632
+pre,terminal,pinball_q90,age_short,38,0.01638600849,-0.2775792164,0.2596579738
+rand,calibration,pinball_q90,age_short,41,0.2785006611,0.1590411418,0.4367715547
+rand,terminal,pinball_q90,age_short,38,0.112476898,-0.1060783657,0.3045875408

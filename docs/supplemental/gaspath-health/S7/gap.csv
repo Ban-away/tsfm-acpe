@@ -1,0 +1,12 @@
+set,gap_group,n,segments,median_minutes
+adjacent,filter_only,55,55,70.0
+adjacent,low_power,6,6,82.5
+adjacent,low_speed_power,84,84,3637.5
+adjacent,time_gap,44,44,207.5
+common,filter_only,243,21,2705.0
+common,low_power,46,4,11920.0
+common,low_speed_power,16869,81,196440.0
+common,time_gap,1658,19,18477.5
+day,filter_only,10,5,790.0
+day,low_speed_power,14,5,1395.0
+day,time_gap,25,4,815.0
