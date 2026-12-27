@@ -1,0 +1,4 @@
+.gitattributes -text
+*.md -text
+*.csv -text
+*.py -text
