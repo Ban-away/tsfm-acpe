@@ -1,0 +1,4 @@
+fold,phase,n_eligible,n_eligible_segments,fixed_covered,fixed_segments,fixed_coverage,rolling_covered,rolling_segments,rolling_coverage,common_covered,common_segments,common_support_rate,fixed_only,rolling_only,neither
+1,mid_calibration,36829,23,2368,11,0.06429716,6800,14,0.18463711,2368,11,0.06429716,0,4432,30029
+2,late_replay,49262,53,4991,18,0.10131542,14129,32,0.28681337,4991,18,0.10131542,0,9138,35133
+3,terminal_replay,109629,38,24712,23,0.22541481,64028,30,0.58404254,24712,23,0.22541481,0,39316,45601
