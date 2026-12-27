@@ -1,0 +1,7 @@
+seconds,task,methods,late,runs,separated
+32,hold,25,874,31,214
+32,step,49,308,35,188
+32,adaptive,31,308,35,188
+96,hold,25,334,16,84
+96,step,49,62,19,57
+96,adaptive,31,62,19,57
