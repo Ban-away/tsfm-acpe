@@ -1,0 +1,13 @@
+range,criterion,candidate_minutes,segments,clusters
+all,eligible,1086826,252,1056
+all,down10,0,0,0
+all,down15,0,0,0
+all,matched_pattern,0,0,0
+power,eligible,601363,40,386
+power,down10,0,0,0
+power,down15,0,0,0
+power,matched_pattern,0,0,0
+similar,eligible,21352,9,170
+similar,down10,0,0,0
+similar,down15,0,0,0
+similar,matched_pattern,0,0,0

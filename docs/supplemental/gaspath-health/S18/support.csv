@@ -1,0 +1,13 @@
+period,group,points,runs,drop10,drop10_runs,drop15
+fit,matched,13617,27,0,0,0
+fit,mech,0,0,0,0,0
+fit,vane,0,0,0,0,0
+fit,both,0,0,0,0,0
+cal,matched,17138,16,0,0,0
+cal,mech,0,0,0,0,0
+cal,vane,0,0,0,0,0
+cal,both,0,0,0,0,0
+late,matched,45114,28,0,0,0
+late,mech,0,0,0,0,0
+late,vane,0,0,0,0,0
+late,both,0,0,0,0,0

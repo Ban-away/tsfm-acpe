@@ -1,0 +1,4 @@
+period,points,occupancy,median_abs,count_above10
+during,144,1.000000000,19.988221382,140
+day_after,288,0.305555556,0.846301913,6
+later,1170,0.079487179,0.292840928,0
