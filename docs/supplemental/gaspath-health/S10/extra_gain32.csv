@@ -1,0 +1,11 @@
+seconds,base,continuation,speed,pressure,temp,trim
+32,combined_history_0,linear,0.0,0.05,0.0,0.05
+32,combined_history_0,decay,0.0,0.1,0.0,0.1
+32,combined_history_0,group0,0.05,0.0,0.05,0.1
+32,combined_history_0,uni0,0.05,0.0,0.05,0.1
+32,combined_history_0,group1,0.05,0.0,0.0,0.0
+32,combined_history_0,uni1,0.05,0.0,0.0,0.0
+32,combined_history_0,group2,0.05,0.0,0.0,0.0
+32,combined_history_0,uni2,0.05,0.0,0.0,0.0
+32,combined_history_0,group3,0.05,0.0,0.0,0.0
+32,combined_history_0,uni3,0.05,0.0,0.0,0.0
