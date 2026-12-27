@@ -1,0 +1,7 @@
+set,events,segments,valid,later,equal,earlier,median,low,high
+initial,103,8,8,8,0,0,3,3,4
+replay,200,23,22,20,2,0,2,1.5,3
+other,87,21,20,19,0,1,4,3,5
+other64,86,21,21,19,2,0,8,7,9
+other96,85,21,21,20,0,1,10,9,12
+ramp96,45,18,18,18,0,0,7,5.5,7.5
