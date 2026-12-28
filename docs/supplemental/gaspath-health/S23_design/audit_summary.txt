@@ -1,0 +1,102 @@
+h,fit_threshold 32 11.187641179875339
+period preSD zpeak zeroSD prevCmd terminalGap fit [11.188 10.202  0.    27.    25.   ]
+period preSD zpeak zeroSD prevCmd terminalGap cal [12.474 12.01   0.    31.    17.   ]
+cal all 110 23 6 bg/M/C/L/MAE/old [0.0321 0.     0.013  0.019  0.2849 0.285 ]
+cal low 51 16 2 bg/M/C/L/MAE/old [0.0243 0.     0.0035 0.0208 0.2851 0.2765]
+cal high 59 14 4 bg/M/C/L/MAE/old [0.048  0.     0.0179 0.0302 0.2557 0.264 ]
+cal prior 31 6 3 bg/M/C/L/MAE/old [0.1528 0.     0.0833 0.0694 0.3865 0.4257]
+cal flat 79 23 3 bg/M/C/L/MAE/old [0.008  0.     0.0022 0.0058 0.2706 0.2656]
+cal gap 17 9 0 bg/M/C/L/MAE/old [0.     0.     0.     0.     0.253  0.2506]
+cal follow 93 19 6 bg/M/C/L/MAE/old [0.0533 0.     0.0291 0.0242 0.2892 0.2926]
+period preSD zpeak zeroSD prevCmd terminalGap late [55.198  3.47   0.    96.    28.   ]
+late all 188 35 41 bg/M/C/L/MAE/old [0.3037 0.062  0.1511 0.1087 0.3889 0.4154]
+late low 41 15 7 bg/M/C/L/MAE/old [0.2911 0.1467 0.1444 0.0667 0.3393 0.335 ]
+late high 147 35 34 bg/M/C/L/MAE/old [0.298  0.0553 0.1452 0.1129 0.3862 0.4152]
+late prior 96 31 31 bg/M/C/L/MAE/old [0.373  0.0696 0.1568 0.1681 0.4314 0.4696]
+late flat 92 27 10 bg/M/C/L/MAE/old [0.1664 0.05   0.1164 0.0074 0.2994 0.3007]
+late gap 28 20 7 bg/M/C/L/MAE/old [0.2167 0.0417 0.125  0.1167 0.3361 0.3575]
+late follow 160 33 34 bg/M/C/L/MAE/old [0.3026 0.0634 0.1553 0.094  0.3995 0.4279]
+all events with prior 32s command range over 1 0 events with at least 60kW history range 94
+paired 32 prior 31 27 -0.03817413913646237 [-0.05333491 -0.02415818]
+paired 32 quiet 27 14 -0.0013216280971896977 [-0.01058369  0.00759329]
+within effect confirmation mae 23 [-0.03267496  0.17627674  0.10872255] [[-0.04877243  0.02989691  0.04049687]
+ [-0.01779672  0.32733739  0.17917893]]
+change amplitude,up,prior heat, power SD, power standardized peak prior [200.      0.719   1.473  84.396   3.32 ]
+change amplitude,up,prior heat, power SD, power standardized peak quiet [100.      0.663   0.275  15.608   7.49 ]
+32 prior up 69 26 -0.0454
+32 prior down 27 15 -0.023
+32 quiet up 61 23 0.0032
+32 quiet down 31 12 0.0022
+detail 32 atleast60 94 30 [ 0.4838  0.443  -0.0408  0.3888  1.      1.9887]
+detail 32 prior_same 95 30 [ 0.4828  0.4421 -0.0406  0.3855  1.      1.9824]
+detail 32 prior_200 53 21 [ 0.5189  0.482  -0.0369  0.4563  1.      2.0683]
+detail 32 quiet_200 28 19 [0.2854 0.2869 0.0015 0.1316 0.     0.4237]
+matched 32 command 93 87 7 7 [-0.0358  0.1316  0.2382  1.2552] [[-0.0558  0.0343  0.0723  0.7502]
+ [-0.0179  0.2297  0.4031  1.7655]]
+matched 32 both 54 48 22 26 [-0.0418  0.1259  0.1716  1.1064] [[-0.06    0.0593 -0.0015  0.7805]
+ [-0.025   0.1912  0.3598  1.4589]]
+slope by sign 32 prior [18.792  8.833  1.473] 96 96 [37.   44.   51.25]
+slope by sign 32 quiet [1.065 0.341 0.054] 53 92 [64. 64. 64.]
+lead and time 32 95 0 1
+paired fit counts 32 [(27, 9, 154, 12), (31, 6, 79, 23), (96, 31, 92, 27)]
+intersection 32 with 96 44 13 7 0.2813765182186235
+near 32 0 prior [0.771 0.126 0.084] 19 27 6.33
+near 32 0 quiet [-0.123 -0.014 -0.01 ] 65 154 7.97
+near 32 1 prior [0.982 0.798 0.384] 28 31 7.7
+near 32 1 quiet [-0.022  0.022 -0.029] 30 79 7.17
+near 32 2 prior [2.995 1.495 0.312] 91 96 11.78
+near 32 2 quiet [0.223 0.086 0.005] 50 92 9.6
+mean_local 32 prior [0.3663 0.3288 0.2807 0.2588]
+mean_local 32 quiet [0.2119 0.2197 0.209  0.1981]
+h,fit_threshold 96 12.764609540828808
+period preSD zpeak zeroSD prevCmd terminalGap fit [12.765 11.164  0.    22.     3.   ]
+period preSD zpeak zeroSD prevCmd terminalGap cal [ 6.85  21.439  0.     8.     0.   ]
+cal all 67 20 1 bg/M/C/L/MAE/old [0.05   0.     0.     0.05   0.7585 0.786 ]
+cal low 49 16 1 bg/M/C/L/MAE/old [0.0625 0.     0.     0.0625 0.805  0.7979]
+cal high 18 7 0 bg/M/C/L/MAE/old [0.     0.     0.     0.     0.6738 0.7777]
+cal prior 8 4 0 bg/M/C/L/MAE/old [0.     0.     0.     0.     0.5169 0.6772]
+cal flat 59 17 1 bg/M/C/L/MAE/old [0.0588 0.     0.     0.0588 0.8228 0.8268]
+cal follow 67 20 1 bg/M/C/L/MAE/old [0.05   0.     0.     0.05   0.7585 0.786 ]
+period preSD zpeak zeroSD prevCmd terminalGap late [23.414  9.439  0.    17.     0.   ]
+late all 57 19 1 bg/M/C/L/MAE/old [0.0105 0.0105 0.     0.     0.6844 0.8151]
+late low 23 5 0 bg/M/C/L/MAE/old [0.     0.     0.     0.     0.6159 0.598 ]
+late high 34 18 1 bg/M/C/L/MAE/old [0.0139 0.0139 0.     0.     0.6704 0.8149]
+late prior 17 12 1 bg/M/C/L/MAE/old [0.0208 0.0208 0.     0.     0.687  0.8666]
+late flat 40 12 0 bg/M/C/L/MAE/old [0.     0.     0.     0.     0.6347 0.6811]
+late follow 57 19 1 bg/M/C/L/MAE/old [0.0105 0.0105 0.     0.     0.6844 0.8151]
+late common absolute residual by block [0.33  0.297 0.308 0.349 0.333 0.361]
+all events with prior 32s command range over 1 0 events with at least 60kW history range 17
+paired 96 prior 12 11 -0.17965579547589586 [-0.28679076 -0.09481426]
+paired 96 quiet 12 8 -0.04642774584389164 [-0.10315824  0.00502797]
+within effect confirmation mae 5 [-0.06292364  0.05        0.00830962] [[-0.14693188  0.         -0.12582561]
+ [ 0.00144227  0.15        0.15640457]]
+change amplitude,up,prior heat, power SD, power standardized peak prior [200.      0.647   1.041  78.568   3.869]
+change amplitude,up,prior heat, power SD, power standardized peak quiet [100.      0.675   0.174  10.616  13.177]
+96 prior up 11 9 -0.1501
+96 prior down 6 4 -0.2403
+96 quiet up 27 8 -0.0341
+96 quiet down 13 6 -0.0532
+detail 96 atleast60 17 12 [ 0.8666  0.687  -0.1797  0.0208  1.      1.6237]
+detail 96 prior_same 17 12 [ 0.8666  0.687  -0.1797  0.0208  1.      1.6237]
+detail 96 prior_200 7 5 [ 0.7358  0.6292 -0.1066  0.0667  1.      1.6403]
+detail 96 quiet_200 6 6 [ 0.6893  0.5933 -0.096   0.      0.      0.2218]
+matched 96 command 16 39 6 6 [-0.137   0.0765  0.0417  1.4578] [[-0.3298 -0.1178  0.      0.8225]
+ [ 0.0072  0.3093  0.125   2.1667]]
+matched 96 both 3 7 2 2 [-0.0284 -0.0362  0.      0.6821] [[-0.049  -0.0687  0.      0.2428]
+ [-0.0077 -0.0036  0.      1.1214]]
+slope by sign 96 prior [13.485  7.074  1.041] 17 17 [35. 41. 52.]
+slope by sign 96 quiet [-0.055  0.059 -0.006] 20 40 [64. 64. 64.]
+lead and time 96 17 0 0
+paired fit counts 96 [(22, 9, 88, 9), (8, 4, 59, 17), (17, 12, 40, 12)]
+near 96 0 prior [0.276 0.199 0.098] 17 22 7.93
+near 96 0 quiet [-0.588 -0.041 -0.023] 30 88 6.64
+near 96 1 prior [0.896 0.606 0.312] 8 8 4.02
+near 96 1 quiet [-0.01   0.048 -0.038] 20 59 6.53
+near 96 2 prior [1.83  1.223 0.301] 16 17 7.28
+near 96 2 quiet [-0.256  0.075 -0.009] 19 40 11.42
+mean_local 96 prior [0.5758 0.4038 0.6227 0.5499]
+mean_local 96 quiet [0.2941 0.349  0.5869 0.518 ]
+S19 h/events/same/overlap/novel_events/novel_groups 32 768 304 342 66 7
+S19 h/events/same/overlap/novel_events/novel_groups 32 265 86 105 3 2
+S19 h/events/same/overlap/novel_events/novel_groups 96 359 177 185 13 3
+S19 h/events/same/overlap/novel_events/novel_groups 96 128 42 45 0 0
