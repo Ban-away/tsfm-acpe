@@ -1,0 +1,9 @@
+pool,phase,side,runs,nearest_coverage,near90,outside_load,low_movement
+stable,cal,first,19,0.9144736842,13,0.0041118421,0
+stable,cal,second,19,0.9851973684,18,0.0000000000,16
+stable,post,first,34,0.7113970588,17,0.3694852941,0
+stable,post,second,34,0.6475183824,22,0.5000000000,24
+complete,cal,first,19,0.9621710526,18,0.0032894737,0
+complete,cal,second,19,0.9967105263,19,0.0000000000,16
+complete,post,first,34,0.7398897059,21,0.1231617647,0
+complete,post,second,34,0.6479779412,22,0.1764705882,24
