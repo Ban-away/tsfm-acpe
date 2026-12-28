@@ -1,0 +1,13 @@
+model,shape,family,exact
+physics,step,common,0.72689211
+physics,step,single,0.07771919
+physics,ramp,common,0.18707648
+physics,ramp,single,0.00687345
+triple,step,common,0.74303352
+triple,step,single,0.21187630
+triple,ramp,common,0.17013313
+triple,ramp,single,0.00662533
+local_triple,step,common,0.74601689
+local_triple,step,single,0.21218359
+local_triple,ramp,common,0.16979041
+local_triple,ramp,single,0.00662533
