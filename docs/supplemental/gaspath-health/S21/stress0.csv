@@ -1,0 +1,6 @@
+model,condition,trials,segments,net_temperature,confirmation
+bounded,temperature,30,16,1.665628934,0.714583333
+bounded,single_probe,30,16,0.208203617,0.006250000
+bounded,inlet_opposite,30,16,2.474759706,0.958333333
+bounded,inlet_same,30,16,0.856458965,0.166145833
+bounded,inlet_only,30,16,-0.809150370,0.155729167
