@@ -1,0 +1,7 @@
+method,shift,threshold,background_groups,directional,retained
+fixed,current,6.93718188,7,0.08333333,1.00000000
+fixed,all_recent,6.93718188,7,0.08333333,1.00000000
+last5,current,3.37866232,9,0.16666667,1.00000000
+last5,all_recent,3.37866232,9,0.00000000,0.00000000
+previous,current,4.74927252,6,0.08333333,1.00000000
+previous,all_recent,4.74927252,6,0.00000000,0.00000000
