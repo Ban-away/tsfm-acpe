@@ -1,0 +1,4 @@
+model,events,blocks,batch_error,hidden_target
+patch0,523,1982,0.00003624,0.00000000
+adaptive0,523,1982,0.00000381,0.00000000
+opposite0,523,1982,0.00001526,0.00000000

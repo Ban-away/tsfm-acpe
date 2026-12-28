@@ -1,0 +1,4 @@
+model,events,blocks,batch_error,hidden_target
+triple1,523,1982,0.00000095,0.00000000
+triple3,523,1982,0.00000048,0.00000000
+history0,523,1982,0.00000954,0.00000000
