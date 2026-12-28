@@ -1,0 +1,4 @@
+first,second,paired_groups,positive,tied,median,low,high
+down,up,19,11,2,1.00000000,-1.00000000,7.00000000
+quiet,prior,20,12,1,1.00000000,-1.50000000,4.50000000
+smaller,larger,17,9,3,2.00000000,-1.00000000,3.00000000
