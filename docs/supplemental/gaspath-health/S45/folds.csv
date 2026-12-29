@@ -1,0 +1,6 @@
+partition,trainwindows,traingroups,predictwindows,predictgroups,intersection
+0,6950,21,2150,7,0
+1,5580,21,3520,7,0
+2,7377,21,1723,7,0
+3,7393,21,1707,7,0
+4,9100,28,46029,59,0

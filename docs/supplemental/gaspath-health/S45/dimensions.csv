@@ -1,0 +1,6 @@
+method,features,windows,groups,blocks,channels
+none,48,9100,28,2,3
+raw_pre,54,9100,28,2,3
+split_pre,54,9100,28,2,3
+raw_rand,54,9100,28,2,3
+split_rand,54,9100,28,2,3
