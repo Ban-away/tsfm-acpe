@@ -1,0 +1,5 @@
+fold,source_windows,target_windows,source_groups,target_groups,map_windows,map_error,driver_error,overlap
+0,6755,1964,20,7,6950,0,0,0
+1,5322,3397,20,7,5580,0,0,0
+2,7017,1702,21,6,7377,0,0,0
+3,7063,1656,20,7,7393,0,0,0
