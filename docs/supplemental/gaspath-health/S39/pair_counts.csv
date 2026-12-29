@@ -1,0 +1,13 @@
+same,minimum_days,period,subset,pairs,groups
+1,7,all,all,3396,26
+1,7,all,band,20,6
+1,7,later,all,2373,15
+1,7,later,band,1,1
+0,7,all,all,2219,36
+0,7,all,band,43,7
+0,7,later,all,1512,21
+0,7,later,band,38,4
+0,30,all,all,4041,65
+0,30,all,band,67,12
+0,30,later,all,3220,44
+0,30,later,band,62,9
