@@ -1,0 +1,10 @@
+sample,count,groups,endpoint,hours,halves,recross1,recross2,moving,missed_all
+all,399,7,325,320,318,8,6,233,6
+other,110,6,47,42,40,8,6,14,6
+first,26,7,6,3,3,3,3,5,3
+first_other,24,6,5,2,2,3,3,3,3
+extra,18,1,18,18,18,0,0,10,0
+first_fit,50,11,27,21,17,9,6,26,9
+first_cal,1,1,0,0,0,0,0,0,0
+miss,3,3,3,2,2,1,1,0,3
+detected,3,2,3,1,1,2,2,2,0

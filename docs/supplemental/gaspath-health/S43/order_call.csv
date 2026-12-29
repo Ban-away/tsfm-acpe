@@ -1,0 +1,13 @@
+subset,channel,points,original,alternate,lost,added
+all,T,17271,340,340,0,0
+all,P,17271,356,356,0,0
+all,either,17271,399,399,0,0
+moving,T,3518,221,221,0,0
+moving,P,3518,228,228,0,0
+moving,either,3518,233,233,0,0
+quiet,T,13753,119,119,0,0
+quiet,P,13753,128,128,0,0
+quiet,either,13753,166,166,0,0
+cal,T,7536,1,3,0,2
+cal,P,7536,4,5,0,1
+cal,either,7536,5,7,0,2

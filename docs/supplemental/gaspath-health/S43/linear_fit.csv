@@ -1,0 +1,11 @@
+stage,method,penalty,objective
+pilot,ridge,0.01,1.2596852714
+pilot,lag_x,0.01,1.2626840667
+pilot,lag_u,0.1,1.2922826048
+pilot,lag_all,0.01,1.2530590504
+pilot,history,0.01,1.2486088855
+main,ridge,0.01,1.0824631064
+main,lag_x,0.01,1.0931248324
+main,lag_u,0.1,1.1198202775
+main,lag_all,0.001,1.056637024
+main,history,0.001,1.0443326344

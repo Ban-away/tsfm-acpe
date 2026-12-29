@@ -1,0 +1,6 @@
+seed,method,penalty,validation
+420,add_linear,0.001,1.055364006
+421,add_linear,0.01,1.0471246397
+422,add_linear,0.01,1.0511506718
+423,add_linear,0.01,1.0460160993
+424,add_linear,0.01,1.0411964702
