@@ -1,0 +1,5 @@
+period,segments,at_least_14,clock_possible,primary,shifted,both,either,in_s47,after_main_bench,after_prior_seconds,unmatched,prospective_unmatched
+fit,626,135,124,51,50,50,51,27,24,0,0,0
+cal,92,84,83,81,79,78,82,17,65,0,0,0
+late,47,41,41,38,41,38,41,41,0,0,0,0
+all,765,260,248,170,170,166,174,85,89,0,0,0

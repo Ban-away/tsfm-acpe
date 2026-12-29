@@ -1,0 +1,5 @@
+prior_role,prior_examples,prior_segments,assigned_segments,primary_windows,shifted_windows,prior_examples_in_assigned,remaining
+s23_power_fit,1784,48,17,220,215,107,72
+s23_power_calibration,1519,68,49,258,261,406,23
+s23_hold_evaluation,93545,83,16,39,38,509,7
+s29_pair_fit,9061,51,7,15,17,15,0
