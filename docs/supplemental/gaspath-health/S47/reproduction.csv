@@ -1,0 +1,13 @@
+sample,method,max_error
+original,parallel_pre,0.0000000000
+original,rand42,0.0000000000
+original,common,0.0000000000
+original,history,0.0000000000
+original,driver,0.0000000000
+original,joined_pre,0.0000000000
+other,parallel_pre,0.0000000000
+other,rand42,0.0000000000
+other,common,0.0000000000
+other,history,0.0000000000
+other,driver,0.0000000000
+other,joined_pre,0.0000000000

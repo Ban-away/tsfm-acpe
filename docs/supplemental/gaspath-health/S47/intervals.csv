@@ -1,0 +1,7 @@
+sample,subset,metric,windows,groups,comparisons,max_error
+original,all,risk1,17708,30,23,0.0000000000
+original,active,risk,533,30,23,0.0000000000
+original,all,risk,17708,30,23,0.0000000000
+other,all,risk1,17652,30,23,0.0000000000
+other,active,risk,504,29,23,0.0000000000
+other,all,risk,17652,30,23,0.0000000000
