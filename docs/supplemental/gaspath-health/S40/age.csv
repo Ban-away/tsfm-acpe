@@ -1,0 +1,13 @@
+phase,measure,part,positions,groups,count,equal
+1,temperature,first_day_after,745,17,0,0
+1,temperature,rest,6417,15,16,0.0023763911695
+1,pressure,first_day_after,745,17,0,0
+1,pressure,rest,6417,15,59,0.004038329911
+1,either,first_day_after,745,17,0,0
+1,either,rest,6417,15,75,0.0064147210805
+2,temperature,first_day_after,1327,30,126,0.094486387554
+2,temperature,rest,15284,26,1727,0.095588138063
+2,pressure,first_day_after,1327,30,130,0.11560283688
+2,pressure,rest,15284,26,1236,0.065934101245
+2,either,first_day_after,1327,30,192,0.16469915351
+2,either,rest,15284,26,2830,0.14081331913

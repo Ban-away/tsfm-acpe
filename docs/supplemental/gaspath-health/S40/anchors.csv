@@ -1,0 +1,15 @@
+phase,sample,reference,groups,positions,confirmed,shared,removed,added,equal
+1,full,previous_tail,17,7162,75,75,0,0,0.0052537492405
+1,full,current_head,17,7162,0,0,75,0,0
+1,full,median_tail,17,7162,83,75,0,8,0.0057362150362
+1,two_days,previous_tail,13,5980,75,75,0,0,0.0074142201059
+1,two_days,previous_day2,13,5980,60,60,15,0,0.0062283556107
+1,two_days,current_head,13,5980,0,0,75,0,0
+1,two_days,current_day2,13,5980,0,0,75,0,0
+2,full,previous_tail,30,16611,3022,3022,0,0,0.1707135523
+2,full,current_head,30,16611,267,0,3022,267,0.033208955224
+2,full,median_tail,30,16611,2839,2837,185,2,0.15321494065
+2,two_days,previous_tail,23,14879,2711,2711,0,0,0.12067404639
+2,two_days,previous_day2,23,14879,2171,2152,559,19,0.10246629714
+2,two_days,current_head,23,14879,0,0,2711,0,0
+2,two_days,current_day2,23,14879,0,0,2711,0,0

@@ -1,0 +1,5 @@
+phase,measure,groups,first_above,disjoint,above_at_end,adjacent_reversal
+1,temperature,17,0,0,0,0
+1,pressure,17,0,0,0,0
+2,temperature,30,5,4,3,0
+2,pressure,30,4,3,1,1

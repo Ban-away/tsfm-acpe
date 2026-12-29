@@ -1,0 +1,3 @@
+phase,positions,groups,previous,local,overlap,boundary,focus,affected,runs,equal,gap_min_h,gap_med_h,gap_max_h
+1,7162,17,75,0,0,0,0,3,10,0.0052537492405,1.8333333333,90.75,1802.6666667
+2,16611,30,3022,267,0,3010,267,9,96,0.1707135523,1.5,57.333333333,975.25
