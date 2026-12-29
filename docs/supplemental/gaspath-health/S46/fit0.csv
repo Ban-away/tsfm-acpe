@@ -1,0 +1,9 @@
+regime,method,train_groups,train_windows,columns,windows
+allfit,fine_pre,27,8719,46,34475
+allfit,slow_pre,27,8719,46,34475
+allfit,parallel_pre,27,8719,47,34475
+allfit,joined_pre,27,8719,47,34475
+three,fine_pre,3,507,46,34475
+three,slow_pre,3,507,46,34475
+three,parallel_pre,3,507,47,34475
+three,joined_pre,3,507,47,34475

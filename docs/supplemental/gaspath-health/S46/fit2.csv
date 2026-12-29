@@ -1,0 +1,5 @@
+regime,method,train_groups,train_windows,columns,windows
+allfit,common,27,8719,45,34475
+allfit,history,27,8719,125,34475
+three,common,3,507,45,34475
+three,history,3,507,125,34475
