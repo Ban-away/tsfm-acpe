@@ -1,0 +1,4 @@
+channel,pooled,rise,fall,separate,shared
+speed,0,0,0,0,1
+pressure,0,0,0,0,1
+temperature,6,6,6,0,1
