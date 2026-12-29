@@ -1,0 +1,5 @@
+pairing,min_day,max_day,pairs,used_pairs,groups,median_T,median_abs_T,median_days,T_up,all_up,all_down,six_up_T_up,six_down_T_down,eight_up_CP_down_F_up
+same,7,14,3396,3396,26,-0.073749095,0.243673096,8.838541667,10,0,1,6,7,0
+different,7,14,2246,2219,36,0.013937931,1.026698160,11.062847222,18,4,1,8,7,1
+same,30,120,142,142,1,-0.607807632,0.607807632,33.875000000,0,0,0,0,1,0
+different,30,120,4101,4041,65,1.369217003,2.711419073,61.369444444,44,9,2,25,9,2

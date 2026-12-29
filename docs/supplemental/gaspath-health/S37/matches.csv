@@ -1,0 +1,5 @@
+pairing,tolerance,candidates,segments,pairs,sets,eligible_sets,used_pairs,distinct_segments,higher_TF_lower_CP,lower_TF_higher_CP
+same,1.000000000,24180,121,3396,26,26,3396,26,2,4
+same,0.500000000,24180,121,2354,25,23,2348,23,2,3
+different,1.000000000,24180,121,4101,89,65,4041,38,14,5
+different,0.500000000,24180,121,3400,81,60,3345,36,13,5
