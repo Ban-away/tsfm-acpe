@@ -1,0 +1,5 @@
+criterion,range,centers,groups,simultaneous,affected,up,max_T,max_P
+constant,all,574444,95,0,0,0,7.85831996,8.275022224
+constant,local,31716,13,0,0,0,3.403166046,2.770261047
+endpoints,all,599031,121,0,0,0,7.85831996,8.275022224
+endpoints,local,32117,13,0,0,0,3.403166046,5.701819293
