@@ -1,0 +1,17 @@
+test,count,maximum_error
+coefficients,27,9.094947018e-13
+history,4880448,1.091393642e-11
+truth,305028,6.671996289e-12
+limits,2,1.569850916e-10
+pre_self_errors,3,3.710742824e-10
+pre_self_decisions,1,2.307692926e-11
+pre_postself_errors,3,4.950488908e-10
+pre_postself_decisions,1,3.846162278e-11
+pre_link_errors,3,6.615508141e-11
+pre_link_decisions,1,4.615383076e-11
+pre_fixed_errors,3,4.548467158e-11
+pre_fixed_decisions,1,0
+pre_output_errors,3,4.487077376e-10
+pre_output_decisions,1,3.8461484e-11
+single_self_errors,3,2.825801815e-10
+single_self_decisions,1,3.846151175e-11

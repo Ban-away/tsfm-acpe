@@ -1,0 +1,16 @@
+channel,subset,observed,groups,largest,stays1,stays3,stays6
+union,all,399,7,289,375,346,325
+union,other,110,6,37,88,63,47
+union,first,26,7,9,18,9,6
+union,first_other,24,6,9,16,7,5
+union,cal,5,1,5,2,0,0
+T,all,340,5,289,329,320,315
+T,other,51,4,37,42,37,37
+T,first,11,5,6,8,3,2
+T,first_other,9,4,6,6,1,1
+T,cal,1,1,1,0,0,0
+P,all,356,6,286,341,316,290
+P,other,70,5,21,56,34,12
+P,first,18,6,8,13,9,5
+P,first_other,16,5,8,11,7,4
+P,cal,4,1,4,2,0,0
