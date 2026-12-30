@@ -38,7 +38,9 @@ def validate():
   best=min((loss(e,r),e,r) for e in range(5,81,5) for r in [.0005,.002,.005])
   close(best[0],z['selected_loss']);close(loss(20,.002),z['reference_loss'])
   assert best[1:]==(int(z['epoch']),float(z['lr']))
- old={(r['clock'],r['condition'],r['control']):r for r in read('effects',252,D.parent/'S54')}
+ refdir=D.parent/'S54'
+ if not refdir.is_dir():refdir=D.parent/'s54_codex'
+ old={(r['clock'],r['condition'],r['control']):r for r in read('effects',252,refdir)}
  data={}
  for z in read('effects',480):
   key=tuple(z[t] for t in ['clock','condition','control','channel','comparison'])
