@@ -1,0 +1,9 @@
+clock,model,branch,windows,native
+original,parallel_pre,0,17897,0.0
+original,rand42,0,17897,0.0
+original,rand123,0,17897,0.0
+original,rand789,0,17897,0.0
+other,parallel_pre,0,17840,0.0
+other,rand42,0,17840,0.0
+other,rand123,0,17840,0.0
+other,rand789,0,17840,0.0
