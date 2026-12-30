@@ -1,0 +1,5 @@
+clock,subset,checks,error
+original,all,147,5.55111512312578e-16
+original,active,147,4.44089209850063e-16
+other,all,147,4.9960036108132e-16
+other,active,147,4.71844785465692e-16
