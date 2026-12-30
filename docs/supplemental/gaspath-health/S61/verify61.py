@@ -19,7 +19,15 @@ def run():
         assert max(float(z[k]) for k in ('native','identity','placebo'))<.003
     ref={(z['clock'],z['condition'],z['control']):z for z in load(old/'effects.csv',252)}
     data={}
-    for z in load(D/'effects.csv',720):
+    modes=['P','E','R']
+    records=load(D/'effects.csv',720)
+    if (D/'middle.csv').exists():
+        qa=load(D/'middle_checks.csv',8)
+        assert len({(z['clock'],z['model']) for z in qa})==8
+        assert max(float(z['native']) for z in qa)<.003
+        records+=load(D/'middle.csv',240)
+        modes.append('M')
+    for z in records:
         key=tuple(z[k] for k in ('clock','condition','control','mode','channel'))
         assert key not in data
         data[key]=z
@@ -41,7 +49,7 @@ def run():
         if head[2]=='rand_mean':
             for k in ('random_base','random_changed','interaction'):
                 close(z[k],sum(float(data[*head[:2],a,mode,ch][k]) for a in ('rand42','rand123','rand789'))/3)
-    for mode in ('P','E','R'):
+    for mode in modes:
         tests=[]
         for case in ('first96','active480'):
             for tag in ('original','other'):

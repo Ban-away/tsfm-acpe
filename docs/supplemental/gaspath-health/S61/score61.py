@@ -9,7 +9,7 @@ def intervals(u,draw):
     ci=np.percentile(x,[2.5,97.5,1.25,98.75])
     assert abs(np.array(score48.delta_ci(u,np.zeros_like(u))[1:3])-ci[:2]).max()<1e-8
     return [float(u.mean()),*ci,int((u>0).sum())]
-def evaluate(tag,rows,qa):
+def evaluate(tag,rows,qa,reader=get,modes=('P','E','R')):
     d=s.old.sample(tag);ix=s.select(d,tag)
     a=s.eval_data(d,ix);g=a['g']
     long=d['p'][ix]==2
@@ -25,7 +25,7 @@ def evaluate(tag,rows,qa):
             out[key,case]=np.concatenate((v,(v/s.old.amp).mean(2,keepdims=True)),2)
     avg=0.
     for key in keys:
-        tests,err=get(tag,key,ix)
+        tests,err=reader(tag,key,ix)
         assert err.max()<.003
         for branch,check in enumerate(err):qa.append([tag,key,branch,len(ix),*check])
         net=s.fixed_net(tag,ix,key)
@@ -45,7 +45,7 @@ def evaluate(tag,rows,qa):
             prior=score48.pair(t[:,0,3],r[:,0,3])
             assert abs(np.array(prior)-z[['pretrained','baseline','reduction','delta','lo','hi','lower']].values).max()<1e-8
             for j,ch in enumerate(s.channels):
-                for i,mode in enumerate(['P','E','R'],1):
+                for i,mode in enumerate(modes,1):
                     x,y=t[:,0,j],t[:,i,j]
                     u,v=r[:,0,j],r[:,i,j]
                     rows.append([tag,case,m.sum(),n,mode,ch,k,x.mean(),y.mean(),1-x.mean()/y.mean(),
