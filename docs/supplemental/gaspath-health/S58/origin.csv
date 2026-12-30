@@ -1,0 +1,5 @@
+phase,windows,min_seen,max_seen,initial_error,series_error,driver_error
+fit,8719,1,1,0,0,1.52529740944374e-05
+cal,7859,1,1,0,0,1.52151858401339e-05
+original,17897,1,1,0,0,2.9961490668029e-05
+other,17840,1,1,0,0,1.52018573658097e-05
