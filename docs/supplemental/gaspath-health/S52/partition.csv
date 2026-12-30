@@ -1,0 +1,5 @@
+fold,train_windows,target_windows,train_groups,target_groups,map_windows,map_groups,overlap,map_overlap,history_error,target_error,held_history_error,held_target_error
+0,6755,1964,20,7,6950,21,0,0,0,0,0,1.239776611328e-05
+1,5322,3397,20,7,5580,21,0,0,0,0,0,2.288818359375e-05
+2,7017,1702,21,6,7377,21,0,0,0,0,0,7.62939453125e-06
+3,7063,1656,20,7,7393,21,0,0,0,0,0,2.098083496094e-05
