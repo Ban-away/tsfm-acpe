@@ -1,0 +1,6 @@
+fold,source_groups,fit_groups,held_groups,cal_groups,combined_late_groups,held_fit,held_source,source_cal,source_late,fit_late,cal_late,min_gap_seconds
+0,21,20,7,17,41,0,0,0,0,0,0,100
+1,21,20,7,17,41,0,0,0,0,0,0,100
+2,21,21,6,17,41,0,0,0,0,0,0,100
+3,21,20,7,17,41,0,0,0,0,0,0,100
+4,28,27,0,17,41,0,0,0,0,0,0,100
