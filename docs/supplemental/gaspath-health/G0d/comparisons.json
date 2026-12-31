@@ -1,0 +1,212 @@
+{
+  "direction_geometry": {
+    "pairs": 173,
+    "groups": 11,
+    "pre_gap_both": 4,
+    "plus_command_shape": 1,
+    "all_command": 1,
+    "distance": {
+      "power": [
+        12.879721513606455,
+        24.167410714285325
+      ],
+      "temperature": [
+        0.2295162693983812,
+        0.49831441768341733
+      ],
+      "pressure": [
+        0.09272499689981828,
+        0.2858911631058447
+      ],
+      "hours": [
+        2.94,
+        23.95777777777778
+      ],
+      "command": [
+        0.0,
+        50.0
+      ],
+      "peak_rate_difference": [
+        2.4802609481293985,
+        5.406561968537403
+      ],
+      "peak_rate_ratio_median": 2.130094270236868
+    },
+    "delta": {
+      "exhaust": {
+        "segment_mean": -0.50414879713956,
+        "segment_median": -0.3871514303238312,
+        "positive": 2,
+        "max_leave_one_shift": 0.10521488684110136
+      },
+      "speed": {
+        "segment_mean": 7.373683245741497,
+        "segment_median": 5.356170628272756,
+        "positive": 11,
+        "max_leave_one_shift": 1.8383974435850312
+      },
+      "pressure": {
+        "segment_mean": 0.10592408519604107,
+        "segment_median": -0.10385526280811064,
+        "positive": 4,
+        "max_leave_one_shift": 0.2572749198387366
+      },
+      "fuel_proxy": {
+        "segment_mean": 11.6815523374628,
+        "segment_median": 11.364934879659366,
+        "positive": 10,
+        "max_leave_one_shift": 2.795613248202086
+      },
+      "guide_proxy": {
+        "segment_mean": -0.11366487956684188,
+        "segment_median": -0.09723435660268337,
+        "positive": 0,
+        "max_leave_one_shift": 0.025352516564069526
+      }
+    }
+  },
+  "direction_command": {
+    "pairs": 1,
+    "groups": 1
+  },
+  "rate_geometry": {
+    "pairs": 68,
+    "groups": 6,
+    "pre_gap_both": 0,
+    "plus_command_shape": 0,
+    "all_command": 0,
+    "distance": {
+      "power": [
+        6.8133464427432955,
+        24.607621173468942
+      ],
+      "temperature": [
+        0.1437139486917296,
+        0.4932168475300216
+      ],
+      "pressure": [
+        0.049174198487982324,
+        0.25843833041029995
+      ],
+      "hours": [
+        0.9444444444444444,
+        23.92222222222222
+      ],
+      "command": [
+        0.0,
+        0.0
+      ],
+      "peak_rate_difference": [
+        1.279230796485308,
+        5.572586274092828
+      ],
+      "peak_rate_ratio_median": 1.6944439533834015
+    },
+    "delta": {
+      "exhaust": {
+        "segment_mean": 0.05250265266011059,
+        "segment_median": 0.2795319350426424,
+        "positive": 5,
+        "max_leave_one_shift": 0.25063351243572946
+      },
+      "speed": {
+        "segment_mean": 0.48762110519963425,
+        "segment_median": 0.25391130127965766,
+        "positive": 4,
+        "max_leave_one_shift": 0.8319257646991932
+      },
+      "pressure": {
+        "segment_mean": 0.06369998238501035,
+        "segment_median": -0.02131937652224474,
+        "positive": 3,
+        "max_leave_one_shift": 0.20541462529605353
+      },
+      "fuel_proxy": {
+        "segment_mean": 10.16377905249457,
+        "segment_median": 8.237367622258592,
+        "positive": 5,
+        "max_leave_one_shift": 4.64584695664959
+      },
+      "guide_proxy": {
+        "segment_mean": 0.0026219524484768397,
+        "segment_median": 0.004409440642295154,
+        "positive": 4,
+        "max_leave_one_shift": 0.014099730293585707
+      }
+    }
+  },
+  "rate_command": {
+    "pairs": 0,
+    "groups": 0
+  },
+  "turn_geometry": {
+    "pairs": 120,
+    "groups": 7,
+    "pre_gap_both": 1,
+    "plus_command_shape": 0,
+    "all_command": 0,
+    "distance": {
+      "power": [
+        3.8992967195358688,
+        22.245801445578763
+      ],
+      "temperature": [
+        0.09764067581472702,
+        0.4803604852585579
+      ],
+      "pressure": [
+        0.0191586823704597,
+        0.2525879736660528
+      ],
+      "hours": [
+        0.3077777777777778,
+        21.753333333333334
+      ],
+      "command": [
+        0.0,
+        0.0
+      ],
+      "peak_rate_difference": [
+        0.5336176922008349,
+        2.82589950042518
+      ],
+      "peak_rate_ratio_median": 1.1401940276109368
+    },
+    "delta": {
+      "exhaust": {
+        "segment_mean": 0.23695792756578718,
+        "segment_median": 0.09671499152949536,
+        "positive": 5,
+        "max_leave_one_shift": 0.12993160971089823
+      },
+      "speed": {
+        "segment_mean": -0.46392453053253824,
+        "segment_median": 0.22703199930427737,
+        "positive": 5,
+        "max_leave_one_shift": 0.712282937033547
+      },
+      "pressure": {
+        "segment_mean": 0.1354767782265312,
+        "segment_median": 0.10745703768577641,
+        "positive": 5,
+        "max_leave_one_shift": 0.062471093897658876
+      },
+      "fuel_proxy": {
+        "segment_mean": -4.464603020612829,
+        "segment_median": 0.4690295519032069,
+        "positive": 5,
+        "max_leave_one_shift": 5.095951402743647
+      },
+      "guide_proxy": {
+        "segment_mean": 0.013465663479398768,
+        "segment_median": 0.00291840955033897,
+        "positive": 4,
+        "max_leave_one_shift": 0.009947276078322529
+      }
+    }
+  },
+  "turn_command": {
+    "pairs": 0,
+    "groups": 0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "clock_candidates": 2118625,
+  "counts": {
+    "direction": {
+      "left": 1577,
+      "right": 1389,
+      "command_ok": 114,
+      "geometry": {
+        "pairs": 173,
+        "groups": 11,
+        "largest": 67
+      },
+      "command": {
+        "pairs": 1,
+        "groups": 1,
+        "largest": 1
+      }
+    },
+    "rate": {
+      "left": 1336,
+      "right": 1630,
+      "command_ok": 114,
+      "geometry": {
+        "pairs": 68,
+        "groups": 6,
+        "largest": 32
+      },
+      "command": {
+        "pairs": 0,
+        "groups": 0,
+        "largest": 0
+      }
+    },
+    "turn": {
+      "left": 192,
+      "right": 1981,
+      "command_ok": 63,
+      "geometry": {
+        "pairs": 120,
+        "groups": 7,
+        "largest": 55
+      },
+      "command": {
+        "pairs": 0,
+        "groups": 0,
+        "largest": 0
+      }
+    }
+  }
+}
