@@ -1,0 +1,17 @@
+{
+  "recursion": 2.7755575615628914e-16,
+  "after_block": 0.0,
+  "turn": 0.08758087278661693,
+  "shift_error": 3.1086244689504383e-15,
+  "target_error": 0.0,
+  "power_error": 0.0,
+  "orthogonality": 5.5094817597023393e-14,
+  "all": {
+    "linear_rms": 0.07171011236073488,
+    "cross_rms": 0.0383996511109477
+  },
+  "active": {
+    "linear_rms": 0.30564715721347663,
+    "cross_rms": 0.23608563238745162
+  }
+}
