@@ -18,7 +18,7 @@ def orthogonal(H,X,t,tr,w):
         sig=lambda v:np.sqrt(w@(v[tr]-w@v[tr])**2)
         raw=sig(t[:,j])
         sd=sig(z)
-        defect=abs(A[tr].T@(w*z)).max()/max(raw,1.e-10)
+        defect=abs(A[tr].T@(w*z[tr])).max()/max(raw,1.e-10)
         assert defect<1.e-6,defect
         drop=sd<1.e-10 or sd<raw*1.e-8
         log.append([sd/max(raw,1.e-10),rank,defect,int(drop)])
