@@ -1,0 +1,32 @@
+[
+  {
+    "pair": "0-1",
+    "windows": 3109,
+    "matched": 259,
+    "segments": 15,
+    "span": 3,
+    "environment": 3,
+    "shared": 0,
+    "bilateral": 0
+  },
+  {
+    "pair": "0-2",
+    "windows": 6290,
+    "matched": 51,
+    "segments": 8,
+    "span": 2,
+    "environment": 2,
+    "shared": 0,
+    "bilateral": 0
+  },
+  {
+    "pair": "1-2",
+    "windows": 6290,
+    "matched": 4696,
+    "segments": 30,
+    "span": 3,
+    "environment": 3,
+    "shared": 0,
+    "bilateral": 0
+  }
+]
