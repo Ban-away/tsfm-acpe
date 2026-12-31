@@ -1,0 +1,8 @@
+{
+  "shift_error": 3.1086244689504383e-15,
+  "target_error": 0.0,
+  "power_error": 0.0,
+  "orthogonality": 5.5094817597023393e-14,
+  "zero_true": 0,
+  "zero_control": 0
+}
