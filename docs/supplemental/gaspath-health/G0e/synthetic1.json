@@ -1,0 +1,35 @@
+{
+  "math": {},
+  "checks": [
+    {
+      "seed": 42,
+      "replay": 1.862645149230957e-09,
+      "errors": {
+        "same_gradient": 1.9058241313221758e-21,
+        "diagonal": 8.470329472543003e-22,
+        "decomposition": 2.276401045745932e-21,
+        "first": 8.470329472543003e-22,
+        "explicit": 2.0328790734103208e-20,
+        "zero": 0.0,
+        "mirror": 0.0
+      },
+      "cross_abs_max": 1.9560239266404995e-07,
+      "synthetic_nonzero": true
+    },
+    {
+      "seed": 123,
+      "replay": 1.862645149230957e-09,
+      "errors": {
+        "same_gradient": 2.541098841762901e-21,
+        "diagonal": 9.529120656610879e-22,
+        "decomposition": 1.0211544661967127e-21,
+        "first": 1.5881867761018131e-22,
+        "explicit": 3.3881317890172014e-20,
+        "zero": 0.0,
+        "mirror": 0.0
+      },
+      "cross_abs_max": 3.408950876048605e-08,
+      "synthetic_nonzero": true
+    }
+  ]
+}
