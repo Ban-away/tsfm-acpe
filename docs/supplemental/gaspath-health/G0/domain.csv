@@ -1,0 +1,3 @@
+period,windows,outside_power_span,far_below,far_above,zero_power_matches,power_support,environment_support,power_only_lacking,env_only_lacking,both_lacking,no_joint_despite_both,joint
+0,6290,6095,0,426,426,2491,6200,3773,64,26,2376,51
+1,6290,3850,0,284,285,5999,6225,291,65,0,1238,4696
