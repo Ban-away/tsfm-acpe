@@ -1,0 +1,7 @@
+clock,status,windows,segments,active,exceed,active_exceed,filter_score
+original,inside,15441,29,469,49,23,9
+original,unresolved,2267,19,64,9,6,0
+original,documented_stop_in_observation,5,5,1,1,1,0
+other,inside,15389,29,446,45,18,13
+other,unresolved,2263,18,58,8,5,0
+other,documented_stop_in_observation,7,7,2,1,1,0

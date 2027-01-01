@@ -1,0 +1,15 @@
+clock,record,windows,segments,active,exceed,active_exceed
+original,grid_full,7159,8,327,13,3
+original,grid_full_and_report_not_full,2217,5,55,4,1
+original,neither_full,50,15,9,5,5
+original,stop_tag_overlap,1,1,1,1,1
+original,start_tag_overlap,1,1,0,1,0
+original,parallel_tag_overlap,1905,2,14,3,0
+original,oil_tag_overlap,483,1,2,1,0
+other,grid_full,7121,8,310,11,1
+other,grid_full_and_report_not_full,2216,4,51,3,0
+other,neither_full,47,14,7,5,5
+other,stop_tag_overlap,1,1,0,0,0
+other,start_tag_overlap,1,1,1,1,1
+other,parallel_tag_overlap,1897,2,12,3,0
+other,oil_tag_overlap,480,1,2,1,0

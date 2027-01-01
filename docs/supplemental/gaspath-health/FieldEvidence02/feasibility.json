@@ -1,0 +1,9 @@
+{
+  "roster": 30,
+  "clocks": 2,
+  "possible_sides": 23,
+  "eligible_edges": 179,
+  "nonsharing_upper": 11,
+  "online_necessary_only": 21,
+  "both_clocks_incident": 22
+}

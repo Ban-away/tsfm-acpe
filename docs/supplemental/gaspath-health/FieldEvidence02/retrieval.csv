@@ -1,0 +1,11 @@
+clock,set,total,segments,contained
+original,all,17708,30,15441
+original,exceed,58,21,49
+original,active_exceed,29,16,23
+original,no_exceed,17650,30,15392
+original,review,9,5,9
+other,all,17652,30,15389
+other,exceed,53,26,45
+other,active_exceed,23,15,18
+other,no_exceed,17599,30,15344
+other,review,13,4,13
