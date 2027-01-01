@@ -1,0 +1,387 @@
+{
+  "muse": {
+    "rows": 280,
+    "loads": [
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100
+    ],
+    "settings": [
+      [
+        0.96,
+        0.98,
+        1,
+        1
+      ],
+      [
+        0.97,
+        0.985,
+        1,
+        1
+      ],
+      [
+        0.98,
+        0.99,
+        1,
+        1
+      ],
+      [
+        0.99,
+        0.995,
+        1,
+        1
+      ]
+    ],
+    "repeat": 10,
+    "columns": [
+      "σG,c",
+      "ση,c",
+      "σG,T",
+      "ση,T",
+      "ΔP2",
+      "ΔT2",
+      "ΔT3",
+      "ΔT4",
+      "P"
+    ],
+    "rank_after_centering": 1,
+    "healthy_rows": 0,
+    "multiple_T4_values_per_cell": 28
+  },
+  "agtf30": {
+    "AGTF30_ALL.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs",
+        "cycles_since_shop_visit",
+        "shop_visits"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": 0,
+      "n_units": 60,
+      "n_cycles": 4778,
+      "slot_replacements": 4
+    },
+    "AGTF30_HPC.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs",
+        "cycles_since_shop_visit",
+        "shop_visits"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": 0,
+      "n_units": 60,
+      "n_cycles": 4657,
+      "slot_replacements": 3
+    },
+    "AGTF30_HPT.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs",
+        "cycles_since_shop_visit",
+        "shop_visits"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": 0,
+      "n_units": 60,
+      "n_cycles": 4444,
+      "slot_replacements": 1
+    },
+    "AGTF30_HPTLPT.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs",
+        "cycles_since_shop_visit",
+        "shop_visits"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": 0,
+      "n_units": 60,
+      "n_cycles": 4350,
+      "slot_replacements": 3
+    },
+    "AGTF30_LPCHPC.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs",
+        "cycles_since_shop_visit",
+        "shop_visits"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": 0,
+      "n_units": 60,
+      "n_cycles": 4834,
+      "slot_replacements": 2
+    }
+  },
+  "ncmapss": {
+    "N-CMAPSS_DS01-005.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": null
+    },
+    "N-CMAPSS_DS02-006.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": null
+    },
+    "N-CMAPSS_DS03-012.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": null
+    },
+    "N-CMAPSS_DS04.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": null
+    },
+    "N-CMAPSS_DS05.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": null
+    },
+    "N-CMAPSS_DS06.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": null
+    },
+    "N-CMAPSS_DS07.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": null
+    },
+    "N-CMAPSS_DS08a-009.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": null
+    },
+    "N-CMAPSS_DS08c-008.h5": {
+      "A": [
+        "unit",
+        "cycle",
+        "Fc",
+        "hs"
+      ],
+      "T": [
+        "fan_eff_mod",
+        "fan_flow_mod",
+        "LPC_eff_mod",
+        "LPC_flow_mod",
+        "HPC_eff_mod",
+        "HPC_flow_mod",
+        "HPT_eff_mod",
+        "HPT_flow_mod",
+        "LPT_eff_mod",
+        "LPT_flow_mod"
+      ],
+      "event_rows": null
+    }
+  },
+  "source_checks": {
+    "apply_events_line": 173,
+    "exception_line": 177,
+    "hashes": [
+      "504cc7c1b7e615ee282126443da2a470014dbc6ba7260e95efdb85fc5222cb3a",
+      "049ba85ca53e8060471ddfa6d5d1cfb9fadb39a5407ecd2ce4a787d0bc5c416a",
+      "1d9b191b081a685fda750d9a16190a9b07444c727289156b0cfc7013de6e9256"
+    ]
+  }
+}
