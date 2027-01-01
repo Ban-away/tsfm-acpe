@@ -1,0 +1,16 @@
+{
+  "aircraft": 15,
+  "dual": 192,
+  "engines": 32,
+  "excluded_in_order": {
+    "additional_wash": 5,
+    "between_pair_speed": 57,
+    "insufficient_simultaneous": 50,
+    "overlap": 2,
+    "within_pair_speed": 49
+  },
+  "key_sha256": "317b7fe83926c77bccde8cb074d958e217d6a18d9bd25d0ed53b0951a48e0ff2",
+  "quadruples": 99,
+  "readings": 792,
+  "retained": 29
+}
