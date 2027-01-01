@@ -1,0 +1,79 @@
+{
+  "events_per_group": [
+    2,
+    3,
+    1,
+    3,
+    2,
+    3,
+    5,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "distinct_wash_dates": 28,
+  "overlapping_periods_across_groups": 21,
+  "control_both_negative": 7,
+  "wash_both_negative": 20,
+  "adjusted_both_negative": 23,
+  "raw_and_adjusted_negative": 17,
+  "graph_keys_changed": 3,
+  "graph_fit": {
+    "point": -6.125,
+    "lower": -14.0,
+    "upper": -3.5,
+    "negative_groups": 12
+  },
+  "events_with_speed_ties": 9,
+  "events_with_score_range": 8,
+  "tie_counts": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    4,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    2,
+    2
+  ],
+  "tie_envelope": [
+    {
+      "point": -6.125,
+      "lower": -14.0,
+      "upper": -3.5,
+      "negative_groups": 12
+    },
+    {
+      "point": -5.0,
+      "lower": -14.0,
+      "upper": -3.125,
+      "negative_groups": 12
+    }
+  ]
+}
