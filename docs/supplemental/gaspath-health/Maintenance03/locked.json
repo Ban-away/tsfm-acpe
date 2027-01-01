@@ -1,0 +1,16 @@
+{
+  "control_aircraft": 10,
+  "control_quadruples": 47,
+  "edges": 26,
+  "index_count_mismatch": 0,
+  "reached": {
+    "no_record": 27,
+    "observed_all": 29,
+    "pre_count": 15,
+    "speed": 15,
+    "three_per_period": 27,
+    "within": 24
+  },
+  "selected": 15,
+  "sha256": "3ed4b6789a9f9fa384245f0152feb84c6fae06b5f2f24ba7550be1041885228a"
+}
