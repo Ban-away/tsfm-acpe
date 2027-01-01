@@ -1,0 +1,66 @@
+{
+  "n_obs": 33459,
+  "n_engine": 46,
+  "n_install": 48,
+  "n_aircraft": 16,
+  "n_distinct_wash_times": 191,
+  "n_wash": 412,
+  "engines_washed": 43,
+  "n_wash_installations": 45,
+  "n_wash_inside": 367,
+  "n_missing_temp": 0,
+  "n_missing_fan": 0,
+  "n_bad_temp": 0,
+  "n_bad_fan": 0,
+  "median_gap_s": 86640.0,
+  "n_joint_times": 16063,
+  "n_wash_both_rows": 384,
+  "single": 28,
+  "single_engine": 9,
+  "single_aircraft": 7,
+  "splits": [
+    {
+      "fold": 1,
+      "fit": 28,
+      "val": 6,
+      "test": 12,
+      "shared_aircraft": 10
+    },
+    {
+      "fold": 2,
+      "fit": 29,
+      "val": 7,
+      "test": 10,
+      "shared_aircraft": 9
+    },
+    {
+      "fold": 3,
+      "fit": 27,
+      "val": 7,
+      "test": 12,
+      "shared_aircraft": 7
+    },
+    {
+      "fold": 4,
+      "fit": 28,
+      "val": 6,
+      "test": 12,
+      "shared_aircraft": 8
+    }
+  ],
+  "disposition": {
+    "short_or_no_pair": 23,
+    "accepted": 3,
+    "no_speed_match": 2
+  },
+  "n_pairs": 13,
+  "n_components": 3,
+  "n_neg": 3,
+  "n_pos": 0,
+  "n_zero": 0,
+  "median": -13.0,
+  "delete_one_range": [
+    -13.5,
+    -8.0
+  ]
+}

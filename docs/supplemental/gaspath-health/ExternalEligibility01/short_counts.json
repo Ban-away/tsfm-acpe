@@ -1,0 +1,143 @@
+{
+  "clocks": {
+    "db": {
+      "unique": 190904,
+      "span": 3909714.0,
+      "back": 0,
+      "same": 0,
+      "step_1": 0,
+      "step": [
+        20.0,
+        20.0,
+        20.0,
+        21.0,
+        41.0
+      ]
+    },
+    "device": {
+      "unique": 62727,
+      "span": 193694.0,
+      "back": 0,
+      "same": 128177,
+      "step_1": 50782,
+      "step": [
+        0.0,
+        0.0,
+        0.0,
+        45.0,
+        505.0
+      ]
+    },
+    "tick": {
+      "unique": 190904,
+      "span": 3909.7139200082715,
+      "back": 0,
+      "same": 0,
+      "step_1": 0,
+      "step": [
+        0.02047999999967942,
+        0.020479999999906795,
+        0.020480000000020482,
+        0.02048000000013417,
+        0.04095999999981359
+      ]
+    },
+    "inlet_distinct": {
+      "left1": 3476,
+      "right1": 1
+    },
+    "min_vs_sec": {
+      "n": 65,
+      "agree": 65
+    }
+  },
+  "grid": {
+    "raw_clock": {
+      "n": 190904,
+      "unique_n": 190904,
+      "cn": 190904,
+      "equal": 1,
+      "bad": 0,
+      "lag": [
+        0,
+        1858333,
+        3716020
+      ]
+    },
+    "sec": {
+      "n": 3909,
+      "nulls": 0,
+      "exact_grid": true,
+      "all_means_close": 3909,
+      "count_identical": 3909,
+      "min_n": 38,
+      "max_n": 49,
+      "raw_buckets": 3910,
+      "max_absdiff": 1.4551915228366852e-11
+    },
+    "min": {
+      "n": 65,
+      "nulls": 0,
+      "exact_grid": true,
+      "all_means_close": 0,
+      "count_identical": 65,
+      "min_n": 624,
+      "max_n": 2930,
+      "raw_buckets": 66,
+      "max_absdiff": 0.15390123660654353
+    },
+    "minute_count_cols": 0,
+    "valid_load_seconds": 3909,
+    "late_nonoverlap": true,
+    "windows": [
+      {
+        "offset": 0,
+        "valid": 800,
+        "bad_minutes": 14,
+        "uncovered": 0,
+        "failed": {
+          "entry_nonflat": 14
+        }
+      },
+      {
+        "offset": 0,
+        "valid": 800,
+        "bad_minutes": 14,
+        "uncovered": 0,
+        "failed": {
+          "entry_nonflat": 14
+        }
+      },
+      {
+        "offset": 900,
+        "valid": 800,
+        "bad_minutes": 3,
+        "uncovered": 0,
+        "failed": {
+          "entry_nonflat": 3
+        }
+      },
+      {
+        "offset": 900,
+        "valid": 800,
+        "bad_minutes": 14,
+        "uncovered": 0,
+        "failed": {
+          "entry_nonflat": 14
+        }
+      }
+    ],
+    "grid_second_on_integer": 3909,
+    "minute_pass": {
+      "finite": 65,
+      "load": 65,
+      "entry_range": 65,
+      "entry_agree": 65,
+      "mean_agree": 65,
+      "entry_nonflat": 14,
+      "probes_nonflat": 65,
+      "raw_counts_only": 64
+    },
+    "unknown_metadata": true
+  }
+}
