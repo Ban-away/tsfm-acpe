@@ -1,0 +1,13 @@
+clock,scope,control,windows,segments,both,A_only,B_only,neither,differ,segments_differ,tp_min,tp_max,abs_err_rate_bound_pp
+original,all,tcn_ensemble,17708,30,53,5,0,17650,5,4,0,5,0.016181357083227578
+original,all,history_tail,17708,30,58,0,27,17623,27,15,-27,0,0.1844722860157856
+original,all,rand_ensemble,17708,30,52,6,0,17650,6,5,0,6,0.062477653379523886
+original,active,tcn_ensemble,533,30,29,0,0,504,0,0,0,0,0.0
+original,active,history_tail,533,30,29,0,4,500,4,3,-4,0,2.5784313725490193
+original,active,rand_ensemble,533,30,29,0,0,504,0,0,0,0,0.0
+other,all,tcn_ensemble,17652,30,46,7,0,17599,7,6,0,7,0.04320171454758414
+other,all,history_tail,17652,30,53,0,21,17578,21,11,-21,0,0.10883309236313615
+other,all,rand_ensemble,17652,30,46,7,1,17598,8,6,-1,7,0.04625981852311931
+other,active,tcn_ensemble,504,29,21,2,0,481,2,2,0,2,0.34796238244514105
+other,active,history_tail,504,29,23,0,7,474,7,5,-7,0,1.7379338243499611
+other,active,rand_ensemble,504,29,21,2,0,481,2,2,0,2,0.34796238244514105
