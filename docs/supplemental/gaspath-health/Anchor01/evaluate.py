@@ -51,11 +51,12 @@ def res(a,preds,phase):
             # Constant change throughout valid history and observation, fixed workpoint.
             assert np.max(abs((a['y0'][i]+d-preds[m][i])-diff[m]-d))<1e-8
     return dict(out,S54=dyn),diff
-def records(r,L,anchored):
-    alarm=(abs(r)>L).any(1)
+def records(r,cut,anchored):
+    L,B=cut
+    alarm=(abs(r)/L>B).any(1)
     out=[alarm]
     for w in (float(anchored),1.,481./960):
-        out.extend([sum(.5*((~alarm)&(sign*r[:,j]+w*amp[j]>L[j])) for sign in (1,-1)) for j in range(3)])
+        out.extend([sum(.5*((~alarm)&((sign*r[:,j]+w*amp[j])/L[j]>B)) for sign in (1,-1)) for j in range(3)])
     return np.column_stack(out)
 def write(name,rows,header):
     t=pd.DataFrame(rows,columns=header.split())
@@ -74,12 +75,15 @@ def main():
         L,B=limit(r[mask],g)
         if m=='S54':
             f=np.load(S/'sealed.npz')
-            cuts[m]=f['bounds'][list(f['method']).index('parallel_pre'),4:7]
-        else: cuts[m]=L*B
-        rate=weights(g)@np.any(abs(r[mask])>cuts[m],1)
+            L=f['bounds'][list(f['method']).index('parallel_pre'),:3]
+            B=f['bounds'][list(f['method']).index('parallel_pre'),3]
+        cuts[m]=(L,B)
+        rate=weights(g)@np.any(abs(r[mask])/L>B,1)
+        diff=np.sum((abs(r[mask])/L>B)!=(abs(r[mask])>L*B))
+        print(m,rate,'calibration rounding cells',int(diff))
         if m!='S54':assert rate<=.0100001
-        rows.append([m,*cuts[m],rate])
-    write('limits',rows,'method N P T matched_cal_bg')
+        rows.append([m,*(L*B),rate,int(diff)])
+    write('limits',rows,'method N P T matched_cal_bg rounding_cells')
     # No evaluation residuals accessed until fit and calibration have ended.
     perf=[];effects=[];alarm=[];diagnosis=[];coverage=[]
     for phase,tag in [(2,'original'),(3,'other')]:
