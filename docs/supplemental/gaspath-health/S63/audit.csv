@@ -1,0 +1,5 @@
+clock,condition,windows,groups,comparisons,max_error
+original,first96,17708,30,27,4.9182879990894435e-14
+original,active480,533,30,27,4.835021272242557e-14
+other,first96,17652,30,27,4.939104680801165e-14
+other,active480,504,29,27,4.318767565791859e-14

@@ -1,0 +1,5 @@
+clock,condition,paired_checks,interaction_checks,max_error,versus_external_pass
+original,active480,160,20,3.3306690738754696e-16,False
+original,first96,120,0,2.220446049250313e-16,False
+other,active480,160,20,8.881784197001252e-16,False
+other,first96,120,0,2.220446049250313e-16,False
