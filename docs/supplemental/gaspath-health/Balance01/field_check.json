@@ -1,0 +1,15 @@
+{
+  "crossings": 29,
+  "continuous": 24,
+  "fuel_exceeds": 24,
+  "power_exceeds": 0,
+  "both_exceed": 0,
+  "any_negative_fuel": 24,
+  "median_deceleration_s": 9.563482183540316,
+  "cross_checked": 54,
+  "max_gap": 2.842170943040401e-14,
+  "exceeds_positive": 24,
+  "exceeds_negative": 0,
+  "first_exceeds": 20,
+  "last_exceeds": 16
+}

@@ -1,0 +1,15 @@
+{
+  "stages": [
+    29,
+    24,
+    24,
+    24,
+    0,
+    0
+  ],
+  "complete": 0,
+  "decline": 0,
+  "npt_positive_both": 0,
+  "vane_nonzero": 0,
+  "passes": false
+}
