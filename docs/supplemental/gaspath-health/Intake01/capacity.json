@@ -1,0 +1,24 @@
+{
+  "all_pairs": 435,
+  "common_day_sides": 23,
+  "loose": {
+    "pairs": 179,
+    "segments": 22,
+    "disjoint": 11
+  },
+  "common_day": {
+    "pairs": 179,
+    "segments": 22,
+    "disjoint": 11
+  },
+  "between": {
+    "pairs": 91,
+    "segments": 21,
+    "disjoint": 10
+  },
+  "adjacent": {
+    "pairs": 13,
+    "segments": 18,
+    "disjoint": 8
+  }
+}
