@@ -1,0 +1,17 @@
+{
+  "segments": 27,
+  "max_abs_error": 9.094947017729282e-12,
+  "passed": true,
+  "pressure_opened": false,
+  "primary": {
+    "n": 719,
+    "margin_max": 0.9189195075660878,
+    "above": 0
+  },
+  "all_starts": {
+    "n": 6838,
+    "margin_max": 1.0091075431006096,
+    "above": 1
+  },
+  "sealed_sha256": "0092ace1fc47a428e63cbef154aeac844a8dbe16471b7c8af283710aeebc8cff"
+}

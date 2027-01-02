@@ -1,0 +1,13 @@
+pool,stage,candidate,stroke,split_both,split_segments
+primary,same_sign_time,10407,4472,9,7
+primary,load,2939,2212,0,0
+primary,intake,1792,1380,0,0
+primary,pt,1789,1380,0,0
+primary,initial,1788,1379,0,0
+primary,vane,1320,1034,0,0
+all_starts,same_sign_time,260748,76313,310,20
+all_starts,load,31658,23408,0,0
+all_starts,intake,19964,15596,0,0
+all_starts,pt,19940,15596,0,0
+all_starts,initial,19903,15591,0,0
+all_starts,vane,12150,9798,0,0
