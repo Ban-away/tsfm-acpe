@@ -1,0 +1,8 @@
+{
+  "cpu_fits": 64,
+  "readout_replay": 960,
+  "folds": 4,
+  "replay_max_kpa": 2.1316282072803006e-14,
+  "cpu_fit_max_kpa": 1.808331262509455e-12,
+  "distinct": 8719
+}

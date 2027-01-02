@@ -1,0 +1,3 @@
+scope,n,segments,blocks,compatible,compatible_seg_pct,negative,positive,load_same,load_opp,load_zero
+active,210,21,6300,6176,96.56745058060847,68,56,187,23,0
+all,8719,27,261570,253617,96.70819967431105,4646,3307,4959,3760,0
